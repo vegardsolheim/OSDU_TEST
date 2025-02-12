@@ -11,6 +11,7 @@ The pore space conditions of a rock sample undergoing nuclear magnetic resonance
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [NMRTestCondition.1.xlsx](../../ReferenceValues/Published/NMRTestCondition.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NMRTestCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-NMRTestCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NMRTestCondition.1.0.0.json](../../Authoring/reference-data/NMRTestCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema NMRTestCondition.1.0.0.json](../../Generated/reference-data/NMRTestCondition.1.0.0.json)
@@ -133,6 +134,31 @@ The pore space conditions of a rock sample undergoing nuclear magnetic resonance
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for NMRTestCondition
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [NMRTestCondition](../../ReferenceValues/Manifests/reference-data/OPEN/NMRTestCondition.1.json).
+* Link to the reference value workbook for &rarr; [NMRTestCondition.1.xlsx](../../ReferenceValues/Published/NMRTestCondition.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--NMRTestCondition:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|FreshState|FreshState|Fresh State|-|Refers to the original, unaltered condition of the sample, typically before any fluid introduction or saturation, providing a baseline for subsequent NMR measurements and comparisons.|FreshState|Workbook ReferenceValues/Published/NMRTestCondition.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|FullySaturated|FullySaturated|Fully Saturated|-|Refers to a condition where the pores of the sample are completely filled with fluid, allowing for the measurement of total porosity and fluid properties using NMR techniques.|FullySaturated|Workbook ReferenceValues/Published/NMRTestCondition.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PartiallySaturated|PartiallySaturated|Partially Saturated|-|Indicates a state where only a portion of the sample’s pore space is filled with fluid, useful for studying fluid distribution, wettability, and capillary forces within the porous medium.|PartiallySaturated|Workbook ReferenceValues/Published/NMRTestCondition.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Residual|Residual|Residual|-|Describes the condition where only the residual amount of fluid remains in the pore spaces after drainage or production processes, important for understanding irreducible water or oil saturation levels.|Residual|Workbook ReferenceValues/Published/NMRTestCondition.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# NMRTestCondition.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

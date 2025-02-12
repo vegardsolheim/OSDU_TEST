@@ -11,6 +11,7 @@ Identifies the technique, and in some cases instruments, used to perform bulk py
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [BulkPyrolysisMethod.1.xlsx](../../ReferenceValues/Published/BulkPyrolysisMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-BulkPyrolysisMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-BulkPyrolysisMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BulkPyrolysisMethod.1.0.0.json](../../Authoring/reference-data/BulkPyrolysisMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema BulkPyrolysisMethod.1.0.0.json](../../Generated/reference-data/BulkPyrolysisMethod.1.0.0.json)
@@ -133,6 +134,33 @@ Identifies the technique, and in some cases instruments, used to perform bulk py
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for BulkPyrolysisMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BulkPyrolysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/BulkPyrolysisMethod.1.json).
+* Link to the reference value workbook for &rarr; [BulkPyrolysisMethod.1.xlsx](../../ReferenceValues/Published/BulkPyrolysisMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--BulkPyrolysisMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|HAWK|HAWK|HAWK|-|HAWK is a pyrolysis technique that involves heating rock samples to thermally extract hydrocarbons, providing insights into the quantity and type of hydrocarbons that can be generated from the rock under natural subsurface conditions.|HAWK|Workbook ReferenceValues/Published/BulkPyrolysisMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|LECO|LECO|LECO|-|LECO refers to a method using equipment from LECO Corporation, which typically involves the determination of carbon, hydrogen, and nitrogen content in organic and inorganic samples through combustion analysis. This method is widely used in geochemical analyses to evaluate the organic content of rock samples.|LECO|Workbook ReferenceValues/Published/BulkPyrolysisMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|OilShowAnalyser|OilShowAnalyser|Oil Show Analyser|-|The Oil Show Analyser is a tool used to detect and quantify the presence of hydrocarbons in rock samples during drilling operations, helping to identify productive zones and evaluate the potential of the reservoir.|OilShowAnalyser|Workbook ReferenceValues/Published/BulkPyrolysisMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|RockEval2|RockEval2|Rock Eval 2|-|Rock Eval 2 is an early version of the Rock-Eval pyrolysis system, which provides rapid screening of rock samples to assess their hydrocarbon potential and thermal maturity by measuring the amount of hydrocarbons released upon heating and the temperature at which these releases occur.|RockEval2|Workbook ReferenceValues/Published/BulkPyrolysisMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|RockEval6|RockEval6|Rock Eval 6|-|Rock Eval 6 is an advanced version of the Rock-Eval pyrolysis system that offers enhanced capabilities for analyzing source rocks, including detailed assessments of hydrocarbon generation potential, kinetic parameters, and the ability to distinguish between oil and gas-prone sources.|RockEval6|Workbook ReferenceValues/Published/BulkPyrolysisMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|RockEval7|RockEval7|Rock Eval 7|-|Rock Eval 7 provides refined analysis capabilities, including improved detection limits and the ability to analyze both solid and liquid samples for comprehensive geochemical characterization.|RockEval7|Workbook ReferenceValues/Published/BulkPyrolysisMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# BulkPyrolysisMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

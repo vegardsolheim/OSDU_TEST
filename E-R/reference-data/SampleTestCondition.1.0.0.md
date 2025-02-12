@@ -11,6 +11,7 @@ The category of environmental parameters and conditions under which fluid sample
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SampleTestCondition.1.xlsx](../../ReferenceValues/Published/SampleTestCondition.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleTestCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleTestCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleTestCondition.1.0.0.json](../../Authoring/reference-data/SampleTestCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleTestCondition.1.0.0.json](../../Generated/reference-data/SampleTestCondition.1.0.0.json)
@@ -133,6 +134,31 @@ The category of environmental parameters and conditions under which fluid sample
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for SampleTestCondition
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleTestCondition](../../ReferenceValues/Manifests/reference-data/OPEN/SampleTestCondition.1.json).
+* Link to the reference value workbook for &rarr; [SampleTestCondition.1.xlsx](../../ReferenceValues/Published/SampleTestCondition.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--SampleTestCondition:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CurrentReservoir|CurrentReservoir|Current Reservoir|-|Indicates that the sample test environment conditions are intended to match the current reservoir conditions.|CurrentReservoir|CurrentReservoir|Workbook ReferenceValues/Published/SampleTestCondition.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|InitialReservoir|InitialReservoir|Initial Reservoir|-|Indicates that the sample test environment conditions are intended to match the initial reservoir conditions.|InitialReservoir|InitialReservoir|Workbook ReferenceValues/Published/SampleTestCondition.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|InitialSaturation|InitialSaturationConditions|Initial Saturation Conditions|-|Indicates that the sample test environment conditions are intended to match the initial saturation conditions.|InitialSaturation|InitialSaturationConditions|Workbook ReferenceValues/Published/SampleTestCondition.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|StockTank|StockTank|Stock Tank|-|Indicates that the sample test environment conditions are intended to match the stock tank conditions.|StockTank|StockTank|Workbook ReferenceValues/Published/SampleTestCondition.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+
+
+# SampleTestCondition.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

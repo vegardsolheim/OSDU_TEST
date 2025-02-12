@@ -11,6 +11,7 @@ Hydrocarbon compound types identified in Fractionation.
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FractionationComponent.1.xlsx](../../ReferenceValues/Published/FractionationComponent.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FractionationComponent.1.0.0.xlsx](../../Proposals/reference-data/schema-FractionationComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FractionationComponent.1.0.0.json](../../Authoring/reference-data/FractionationComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema FractionationComponent.1.0.0.json](../../Generated/reference-data/FractionationComponent.1.0.0.json)
@@ -133,6 +134,40 @@ Hydrocarbon compound types identified in Fractionation.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for FractionationComponent
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 19 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FractionationComponent](../../ReferenceValues/Manifests/reference-data/OPEN/FractionationComponent.1.json).
+* Link to the reference value workbook for &rarr; [FractionationComponent.1.xlsx](../../ReferenceValues/Published/FractionationComponent.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--FractionationComponent:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Aromatics|Aromatics|Aromatics|-|Hydrocarbons containing one or more aromatic rings, slightly more polarizable than saturates.|Aromatics|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Asphaltenes|Asphaltenes|Asphaltenes|-|High molecular weight hydrocarbons that are insoluble in heptane or pentane, often causing deposition issues in pipelines.|Asphaltenes|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Diesel%20Oil|Diesel Oil|Diesel Oil|-|Used as fuel for diesel engines and heating. Boiling point range: 250-350°C.|Diesel Oil|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Fuel%20Oil|Fuel Oil|Fuel Oil|-|Used for industrial heating and in power plants. Boiling point range: 350-600°C.|Fuel Oil|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Gasoline|Gasoline|Gasoline|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Petrol"<br>&nbsp;&nbsp;}<br>]|A volatile fraction used as fuel for internal combustion engines. Boiling point range: 40-205°C.|Gasoline|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IParaffins|IParaffins|IParaffins|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Iso-Paraffins"<br>&nbsp;&nbsp;}<br>]|Branched-chain saturated hydrocarbons.|IParaffins|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Kerosene|Kerosene|Kerosene|-|Used as fuel for jet engines, heating, and lighting. Boiling point range: 150-275°C.|Kerosene|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Lubricating%20Oils|Lubricating Oils|Lubricating Oils|-|High boiling point fractions used for lubrication in engines and machinery. Boiling point range: 300-600°C.|Lubricating Oils|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Naphtha|Naphtha|Naphtha|-|A light hydrocarbon mixture used as a feedstock for petrochemical production and as a solvent. Boiling point range: 60-200°C.|Naphtha|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Naphthenes|Naphthenes|Naphthenes|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cycloalkanes"<br>&nbsp;&nbsp;}<br>]|Saturated hydrocarbons with one or more rings of carbon atoms.|Naphthenes|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Natural%20Gas|Natural Gas|Natural Gas|-|Composed mainly of methane, ethane, propane, and butane. Used as fuel for heating, lighting, and as a raw material for various chemicals.|Natural Gas|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|NParaffins|NParaffins|NParaffins|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Normal&nbsp;Paraffins"<br>&nbsp;&nbsp;}<br>]|Straight-chain saturated hydrocarbons.|NParaffins|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|NSO|NSO|NSO|-|Compounds containing nitrogen, sulfur, and oxygen, often found in crude oil and influencing its properties.|NSO|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Olefins|Olefins|Olefins|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Alkenes"<br>&nbsp;&nbsp;}<br>]|Unsaturated hydrocarbons containing at least one carbon-carbon double bond.|Olefins|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Paraffins|Paraffins|Paraffins|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Alkanes"<br>&nbsp;&nbsp;}<br>]|Saturated hydrocarbons with the general formula CnH2n+2, including both normal (n-paraffins) and branched (i-paraffins) forms.|Paraffins|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Petroleum%20Ether|Petroleum Ether|Petroleum Ether|-|A light fraction used as a solvent in laboratories and industries. Boiling point range: 30-60°C.|Petroleum Ether|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Residuum|Residuum|Residuum|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bitumen"<br>&nbsp;&nbsp;}<br>]|The heaviest fraction used for road surfacing and roofing. Boiling point: &gt;600°C.|Residuum|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Resins|Resins|Resins|-|Polar hydrocarbons that are miscible with heptane or pentane, often used to stabilize asphaltenes in crude oil.|Resins|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Saturates|Saturates|Saturates|-|Nonpolar hydrocarbons including linear, branched, and cyclic saturated hydrocarbons (paraffins and naphthenes).|Saturates|Workbook ReferenceValues/Published/FractionationComponent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

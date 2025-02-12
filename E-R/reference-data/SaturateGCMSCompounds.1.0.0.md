@@ -11,6 +11,7 @@ Saturates are saturated hydrocarbons, which means they contain only single bonds
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SaturateGCMSCompounds.1.xlsx](../../ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SaturateGCMSCompounds.1.0.0.xlsx](../../Proposals/reference-data/schema-SaturateGCMSCompounds.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SaturateGCMSCompounds.1.0.0.json](../../Authoring/reference-data/SaturateGCMSCompounds.1.0.0.json)
 * Link to &rarr; [Generated Schema SaturateGCMSCompounds.1.0.0.json](../../Generated/reference-data/SaturateGCMSCompounds.1.0.0.json)
@@ -133,6 +134,129 @@ Saturates are saturated hydrocarbons, which means they contain only single bonds
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for SaturateGCMSCompounds
+
+* Status: Published
+* Governance: OPEN
+* The table below **is truncated** and shows only 100 of total 307 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SaturateGCMSCompounds](../../ReferenceValues/Manifests/reference-data/OPEN/SaturateGCMSCompounds.1.json).
+* Link to the reference value workbook for &rarr; [SaturateGCMSCompounds.1.xlsx](../../ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--SaturateGCMSCompounds:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|b_carotane_125|b_carotane_125|beta-carotane (m/z 125)|-|beta-carotane (m/z 125)|b_carotane_125|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|bl_177|bl_177|C28 bisnorlupane (m/z 177)|-|C28 bisnorlupane (m/z 177)|bl_177|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|b|b|C28 17a(H)18a(H)21b(H)-28,30-bisnorhopane (m/z 191)|-|C28 17a(H)18a(H)21b(H)-28,30-bisnorhopane (m/z 191)|b|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|c24delup|c24delup|des-A-lupane (m/z 191)|-|des-A-lupane (m/z 191)|c24delup|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|c24deurs|c24deurs|C24 Des-A-Ursane (m/z 191)|-|C24 Des-A-Ursane (m/z 191)|c24deurs|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|c25tet|c25tet|C25 Tetracyclic Terpane (m/z 191)|-|C25 Tetracyclic Terpane (m/z 191)|c25tet|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|c30y|c30y|C30 Pentacyclic Terpane (m/z 191)|-|C30 Pentacyclic Terpane (m/z 191)|c30y|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|chol5b|chol5b|5-beta cholane standard (m/z 125)|-|5-beta cholane standard (m/z 125)|chol5b|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|d30_x|d30_x|C30 17a(H)-diahopane (m/z 191)|-|C30 17a(H)-diahopane (m/z 191)|d30_x|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|d31r|d31r|C31 17a(H)-diahopane 22R (m/z 191)|-|C31 17a(H)-diahopane 22R (m/z 191)|d31r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|d31s|d31s|C31 17a(H)-diahopane 22S (m/z 191)|-|C31 17a(H)-diahopane 22S (m/z 191)|d31s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dh28_177|dh28_177|C28 demethylated hopane, 17a(H),21b(H)-25,30-Bisnorhopane (m/z 177)|-|C28 demethylated hopane, 17a(H),21b(H)-25,30-Bisnorhopane (m/z 177)|dh28_177|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dh28_191|dh28_191|C28 demethylated hopane, 17a(H),21b(H)-25,30-Bisnorhopane (m/z 191)|-|C28 demethylated hopane, 17a(H),21b(H)-25,30-Bisnorhopane (m/z 191)|dh28_191|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dh29_177|dh29_177|C29 17a(H)21b(H)-25-norhopane (m/z 177)|-|C29 17a(H)21b(H)-25-norhopane (m/z 177)|dh29_177|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dh29_191|dh29_191|C29 17a(H)21b(H)-25-norhopane (m/z 191)|-|C29 17a(H)21b(H)-25-norhopane (m/z 191)|dh29_191|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dh29_217|dh29_217|C29 17a(H)21b(H)-25-norhopane (m/z 217)|-|C29 17a(H)21b(H)-25-norhopane (m/z 217)|dh29_217|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dia21ba_217|dia21ba_217|C21 ba-Diapregnane. 5a(H),13b(H),17a(H)-Diapregnane (m/z 217)|-|C21 ba-Diapregnane. 5a(H),13b(H),17a(H)-Diapregnane (m/z 217)|dia21ba_217|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dia22ba_217|dia22ba_217|C22 ba-Diasterane. 5a(H),13b(H),17a(H)-Homodiapregnane (m/z 217)|-|C22 ba-Diasterane. 5a(H),13b(H),17a(H)-Homodiapregnane (m/z 217)|dia22ba_217|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|gcar|gcar|I3-Carotane (m/z 125)|-|I3-Carotane (m/z 125)|gcar|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|g|g|C30 gammacerane (m/z 191)|-|C30 gammacerane (m/z 191)|g|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h27_a|h27_a|C27 Trisnorhopane, 17a-25,28,30-Trisnorhopane (m/z 191)|-|C27 Trisnorhopane, 17a-25,28,30-Trisnorhopane (m/z 191)|h27_a|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h27_b|h27_b|C27 Trisnorhopane, 17b-22,29,30-Trisnorhopane (m/z 191)|-|C27 Trisnorhopane, 17b-22,29,30-Trisnorhopane (m/z 191)|h27_b|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h27m|h27m|C27 17a(H)-22,29,30-Trisnorhopane (Tm) (m/z 191)|-|C27 17a(H)-22,29,30-Trisnorhopane (Tm) (m/z 191)|h27m|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h27s|h27s|C27 18a(H)-22,29,30-trisnorneohopane (Ts) (m/z 191)|-|C27 18a(H)-22,29,30-trisnorneohopane (Ts) (m/z 191)|h27s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h28aab|h28aab|C28-Bisnorhopane, C28-Dinorhopane, 17a,18a,21b-28,30-Bisnorhopane (m/z 191)|-|C28-Bisnorhopane, C28-Dinorhopane, 17a,18a,21b-28,30-Bisnorhopane (m/z 191)|h28aab|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h28baa|h28baa|C28-Bisnorhopane, C28-Dinorhopane, 17b,18a,21a-28,30-Bisnorhopane (m/z 191)|-|C28-Bisnorhopane, C28-Dinorhopane, 17b,18a,21a-28,30-Bisnorhopane (m/z 191)|h28baa|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h29ts|h29ts|C29 18a(H)-30-norneohopane (m/z 191)|-|C29 18a(H)-30-norneohopane (m/z 191)|h29ts|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h29|h29|C29 17a(H)21b(H)-30-norhopane (m/z 191)|-|C29 17a(H)21b(H)-30-norhopane (m/z 191)|h29|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h30ts|h30ts|C30 Ts 18a(H)-norneohopane (m/z 191)|-|C30 Ts 18a(H)-norneohopane (m/z 191)|h30ts|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h30|h30|C30 17a(H)21b(H)-30-hopane (m/z 191)|-|C30 17a(H)21b(H)-30-hopane (m/z 191)|h30|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h31r|h31r|C31 17a(H)21b(H)-3,31-homohopane 22R (m/z 191)|-|C31 17a(H)21b(H)-3,31-homohopane 22R (m/z 191)|h31r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h31s|h31s|C31 17a(H)21b(H)-3,31-homohopane 22S (m/z 191)|-|C31 17a(H)21b(H)-3,31-homohopane 22S (m/z 191)|h31s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h31|h31|C31 17a(H)21b(H)-3,31-homohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|-|C31 17a(H)21b(H)-3,31-homohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|h31|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h32r|h32r|C32 17a(H)21b(H)-3,31-bishomohopane 22R (m/z 191)|-|C32 17a(H)21b(H)-3,31-bishomohopane 22R (m/z 191)|h32r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h32s|h32s|C32 17a(H)21b(H)-3,31-bishomohopane 22S (m/z 191)|-|C32 17a(H)21b(H)-3,31-bishomohopane 22S (m/z 191)|h32s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h32|h32|C32 17a(H)21b(H)-3,31-bishomohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|-|C32 17a(H)21b(H)-3,31-bishomohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|h32|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h33r|h33r|C33 17a(H)21b(H)-3,31-trishomohopane 22R (m/z 191)|-|C33 17a(H)21b(H)-3,31-trishomohopane 22R (m/z 191)|h33r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h33s_tr35r|h33s_tr35r|Coelution: C33S Trishomohopane + C35R Tricyclic Terpane (m/z 191)|-|Coelution: C33S Trishomohopane + C35R Tricyclic Terpane (m/z 191)|h33s_tr35r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h33s|h33s|C33 17a(H)21b(H)-3,31-trishomohopane 22S (m/z 191)|-|C33 17a(H)21b(H)-3,31-trishomohopane 22S (m/z 191)|h33s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h33|h33|C33 17a(H)21b(H)-3,31-trishomohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|-|C33 17a(H)21b(H)-3,31-trishomohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|h33|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h34r|h34r|C34 17a(H)21b(H)-3,31-tetrakishomohopane 22R (m/z 191)|-|C34 17a(H)21b(H)-3,31-tetrakishomohopane 22R (m/z 191)|h34r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h34s|h34s|C34 17a(H)21b(H)-3,31-tetrakishomohopane 22S (m/z 191)|-|C34 17a(H)21b(H)-3,31-tetrakishomohopane 22S (m/z 191)|h34s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h34|h34|C34 17a(H)21b(H)-3,31-tetrakishomohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|-|C34 17a(H)21b(H)-3,31-tetrakishomohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|h34|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h35r|h35r|C35 17a(H)21b(H)-3,31-pentakishomohopane 22R (m/z 191)|-|C35 17a(H)21b(H)-3,31-pentakishomohopane 22R (m/z 191)|h35r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h35s|h35s|C35 17a(H)21b(H)-3,31-pentakishomohopane 22S (m/z 191)|-|C35 17a(H)21b(H)-3,31-pentakishomohopane 22S (m/z 191)|h35s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|h35|h35|C35 17a(H)21b(H)-3,31-pentakishomohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|-|C35 17a(H)21b(H)-3,31-pentakishomohopane 22S and 22R (m/z 191) (if not resolved into two peaks)|h35|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|l28|l28|C28 Bisnorlupane, 23,28-Bisnorlupane (m/z 191)|-|C28 Bisnorlupane, 23,28-Bisnorlupane (m/z 191)|l28|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|lupane|lupane|C30 Lupane (m/z 191)|-|C30 Lupane (m/z 191)|lupane|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|m29|m29|C29 17b(H)21a(H)-30-normoretane (m/z 191)|-|C29 17b(H)21a(H)-30-normoretane (m/z 191)|m29|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|m30|m30|C30 17b(H)21a(H)-30-moretane (m/z 191)|-|C30 17b(H)21a(H)-30-moretane (m/z 191)|m30|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|m31r|m31r|C31 R Moretane (m/z 191)|-|C31 R Moretane (m/z 191)|m31r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|m31s|m31s|C31 S Moretane (m/z 191)|-|C31 S Moretane (m/z 191)|m31s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|m31|m31|C31ba - 17b(H),21a(H)-homohopane (m/z 191)|-|C31ba - 17b(H),21a(H)-homohopane (m/z 191)|m31|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nor30hh|nor30hh|C30 Norhomohopane. 17a(H)-Nor-30-Homohopane (m/z 191)|-|C30 Norhomohopane. 17a(H)-Nor-30-Homohopane (m/z 191)|nor30hh|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ola|ola|C30 Oleanane, 18a-Oleanane (m/z 191)|-|C30 Oleanane, 18a-Oleanane (m/z 191)|ola|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|olb|olb|C30 Oleanane, 18b-Oleanane (m/z 191)|-|C30 Oleanane, 18b-Oleanane (m/z 191)|olb|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|o|o|Coelution of C30 oleananes: C30 18a+18b Oleanane (m/z 191)|-|Coelution of C30 oleananes: C30 18a+18b Oleanane (m/z 191)|o|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|p20_123|p20_123|Pimarane (m/z 123)|-|Pimarane (m/z 123)|p20_123|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|p20_191|p20_191|Iso-Pimarane (m/z 191)|-|Iso-Pimarane (m/z 191)|p20_191|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|s21_217|s21_217|Coelution C21 pregnanes aa + bb (m/z 217)|-|Coelution C21 pregnanes aa + bb (m/z 217)|s21_217|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|s21aa_217|s21aa_217|C21aa - C21-pregnane (m/z 217)|-|C21aa - C21-pregnane (m/z 217)|s21aa_217|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|s21ab_217|s21ab_217|C21bb - C21-pregnane (m/z 217)|-|C21bb - C21-pregnane (m/z 217)|s21ab_217|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|s22aa_217|s22aa_217|C22aa - C22-pregnane (m/z 217)|-|C22aa - C22-pregnane (m/z 217)|s22aa_217|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|s22bb_217|s22bb_217|C22bb - C22-pregnane (m/z 217)|-|C22bb - C22-pregnane (m/z 217)|s22bb_217|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t19|t19|C19 tricyclic terpane (m/z 191)|-|C19 tricyclic terpane (m/z 191)|t19|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t20|t20|C20 tricyclic terpane (m/z 191)|-|C20 tricyclic terpane (m/z 191)|t20|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t21|t21|C21 tricyclic terpane (m/z 191)|-|C21 tricyclic terpane (m/z 191)|t21|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t22|t22|C22 tricyclic terpane (m/z 191)|-|C22 tricyclic terpane (m/z 191)|t22|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t23|t23|C23 tricyclic terpane (m/z 191)|-|C23 tricyclic terpane (m/z 191)|t23|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t24o|t24o|C24 1b(H)-des-A-oleanane (m/z 191)|-|C24 1b(H)-des-A-oleanane (m/z 191)|t24o|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t24|t24|C24 tricyclic terpane (m/z 191)|-|C24 tricyclic terpane (m/z 191)|t24|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t25_1|t25_1|C25 tricyclic terpane (peak 1)(m/z 191)|-|C25 tricyclic terpane (peak 1)(m/z 191)|t25_1|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t25_2|t25_2|C25 tricyclic terpane (peak 2)(m/z 191)|-|C25 tricyclic terpane (peak 2)(m/z 191)|t25_2|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t25|t25|C25 tricyclic terpane (m/z 191) (if not resolved into two peaks)|-|C25 tricyclic terpane (m/z 191) (if not resolved into two peaks)|t25|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t26_1|t26_1|C26 tricyclic terpane (peak 1) (m/z 191)|-|C26 tricyclic terpane (peak 1) (m/z 191)|t26_1|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t26_2|t26_2|C26 tricyclic terpane (peak 2) (m/z 191)|-|C26 tricyclic terpane (peak 2) (m/z 191)|t26_2|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t26|t26|C26 tricyclic terpane (m/z 191) (if not resolved into two peaks)|-|C26 tricyclic terpane (m/z 191) (if not resolved into two peaks)|t26|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t28_1|t28_1|C28 tricyclic terpane (peak 1) (m/z 191)|-|C28 tricyclic terpane (peak 1) (m/z 191)|t28_1|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t28_2|t28_2|C28 tricyclic terpane (peak 2) (m/z 191)|-|C28 tricyclic terpane (peak 2) (m/z 191)|t28_2|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t28|t28|C28 tricyclic terpane (m/z 191) (if not resolved into two peaks)|-|C28 tricyclic terpane (m/z 191) (if not resolved into two peaks)|t28|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t29_1|t29_1|C29 tricyclic terpane (peak 1) (m/z 191)|-|C29 tricyclic terpane (peak 1) (m/z 191)|t29_1|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t29_2|t29_2|C29 tricyclic terpane (peak 2) (m/z 191)|-|C29 tricyclic terpane (peak 2) (m/z 191)|t29_2|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t29|t29|C29 tricyclic terpane (m/z 191) (if not resolved into two peaks)|-|C29 tricyclic terpane (m/z 191) (if not resolved into two peaks)|t29|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t30_1|t30_1|C30 tricyclic terpane (peak 1) (m/z 191)|-|C30 tricyclic terpane (peak 1) (m/z 191)|t30_1|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t30_2|t30_2|C30 tricyclic terpane (peak 2) (m/z 191)|-|C30 tricyclic terpane (peak 2) (m/z 191)|t30_2|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t30|t30|C30 tricyclic terpane (m/z 191) (if not resolved into two peaks)|-|C30 tricyclic terpane (m/z 191) (if not resolved into two peaks)|t30|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t31r|t31r|C31 tricyclic terpane (peak 2) (m/z 191)|-|C31 tricyclic terpane (peak 2) (m/z 191)|t31r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t31s|t31s|C31 tricyclic terpane (peak 1) (m/z 191)|-|C31 tricyclic terpane (peak 1) (m/z 191)|t31s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t33r|t33r|C33R Tricyclic Terpane (m/z 191)|-|C33R Tricyclic Terpane (m/z 191)|t33r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t33s|t33s|C33S Tricyclic Terpane (m/z 191)|-|C33S Tricyclic Terpane (m/z 191)|t33s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t34r|t34r|C34R Tricyclic Terpane (m/z 191)|-|C34R Tricyclic Terpane (m/z 191)|t34r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t34s|t34s|C34S Tricyclic Terpane (m/z 191)|-|C34S Tricyclic Terpane (m/z 191)|t34s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t35r|t35r|C35R Tricyclic Terpane (m/z 191)|-|C35R Tricyclic Terpane (m/z 191)|t35r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t35s|t35s|C35S Tricyclic Terpane (m/z 191)|-|C35S Tricyclic Terpane (m/z 191)|t35s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t36r|t36r|C36R Tricyclic Terpane (m/z 191)|-|C36R Tricyclic Terpane (m/z 191)|t36r|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t36s|t36s|C36S Tricyclic Terpane (m/z 191)|-|C36S Tricyclic Terpane (m/z 191)|t36s|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|t_177|t_177|C27 17a(H)18a(H)21b(H)-25,28,30-trisnorhopane (m/z 177)|-|C27 17a(H)18a(H)21b(H)-25,28,30-trisnorhopane (m/z 177)|t_177|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tarax|tarax|C30 Taraxerane (m/z 191)|-|C30 Taraxerane (m/z 191)|tarax|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tet24|tet24|C24 tetracyclic terpane (m/z 191)|-|C24 tetracyclic terpane (m/z 191)|tet24|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tet26|tet26|C26 Tetracyclic Terpane (m/z 191)|-|C26 Tetracyclic Terpane (m/z 191)|tet26|Workbook ReferenceValues/Published/SaturateGCMSCompounds.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+**_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
+
+
+# SaturateGCMSCompounds.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

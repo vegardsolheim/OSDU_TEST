@@ -134,6 +134,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Area**<br>
   (GeoPoliticalEntityType) Area is the quantity that expresses the extent of a two-dimensional region. Associated State is represented as generic GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="Aromatic-GCMS-Compounds"></a>
+* **Aromatic GCMS Compounds**<br>
+  (OSDU entity type **AromaticGCMSCompounds** in group-type reference-data) Description: _An aromatic compound is a type of organic molecule characterized primarily by its stable ring-like structure, consisting of alternating double and single bonds between carbon atoms._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AromaticGCMSCompounds](../../E-R/reference-data/AromaticGCMSCompounds.1.0.0.md)
 <a name="Artefact-Role"></a>
 * **Artefact Role**<br>
   (OSDU entity type **ArtefactRole** in group-type reference-data) Description: _A representation of some or all of an original product adapted to a purpose._<br>
@@ -278,6 +282,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Boundary Relation Type**<br>
   (OSDU entity type **BoundaryRelationType** in group-type reference-data) Description: _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BoundaryRelationType](../../E-R/reference-data/BoundaryRelationType.1.0.0.md)
+<a name="Bulk-Pyrolysis-Method"></a>
+* **Bulk Pyrolysis Method**<br>
+  (OSDU entity type **BulkPyrolysisMethod** in group-type reference-data) Description: _Identifies the technique, and in some cases instruments, used to perform bulk pyrolysis - that is, heating organic materials in the absence of oxygen to produce energy and by-products._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BulkPyrolysisMethod](../../E-R/reference-data/BulkPyrolysisMethod.1.0.0.md)
 <a name="Business-Associate"></a>
 * **Business Associate**<br>
   (OSDU entity type **BusinessAssociate** in group-type master-data) Description: _A legal or administrative body, person, institution, or company, or any of its divisions._<br>
@@ -534,6 +542,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Component"></a>
 * **Component**<br>
   (PPDM) Component is a constituent, defined, part of a system or complex object. Example: The PPDM What is a Well standard decomposed well configurations into its constituent components.
+<a name="Compound-Specific-Isotope-Components"></a>
+* **Compound Specific Isotope Components**<br>
+  (OSDU entity type **CompoundSpecificIsotopeComponents** in group-type reference-data) Description: _Specific chemical compounds, such as alkanes, hopanes and steranes, used in Isotope Analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CompoundSpecificIsotopeComponents](../../E-R/reference-data/CompoundSpecificIsotopeComponents.1.0.0.md)
+<a name="Compressibility-Measurement-Type"></a>
+* **Compressibility Measurement Type**<br>
+  (OSDU entity type **CompressibilityMeasurementType** in group-type reference-data) Description: _Identifies the type of stress condition applied when measuring rock compressibility._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CompressibilityMeasurementType](../../E-R/reference-data/CompressibilityMeasurementType.1.0.0.md)
 <a name="Compression-Method-Type"></a>
 * **Compression Method Type**<br>
   (OSDU entity type **CompressionMethodType** in group-type reference-data) Description: _A scheme for packing data into a smaller digital space._<br>
@@ -544,6 +560,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Condition-Physical"></a>
 * **Condition (Physical)**<br>
   (PPDM) A Condition (Physical) indicates the state of something with regard to its appearance, quality, or working order. It is used in the context of a document or other media or any physical asset. Example: State of an asset or physical thing.
+<a name="Conductivity-Measurement-Method"></a>
+* **Conductivity Measurement Method**<br>
+  (OSDU entity type **ConductivityMeasurementMethod** in group-type reference-data) Description: _The method by which the ability of a sample to conduct electricity is measured._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ConductivityMeasurementMethod](../../E-R/reference-data/ConductivityMeasurementMethod.1.0.0.md)
 <a name="Confederated-State"></a>
 * **Confederated State**<br>
   (GeoPoliticalEntityType) Area governed by a Confederated State-like related system. Confederated State is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -564,6 +584,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Connected Source Registry Entry**<br>
   (OSDU entity type **ConnectedSourceRegistryEntry** in group-type master-data) Description: _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._<br>
     &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md)
+<a name="Consolidation-Type"></a>
+* **Consolidation Type**<br>
+  (OSDU entity type **ConsolidationType** in group-type reference-data) Description: _Identifies the way in which soil or rock was compacted in the context of triaxial compressibility testing._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ConsolidationType](../../E-R/reference-data/ConsolidationType.1.0.0.md)
 <a name="Constituency"></a>
 * **Constituency**<br>
   (GeoPoliticalEntityType) Area governed by a Constituency-like related system. Constituency is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -660,6 +684,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Custody Event Type**<br>
   (OSDU entity type **CustodyEventType** in group-type reference-data) Description: _Type of Chain of Custody Action_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CustodyEventType](../../E-R/reference-data/CustodyEventType.1.0.0.md)
+<a name="Cut-Fluid-Type"></a>
+* **Cut Fluid Type**<br>
+  (OSDU entity type **CutFluidType** in group-type reference-data) Description: _Identifies the type of lubricating fluid used when physically cutting a rock sample, usually in preparation for testing._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CutFluidType](../../E-R/reference-data/CutFluidType.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -764,6 +792,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Deprecation of Schema Properties**<br>
   (OSDU Data Definition) Schema properties or entire entity types no longer recommended for use are declared deprecated; this is done by prefixing the property description with DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
     &rarr; _Schema Usage Guide:_ [Appendix D.4 Schema Upgrade](93-OSDU-Schemas.md#appendix-d4-schema-upgrade)   <br>&rarr; _OSDU types/schemas:_ [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md)
+<a name="Desaturation-Method"></a>
+* **Desaturation Method**<br>
+  (OSDU entity type **DesaturationMethod** in group-type reference-data) Description: _The technique used to remove oil or water from the rock sample, usually in preparation for lab analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DesaturationMethod](../../E-R/reference-data/DesaturationMethod.1.0.0.md)
 <a name="Dimension"></a>
 * **Dimension**<br>
   (PPDM) Dimensions describe the number and kind of spatial and temporal properties. A 2D object is linear, 3D objects are polygonal, 4D objects include time. Example: 2D, 3D, 4D, 5D,…
@@ -783,6 +815,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Discretisation Scheme Type**<br>
   (OSDU entity type **DiscretisationSchemeType** in group-type reference-data) Description: _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DiscretisationSchemeType](../../E-R/reference-data/DiscretisationSchemeType.1.0.0.md)
+<a name="Displaced-Fluid-Type"></a>
+* **Displaced Fluid Type**<br>
+  (OSDU entity type **DisplacedFluidType** in group-type reference-data) Description: _The type of fluid being displaced from the rock sample during saturation or desaturation measurements._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DisplacedFluidType](../../E-R/reference-data/DisplacedFluidType.1.0.0.md)
 <a name="Disposition-Type"></a>
 * **Disposition Type**<br>
   (OSDU entity type **DispositionType** in group-type reference-data) Description: _Describes the interim or final stages of movement, or use, of product within the value stream._<br>
@@ -850,6 +886,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Downtime Reason Type**<br>
   (OSDU entity type **DowntimeReasonType** in group-type reference-data) Description: _Identifies the "What" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DowntimeReasonType](../../E-R/reference-data/DowntimeReasonType.1.0.0.md)
+<a name="Drainage-Condition"></a>
+* **Drainage Condition**<br>
+  (OSDU entity type **DrainageCondition** in group-type reference-data) Description: _Identifies whether a physical rock sample has been drained of fluid as a part of rock analysis such as triaxial testing._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DrainageCondition](../../E-R/reference-data/DrainageCondition.1.0.0.md)
 <a name="Drilling-Activity-Class-Type"></a>
 * **Drilling Activity Class Type**<br>
   (OSDU entity type **DrillingActivityClassType** in group-type reference-data) Description: _The type of drilling activity classes_<br>
@@ -883,6 +923,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Eds External Process Type**<br>
   (OSDU entity type **EdsExternalProcessType** in group-type reference-data) Description: _Type of processing applied by external data source ingestion system._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--EdsExternalProcessType](../../E-R/reference-data/EdsExternalProcessType.1.0.0.md)
+<a name="Elemental-Analysis-Method"></a>
+* **Elemental Analysis Method**<br>
+  (OSDU entity type **ElementalAnalysisMethod** in group-type reference-data) Description: _The technique used to detect an element in a specimen._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ElementalAnalysisMethod](../../E-R/reference-data/ElementalAnalysisMethod.1.0.0.md)
+<a name="Elemental-Measurement-Method"></a>
+* **Elemental Measurement Method**<br>
+  (OSDU entity type **ElementalMeasurementMethod** in group-type reference-data) Description: _The list of methods used to quantify elemental concentrations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ElementalMeasurementMethod](../../E-R/reference-data/ElementalMeasurementMethod.1.0.0.md)
+<a name="Elements"></a>
+* **Elements**<br>
+  (OSDU entity type **Elements** in group-type reference-data) Description: _Chemical elements that can be detected by elemental analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--Elements](../../E-R/reference-data/Elements.1.0.0.md)
 <a name="Empire"></a>
 * **Empire**<br>
   (GeoPoliticalEntityType) Area governed by a Empire-like related system. Empire is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -891,6 +943,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Encoding Format Type**<br>
   (OSDU entity type **EncodingFormatType** in group-type reference-data) Description: _Used to describe the type of encoding formats._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--EncodingFormatType](../../E-R/reference-data/EncodingFormatType.1.0.0.md)
+<a name="End-Face-Estimation-Method"></a>
+* **End Face Estimation Method**<br>
+  (OSDU entity type **EndFaceEstimationMethod** in group-type reference-data) Description: _The method used to calculate the phase saturation at the end face of a rock core - that is, the exposed circular end of the core._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--EndFaceEstimationMethod](../../E-R/reference-data/EndFaceEstimationMethod.1.0.0.md)
 <a name="Entity"></a>
 * **Entity**
   * **Entity**<br>
@@ -1164,6 +1220,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Phase Type**<br>
   (OSDU entity type **FluidPhaseType** in group-type reference-data) Description: _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidPhaseType](../../E-R/reference-data/FluidPhaseType.1.0.0.md)
+<a name="Fluid-Phases-Present"></a>
+* **Fluid Phases Present**<br>
+  (OSDU entity type **FluidPhasesPresent** in group-type reference-data) Description: _Identifies the phases of fluid present in the sample. In this context, the concept is a combination of substance type and phase._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidPhasesPresent](../../E-R/reference-data/FluidPhasesPresent.1.0.0.md)
 <a name="Fluid-Property-Facet-Name"></a>
 * **Fluid Property Facet Name**<br>
   (OSDU entity type **FluidPropertyFacetName** in group-type reference-data) Description: _Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average_<br>
@@ -1172,6 +1232,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Property Name**<br>
   (OSDU entity type **FluidPropertyName** in group-type reference-data) Description: _Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidPropertyName](../../E-R/reference-data/FluidPropertyName.1.0.0.md)
+<a name="Fluid-Resistivity-Measurement-Method"></a>
+* **Fluid Resistivity Measurement Method**<br>
+  (OSDU entity type **FluidResistivityMeasurementMethod** in group-type reference-data) Description: _The method of measuring a fluid sample's resistance when exposed to an electrical current._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidResistivityMeasurementMethod](../../E-R/reference-data/FluidResistivityMeasurementMethod.1.0.0.md)
 <a name="Fluid-Rheological-Model-Type"></a>
 * **Fluid Rheological Model Type**<br>
   (OSDU entity type **FluidRheologicalModelType** in group-type reference-data) Description: _Mathematical model used in cement calculations_<br>
@@ -1180,6 +1244,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Rheometer Temp Direction**<br>
   (OSDU entity type **FluidRheometerTempDirection** in group-type reference-data) Description: _The temperature trend when rheometer readings are taken._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidRheometerTempDirection](../../E-R/reference-data/FluidRheometerTempDirection.1.0.0.md)
+<a name="Fluid-Saturant-Type"></a>
+* **Fluid Saturant Type**<br>
+  (OSDU entity type **FluidSaturantType** in group-type reference-data) Description: _Missing description for FluidSaturantType_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidSaturantType](../../E-R/reference-data/FluidSaturantType.1.0.0.md)
+<a name="Fluid-System-Analysis-Type"></a>
+* **Fluid System Analysis Type**<br>
+  (OSDU entity type **FluidSystemAnalysisType** in group-type reference-data) Description: _A fluid system in the context of sample analysis is the combination of certain fluids (e.g. oil, water) and/or gases (e.g. air, CO2), used in lab tests on rock specimens._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidSystemAnalysisType](../../E-R/reference-data/FluidSystemAnalysisType.1.0.0.md)
 <a name="Fluids-Program"></a>
 * **Fluids Program**<br>
   (OSDU entity type **FluidsProgram** in group-type master-data) Description: _The planned or actual drilling fluid program per hole section or depth interval._<br>
@@ -1243,6 +1315,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fossil Recovery**<br>
   (OSDU entity type **FossilRecovery** in group-type reference-data) Description: _Descriptive terms for the quantity of fossils within a sample._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FossilRecovery](../../E-R/reference-data/FossilRecovery.1.0.0.md)
+<a name="Fractionation-Component"></a>
+* **Fractionation Component**<br>
+  (OSDU entity type **FractionationComponent** in group-type reference-data) Description: _Hydrocarbon compound types identified in Fractionation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FractionationComponent](../../E-R/reference-data/FractionationComponent.1.0.0.md)
+<a name="Fractionation-Method"></a>
+* **Fractionation Method**<br>
+  (OSDU entity type **FractionationMethod** in group-type reference-data) Description: _Experiment methods used to separate and identify individual components from a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FractionationMethod](../../E-R/reference-data/FractionationMethod.1.0.0.md)
 <a name="Framework"></a>
 * **Framework**<br>
   A framework is a structure of assumptions, values, principles, and rules that holds together the ideas comprising a broad concept.  In some cases, a framework may be supported by implementation to facilitate adherence to these values, principles and rules; however, the enduring element of the framework are the ideas.
@@ -1255,10 +1335,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Gas Hydrate**<br>
   (PlayType) An intention or development to produce methane trapped within the molecular structure of solid water (ice.) Gas hydrates occur on some continental margins and polar regions. Gas hydrate is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.1.0.md)
+<a name="Gas-Isotope-Components"></a>
+* **Gas Isotope Components**<br>
+  (OSDU entity type **GasIsotopeComponents** in group-type reference-data) Description: _Gas Compounds, such as Methane or Propane, used in Isotope Analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GasIsotopeComponents](../../E-R/reference-data/GasIsotopeComponents.1.0.0.md)
 <a name="Gas-Reading-Type"></a>
 * **Gas Reading Type**<br>
   (OSDU entity type **GasReadingType** in group-type reference-data) Description: _Type of gas readings associated with an operations report_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--GasReadingType](../../E-R/reference-data/GasReadingType.1.0.0.md)
+<a name="GCMS-Compounds-Ratios"></a>
+* **GCMS Compounds Ratios**<br>
+  (OSDU entity type **GCMSCompoundsRatios** in group-type reference-data) Description: _Identifies specific ratios between compounds or groupings of compounds useful in Gas Chromatography Mass Spectrometry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GCMSCompoundsRatios](../../E-R/reference-data/GCMSCompoundsRatios.1.0.0.md)
+<a name="GCMSMS-Compounds"></a>
+* **GCMSMS Compounds**<br>
+  (OSDU entity type **GCMSMSCompounds** in group-type reference-data) Description: _Chemical compounds identified through the GCMSMS method of fluid analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GCMSMSCompounds](../../E-R/reference-data/GCMSMSCompounds.1.0.0.md)
 <a name="Generic-Facility"></a>
 * **Generic Facility**<br>
   (OSDU entity type **GenericFacility** in group-type master-data) Description: _A generic facility, which is not one of the explicitly modelled 'facilities', like Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc._<br>
@@ -1548,6 +1640,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Isolated Interval Zone Access Mechanism**<br>
   (OSDU entity type **IsolatedIntervalZoneAccessMechanism** in group-type reference-data) Description: _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down, Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--IsolatedIntervalZoneAccessMechanism](../../E-R/reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)
+<a name="Isotope-Ratio-Elements"></a>
+* **Isotope Ratio Elements**<br>
+  (OSDU entity type **IsotopeRatioElements** in group-type reference-data) Description: _Stable isotopic elements whose ratios are measured in isotope analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IsotopeRatioElements](../../E-R/reference-data/IsotopeRatioElements.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -1739,6 +1835,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Metropolitan Area**<br>
   (GeoPoliticalEntityType) Area governed by a Metropolitan Area-like related system. Metropolitan Area is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="Minerals"></a>
+* **Minerals**<br>
+  (OSDU entity type **Minerals** in group-type reference-data) Description: _Names of minerals identified via mineralogy analysis of rock._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--Minerals](../../E-R/reference-data/Minerals.1.0.0.md)
 <a name="Minimum-Schema-Version-Configuration"></a>
 * **Minimum Schema Version Configuration**<br>
   (Configuration) A way a platform owner/operator can indicate a minimum schema version for a given, versioned entity schema.<br>
@@ -1776,6 +1876,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Natural Key**<br>
   (Identifier) A unique key, used also outside ot the OSDU platform, to identify an object in Storage.<br>
     &rarr; _Schema Usage Guide:_ [Appendix D.3.7 Other Decorators](93-OSDU-Schemas.md#appendix-d37-other-decorators)
+<a name="NMR-Test-Condition"></a>
+* **NMR Test Condition**<br>
+  (OSDU entity type **NMRTestCondition** in group-type reference-data) Description: _The pore space conditions of a rock sample undergoing nuclear magnetic resonance analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--NMRTestCondition](../../E-R/reference-data/NMRTestCondition.1.0.0.md)
+<a name="Non-Gas-Isotope-Components"></a>
+* **Non Gas Isotope Components**<br>
+  (OSDU entity type **NonGasIsotopeComponents** in group-type reference-data) Description: _Types of non-gas compounds, such as aromatics, saturates, water or bitumen, used in isotope analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--NonGasIsotopeComponents](../../E-R/reference-data/NonGasIsotopeComponents.1.0.0.md)
 <a name="Non-hydrocarbon"></a>
 * **Non-hydrocarbon**<br>
   (PlayType) This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur. Non-hydrocarbon is represented as PlayType in OSDU.<br>
@@ -1968,6 +2076,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Peripheral Foreland Continent-Continent**<br>
   (BasinType) Basin developed on one or both sides of mountainous collision massif developed in continent-continent collision zone. Peripheral Foreland Continent-Continent is represented as BasinType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
+<a name="Permeability-Measurement-Method"></a>
+* **Permeability Measurement Method**<br>
+  (OSDU entity type **PermeabilityMeasurementMethod** in group-type reference-data) Description: _The technique used to measure the permeability of the sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PermeabilityMeasurementMethod](../../E-R/reference-data/PermeabilityMeasurementMethod.1.0.0.md)
 <a name="Permeability-Measurement-Type"></a>
 * **Permeability Measurement Type**<br>
   (OSDU entity type **PermeabilityMeasurementType** in group-type reference-data) Description: _The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample._<br>
@@ -1992,6 +2104,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Petroleum System Element Type**<br>
   (OSDU entity type **PetroleumSystemElementType** in group-type reference-data) Description: _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--PetroleumSystemElementType](../../E-R/reference-data/PetroleumSystemElementType.1.0.0.md)
+<a name="PH-Measurement-Method"></a>
+* **PH Measurement Method**<br>
+  (OSDU entity type **PHMeasurementMethod** in group-type reference-data) Description: _The methods and related tools used to determine the pH value of a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PHMeasurementMethod](../../E-R/reference-data/PHMeasurementMethod.1.0.0.md)
 <a name="Physical-Media"></a>
 * **Physical Media**<br>
   (OSDU entity type **PhysicalMedia** in group-type dataset) Description: _A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility._<br>
@@ -2570,6 +2686,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sample Image X Ray Detector**<br>
   (OSDU entity type **SampleImageXRayDetector** in group-type reference-data) Description: _The type of X Ray detector used for a sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SampleImageXRayDetector](../../E-R/reference-data/SampleImageXRayDetector.1.0.0.md)
+<a name="Sample-Injection-Fluid-Type"></a>
+* **Sample Injection Fluid Type**<br>
+  (OSDU entity type **SampleInjectionFluidType** in group-type reference-data) Description: _The type of fluid injected into a rock sample during the lab experiment, usually to displace other fluids._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleInjectionFluidType](../../E-R/reference-data/SampleInjectionFluidType.1.0.0.md)
+<a name="Sample-Organic-Composition-Component"></a>
+* **Sample Organic Composition Component**<br>
+  (OSDU entity type **SampleOrganicCompositionComponent** in group-type reference-data) Description: _Names of chemical elements and compounds, including many hydrocarbon compounds, found in a fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleOrganicCompositionComponent](../../E-R/reference-data/SampleOrganicCompositionComponent.1.0.0.md)
 <a name="Sample-Orientation-Type"></a>
 * **Sample Orientation Type**<br>
   (OSDU entity type **SampleOrientationType** in group-type reference-data) Description: _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._<br>
@@ -2586,6 +2710,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sample Preparation Type**<br>
   (OSDU entity type **SamplePreparationType** in group-type reference-data) Description: _Provides extra details on any processes applied after the sample has been acquired._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SamplePreparationType](../../E-R/reference-data/SamplePreparationType.1.0.0.md)
+<a name="Sample-Stress-Loading-Method"></a>
+* **Sample Stress Loading Method**<br>
+  (OSDU entity type **SampleStressLoadingMethod** in group-type reference-data) Description: _Identifies the method by which pressure is applied to the sample, whether continuously or in one or multiple stages._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleStressLoadingMethod](../../E-R/reference-data/SampleStressLoadingMethod.1.0.0.md)
+<a name="Sample-Stress-Loading-Stage"></a>
+* **Sample Stress Loading Stage**<br>
+  (OSDU entity type **SampleStressLoadingStage** in group-type reference-data) Description: _The stages of loading and unloading of stress from a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleStressLoadingStage](../../E-R/reference-data/SampleStressLoadingStage.1.0.0.md)
+<a name="Sample-Test-Condition"></a>
+* **Sample Test Condition**<br>
+  (OSDU entity type **SampleTestCondition** in group-type reference-data) Description: _The category of environmental parameters and conditions under which fluid samples are analyzed and tested. These test conditions are designed to replicate the temperature and pressure conditions found in the subsurface reservoir._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleTestCondition](../../E-R/reference-data/SampleTestCondition.1.0.0.md)
 <a name="Sample-Type"></a>
 * **Sample Type**<br>
   (OSDU entity type **SampleType** in group-type reference-data) Description: _The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides._<br>
@@ -2618,10 +2754,30 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Satellite Mission**<br>
   (OSDU entity type **SatelliteMission** in group-type reference-data) Description: _The reference value type defining the satellite mission and the operational period_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SatelliteMission](../../E-R/reference-data/SatelliteMission.1.0.0.md)
+<a name="Saturate-GCMS-Compounds"></a>
+* **Saturate GCMS Compounds**<br>
+  (OSDU entity type **SaturateGCMSCompounds** in group-type reference-data) Description: _Saturates are saturated hydrocarbons, which means they contain only single bonds between carbon atoms and are saturated with hydrogen atoms. These compounds are also known as alkanes or paraffins and have the general formula CnH2n+2._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SaturateGCMSCompounds](../../E-R/reference-data/SaturateGCMSCompounds.1.0.0.md)
+<a name="Saturation-Fluid-Type"></a>
+* **Saturation Fluid Type**<br>
+  (OSDU entity type **SaturationFluidType** in group-type reference-data) Description: _The type of fluid used to saturate (fill the pore spaces) of the rock sample during lab analysis; e.g. water, gas, or oil._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SaturationFluidType](../../E-R/reference-data/SaturationFluidType.1.0.0.md)
+<a name="Saturation-Measurement-Location"></a>
+* **Saturation Measurement Location**<br>
+  (OSDU entity type **SaturationMeasurementLocation** in group-type reference-data) Description: _Identifies the area of focus for this saturation measurement in rock sample analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SaturationMeasurementLocation](../../E-R/reference-data/SaturationMeasurementLocation.1.0.0.md)
 <a name="Saturation-Method-Type"></a>
 * **Saturation Method Type**<br>
   (OSDU entity type **SaturationMethodType** in group-type reference-data) Description: _The method used to measure water saturation in routine core analysis._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SaturationMethodType](../../E-R/reference-data/SaturationMethodType.1.0.1.md)
+<a name="Saturation-Pressure-Type"></a>
+* **Saturation Pressure Type**<br>
+  (OSDU entity type **SaturationPressureType** in group-type reference-data) Description: _The kind of saturation pressure, such as bubble point, dew point, and two-phase_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SaturationPressureType](../../E-R/reference-data/SaturationPressureType.1.0.0.md)
+<a name="Saturation-Process-Method"></a>
+* **Saturation Process Method**<br>
+  (OSDU entity type **SaturationProcessMethod** in group-type reference-data) Description: _The method used to saturate the rock sample (fill the pore spaces) with a particular fluid in the lab experiment._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SaturationProcessMethod](../../E-R/reference-data/SaturationProcessMethod.1.0.0.md)
 <a name="Schema"></a>
 * **Schema**<br>
   A data/metadata model expressed as JSON schema for a type of data, i.e. a `kind`. The phrase 'standardized schema' is used to emphasize that all instances of a given type of data content associate with (conform with) the same schema. In other words, data content can be read and understood based on the associated schema, including to understand and/or process data for loading, ingestion, indexing, as well as direct search/discovery and delivery/consumption.
@@ -3051,6 +3207,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Tectonic Setting Type**<br>
   (OSDU entity type **TectonicSettingType** in group-type reference-data) Description: _Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TectonicSettingType](../../E-R/reference-data/TectonicSettingType.1.0.0.md)
+<a name="Tensile-Strength-Method"></a>
+* **Tensile Strength Method**<br>
+  (OSDU entity type **TensileStrengthMethod** in group-type reference-data) Description: _The method by which a sample's ability to resist tearing under tension was measured or calculated._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TensileStrengthMethod](../../E-R/reference-data/TensileStrengthMethod.1.0.0.md)
 <a name="Territory"></a>
 * **Territory**<br>
   (GeoPoliticalEntityType) Area governed by a Territory-like related system. Territory is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -3219,6 +3379,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Unconformity**<br>
   (ProspectType) Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record. Unconformity is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Uniaxial-Cycle-Type"></a>
+* **Uniaxial Cycle Type**<br>
+  (OSDU entity type **UniaxialCycleType** in group-type reference-data) Description: _The cycle type identifies whether a pressure cycle is loading or unloading, to include preliminary cycles used to precondition or assess initial response and the main test pressure cycles._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--UniaxialCycleType](../../E-R/reference-data/UniaxialCycleType.1.0.0.md)
+<a name="Uniaxial-Test-Control-Type"></a>
+* **Uniaxial Test Control Type**<br>
+  (OSDU entity type **UniaxialTestControlType** in group-type reference-data) Description: _Identifies the type of pore pressure control during the pressure test, such as constant or depletion._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--UniaxialTestControlType](../../E-R/reference-data/UniaxialTestControlType.1.0.0.md)
 <a name="Unit"></a>
 * **Unit**
   * **Unit**<br>
@@ -3312,6 +3480,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Virtual Properties**<br>
   (OSDU Schema Extension Tag) A JSON structure to disambiguate 'competing' schema properties like locations and names.<br>
     &rarr; _Schema Usage Guide:_ [Appendix D.3.1 `x-osdu-virtual-properties` VirtualProperties](93-OSDU-Schemas.md#appendix-d31-x-osdu-virtual-properties-virtualproperties)
+<a name="Viscosity-Method"></a>
+* **Viscosity Method**<br>
+  (OSDU entity type **ViscosityMethod** in group-type reference-data) Description: _The method by which fluid viscosity was measured or calculated._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ViscosityMethod](../../E-R/reference-data/ViscosityMethod.1.0.0.md)
+<a name="Vitrinite-Mount-Technique"></a>
+* **Vitrinite Mount Technique**<br>
+  (OSDU entity type **VitriniteMountTechnique** in group-type reference-data) Description: _The technique or medium used to mount a vitrinite sample for analysis, e.g. epoxy resin or impregnation with a low-viscosity liquid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--VitriniteMountTechnique](../../E-R/reference-data/VitriniteMountTechnique.1.0.0.md)
+<a name="Vitrinite-Reflectance-Population-Type"></a>
+* **Vitrinite Reflectance Population Type**<br>
+  (OSDU entity type **VitriniteReflectancePopulationType** in group-type reference-data) Description: _Identifies the relative state of vitrinite reflectance as a result of thermal alteration, also called thermal maturity._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--VitriniteReflectancePopulationType](../../E-R/reference-data/VitriniteReflectancePopulationType.1.0.0.md)
 <a name="Voidage-Group-Interpretation"></a>
 * **Voidage Group Interpretation**<br>
   (OSDU entity type **VoidageGroupInterpretation** in group-type work-product-component) Description: _A group of several reservoir compartments which can be associated to RockFluidOrganisationInterpretations and/or to GeologicUnitOrganizationInterpretations._<br>
@@ -3339,6 +3519,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Warehouse**<br>
   (OSDU) A generic storage facility for artefacts like samples, documents, tapes, etc. In OSDU represented by master-data--StorageFacility.<br>
     &rarr; _OSDU types/schemas:_ [master-data--StorageFacility](../../E-R/master-data/StorageFacility.1.2.0.md)
+<a name="Water-Saturation-Composition-Component"></a>
+* **Water Saturation Composition Component**<br>
+  (OSDU entity type **WaterSaturationCompositionComponent** in group-type reference-data) Description: _Missing description for WaterSaturationCompositionComponent_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WaterSaturationCompositionComponent](../../E-R/reference-data/WaterSaturationCompositionComponent.1.0.0.md)
 <a name="Weather-Type"></a>
 * **Weather Type**<br>
   (OSDU entity type **WeatherType** in group-type reference-data) Description: _Type of weather observed during the operations reporting period_<br>
@@ -3631,6 +3815,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Wellhead Connection**<br>
   (OSDU entity type **WellheadConnection** in group-type reference-data) Description: _Current wellhead connection_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellheadConnection](../../E-R/reference-data/WellheadConnection.1.0.0.md)
+<a name="Wettability-Index-Type"></a>
+* **Wettability Index Type**<br>
+  (OSDU entity type **WettabilityIndexType** in group-type reference-data) Description: _The type of wettability index reported; e.g. AmottHarvey or USBM._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WettabilityIndexType](../../E-R/reference-data/WettabilityIndexType.1.0.0.md)
+<a name="Wettability-Phase-Type"></a>
+* **Wettability Phase Type**<br>
+  (OSDU entity type **WettabilityPhaseType** in group-type reference-data) Description: _Identifies how a liquid phase interacts with a dissimilar solid or liquid phase, such as by spreading out and adhering to a solid surface or by forming droplets on it. This behavior is largely defined by the contact angle, where a smaller angle indicates better wetting properties, and a larger angle indicates poor wetting._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WettabilityPhaseType](../../E-R/reference-data/WettabilityPhaseType.1.0.0.md)
 <a name="WKE"></a>
 * **WKE**<br>
   An entity which **best** represents that entity type. E.g., A Wellbore that is created by merging the most correct information from various sources available for that Wellbore. A log that is tagged as the best log by a SME. WKE has the same schema as the WKS for that domain data type.<br>
@@ -3638,6 +3830,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **WKS**<br>
   Acronym<br>
     &rarr; _See also_ [Well-known Schema](#Well-known-Schema).
+<a name="WO-Gn-Cycle-Notation"></a>
+* **WO Gn Cycle Notation**<br>
+  (OSDU entity type **WOGnCycleNotation** in group-type reference-data) Description: _Values that capture the saturation dynamics - that is, whether water, oil, or gas is increasing, decreasing, or remaining constant, and the cycle number._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WOGnCycleNotation](../../E-R/reference-data/WOGnCycleNotation.1.0.0.md)
 <a name="Word-Format-Type"></a>
 * **Word Format Type**<br>
   (OSDU entity type **WordFormatType** in group-type reference-data) Description: _Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float._<br>

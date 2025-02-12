@@ -11,6 +11,7 @@ Identifies the method by which pressure is applied to the sample, whether contin
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SampleStressLoadingMethod.1.xlsx](../../ReferenceValues/Published/SampleStressLoadingMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleStressLoadingMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleStressLoadingMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleStressLoadingMethod.1.0.0.json](../../Authoring/reference-data/SampleStressLoadingMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleStressLoadingMethod.1.0.0.json](../../Generated/reference-data/SampleStressLoadingMethod.1.0.0.json)
@@ -133,6 +134,24 @@ Identifies the method by which pressure is applied to the sample, whether contin
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for SampleStressLoadingMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleStressLoadingMethod](../../ReferenceValues/Manifests/reference-data/OPEN/SampleStressLoadingMethod.1.json).
+* Link to the reference value workbook for &rarr; [SampleStressLoadingMethod.1.xlsx](../../ReferenceValues/Published/SampleStressLoadingMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--SampleStressLoadingMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Continuous|Continuous|Continuous|-|Continuous stress loading involves applying a constant or gradually increasing stress to a sample over a period of time, allowing for the observation of long-term deformation and failure characteristics.|Continuous|Workbook ReferenceValues/Published/SampleStressLoadingMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MultiFracStage|MultiFracStage|Multiple Fracture Stages|-|Multiple fracture stages involve sequentially applying stress to induce multiple fractures in a sample, often used to simulate real-world conditions where materials experience repeated stress events and to analyze cumulative damage effects.|MultiFracStage|Workbook ReferenceValues/Published/SampleStressLoadingMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SingleFracStage|SingleFracStage|Single Fracture Stage|-|Single fracture stage loading refers to the application of stress to a sample until a single fracture is induced, typically used to study the fracture mechanics and critical stress points of materials.|SingleFracStage|Workbook ReferenceValues/Published/SampleStressLoadingMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

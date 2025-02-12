@@ -11,6 +11,7 @@ The method used to calculate the phase saturation at the end face of a rock core
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [EndFaceEstimationMethod.1.xlsx](../../ReferenceValues/Published/EndFaceEstimationMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-EndFaceEstimationMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-EndFaceEstimationMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema EndFaceEstimationMethod.1.0.0.json](../../Authoring/reference-data/EndFaceEstimationMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema EndFaceEstimationMethod.1.0.0.json](../../Generated/reference-data/EndFaceEstimationMethod.1.0.0.json)
@@ -133,6 +134,29 @@ The method used to calculate the phase saturation at the end face of a rock core
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for EndFaceEstimationMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [EndFaceEstimationMethod](../../ReferenceValues/Manifests/reference-data/OPEN/EndFaceEstimationMethod.1.json).
+* Link to the reference value workbook for &rarr; [EndFaceEstimationMethod.1.xlsx](../../ReferenceValues/Published/EndFaceEstimationMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--EndFaceEstimationMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Forbes|Forbes|Forbes|-|The Forbes method uses a rigid, impermeable plate to seal the end faces of the core sample, ensuring an accurate seal especially suitable for very fine or ultra-low permeability samples where flexible membranes may not suffice.|Forbes|Workbook ReferenceValues/Published/EndFaceEstimationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|HasslerBrunner|HasslerBrunner|Hassler-Brunner|-|This method involves sealing the end faces of a cylindrical core sample with a flexible, impermeable membrane, ensuring that fluid flows only through the pore spaces and not around the core, using confining pressure to maintain the seal.|HasslerBrunner|Workbook ReferenceValues/Published/EndFaceEstimationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# EndFaceEstimationMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

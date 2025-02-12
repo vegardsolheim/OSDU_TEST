@@ -11,6 +11,7 @@ The type of wettability index reported; e.g. AmottHarvey or USBM.
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WettabilityIndexType.1.xlsx](../../ReferenceValues/Published/WettabilityIndexType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WettabilityIndexType.1.0.0.xlsx](../../Proposals/reference-data/schema-WettabilityIndexType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WettabilityIndexType.1.0.0.json](../../Authoring/reference-data/WettabilityIndexType.1.0.0.json)
 * Link to &rarr; [Generated Schema WettabilityIndexType.1.0.0.json](../../Generated/reference-data/WettabilityIndexType.1.0.0.json)
@@ -133,6 +134,31 @@ The type of wettability index reported; e.g. AmottHarvey or USBM.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for WettabilityIndexType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WettabilityIndexType](../../ReferenceValues/Manifests/reference-data/OPEN/WettabilityIndexType.1.json).
+* Link to the reference value workbook for &rarr; [WettabilityIndexType.1.xlsx](../../ReferenceValues/Published/WettabilityIndexType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--WettabilityIndexType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|AmottHarvey|AmottHarvey|Amott Harvey|-|The Amott Harvey test is a combination of the Amott Oil and Amott Water tests and provides a more comprehensive assessment of rock wettability. It calculates a wettability index by considering both the oil-wet and water-wet behaviors of the rock.|AmottHarvey|Workbook ReferenceValues/Published/WettabilityIndexType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|AmottOil|AmottOil|Amott Oil|-|The Amott Oil test measures the wettability of a rock sample towards oil. It involves saturating the rock with water, then observing and measuring the spontaneous and forced displacement of water by oil.|AmottOil|Workbook ReferenceValues/Published/WettabilityIndexType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|AmottWater|AmottWater|Amott Water|-|The Amott Water test assesses the wettability of the rock towards water. The procedure involves saturating the rock with oil, followed by observing and measuring the spontaneous and forced displacement of oil by water.|AmottWater|Workbook ReferenceValues/Published/WettabilityIndexType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|USBM|USBM|US Bureau of Mines|-|The USBM method is another technique used to evaluate the wettability of rock samples. It specifically measures the contact angle between the rock surface and a liquid (typically oil or water).|USBM|Workbook ReferenceValues/Published/WettabilityIndexType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# WettabilityIndexType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

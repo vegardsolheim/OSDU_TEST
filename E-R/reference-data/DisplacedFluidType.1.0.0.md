@@ -11,6 +11,7 @@ The type of fluid being displaced from the rock sample during saturation or desa
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [DisplacedFluidType.1.xlsx](../../ReferenceValues/Published/DisplacedFluidType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DisplacedFluidType.1.0.0.xlsx](../../Proposals/reference-data/schema-DisplacedFluidType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DisplacedFluidType.1.0.0.json](../../Authoring/reference-data/DisplacedFluidType.1.0.0.json)
 * Link to &rarr; [Generated Schema DisplacedFluidType.1.0.0.json](../../Generated/reference-data/DisplacedFluidType.1.0.0.json)
@@ -133,6 +134,65 @@ The type of fluid being displaced from the rock sample during saturation or desa
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for DisplacedFluidType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 38 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DisplacedFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/DisplacedFluidType.1.json).
+* Link to the reference value workbook for &rarr; [DisplacedFluidType.1.xlsx](../../ReferenceValues/Published/DisplacedFluidType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--DisplacedFluidType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|AirFreeWellheadCrude|AirFreeWellheadCrude|Air Free Wellhead Crude|-|Crude oil sampled directly from a wellhead without exposure to air to prevent oxidation or evaporation of light components.|AirFreeWellheadCrude|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Air|Air|Air|-|Commonly used in various tests for porosity, permeability, and other petrophysical properties.|Air|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Bayol35|Bayol35|Bayol 35|-|Bayol 35 refers to a specific type of white oil, also known as mineral oil, which is highly refined and purified to meet stringent quality standards. Bayol 35 is characterized by its colorless and odorless properties, making it suitable for applications that require a high degree of purity and stability.|Bayol35|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Bayol55|Bayol55|Bayol 55|-|Bayol 55 is another grade of highly refined white mineral oil, similar to Bayol 35, but with different specific properties tailored to particular applications.|Bayol55|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Brine|Brine|Brine|-|Saltwater solution used in drilling and formation fluid simulations to mimic natural reservoir conditions.|Brine|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CarbonDioxide|CarbonDioxide|Carbon Dioxide|-|Often used in enhanced oil recovery (EOR) techniques to increase reservoir pressure and reduce oil viscosity.|CarbonDioxide|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Carnation|Carnation|Carnation|-|Carnation|Carnation|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DeadBrine|DeadBrine|Dead Brine|-|Brine that has been equilibrated with reservoir conditions and contains no active biological components.|DeadBrine|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DeadCrudeOil|DeadCrudeOil|Dead Crude Oil|-|Crude oil that has been degassed and stabilized, typically used in laboratory tests to simulate reservoir conditions without the presence of volatile components.|DeadCrudeOil|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Decane|Decane|Decane|-|A hydrocarbon used in laboratory tests as a standard or reference fluid to simulate certain crude oil components.|Decane|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DIWater|DIWater|Deionized Water|-|Deionized Water is water that has had most of its mineral ions removed, including sodium, calcium, iron, copper, chloride, and sulfate.  It is known for its high purity and lack of electrical conductivity, which is due to the absence of dissolved salts.|DIWater|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Drakol7|Drakol7|Drakol 7|-|Drakol 7|Drakol7|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|EquilibriumGas|EquilibriumGas|Equilibrium Gas|-|Gas that has been allowed to reach equilibrium with crude oil under reservoir conditions, used in PVT analysis.|EquilibriumGas|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Gas|Gas|Gas|-|Used in various forms (natural, synthetic) to study gas injection EOR methods or gas permeability in rocks.|Gas|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Helium|Helium|Helium|-|Inert gas used in porosity and permeability measurements due to its small atomic size and non-reactive nature.|Helium|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Hexadecane|Hexadecane|Hexadecane|-|A saturated hydrocarbon used as a model compound in various oil recovery and rock-fluid interaction studies.|Hexadecane|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Hexane|Hexane|Hexane|-|A solvent used to extract oil from rock samples or to clean samples before analysis.|Hexane|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IsoparBlend|IsoparBlend|Isopar Blend|-|A blend of isoparaffinic hydrocarbons used to achieve specific properties in experimental setups, such as viscosity or volatility.|IsoparBlend|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Isopar|Isopar|Isopar|-|A synthetic isoparaffinic solvent known for its high purity and consistency, used in experiments requiring controlled chemical properties.|Isopar|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Kerosene|Kerosene|Kerosene|-|Used as a solvent or wetting agent in core analysis and other petrophysical tests.|Kerosene|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|LabOil|LabOil|Lab Oil|-|Generic term for any oil used in laboratory settings for calibration, testing, or experimental purposes.|LabOil|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Liquid|Liquid|Liquid|-|Generic term for fluids in liquid state used in various injection and recovery tests.|Liquid|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|LiveBrine|LiveBrine|Live Brine|-|Brine that is saturated with gases or contains biological components, used to simulate active reservoir conditions.|LiveBrine|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|LiveCrudeOil|LiveCrudeOil|Live Crude Oil|-|Crude oil containing its natural gas content under pressure, used to simulate reservoir conditions in various tests.|LiveCrudeOil|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Marcol70|Marcol70|Marcol 70|-|A highly refined mineral oil used for its stability and lack of reactivity in sensitive experimental setups.|Marcol70|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Mercury|Mercury|Mercury|-|Used in Mercury Injection Capillary Pressure (MICP) tests to measure pore size distribution and characteristics of rock samples. Highly toxic and requires careful handling.|Mercury|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MineralOilUnspecified|MineralOilUnspecified|Mineral Oil Unspecified|-|Generic term for any mineral oil used where specific properties are not critical to the experiment&#x27;s outcome.|MineralOilUnspecified|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Nitrogen|Nitrogen|Nitrogen|-|An inert gas commonly used in oil recovery processes and reservoir pressure maintenance.|Nitrogen|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|NotSpecified|NotSpecified|Not Specified|-|Indicates that the fluid used in the experiment was not detailed in the documentation.|NotSpecified|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Oil|Oil|Oil|-|Typically refers to crude oil used in core flooding experiments to study oil recovery processes.|Oil|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PhillipsCoreTestFluid|PhillipsCoreTestFluid|Phillips Core Test Fluid|-|Possibly a proprietary fluid developed by Phillips for specific core analysis tests; details would depend on the formulation.|PhillipsCoreTestFluid|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Propane|Propane|Propane|-|Used in gas injection studies for enhanced oil recovery due to its properties under reservoir conditions.|Propane|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|RefinedOilBlend|RefinedOilBlend|Refined Oil Blend|-|A mixture of refined oils tailored to mimic certain properties of natural crude oils in experimental setups.|RefinedOilBlend|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Soltrol|Soltrol|Soltrol|-|A line of isoparaffinic solvents known for their high purity and low reactivity, used in cleaning and extraction processes.|Soltrol|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Sontex|Sontex|Sontex|-|Not a recognized standard term; possibly a proprietary or specific product name requiring further details.|Sontex|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Tetradecane|Tetradecane|Tetradecane|-|A hydrocarbon used in research to simulate the behavior of oil components under various conditions.|Tetradecane|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Vacuum|Vacuum|Vacuum|-|Used to create a pressure gradient necessary for certain types of physical and chemical tests in reservoir studies.|Vacuum|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Water|Water|Water|-|Used in waterflooding tests and other analyses to understand water-rock interactions and water-based EOR techniques.|Water|Workbook ReferenceValues/Published/DisplacedFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# DisplacedFluidType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

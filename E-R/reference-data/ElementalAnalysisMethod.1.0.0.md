@@ -11,6 +11,7 @@ The technique used to detect an element in a specimen.
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ElementalAnalysisMethod.1.xlsx](../../ReferenceValues/Published/ElementalAnalysisMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ElementalAnalysisMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-ElementalAnalysisMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ElementalAnalysisMethod.1.0.0.json](../../Authoring/reference-data/ElementalAnalysisMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema ElementalAnalysisMethod.1.0.0.json](../../Generated/reference-data/ElementalAnalysisMethod.1.0.0.json)
@@ -133,6 +134,33 @@ The technique used to detect an element in a specimen.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for ElementalAnalysisMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ElementalAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/ElementalAnalysisMethod.1.json).
+* Link to the reference value workbook for &rarr; [ElementalAnalysisMethod.1.xlsx](../../ReferenceValues/Published/ElementalAnalysisMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--ElementalAnalysisMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|AAS|AAS|Atomic Absorption Spectroscopy|-|Atomic Absorption Spectroscopy is used to analyze metal concentrations in rock samples by measuring the absorption of light (specific wavelengths) by free atoms in the gaseous state.|AAS|Workbook ReferenceValues/Published/ElementalAnalysisMethod.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|CombustionAnalysis|CombustionAnalysis|Combustion Analysis|-|Combustion Analysis is used to determine sulfur content in crude oil by burning the sample and measuring the resulting sulfur dioxide.|CombustionAnalysis|Workbook ReferenceValues/Published/ElementalAnalysisMethod.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|ICP-MS|ICP-MS|Inductively Coupled Plasma Mass Spectrometry|-|Inductively Coupled Plasma Mass Spectrometry is highly sensitive and can detect trace elements in rock samples by ionizing the sample with an inductively coupled plasma and then using a mass spectrometer to measure the ions.|ICP-MS|Workbook ReferenceValues/Published/ElementalAnalysisMethod.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|ICP-OES|ICP-OES|Inductively Coupled Plasma Optical Emission Spectroscopy|-|Inductively Coupled Plasma Optical Emission Spectroscopy|ICP-OES|Workbook ReferenceValues/Published/ElementalAnalysisMethod.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|NAA|NAA|Neutron Activation Analysis|-|Neutron Activation Analysis involves irradiating the rock sample with neutrons, causing elements to form radioactive isotopes. The emitted gamma rays are then measured to identify and quantify the elements.|NAA|Workbook ReferenceValues/Published/ElementalAnalysisMethod.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|XRF|XRF|X-Ray Fluorescence|-|X-Ray Fluorescence is widely used for determining the elemental composition of rocks. It involves bombarding the sample with X-rays and measuring the secondary (fluorescent) X-rays emitted.|XRF|Workbook ReferenceValues/Published/ElementalAnalysisMethod.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+
+
+# ElementalAnalysisMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

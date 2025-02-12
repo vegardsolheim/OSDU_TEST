@@ -11,6 +11,7 @@ The method used to saturate the rock sample (fill the pore spaces) with a partic
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SaturationProcessMethod.1.xlsx](../../ReferenceValues/Published/SaturationProcessMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SaturationProcessMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-SaturationProcessMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SaturationProcessMethod.1.0.0.json](../../Authoring/reference-data/SaturationProcessMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema SaturationProcessMethod.1.0.0.json](../../Generated/reference-data/SaturationProcessMethod.1.0.0.json)
@@ -133,6 +134,35 @@ The method used to saturate the rock sample (fill the pore spaces) with a partic
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for SaturationProcessMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SaturationProcessMethod](../../ReferenceValues/Manifests/reference-data/OPEN/SaturationProcessMethod.1.json).
+* Link to the reference value workbook for &rarr; [SaturationProcessMethod.1.xlsx](../../ReferenceValues/Published/SaturationProcessMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--SaturationProcessMethod:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|DrainageThreePhase|DrainageThreePhase|Drainage Three Phase|-|Involves three immiscible phases (commonly water, oil, and gas) interacting within the pore spaces. This process is used to simulate more complex reservoir conditions and to study the interactions and flow dynamics when all three phases are present, providing insights into multi-phase flow behavior in reservoirs.|Workbook ReferenceValues/Published/SaturationProcessMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DrainageTwoPhase|DrainageTwoPhase|Drainage Two Phase|-|A process where a non-wetting phase (like oil or gas) displaces a wetting phase (like water) within the pore spaces of a rock. This method is used to study how oil or gas moves through water-saturated rock, which is critical for understanding oil recovery mechanisms.|Workbook ReferenceValues/Published/SaturationProcessMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Imbibition|Imbibition|Imbibition|-|The process where a wetting fluid (like water) displaces a non-wetting fluid (like oil) within the rock&#x27;s pore spaces. This is crucial for understanding water flooding and enhanced oil recovery techniques where water or other wetting agents are used to displace oil.|Workbook ReferenceValues/Published/SaturationProcessMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MercuryInjection|MercuryInjection|Mercury Injection|-|A method used to determine the pore size distribution and capillary pressure characteristics of rock samples by injecting mercury under pressure. Mercury does not wet rock surfaces, so the pressure required to force mercury into the pores provides valuable data on the rock&#x27;s pore structure and connectivity.|Workbook ReferenceValues/Published/SaturationProcessMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PrimaryImbibition|PrimaryImbibition|Primary Imbibition|-|The initial process of a wetting fluid entering and displacing a non-wetting fluid from the pore spaces. This is often studied to understand the initial water flooding efficiency and the fundamental wetting characteristics of the rock.|Workbook ReferenceValues/Published/SaturationProcessMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SecondaryDrainageTwoPhase|SecondaryDrainageTwoPhase|Secondary Drainage Two Phase|-|Occurs after imbibition; this process involves reintroducing a non-wetting phase into a rock sample that has been previously water-wetted. It helps in understanding the recovery efficiency and the behavior of fluids in a reservoir after water flooding has been applied.|Workbook ReferenceValues/Published/SaturationProcessMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SecondaryImbibition|SecondaryImbibition|Secondary Imbibition|-|Occurs after a drainage process; it involves reintroducing a wetting fluid into the rock sample to displace the non-wetting phase again. This process helps in studying the effects of repeated water flooding cycles and the potential for additional oil recovery beyond the primary recovery phase.|Workbook ReferenceValues/Published/SaturationProcessMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|TertiaryDrainageTwoPhase|TertiaryDrainageTwoPhase|Tertiary Drainage Two Phase|-|This process typically refers to the injection of a different fluid (often a miscible or semi-miscible fluid like CO2 or a surfactant) after primary and secondary recovery methods have been applied. It aims to enhance oil recovery by altering the fluid properties or rock-fluid interactions that affect capillary forces and fluid mobility.|Workbook ReferenceValues/Published/SaturationProcessMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# SaturationProcessMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

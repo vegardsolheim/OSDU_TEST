@@ -11,6 +11,7 @@ Identifies the type of stress condition applied when measuring rock compressibil
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [CompressibilityMeasurementType.1.xlsx](../../ReferenceValues/Published/CompressibilityMeasurementType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CompressibilityMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-CompressibilityMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CompressibilityMeasurementType.1.0.0.json](../../Authoring/reference-data/CompressibilityMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema CompressibilityMeasurementType.1.0.0.json](../../Generated/reference-data/CompressibilityMeasurementType.1.0.0.json)
@@ -133,6 +134,29 @@ Identifies the type of stress condition applied when measuring rock compressibil
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for CompressibilityMeasurementType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CompressibilityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/CompressibilityMeasurementType.1.json).
+* Link to the reference value workbook for &rarr; [CompressibilityMeasurementType.1.xlsx](../../ReferenceValues/Published/CompressibilityMeasurementType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--CompressibilityMeasurementType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Hydrostatic|Hydrostatic|Hydrostatic|-|Hydrostatic compressibility measures the change in volume of a material under isotropic pressure conditions, where the pressure is applied uniformly in all directions.|Hydrostatic|Workbook ReferenceValues/Published/CompressibilityMeasurementType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Uniaxial|Uniaxial|Uniaxial|-|Uniaxial compressibility measures the volume change of a material when pressure is applied in only one direction, typically simulating conditions like mechanical loading or stress from a single direction.|Uniaxial|Workbook ReferenceValues/Published/CompressibilityMeasurementType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# CompressibilityMeasurementType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

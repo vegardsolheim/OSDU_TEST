@@ -11,6 +11,7 @@ Identifies the area of focus for this saturation measurement in rock sample anal
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SaturationMeasurementLocation.1.xlsx](../../ReferenceValues/Published/SaturationMeasurementLocation.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SaturationMeasurementLocation.1.0.0.xlsx](../../Proposals/reference-data/schema-SaturationMeasurementLocation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SaturationMeasurementLocation.1.0.0.json](../../Authoring/reference-data/SaturationMeasurementLocation.1.0.0.json)
 * Link to &rarr; [Generated Schema SaturationMeasurementLocation.1.0.0.json](../../Generated/reference-data/SaturationMeasurementLocation.1.0.0.json)
@@ -133,6 +134,23 @@ Identifies the area of focus for this saturation measurement in rock sample anal
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for SaturationMeasurementLocation
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SaturationMeasurementLocation](../../ReferenceValues/Manifests/reference-data/OPEN/SaturationMeasurementLocation.1.json).
+* Link to the reference value workbook for &rarr; [SaturationMeasurementLocation.1.xlsx](../../ReferenceValues/Published/SaturationMeasurementLocation.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--SaturationMeasurementLocation:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Average|Average|Average|-|Average saturation refers to the overall or mean saturation level throughout the entire volume or a specified section of the sample. This measurement provides a holistic view of the fluid distribution within the sample, averaging out the local variations to give a more general understanding of the saturation state.|Average|Workbook ReferenceValues/Published/SaturationMeasurementLocation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|EndFace|EndFace|End Face|-|Refers to the measurement of fluid saturation at the ends of a sample. This method typically involves analyzing the saturation at the very surface or boundary of the core.|EndFace|Workbook ReferenceValues/Published/SaturationMeasurementLocation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

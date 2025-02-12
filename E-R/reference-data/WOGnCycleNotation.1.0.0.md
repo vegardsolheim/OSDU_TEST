@@ -11,6 +11,7 @@ Values that capture the saturation dynamics - that is, whether water, oil, or ga
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WOGnCycleNotation.1.xlsx](../../ReferenceValues/Published/WOGnCycleNotation.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WOGnCycleNotation.1.0.0.xlsx](../../Proposals/reference-data/schema-WOGnCycleNotation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WOGnCycleNotation.1.0.0.json](../../Authoring/reference-data/WOGnCycleNotation.1.0.0.json)
 * Link to &rarr; [Generated Schema WOGnCycleNotation.1.0.0.json](../../Generated/reference-data/WOGnCycleNotation.1.0.0.json)
@@ -133,6 +134,51 @@ Values that capture the saturation dynamics - that is, whether water, oil, or ga
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for WOGnCycleNotation
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 24 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WOGnCycleNotation](../../ReferenceValues/Manifests/reference-data/OPEN/WOGnCycleNotation.1.json).
+* Link to the reference value workbook for &rarr; [WOGnCycleNotation.1.xlsx](../../ReferenceValues/Published/WOGnCycleNotation.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--WOGnCycleNotation:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CDI1|CDI1|Constant Water, Decreasing Oil, Increasing Gas, Phase 1|-|Constant Water, Decreasing Oil, Increasing Gas, Phase 1|CDI1|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CDI2|CDI2|Constant Water, Decreasing Oil, Increasing Gas, Phase 2|-|Constant Water, Decreasing Oil, Increasing Gas, Phase 2|CDI2|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CDI3|CDI3|Constant Water, Decreasing Oil, Increasing Gas, Phase 3|-|Constant Water, Decreasing Oil, Increasing Gas, Phase 3|CDI3|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CDI4|CDI4|Constant Water, Decreasing Oil, Increasing Gas, Phase 4|-|Constant Water, Decreasing Oil, Increasing Gas, Phase 4|CDI4|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CID1|CID1|Constant Water, Increasing Oil, Decreasing Gas, Phase 1|-|Constant Water, Increasing Oil, Decreasing Gas, Phase 1|CID1|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CID2|CID2|Constant Water, Increasing Oil, Decreasing Gas, Phase 2|-|Constant Water, Increasing Oil, Decreasing Gas, Phase 2|CID2|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CID3|CID3|Constant Water, Increasing Oil, Decreasing Gas, Phase 3|-|Constant Water, Increasing Oil, Decreasing Gas, Phase 3|CID3|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CID4|CID4|Constant Water, Increasing Oil, Decreasing Gas, Phase 4|-|Constant Water, Increasing Oil, Decreasing Gas, Phase 4|CID4|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DCI1|DCI1|Decreasing Water, Constant Oil, Increasing Gas, Phase 1|-|Decreasing Water, Constant Oil, Increasing Gas, Phase 1|DCI1|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DCI2|DCI2|Decreasing Water, Constant Oil, Increasing Gas, Phase 2|-|Decreasing Water, Constant Oil, Increasing Gas, Phase 2|DCI2|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DCI3|DCI3|Decreasing Water, Constant Oil, Increasing Gas, Phase 3|-|Decreasing Water, Constant Oil, Increasing Gas, Phase 3|DCI3|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DCI4|DCI4|Decreasing Water, Constant Oil, Increasing Gas, Phase 4|-|Decreasing Water, Constant Oil, Increasing Gas, Phase 4|DCI4|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DIC1|DIC1|Decreasing Water, Increasing Oil, Constant Gas, Phase 1|-|Decreasing Water, Increasing Oil, Constant Gas, Phase 1|DIC1|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DIC2|DIC2|Decreasing Water, Increasing Oil, Constant Gas, Phase 2|-|Decreasing Water, Increasing Oil, Constant Gas, Phase 2|DIC2|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DIC3|DIC3|Decreasing Water, Increasing Oil, Constant Gas, Phase 3|-|Decreasing Water, Increasing Oil, Constant Gas, Phase 3|DIC3|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DIC4|DIC4|Decreasing Water, Increasing Oil, Constant Gas, Phase 4|-|Decreasing Water, Increasing Oil, Constant Gas, Phase 4|DIC4|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ICD1|ICD1|Increasing Water, Constant Oil, Decreasing Gas, Phase 1|-|Increasing Water, Constant Oil, Decreasing Gas, Phase 1|ICD1|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ICD2|ICD2|Increasing Water, Constant Oil, Decreasing Gas, Phase 2|-|Increasing Water, Constant Oil, Decreasing Gas, Phase 2|ICD2|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ICD3|ICD3|Increasing Water, Constant Oil, Decreasing Gas, Phase 3|-|Increasing Water, Constant Oil, Decreasing Gas, Phase 3|ICD3|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ICD4|ICD4|Increasing Water, Constant Oil, Decreasing Gas, Phase 4|-|Increasing Water, Constant Oil, Decreasing Gas, Phase 4|ICD4|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IDC1|IDC1|Increasing Water, Decreasing Oil, Constant Gas, Phase 1|-|Increasing Water, Decreasing Oil, Constant Gas, Phase 1|IDC1|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IDC2|IDC2|Increasing Water, Decreasing Oil, Constant Gas, Phase 2|-|Increasing Water, Decreasing Oil, Constant Gas, Phase 2|IDC2|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IDC3|IDC3|Increasing Water, Decreasing Oil, Constant Gas, Phase 3|-|Increasing Water, Decreasing Oil, Constant Gas, Phase 3|IDC3|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IDC4|IDC4|Increasing Water, Decreasing Oil, Constant Gas, Phase 4|-|Increasing Water, Decreasing Oil, Constant Gas, Phase 4|IDC4|Workbook ReferenceValues/Published/WOGnCycleNotation.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# WOGnCycleNotation.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

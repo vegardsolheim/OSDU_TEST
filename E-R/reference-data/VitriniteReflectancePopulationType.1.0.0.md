@@ -11,6 +11,7 @@ Identifies the relative state of vitrinite reflectance as a result of thermal al
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [VitriniteReflectancePopulationType.1.xlsx](../../ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-VitriniteReflectancePopulationType.1.0.0.xlsx](../../Proposals/reference-data/schema-VitriniteReflectancePopulationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema VitriniteReflectancePopulationType.1.0.0.json](../../Authoring/reference-data/VitriniteReflectancePopulationType.1.0.0.json)
 * Link to &rarr; [Generated Schema VitriniteReflectancePopulationType.1.0.0.json](../../Generated/reference-data/VitriniteReflectancePopulationType.1.0.0.json)
@@ -133,6 +134,37 @@ Identifies the relative state of vitrinite reflectance as a result of thermal al
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for VitriniteReflectancePopulationType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 10 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [VitriniteReflectancePopulationType](../../ReferenceValues/Manifests/reference-data/OPEN/VitriniteReflectancePopulationType.1.json).
+* Link to the reference value workbook for &rarr; [VitriniteReflectancePopulationType.1.xlsx](../../ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--VitriniteReflectancePopulationType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bitumen|Bitumen|Bitumen|-|Medium Reflectance Vitrinite (Bituminous)|Bitumen|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Caved|Caved|Caved|-|Caved vitrinite refers to particles that have fallen into the sediment from overlying strata, possibly leading to mixed or misleading reflectance readings due to differing thermal histories.|Caved|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|HighlyAlteredIndigenous|HighlyAlteredIndigenous|Highly Altered Indigenous|-|This category comprises vitrinite that has undergone extensive thermal alteration. It often appears as amorphous material and may have lost its original texture and structure. Reflectance values for highly altered indigenous vitrinite are relatively high, indicating advanced thermal maturity.|HighlyAlteredIndigenous|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Indigenous|Indigenous|Indigenous|-|Indigenous vitrinite refers to organic particles that originated and were deposited in their current geological setting, reflecting the thermal history of that specific location.|Indigenous|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|LowReflecting|LowReflecting|Low Reflecting|-|Low reflectance vitrinite is usually associated with less thermally mature organic matter.|LowReflecting|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MaturedBitumen|MaturedBitumen|Matured Bitumen|-|Bitumen can evolve over time, undergoing thermal maturation processes similar to organic matter. As it matures, it may become more fluid and migrate through the rock. Matured bitumen can be associated with higher vitrinite reflectance values, indicating the advanced thermal maturity of both the bitumen and the surrounding organic material.|MaturedBitumen|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PartiallyAlteredIndigenous|PartiallyAlteredIndigenous|Partially Altered Indigenous|-|This population includes vitrinite that has experienced some degree of thermal alteration but remains recognizable in terms of its texture and structure. Reflectance values for partially altered indigenous vitrinite are higher than those for unaltered vitrinite but lower than fully matured vitrinite.|PartiallyAlteredIndigenous|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Reworked|Reworked|Reworked|-|The reworked population is eroded from a more mature provenance and deposited with the indigenous organic matter of this sample.|Reworked|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SolidBitumen|SolidBitumen|Solid Bitumen|-|Solid bitumen is a form of bitumen that has a solid or semi-solid consistency at standard temperature and pressure. It can occur as discrete inclusions within sedimentary rocks. Solid bitumen can have a wide range of reflectance values, depending on its thermal history. Less mature solid bitumen may have lower reflectance values, while highly matured solid bitumen may have higher values.|SolidBitumen|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|UnalteredIndigenous|UnalteredIndigenous|Unaltered Indigenous|-|This population type represents vitrinite that has not undergone significant thermal alteration. It retains its original texture, color, and structure. The reflectance values for unaltered indigenous vitrinite are relatively low, indicating lower thermal maturity.|UnalteredIndigenous|Workbook ReferenceValues/Published/VitriniteReflectancePopulationType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# VitriniteReflectancePopulationType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

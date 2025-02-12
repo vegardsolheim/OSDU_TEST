@@ -11,6 +11,7 @@ The method by which fluid viscosity was measured or calculated.
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ViscosityMethod.1.xlsx](../../ReferenceValues/Published/ViscosityMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ViscosityMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-ViscosityMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ViscosityMethod.1.0.0.json](../../Authoring/reference-data/ViscosityMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema ViscosityMethod.1.0.0.json](../../Generated/reference-data/ViscosityMethod.1.0.0.json)
@@ -133,6 +134,39 @@ The method by which fluid viscosity was measured or calculated.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for ViscosityMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 12 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ViscosityMethod](../../ReferenceValues/Manifests/reference-data/OPEN/ViscosityMethod.1.json).
+* Link to the reference value workbook for &rarr; [ViscosityMethod.1.xlsx](../../ReferenceValues/Published/ViscosityMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--ViscosityMethod:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Calculated|~~Calculated~~|~~Calculated~~|~~-~~|~~Calculated~~|~~Calculated~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|CambridgeElectromagneticViscometer|~~Cambridge Electromagnetic Viscometer~~|~~Cambridge Electromagnetic Viscometer~~|~~-~~|~~CambridgeElectromagneticViscometer~~|~~CambridgeElectromagneticViscometer~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|CarrKobayashiBurrows|~~Carr-Kobayashi-Burrows~~|~~Carr-Kobayashi-Burrows~~|~~-~~|~~CarrKobayashiBurrows~~|~~CarrKobayashiBurrows~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|FallingSinkerBall|~~Falling sinker/ball~~|~~Falling sinker/ball~~|~~-~~|~~FallingSinkerBall~~|~~FallingSinkerBall~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|FlowCups|~~Flow cups~~|~~Flow cups~~|~~-~~|~~FlowCups~~|~~FlowCups~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|GravimetricCapillaries|~~Gravimetric capillaries~~|~~Gravimetric capillaries~~|~~-~~|~~GravimetricCapillaries~~|~~GravimetricCapillaries~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|LeeEtAl|~~Lee et al.~~|~~Lee et al.~~|~~-~~|~~LeeEtAl~~|~~LeeEtAl~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|MethodUnknown|~~Method Unknown~~|~~Method Unknown~~|~~-~~|~~MethodUnknown~~|~~MethodUnknown~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|PressurizedCapillary|~~Pressurized capillary~~|~~Pressurized capillary~~|~~-~~|~~PressurizedCapillary~~|~~PressurizedCapillary~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|RotationalOrOscillational|~~Rotational or oscillational~~|~~Rotational or oscillational~~|~~-~~|~~RotationalOrOscillational~~|~~RotationalOrOscillational~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|RotationalViscometer|~~Rotational Viscometer~~|~~Rotational Viscometer~~|~~-~~|~~RotationalViscometer~~|~~RotationalViscometer~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+|RunningOrOscillatingPiston|~~Running or Oscillating Piston~~|~~Running or Oscillating Piston~~|~~-~~|~~RunningOrOscillatingPiston~~|~~RunningOrOscillatingPiston~~|~~True~~|~~Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.~~|~~2025-02-10T17:57:39+00:00~~|
+
+
+# ViscosityMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

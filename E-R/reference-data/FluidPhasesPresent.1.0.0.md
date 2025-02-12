@@ -11,6 +11,7 @@ Identifies the phases of fluid present in the sample. In this context, the conce
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FluidPhasesPresent.1.xlsx](../../ReferenceValues/Published/FluidPhasesPresent.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidPhasesPresent.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidPhasesPresent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidPhasesPresent.1.0.0.json](../../Authoring/reference-data/FluidPhasesPresent.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidPhasesPresent.1.0.0.json](../../Generated/reference-data/FluidPhasesPresent.1.0.0.json)
@@ -133,6 +134,50 @@ Identifies the phases of fluid present in the sample. In this context, the conce
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for FluidPhasesPresent
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 23 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidPhasesPresent](../../ReferenceValues/Manifests/reference-data/OPEN/FluidPhasesPresent.1.json).
+* Link to the reference value workbook for &rarr; [FluidPhasesPresent.1.xlsx](../../ReferenceValues/Published/FluidPhasesPresent.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--FluidPhasesPresent:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|AtmosphericOil|AtmosphericOil|Atmospheric Oil|-|Oil stabilized at atmospheric pressure, typically after being processed through separators.|AtmosphericOil|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CommingledFlashedGas|CommingledFlashedGas|Commingled Flashed Gas|-|Gas that is combined from multiple sources or wells after being flashed.|CommingledFlashedGas|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CommingledFlashedLiquid|CommingledFlashedLiquid|Commingled Flashed Liquid|-|Liquid that is combined from multiple sources or wells after being flashed.|CommingledFlashedLiquid|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CommingledGas|CommingledGas|Commingled Gas|-|Gas that is mixed from multiple wells or sources.|CommingledGas|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CommingledSeparatorLiquid|CommingledSeparatorLiquid|Commingled Separator Liquid|-|Liquid that is mixed from multiple separators, containing both oil and water.|CommingledSeparatorLiquid|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CryoGas|CryoGas|Cryo Gas|-|Gas that has been processed through cryogenic systems to extract natural gas liquids.|CryoGas|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CryoLiquid|CryoLiquid|Cryo Liquid|-|Liquid obtained from cryogenic processing of gas to extract heavier hydrocarbons.|CryoLiquid|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|FlashedGas|FlashedGas|Flashed Gas|-|Gas released during the depressurization or flashing process of a fluid.|FlashedGas|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|FlashedOil|FlashedOil|Flashed Oil|-|Oil that results from the depressurization of separator liquid.|FlashedOil|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|GasWithMud|GasWithMud|Gas With Mud|-|Gas that contains entrained particles of drilling mud.|GasWithMud|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Gas|Gas|Gas|-|The gaseous phase of wellstream, separated from liquids.|Gas|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MudFiltrate|MudFiltrate|Mud Filtrate|-|The fluid phase that invades the formation during drilling, composed of water or oil-based mud filtrate.|MudFiltrate|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|OilWithMud|OilWithMud|Oil With Mud|-|Oil that contains drilling mud, typically seen in samples taken before cleaning and separation.|OilWithMud|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Oil|Oil|Oil|-|The hydrocarbon liquid phase that is separated from gas and water.|Oil|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|RecombinedFluid|RecombinedFluid|Recombined Fluid|-|Fluid that is artificially recombined from separated gas and oil to mimic original reservoir conditions.|RecombinedFluid|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ReservoirFluid|ReservoirFluid|Reservoir Fluid|-|The original fluid in the reservoir, encompassing oil, gas, and sometimes water.|ReservoirFluid|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ResidualOil|ResidualOil|Residual Oil|-|Oil remaining in a reservoir after primary and secondary recovery processes.|ResidualOil|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SeparatorGas|SeparatorGas|Separator Gas|-|Gas that is separated from the liquid phase in a production separator.|SeparatorGas|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SeparatorLiquid|SeparatorLiquid|Separator Liquid|-|The liquid phase collected from a separator that may contain both oil and water.|SeparatorLiquid|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|StockTankOil|StockTankOil|Stock Tank Oil|-|Oil that has been stabilized and stored in atmospheric tanks.|StockTankOil|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|WaterWithMud|WaterWithMud|Water With Mud|-|Water that contains drilling mud, often from drilling operations.|WaterWithMud|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Water|Water|Water|-|The aqueous phase separated from the wellstream during processing.|Water|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Wellstream|Wellstream|Wellstream|-|The mixture of all fluids (oil, gas, and water) and solids that come directly from a well.|Wellstream|Workbook ReferenceValues/Published/FluidPhasesPresent.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# FluidPhasesPresent.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

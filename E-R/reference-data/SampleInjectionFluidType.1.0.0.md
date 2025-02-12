@@ -11,6 +11,7 @@ The type of fluid injected into a rock sample during the lab experiment, usually
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SampleInjectionFluidType.1.xlsx](../../ReferenceValues/Published/SampleInjectionFluidType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleInjectionFluidType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleInjectionFluidType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleInjectionFluidType.1.0.0.json](../../Authoring/reference-data/SampleInjectionFluidType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleInjectionFluidType.1.0.0.json](../../Generated/reference-data/SampleInjectionFluidType.1.0.0.json)
@@ -133,6 +134,58 @@ The type of fluid injected into a rock sample during the lab experiment, usually
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for SampleInjectionFluidType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 31 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleInjectionFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleInjectionFluidType.1.json).
+* Link to the reference value workbook for &rarr; [SampleInjectionFluidType.1.xlsx](../../ReferenceValues/Published/SampleInjectionFluidType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--SampleInjectionFluidType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Air|Air|Air|-|Commonly used in various tests for porosity, permeability, and other petrophysical properties.|Air|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Brine|Brine|Brine|-|Saltwater solution used in drilling and formation fluid simulations to mimic natural reservoir conditions.|Brine|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CarbonDioxide|CarbonDioxide|Carbon Dioxide|-|Often used in enhanced oil recovery (EOR) techniques to increase reservoir pressure and reduce oil viscosity.|CarbonDioxide|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DeadBrine|DeadBrine|DeadBrine|-|Brine that has been equilibrated with reservoir conditions and contains no active biological components.|DeadBrine|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DeadCrudeOil|DeadCrudeOil|Dead Crude Oil|-|Crude oil that has been degassed and stabilized, typically used in laboratory tests to simulate reservoir conditions without the presence of volatile components.|DeadCrudeOil|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Decane|Decane|Decane|-|A hydrocarbon used in laboratory tests as a standard or reference fluid to simulate certain crude oil components.|Decane|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|DIWater|DIWater|Deionized Water|-|Water that has had all of its mineral ions removed, used in applications requiring high purity to avoid contamination in experiments.|DIWater|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|EquilibriumGas|EquilibriumGas|Equilibrium Gas|-|Gas that has been allowed to reach equilibrium with crude oil under reservoir conditions, used in PVT analysis.|EquilibriumGas|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Gas|Gas|Gas|-|Used in various forms (natural, synthetic) to study gas injection EOR methods or gas permeability in rocks.|Gas|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Helium|Helium|Helium|-|Inert gas used in porosity and permeability measurements due to its small atomic size and non-reactive nature.|Helium|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Hexadecane|Hexadecane|Hexadecane|-|A saturated hydrocarbon used as a model compound in various oil recovery and rock-fluid interaction studies.|Hexadecane|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Hexane|Hexane|Hexane|-|A solvent used to extract oil from rock samples or to clean samples before analysis.|Hexane|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IsoparBlend|IsoparBlend|Isopar Blend|-|A blend of isoparaffinic hydrocarbons used to achieve specific properties in experimental setups, such as viscosity or volatility.|IsoparBlend|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Isopar|Isopar|Isopar|-|A synthetic isoparaffinic solvent known for its high purity and consistency, used in experiments requiring controlled chemical properties.|Isopar|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Kerosene|Kerosene|Kerosene|-|Used as a solvent or wetting agent in core analysis and other petrophysical tests.|Kerosene|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Liquid|Liquid|Liquid|-|Generic term for fluids in liquid state used in various injection and recovery tests.|Liquid|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|LiveBrine|LiveBrine|Live Brine|-|Brine that is saturated with gases or contains biological components, used to simulate active reservoir conditions.|LiveBrine|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|LiveCrudeOil|LiveCrudeOil|Live Crude Oil|-|Crude oil containing its natural gas content under pressure, used to simulate reservoir conditions in various tests.|LiveCrudeOil|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Marcol70|Marcol70|Marcol 70|-|A highly refined mineral oil used for its stability and lack of reactivity in sensitive experimental setups.|Marcol70|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Mercury|Mercury|Mercury|-|Used in Mercury Injection Capillary Pressure (MICP) tests to measure pore size distribution and characteristics of rock samples. Highly toxic and requires careful handling.|Mercury|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MineralOilUnspecified|MineralOilUnspecified|Mineral Oil Unspecified|-|Generic term for any mineral oil used where specific properties are not critical to the experiment&#x27;s outcome.|MineralOilUnspecified|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Nitrogen|Nitrogen|Nitrogen|-|An inert gas commonly used in oil recovery processes and reservoir pressure maintenance.|Nitrogen|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|NotSpecified|NotSpecified|Not Specified|-|Indicates that the fluid used in the experiment was not detailed in the documentation.|NotSpecified|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Oil|Oil|Oil|-|Typically refers to crude oil used in core flooding experiments to study oil recovery processes.|Oil|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Soltrol|Soltrol|Soltrol|-|A line of isoparaffinic solvents known for their high purity and low reactivity, used in cleaning and extraction processes.|Soltrol|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Sontex|Sontex|Sontex|-|Not a recognized standard term; possibly a proprietary or specific product name requiring further details.|Sontex|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SourGas|SourGas|Sour Gas|-|Sour gas is a type of natural gas with high hydrogen sulfide content|SourGas|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SynResGas|SynResGas|Synthetic Reservoir Gas|-|Synthetic Reservoir Gas|SynResGas|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Tetradecane|Tetradecane|Tetradecane|-|A hydrocarbon used in research to simulate the behavior of oil components under various conditions.|Tetradecane|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Vacuum|Vacuum|Vacuum|-|Used to create a pressure gradient necessary for certain types of physical and chemical tests in reservoir studies.|Vacuum|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Water|Water|Water|-|Used in waterflooding tests and other analyses to understand water-rock interactions and water-based EOR techniques.|Water|Workbook ReferenceValues/Published/SampleInjectionFluidType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# SampleInjectionFluidType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

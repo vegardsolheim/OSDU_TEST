@@ -11,6 +11,7 @@ Gas Compounds, such as Methane or Propane, used in Isotope Analysis.
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [GasIsotopeComponents.1.xlsx](../../ReferenceValues/Published/GasIsotopeComponents.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-GasIsotopeComponents.1.0.0.xlsx](../../Proposals/reference-data/schema-GasIsotopeComponents.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GasIsotopeComponents.1.0.0.json](../../Authoring/reference-data/GasIsotopeComponents.1.0.0.json)
 * Link to &rarr; [Generated Schema GasIsotopeComponents.1.0.0.json](../../Generated/reference-data/GasIsotopeComponents.1.0.0.json)
@@ -133,6 +134,39 @@ Gas Compounds, such as Methane or Propane, used in Isotope Analysis.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for GasIsotopeComponents
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 12 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GasIsotopeComponents](../../ReferenceValues/Manifests/reference-data/OPEN/GasIsotopeComponents.1.json).
+* Link to the reference value workbook for &rarr; [GasIsotopeComponents.1.xlsx](../../ReferenceValues/Published/GasIsotopeComponents.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--GasIsotopeComponents:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|C2H4|C2H4|Ethene|-|Ethene, also known as ethylene (C2H4), is a colorless gas widely used in the chemical industry, particularly in the production of polymers such as polyethylene.|C2H4|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|C2H6|C2H6|Ethane|-|Ethane (C2H6) is a colorless, odorless gas used primarily as a feedstock for the production of ethylene in the petrochemical industry.|C2H6|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|C3H6|C3H6|Propene|-|Propene, or propylene (C3H6), is a flammable gas used primarily in the production of plastics and synthetic rubber.|C3H6|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|C3H8|C3H8|Propane|-|Propane (C3H8) is a hydrocarbon gas used as a fuel for heating, cooking, and in vehicles, and is also a feedstock in the petrochemical industry.|C3H8|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CH4|CH4|Methane|-|Methane is the simplest hydrocarbon, consisting of one carbon atom and four hydrogen atoms (CH4). It is a primary component of natural gas and a potent greenhouse gas.|CH4|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CO2|CO2|Carbon Dioxide|-|Carbon Dioxide (CO2) is a colorless gas produced by burning carbon and organic compounds and by respiration. It is used in various industrial applications, including soft drink carbonation and as a refrigerant.|CO2|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|H2S|H2S|Hydrogen Sulfide|-|Hydrogen Sulfide (H2S) is a toxic, flammable gas known for its characteristic odor of rotten eggs. It is found naturally in crude petroleum and natural gas, and is used in the manufacture of chemicals.|H2S|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|iC4H10|iC4H10|isoButane|-|isoButane, or isobutane (C4H10), is a branched form of butane used as a refrigerant and a propellant in aerosol sprays.|iC4H10|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|iC5H12|iC5H12|isoPentane|-|isoPentane (C5H12) is a branched hydrocarbon used primarily as a blowing agent in foam production and as a specialty solvent.|iC5H12|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|N2|N2|Nitrogen|-|Nitrogen (N2) is an inert, colorless gas that makes up about 78% of the Earth&#x27;s atmosphere, used in various industrial and medical applications.|N2|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nC4H10|nC4H10|nButane|-|nButane, or normal butane (C4H10), is a straight-chain hydrocarbon used as a fuel, a lighter fluid, and a refrigerant.|nC4H10|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nC5H12|nC5H12|nPentane|-|nPentane (C5H12) is a straight-chain hydrocarbon used in the production of polystyrene foam and as a solvent.|nC5H12|Workbook ReferenceValues/Published/GasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# GasIsotopeComponents.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

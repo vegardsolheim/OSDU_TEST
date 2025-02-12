@@ -11,6 +11,7 @@ Identifies how a liquid phase interacts with a dissimilar solid or liquid phase,
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WettabilityPhaseType.1.xlsx](../../ReferenceValues/Published/WettabilityPhaseType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WettabilityPhaseType.1.0.0.xlsx](../../Proposals/reference-data/schema-WettabilityPhaseType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WettabilityPhaseType.1.0.0.json](../../Authoring/reference-data/WettabilityPhaseType.1.0.0.json)
 * Link to &rarr; [Generated Schema WettabilityPhaseType.1.0.0.json](../../Generated/reference-data/WettabilityPhaseType.1.0.0.json)
@@ -133,6 +134,29 @@ Identifies how a liquid phase interacts with a dissimilar solid or liquid phase,
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for WettabilityPhaseType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WettabilityPhaseType](../../ReferenceValues/Manifests/reference-data/OPEN/WettabilityPhaseType.1.json).
+* Link to the reference value workbook for &rarr; [WettabilityPhaseType.1.xlsx](../../ReferenceValues/Published/WettabilityPhaseType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--WettabilityPhaseType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Nonwetting|Nonwetting|Non-Wetting|-|The non-wetting phase is the fluid that does not spread on the rock surface and instead forms droplets or occupies larger pore spaces, typically due to higher surface tension with the solid. This phase has a contact angle greater than 90 degrees with the rock surface, indicating less affinity to the rock compared to the wetting phase.|Nonwetting|Workbook ReferenceValues/Published/WettabilityPhaseType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Wetting|Wetting|Wetting|-|The wetting phase is the fluid that tends to spread across and adhere to the surface of the solid (rock) due to its lower surface tension with the solid compared to other fluids present. This phase is generally characterized by a contact angle of less than 90 degrees with the rock surface, indicating a tendency to occupy the pores of the rock preferentially.|Wetting|Workbook ReferenceValues/Published/WettabilityPhaseType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# WettabilityPhaseType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

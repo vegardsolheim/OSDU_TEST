@@ -286,7 +286,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 473
+Total number of schemas in this group-type: 522
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -309,6 +309,7 @@ Total number of schemas in this group-type: 473
 * [AnisotropyType.1.0.0](reference-data/AnisotropyType.1.0.0.md) &mdash; _Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic._
 * [AnnularFluidType.1.0.0](reference-data/AnnularFluidType.1.0.0.md) &mdash; _Type of fluid in wellbore at time of perforation job._
 * [AquiferStrengthType.1.0.0](reference-data/AquiferStrengthType.1.0.0.md) &mdash; _A classification of how well an aquifer delivers recharge water to the reservoir. It also refers to how well the aquifer mitigates the reservoir's normal pressure decline._
+* [AromaticGCMSCompounds.1.0.0](reference-data/AromaticGCMSCompounds.1.0.0.md) &mdash; _An aromatic compound is a type of organic molecule characterized primarily by its stable ring-like structure, consisting of alternating double and single bonds between carbon atoms._
 * [ArtefactRole.1.0.1](reference-data/ArtefactRole.1.0.1.md) &mdash; _A representation of some or all of an original product adapted to a purpose._ **(PPDM governed)**
 * [ArtificialLiftType.1.0.0](reference-data/ArtificialLiftType.1.0.0.md) &mdash; _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._
 * [AssessedDecisionQuality.1.0.0](reference-data/AssessedDecisionQuality.1.0.0.md) &mdash; _It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences._
@@ -333,6 +334,7 @@ Total number of schemas in this group-type: 473
 * [BlowoutPreventerConnectionType.1.0.0](reference-data/BlowoutPreventerConnectionType.1.0.0.md) &mdash; _Types of connections associated with a blowout preventer._
 * [BottomHolePressureType.1.0.0](reference-data/BottomHolePressureType.1.0.0.md) &mdash; _The Method used to calculate or measure bottomhole pressure during perforation job._
 * [BoundaryRelationType.1.0.0](reference-data/BoundaryRelationType.1.0.0.md) &mdash; _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_
+* [BulkPyrolysisMethod.1.0.0](reference-data/BulkPyrolysisMethod.1.0.0.md) &mdash; _Identifies the technique, and in some cases instruments, used to perform bulk pyrolysis - that is, heating organic materials in the absence of oxygen to produce energy and by-products._
 * [BusinessAssociateServiceQualityType.1.0.0](reference-data/BusinessAssociateServiceQualityType.1.0.0.md) &mdash; _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate._
 * [BusinessAssociateServiceType.1.0.0](reference-data/BusinessAssociateServiceType.1.0.0.md) &mdash; _The service that a business associate provides. For example well logging, drilling, application development._
 * [BusinessAssociateStatusType.1.0.0](reference-data/BusinessAssociateStatusType.1.0.0.md) &mdash; _The current status of the Business Associate, such as Active, In Receivership, Sold, Merged._
@@ -373,7 +375,11 @@ Total number of schemas in this group-type: 473
 * [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md) &mdash; _A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar._
 * [ColumnBasedTableType.1.1.0](reference-data/ColumnBasedTableType.1.1.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
 * [ColumnShapeType.1.0.0](reference-data/ColumnShapeType.1.0.0.md) &mdash; _An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal._
+* [CompoundSpecificIsotopeComponents.1.0.0](reference-data/CompoundSpecificIsotopeComponents.1.0.0.md) &mdash; _Specific chemical compounds, such as alkanes, hopanes and steranes, used in Isotope Analysis._
+* [CompressibilityMeasurementType.1.0.0](reference-data/CompressibilityMeasurementType.1.0.0.md) &mdash; _Identifies the type of stress condition applied when measuring rock compressibility._
 * [CompressionMethodType.1.0.1](reference-data/CompressionMethodType.1.0.1.md) &mdash; _A scheme for packing data into a smaller digital space._ **(PPDM governed)**
+* [ConductivityMeasurementMethod.1.0.0](reference-data/ConductivityMeasurementMethod.1.0.0.md) &mdash; _The method by which the ability of a sample to conduct electricity is measured._
+* [ConsolidationType.1.0.0](reference-data/ConsolidationType.1.0.0.md) &mdash; _Identifies the way in which soil or rock was compacted in the context of triaxial compressibility testing._
 * [ContactRoleType.1.0.0](reference-data/ContactRoleType.1.0.0.md) &mdash; _Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer._
 * [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md) &mdash; _The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing._
 * [ControlManifoldType.1.0.0](reference-data/ControlManifoldType.1.0.0.md) &mdash; _Types of control manifolds used in well operations._
@@ -386,6 +392,7 @@ Total number of schemas in this group-type: 473
 * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md) &mdash; _~~DEPRECATED: (not used anywhere) Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...~~_
 * [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
 * [CustodyEventType.1.0.0](reference-data/CustodyEventType.1.0.0.md) &mdash; _Type of Chain of Custody Action_
+* [CutFluidType.1.0.0](reference-data/CutFluidType.1.0.0.md) &mdash; _Identifies the type of lubricating fluid used when physically cutting a rock sample, usually in preparation for testing._
 * [DataGovernanceRoleType.1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md) &mdash; _The data governance role a persona in data management can play as defined by the data governance processes._
 * [DataQualityRule.1.1.0](reference-data/DataQualityRule.1.1.0.md) &mdash; _A reference value describing a data quality rule._
 * [DataQualityRuleSet.1.0.1](reference-data/DataQualityRuleSet.1.0.1.md) &mdash; _A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references._
@@ -398,9 +405,11 @@ Total number of schemas in this group-type: 473
 * [DepositionalGrossEnvironment.1.0.0](reference-data/DepositionalGrossEnvironment.1.0.0.md) &mdash; _The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment._
 * [DepositionalSubEnvironment.1.0.0](reference-data/DepositionalSubEnvironment.1.0.0.md) &mdash; _DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated._
 * [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
+* [DesaturationMethod.1.0.0](reference-data/DesaturationMethod.1.0.0.md) &mdash; _The technique used to remove oil or water from the rock sample, usually in preparation for lab analysis._
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
 * [DiscoverabilityBySearch.1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) &mdash; _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._
 * [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) &mdash; _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._
+* [DisplacedFluidType.1.0.0](reference-data/DisplacedFluidType.1.0.0.md) &mdash; _The type of fluid being displaced from the rock sample during saturation or desaturation measurements._
 * [DispositionType.1.0.0](reference-data/DispositionType.1.0.0.md) &mdash; _Describes the interim or final stages of movement, or use, of product within the value stream._
 * [DocumentTaxonomy.1.0.0](reference-data/DocumentTaxonomy.1.0.0.md) &mdash; _The Document Taxonomy provides a structured taxonomy for categorising document types. This taxonomy adheres to a consistent naming convention of a DISCIPLINE followed by a relevant DocumentType. In the practical implementation it uses a dot-based nomenclature e.g., <DISCIPLINE>.<DocumentType>, allowing for a two level hierarchy of the document type to support classification and search._
 * [DocumentType.1.0.1](reference-data/DocumentType.1.0.1.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._ **(PPDM governed)**
@@ -410,11 +419,16 @@ Total number of schemas in this group-type: 473
 * [DowntimeReasonDetailType.1.0.0](reference-data/DowntimeReasonDetailType.1.0.0.md) &mdash; _Identifies the "Why" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event_
 * [DowntimeReasonType.1.0.0](reference-data/DowntimeReasonType.1.0.0.md) &mdash; _Identifies the "What" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories_
 * [DownTimeType.1.0.0](reference-data/DownTimeType.1.0.0.md) &mdash; _Specifies the loss caused by this event, or the type of the down time event is Planned, Unplanned or External._
+* [DrainageCondition.1.0.0](reference-data/DrainageCondition.1.0.0.md) &mdash; _Identifies whether a physical rock sample has been drained of fluid as a part of rock analysis such as triaxial testing._
 * [DrillingActivityClassType.1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) &mdash; _The type of drilling activity classes_
 * [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
 * [DurationContext.1.0.0](reference-data/DurationContext.1.0.0.md) &mdash; _The explicit duration of activity within a nominal reporting period._
 * [EdsExternalProcessType.1.0.0](reference-data/EdsExternalProcessType.1.0.0.md) &mdash; _Type of processing applied by external data source ingestion system._
+* [ElementalAnalysisMethod.1.0.0](reference-data/ElementalAnalysisMethod.1.0.0.md) &mdash; _The technique used to detect an element in a specimen._
+* [ElementalMeasurementMethod.1.0.0](reference-data/ElementalMeasurementMethod.1.0.0.md) &mdash; _The list of methods used to quantify elemental concentrations._
+* [Elements.1.0.0](reference-data/Elements.1.0.0.md) &mdash; _Chemical elements that can be detected by elemental analysis._
 * [EncodingFormatType.1.0.0](reference-data/EncodingFormatType.1.0.0.md) &mdash; _Used to describe the type of encoding formats._
+* [EndFaceEstimationMethod.1.0.0](reference-data/EndFaceEstimationMethod.1.0.0.md) &mdash; _The method used to calculate the phase saturation at the end face of a rock core - that is, the exposed circular end of the core._
 * [ExistenceKind.1.0.0](reference-data/ExistenceKind.1.0.0.md) &mdash; _ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal"._
 * [ExternalCatalogNamespace.1.0.0](reference-data/ExternalCatalogNamespace.1.0.0.md) &mdash; _A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups._
 * [ExternalReferenceValueMapping.1.0.0](reference-data/ExternalReferenceValueMapping.1.0.0.md) &mdash; _This entity is used to provide a mapping of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values — well status and classification is an example for such complex mappings._
@@ -436,12 +450,16 @@ Total number of schemas in this group-type: 473
 * [FluidAdditiveUnitOfMeasure.1.0.0](reference-data/FluidAdditiveUnitOfMeasure.1.0.0.md) &mdash; _Fluid Additive Unit Of Measure - Definition of the additive unit of measure._
 * [FluidContactType.1.0.0](reference-data/FluidContactType.1.0.0.md) &mdash; _Describes the kind of contact of this boundary._
 * [FluidDensityMeasurementMethod.1.0.0](reference-data/FluidDensityMeasurementMethod.1.0.0.md) &mdash; _Fluid density measurement methods whether downhole or surface, automatic or manual._
+* [FluidPhasesPresent.1.0.0](reference-data/FluidPhasesPresent.1.0.0.md) &mdash; _Identifies the phases of fluid present in the sample. In this context, the concept is a combination of substance type and phase._
 * [FluidPhaseType.1.0.0](reference-data/FluidPhaseType.1.0.0.md) &mdash; _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._
 * [FluidPropertyFacetName.1.0.0](reference-data/FluidPropertyFacetName.1.0.0.md) &mdash; _Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average_
 * [FluidPropertyName.1.0.0](reference-data/FluidPropertyName.1.0.0.md) &mdash; _Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio_
+* [FluidResistivityMeasurementMethod.1.0.0](reference-data/FluidResistivityMeasurementMethod.1.0.0.md) &mdash; _The method of measuring a fluid sample's resistance when exposed to an electrical current._
 * [FluidRheologicalModelType.1.0.1](reference-data/FluidRheologicalModelType.1.0.1.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidRheometerTempDirection.1.0.0](reference-data/FluidRheometerTempDirection.1.0.0.md) &mdash; _The temperature trend when rheometer readings are taken._
 * [FluidRole.1.0.1](reference-data/FluidRole.1.0.1.md) &mdash; _~~DEPRECATED: Superseded by reference-data--WellFluidRole: Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid~~_
+* [FluidSaturantType.1.0.0](reference-data/FluidSaturantType.1.0.0.md) &mdash; _Missing description for FluidSaturantType_
+* [FluidSystemAnalysisType.1.0.0](reference-data/FluidSystemAnalysisType.1.0.0.md) &mdash; _A fluid system in the context of sample analysis is the combination of certain fluids (e.g. oil, water) and/or gases (e.g. air, CO2), used in lab tests on rock specimens._
 * [FluidType.1.0.2](reference-data/FluidType.1.0.2.md) &mdash; _~~DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or completions fluid.~~_
 * [FormationIntegrityPressureDataSource.1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md) &mdash; _The data source location of the measured values acquired during a Formation Integrity Test._
 * [FormationIntegritySurfacePressureDataSource.1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings._
@@ -450,7 +468,12 @@ Total number of schemas in this group-type: 473
 * [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_
 * [FossilPreservation.1.0.0](reference-data/FossilPreservation.1.0.0.md) &mdash; _Descriptive terms for the quality and condition of fossils within a sample._
 * [FossilRecovery.1.0.0](reference-data/FossilRecovery.1.0.0.md) &mdash; _Descriptive terms for the quantity of fossils within a sample._
+* [FractionationComponent.1.0.0](reference-data/FractionationComponent.1.0.0.md) &mdash; _Hydrocarbon compound types identified in Fractionation._
+* [FractionationMethod.1.0.0](reference-data/FractionationMethod.1.0.0.md) &mdash; _Experiment methods used to separate and identify individual components from a sample._
+* [GasIsotopeComponents.1.0.0](reference-data/GasIsotopeComponents.1.0.0.md) &mdash; _Gas Compounds, such as Methane or Propane, used in Isotope Analysis._
 * [GasReadingType.1.0.0](reference-data/GasReadingType.1.0.0.md) &mdash; _Type of gas readings associated with an operations report_
+* [GCMSCompoundsRatios.1.0.0](reference-data/GCMSCompoundsRatios.1.0.0.md) &mdash; _Identifies specific ratios between compounds or groupings of compounds useful in Gas Chromatography Mass Spectrometry._
+* [GCMSMSCompounds.1.0.0](reference-data/GCMSMSCompounds.1.0.0.md) &mdash; _Chemical compounds identified through the GCMSMS method of fluid analysis._
 * [GeoLabelType.1.0.0](reference-data/GeoLabelType.1.0.0.md) &mdash; _A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels._
 * [GeologicalFormation.1.0.0](reference-data/GeologicalFormation.1.0.0.md) &mdash; _The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region._
 * [GeologicUnitShapeType.1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) &mdash; _GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt._
@@ -481,6 +504,7 @@ Total number of schemas in this group-type: 473
 * [IsolatedIntervalIsolationMechanism.1.0.0](reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md) &mdash; _Isolated interval isolation mechanism, for example, Swellable Packers, Cement, Hydraulic Swell Packers, Inflatable Packers, etc._
 * [IsolatedIntervalType.1.0.0](reference-data/IsolatedIntervalType.1.0.0.md) &mdash; _The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner and OpenHole._
 * [IsolatedIntervalZoneAccessMechanism.1.0.0](reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md) &mdash; _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down, Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._
+* [IsotopeRatioElements.1.0.0](reference-data/IsotopeRatioElements.1.0.0.md) &mdash; _Stable isotopic elements whose ratios are measured in isotope analysis._
 * [KDirectionType.1.0.0](reference-data/KDirectionType.1.0.0.md) &mdash; _An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic._
 * [KerogenType.1.0.0](reference-data/KerogenType.1.0.0.md) &mdash; _The type of solid, insoluble organic matter in sedimentary rocks._
 * [LaheeClass.1.0.0](reference-data/LaheeClass.1.0.0.md) &mdash; _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the operator at the time of drilling._ **(PPDM governed)**
@@ -499,9 +523,12 @@ Total number of schemas in this group-type: 473
 * [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md) &mdash; _The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType and the TrajectoryStationPropertyType which describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
 * [MarkerType.1.0.1](reference-data/MarkerType.1.0.1.md) &mdash; _Type of stratigraphic body for which a geologist picks a wellbore intersection depth._ **(PPDM governed)**
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _~~DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.~~_
+* [Minerals.1.0.0](reference-data/Minerals.1.0.0.md) &mdash; _Names of minerals identified via mineralogy analysis of rock._
 * [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
 * [MudClass.1.0.0](reference-data/MudClass.1.0.0.md) &mdash; _The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown_
 * [MudTracerType.1.0.1](reference-data/MudTracerType.1.0.1.md) &mdash; _A mud-additive with a unique signature or traceability to help understand mud-movement and/or contamination in subsequent rock, fluid, and subsurface tests._
+* [NMRTestCondition.1.0.0](reference-data/NMRTestCondition.1.0.0.md) &mdash; _The pore space conditions of a rock sample undergoing nuclear magnetic resonance analysis._
+* [NonGasIsotopeComponents.1.0.0](reference-data/NonGasIsotopeComponents.1.0.0.md) &mdash; _Types of non-gas compounds, such as aromatics, saturates, water or bitumen, used in isotope analysis._
 * [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
 * [ObligationType.1.0.1](reference-data/ObligationType.1.0.1.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._ **(PPDM governed)**
@@ -531,10 +558,12 @@ Total number of schemas in this group-type: 473
 * [PerforationIntervalType.1.0.0](reference-data/PerforationIntervalType.1.0.0.md) &mdash; _The method type used during the perforation of an interval._
 * [PerforationIntervalWLSize.1.0.0](reference-data/PerforationIntervalWLSize.1.0.0.md) &mdash; _Wireline Diameter as string value, always measured in inches  (=0.0254 m)._
 * [PerforationPillType.1.0.0](reference-data/PerforationPillType.1.0.0.md) &mdash; _Liquid pill pumped to optimise perforation job, e.g., debris prevention._
+* [PermeabilityMeasurementMethod.1.0.0](reference-data/PermeabilityMeasurementMethod.1.0.0.md) &mdash; _The technique used to measure the permeability of the sample._
 * [PermeabilityMeasurementType.1.0.1](reference-data/PermeabilityMeasurementType.1.0.1.md) &mdash; _The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample._ **(PPDM governed)**
 * [PersonnelOrganisationRole.1.0.0](reference-data/PersonnelOrganisationRole.1.0.0.md) &mdash; _Type of Organisational Role that a person can perform_
 * [PersonnelServiceType.1.0.0](reference-data/PersonnelServiceType.1.0.0.md) &mdash; _Type of drilling service that a person can perform_
 * [PetroleumSystemElementType.1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md) &mdash; _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._
+* [PHMeasurementMethod.1.0.0](reference-data/PHMeasurementMethod.1.0.0.md) &mdash; _The methods and related tools used to determine the pH value of a sample._
 * [PillarShapeType.1.0.0](reference-data/PillarShapeType.1.0.0.md) &mdash; _An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved._
 * [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._ **(PPDM governed)**
 * [PlugType.1.0.1](reference-data/PlugType.1.0.1.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
@@ -610,16 +639,26 @@ Total number of schemas in this group-type: 473
 * [SampleImageParameters.1.0.0](reference-data/SampleImageParameters.1.0.0.md) &mdash; _The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution._
 * [SampleImageResolutionSource.1.0.0](reference-data/SampleImageResolutionSource.1.0.0.md) &mdash; _The source of the pixel resolution for s sample image, for example, it may be inferred from a scale bar or a known reference._
 * [SampleImageXRayDetector.1.0.0](reference-data/SampleImageXRayDetector.1.0.0.md) &mdash; _The type of X Ray detector used for a sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX)._
+* [SampleInjectionFluidType.1.0.0](reference-data/SampleInjectionFluidType.1.0.0.md) &mdash; _The type of fluid injected into a rock sample during the lab experiment, usually to displace other fluids._
+* [SampleOrganicCompositionComponent.1.0.0](reference-data/SampleOrganicCompositionComponent.1.0.0.md) &mdash; _Names of chemical elements and compounds, including many hydrocarbon compounds, found in a fluid._
 * [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._ **(PPDM governed)**
 * [SampleOriginType.1.0.0](reference-data/SampleOriginType.1.0.0.md) &mdash; _This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process._
 * [SamplePreparationMethod.1.0.0](reference-data/SamplePreparationMethod.1.0.0.md) &mdash; _Provide additional details on which industrial/lab method used to conduct the sample preparation._
 * [SamplePreparationType.1.0.0](reference-data/SamplePreparationType.1.0.0.md) &mdash; _Provides extra details on any processes applied after the sample has been acquired._
 * [SamplesAnalysisCategoryTag.1.0.0](reference-data/SamplesAnalysisCategoryTag.1.0.0.md) &mdash; _List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on._
+* [SampleStressLoadingMethod.1.0.0](reference-data/SampleStressLoadingMethod.1.0.0.md) &mdash; _Identifies the method by which pressure is applied to the sample, whether continuously or in one or multiple stages._
+* [SampleStressLoadingStage.1.0.0](reference-data/SampleStressLoadingStage.1.0.0.md) &mdash; _The stages of loading and unloading of stress from a sample._
+* [SampleTestCondition.1.0.0](reference-data/SampleTestCondition.1.0.0.md) &mdash; _The category of environmental parameters and conditions under which fluid samples are analyzed and tested. These test conditions are designed to replicate the temperature and pressure conditions found in the subsurface reservoir._
 * [SampleType.1.0.0](reference-data/SampleType.1.0.0.md) &mdash; _The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides._
 * [SamplingPointType.1.0.0](reference-data/SamplingPointType.1.0.0.md) &mdash; _A reference list containing the different types of sampling points. It refers to the information associated with specific locations or points where samples are collected_
 * [SatelliteGeometry.1.0.0](reference-data/SatelliteGeometry.1.0.0.md) &mdash; _the reference value type defining the orbit or flight direction of the satellite over the image area_
 * [SatelliteMission.1.0.0](reference-data/SatelliteMission.1.0.0.md) &mdash; _The reference value type defining the satellite mission and the operational period_
+* [SaturateGCMSCompounds.1.0.0](reference-data/SaturateGCMSCompounds.1.0.0.md) &mdash; _Saturates are saturated hydrocarbons, which means they contain only single bonds between carbon atoms and are saturated with hydrogen atoms. These compounds are also known as alkanes or paraffins and have the general formula CnH2n+2._
+* [SaturationFluidType.1.0.0](reference-data/SaturationFluidType.1.0.0.md) &mdash; _The type of fluid used to saturate (fill the pore spaces) of the rock sample during lab analysis; e.g. water, gas, or oil._
+* [SaturationMeasurementLocation.1.0.0](reference-data/SaturationMeasurementLocation.1.0.0.md) &mdash; _Identifies the area of focus for this saturation measurement in rock sample analysis._
 * [SaturationMethodType.1.0.1](reference-data/SaturationMethodType.1.0.1.md) &mdash; _The method used to measure water saturation in routine core analysis._ **(PPDM governed)**
+* [SaturationPressureType.1.0.0](reference-data/SaturationPressureType.1.0.0.md) &mdash; _The kind of saturation pressure, such as bubble point, dew point, and two-phase_
+* [SaturationProcessMethod.1.0.0](reference-data/SaturationProcessMethod.1.0.0.md) &mdash; _The method used to saturate the rock sample (fill the pore spaces) with a particular fluid in the lab experiment._
 * [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
 * [SchemaUpgradeChain.1.0.0](reference-data/SchemaUpgradeChain.1.0.0.md) &mdash; _Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind._
 * [SchemaUpgradeSpecification.1.0.0](reference-data/SchemaUpgradeSpecification.1.0.0.md) &mdash; _A reference list containing schema upgrade specifications feeding the OSDU schema upgrade service._
@@ -676,6 +715,7 @@ Total number of schemas in this group-type: 473
 * [TargetType.1.0.0](reference-data/TargetType.1.0.0.md) &mdash; _Target Category such as geological target or driller target_
 * [TechnicalAssuranceType.1.0.0](reference-data/TechnicalAssuranceType.1.0.0.md) &mdash; _The reference value type describing a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown  (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records._
 * [TectonicSettingType.1.0.0](reference-data/TectonicSettingType.1.0.0.md) &mdash; _Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'_
+* [TensileStrengthMethod.1.0.0](reference-data/TensileStrengthMethod.1.0.0.md) &mdash; _The method by which a sample's ability to resist tearing under tension was measured or calculated._
 * [TestApprovalStatus.1.0.0](reference-data/TestApprovalStatus.1.0.0.md) &mdash; _The acceptance status of an instance of a volume well test record_
 * [TestSubType.1.0.1](reference-data/TestSubType.1.0.1.md) &mdash; _Well Barrier Element test sub-types for the barrier component being tested such as Abandoned Test, Plug Test, Manifold Test, etc._
 * [TestType.1.0.1](reference-data/TestType.1.0.1.md) &mdash; _Well Barrier Element test types._
@@ -697,6 +737,8 @@ Total number of schemas in this group-type: 473
 * [TubularSectionType.1.0.0](reference-data/TubularSectionType.1.0.0.md) &mdash; _Used to describe the type of tubular sections._
 * [TubularUmbilicalServiceType.1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md) &mdash; _Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...)._
 * [TubularUmbilicalType.1.0.0](reference-data/TubularUmbilicalType.1.0.0.md) &mdash; _Used to describe the type of tubular umbilical._
+* [UniaxialCycleType.1.0.0](reference-data/UniaxialCycleType.1.0.0.md) &mdash; _The cycle type identifies whether a pressure cycle is loading or unloading, to include preliminary cycles used to precondition or assess initial response and the main test pressure cycles._
+* [UniaxialTestControlType.1.0.0](reference-data/UniaxialTestControlType.1.0.0.md) &mdash; _Identifies the type of pore pressure control during the pressure test, such as constant or depletion._
 * [UnitOfMeasure.1.0.0](reference-data/UnitOfMeasure.1.0.0.md) &mdash; _Used to describe the unit of measures._
 * [UnitOfMeasureConfiguration.1.0.0](reference-data/UnitOfMeasureConfiguration.1.0.0.md) &mdash; _A UnitOfMeasure configuration allowing to associate preferred units and default units to specific UnitQuantity values. UnitQuantity provides the full list of units, UnitOfMeasureConfiguration scopes the lists to a domain's/app's/user's requirements._
 * [UnitQuantity.1.0.0](reference-data/UnitQuantity.1.0.0.md) &mdash; _A single unit quantity class representing a superclass of mutually comparable quantity kinds. The class may or may not represent a recognized quantity kind (i.e., it may logically be abstract).  Quantities of the same class will have the same quantity dimension.  However, quantities of the same dimension are not necessarily of the same class. The term "unit quantity class" is intended to have the same general  meaning as the term "kind of quantity" as defined by the  "International vocabulary of meteorology - Basic and general concepts and associated terms (VIM)" (JCGM 200:2008) https://www.bipm.org/utils/common/documents/jcgm/JCGM_200_2012.pdf._
@@ -707,8 +749,12 @@ Total number of schemas in this group-type: 473
 * [VerticalMeasurementPath.1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md) &mdash; _The type of distance of a point relative to a defined reference point._ **(PPDM governed)**
 * [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md) &mdash; _Used to describe the type of vertical measurement sources._
 * [VerticalMeasurementType.1.0.2](reference-data/VerticalMeasurementType.1.0.2.md) &mdash; _A horizontal plane of reference for well depth and elevation measurements._ **(PPDM governed)**
+* [ViscosityMethod.1.0.0](reference-data/ViscosityMethod.1.0.0.md) &mdash; _The method by which fluid viscosity was measured or calculated._
+* [VitriniteMountTechnique.1.0.0](reference-data/VitriniteMountTechnique.1.0.0.md) &mdash; _The technique or medium used to mount a vitrinite sample for analysis, e.g. epoxy resin or impregnation with a low-viscosity liquid._
+* [VitriniteReflectancePopulationType.1.0.0](reference-data/VitriniteReflectancePopulationType.1.0.0.md) &mdash; _Identifies the relative state of vitrinite reflectance as a result of thermal alteration, also called thermal maturity._
 * [VolumeFlowMeasurementType.1.0.0](reference-data/VolumeFlowMeasurementType.1.0.0.md) &mdash; _The direction of flow into, or out of the entity to which a production value recorded is associatedORHAL : "This table is used to store information for the types of volumes flow . Ex. Open Inventory , Closing Inventory, Production, Injection Disposition."_
 * [VshCalculationModel.1.0.0](reference-data/VshCalculationModel.1.0.0.md) &mdash; _The volume of shale (Vsh) calculation models used to derive a Vsh output from gamma-ray (GR) measurements._
+* [WaterSaturationCompositionComponent.1.0.0](reference-data/WaterSaturationCompositionComponent.1.0.0.md) &mdash; _Missing description for WaterSaturationCompositionComponent_
 * [WeatherType.1.0.0](reference-data/WeatherType.1.0.0.md) &mdash; _Type of weather observed during the operations reporting period_
 * [WellActivityPhaseType.1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) &mdash; _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_
 * [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_
@@ -760,6 +806,9 @@ Total number of schemas in this group-type: 473
 * [WellStatusSummary.1.0.0](reference-data/WellStatusSummary.1.0.0.md) &mdash; _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._
 * [WellTechnologyApplied.1.0.0](reference-data/WellTechnologyApplied.1.0.0.md) &mdash; _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._
 * [WellTreatmentType.1.0.0](reference-data/WellTreatmentType.1.0.0.md) &mdash; _Describes the type of treatment applied to a specific well or wellbore (such as acidizing,… )_
+* [WettabilityIndexType.1.0.0](reference-data/WettabilityIndexType.1.0.0.md) &mdash; _The type of wettability index reported; e.g. AmottHarvey or USBM._
+* [WettabilityPhaseType.1.0.0](reference-data/WettabilityPhaseType.1.0.0.md) &mdash; _Identifies how a liquid phase interacts with a dissimilar solid or liquid phase, such as by spreading out and adhering to a solid surface or by forming droplets on it. This behavior is largely defined by the contact angle, where a smaller angle indicates better wetting properties, and a larger angle indicates poor wetting._
+* [WOGnCycleNotation.1.0.0](reference-data/WOGnCycleNotation.1.0.0.md) &mdash; _Values that capture the saturation dynamics - that is, whether water, oil, or gas is increasing, decreasing, or remaining constant, and the cycle number._
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md) &mdash; _Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float._
 * [WorkflowPersonaType.1.0.1](reference-data/WorkflowPersonaType.1.0.1.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
 * [WorkflowUsageType.1.0.1](reference-data/WorkflowUsageType.1.0.1.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._

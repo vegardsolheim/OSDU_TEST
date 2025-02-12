@@ -11,6 +11,7 @@ The method of measuring a fluid sample's resistance when exposed to an electrica
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FluidResistivityMeasurementMethod.1.xlsx](../../ReferenceValues/Published/FluidResistivityMeasurementMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidResistivityMeasurementMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidResistivityMeasurementMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidResistivityMeasurementMethod.1.0.0.json](../../Authoring/reference-data/FluidResistivityMeasurementMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidResistivityMeasurementMethod.1.0.0.json](../../Generated/reference-data/FluidResistivityMeasurementMethod.1.0.0.json)
@@ -133,6 +134,30 @@ The method of measuring a fluid sample's resistance when exposed to an electrica
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for FluidResistivityMeasurementMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidResistivityMeasurementMethod](../../ReferenceValues/Manifests/reference-data/OPEN/FluidResistivityMeasurementMethod.1.json).
+* Link to the reference value workbook for &rarr; [FluidResistivityMeasurementMethod.1.xlsx](../../ReferenceValues/Published/FluidResistivityMeasurementMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--FluidResistivityMeasurementMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Linear2Probe|Linear2Probe|Linear 2 Probe|-|The Linear 2 Probe method uses two electrodes placed at the ends of the sample fluid. Current is passed through these electrodes, and the voltage drop across the entire length of the fluid is measured.|Linear2Probe|Workbook ReferenceValues/Published/FluidResistivityMeasurementMethod.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|Linear4Probe|Linear4Probe|Linear 4 Probe|-|The Linear 4 Probe method involves arranging four equally spaced electrodes in a straight line. An electric current is passed between the outer two electrodes, and the voltage is measured between the inner two.|Linear4Probe|Workbook ReferenceValues/Published/FluidResistivityMeasurementMethod.1.xlsx; commit SHA e270142c.|2025-02-10T17:57:39+00:00|
+|Perimeter4Probe|Perimeter4Probe|Perimeter 4 Probe|-|The Perimeter 4 Probe method involves placing four electrodes at equidistant points around the perimeter of the fluid container or along a circular path within the fluid.|Perimeter4Probe|Workbook ReferenceValues/Published/FluidResistivityMeasurementMethod.1.xlsx; commit SHA 9c17ca7e.|2025-02-11T14:59:58+00:00|
+
+
+# FluidResistivityMeasurementMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

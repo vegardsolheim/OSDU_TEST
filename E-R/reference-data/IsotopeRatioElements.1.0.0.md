@@ -11,6 +11,7 @@ Stable isotopic elements whose ratios are measured in isotope analysis.
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [IsotopeRatioElements.1.xlsx](../../ReferenceValues/Published/IsotopeRatioElements.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-IsotopeRatioElements.1.0.0.xlsx](../../Proposals/reference-data/schema-IsotopeRatioElements.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IsotopeRatioElements.1.0.0.json](../../Authoring/reference-data/IsotopeRatioElements.1.0.0.json)
 * Link to &rarr; [Generated Schema IsotopeRatioElements.1.0.0.json](../../Generated/reference-data/IsotopeRatioElements.1.0.0.json)
@@ -133,6 +134,42 @@ Stable isotopic elements whose ratios are measured in isotope analysis.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for IsotopeRatioElements
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 15 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [IsotopeRatioElements](../../ReferenceValues/Manifests/reference-data/OPEN/IsotopeRatioElements.1.json).
+* Link to the reference value workbook for &rarr; [IsotopeRatioElements.1.xlsx](../../ReferenceValues/Published/IsotopeRatioElements.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--IsotopeRatioElements:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|C12|C12|Carbon 12|-|Carbon-12 (12C) is the most abundant stable isotope of carbon, making up about 98.9% of all carbon atoms and serving as the standard for atomic mass units.|C12|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|C13|C13|Carbon 13|-|Carbon-13 (13C) is a stable isotope of carbon with a natural abundance, used in isotopic labeling and as a tracer in carbon cycle studies.|C13|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|C14|C14|Carbon 14|-|Carbon-14 (14C) is a radioactive isotope of carbon used in radiocarbon dating and as a tracer in biochemical and environmental studies.|C14|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|H1|H1|Hydrogen|-|Hydrogen, the lightest element, has several isotopes, the most common being protium with no neutrons.|H1|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|H2|H2|Deuterium (H2)|-|Deuterium, or heavy hydrogen, contains one neutron and is used in nuclear applications and stable isotope studies.|H2|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|H3|H3|Tritium|-|Tritium is a radioactive isotope of hydrogen with two neutrons, used in nuclear fusion and as a tracer in environmental studies.|H3|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|N14|N14|Nitrogen 14|-|Nitrogen-14 (14N) is the most abundant stable isotope of nitrogen, making up about 99.6% of natural nitrogen.|N14|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|N15|N15|Nitrogen 15|-|Nitrogen-15 (15N) is a stable isotope used as a tracer in agricultural and environmental studies to track nitrogen sources and cycles.|N15|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|O16|O16|Oxygen 16|-|Oxygen-16 (16O) is the most abundant stable isotope of oxygen, comprising about 99.76% of natural oxygen, used as a standard in isotopic studies.|O16|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|O17|O17|Oxygen 17|-|Oxygen-17 (17O) is a rare stable isotope of oxygen used in the study of water cycles and paleoclimate through isotopic analysis.|O17|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|O18|O18|Oxygen 18|-|Oxygen-18 (18O) is a stable isotope used extensively in paleoclimatology to understand past climates and environmental conditions.|O18|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|S32|S32|Sulphur 32|-|Sulphur-32 (32S) is the most abundant stable isotope of sulfur, used as a reference in various chemical and environmental studies.|S32|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|S33|S33|Sulphur 33|-|Sulphur-33 (33S) is a stable isotope of sulfur, used in geochemical and environmental isotopic studies.|S33|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|S34|S34|Sulphur 34|-|Sulphur-34 (34S) is a stable isotope used in isotopic fractionation studies to track sulfur sources and biogeochemical cycles.|S34|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|S36|S36|Sulphur 36|-|Sulphur-36 (36S) is a rare stable isotope of sulfur, used in tracing and dating studies in geology and meteorology.|S36|Workbook ReferenceValues/Published/IsotopeRatioElements.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# IsotopeRatioElements.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

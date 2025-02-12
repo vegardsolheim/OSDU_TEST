@@ -11,6 +11,7 @@ A fluid system in the context of sample analysis is the combination of certain f
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FluidSystemAnalysisType.1.xlsx](../../ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidSystemAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidSystemAnalysisType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidSystemAnalysisType.1.0.0.json](../../Authoring/reference-data/FluidSystemAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidSystemAnalysisType.1.0.0.json](../../Generated/reference-data/FluidSystemAnalysisType.1.0.0.json)
@@ -133,6 +134,34 @@ A fluid system in the context of sample analysis is the combination of certain f
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for FluidSystemAnalysisType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidSystemAnalysisType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidSystemAnalysisType.1.json).
+* Link to the reference value workbook for &rarr; [FluidSystemAnalysisType.1.xlsx](../../ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--FluidSystemAnalysisType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|AirMercury|AirMercury|Air Mercury|-|A less common fluid system used in experimental setups to study properties like surface tension and contact angles.|AirMercury|Workbook ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|GasBrine|GasBrine|Gas Brine|-|Similar to Gas Oil Immobile Water, this system involves gas mixed with saline water, relevant in subsurface studies and extraction processes.|GasBrine|Workbook ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|GasOilImmobileWater|GasOilImmobileWater|Gas Oil Immobile Water|-|A system involving gas and oil with water present in a non-flowing (immobile) state, affecting phase behavior and extraction efficiency.|GasOilImmobileWater|Workbook ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|GasOil|GasOil|Gas Oil|-|A fluid system where gas and oil coexist, often studied to understand phase behavior and recovery methods in reservoirs.|GasOil|Workbook ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|OilWater|OilWater|Oil Water|-|A two-phase fluid system consisting of oil and water, commonly encountered in petroleum reservoirs.|OilWater|Workbook ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SuperCriticalCO2Water|SuperCriticalCO2Water|Super Critical CO2 Water|-|A system involving water and supercritical CO2, used in enhanced oil recovery and geological sequestration of carbon dioxide.|SuperCriticalCO2Water|Workbook ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|WaterOil|WaterOil|Water Oil|-|A fluid system where water and oil are present, often requiring separation techniques in processing facilities.|WaterOil|Workbook ReferenceValues/Published/FluidSystemAnalysisType.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# FluidSystemAnalysisType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

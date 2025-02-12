@@ -11,6 +11,7 @@ The technique used to measure the permeability of the sample.
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [PermeabilityMeasurementMethod.1.xlsx](../../ReferenceValues/Published/PermeabilityMeasurementMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PermeabilityMeasurementMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-PermeabilityMeasurementMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PermeabilityMeasurementMethod.1.0.0.json](../../Authoring/reference-data/PermeabilityMeasurementMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema PermeabilityMeasurementMethod.1.0.0.json](../../Generated/reference-data/PermeabilityMeasurementMethod.1.0.0.json)
@@ -133,6 +134,33 @@ The technique used to measure the permeability of the sample.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for PermeabilityMeasurementMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PermeabilityMeasurementMethod](../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementMethod.1.json).
+* Link to the reference value workbook for &rarr; [PermeabilityMeasurementMethod.1.xlsx](../../ReferenceValues/Published/PermeabilityMeasurementMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--PermeabilityMeasurementMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Mercury|Mercury|Mercury|-|The mercury injection method measures rock permeability by forcing mercury into the pore spaces of a rock sample under controlled pressures and recording the volume of mercury injected|Mercury|Workbook ReferenceValues/Published/PermeabilityMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PressureDecay|PressureDecay|Pressure Decay|-|The pressure decay method measures rock permeability by observing the rate of pressure decrease in a sealed chamber containing the sample.|PressureDecay|Workbook ReferenceValues/Published/PermeabilityMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Probe|Probe|Probe|-|Inserting a device into the rock sample to directly assess the ease with which fluids can flow through the sample by recording pressure responses or fluid flow rates.|Probe|Workbook ReferenceValues/Published/PermeabilityMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PulseDecay|PulseDecay|Pulse Decay|-|The pulse decay method measures rock permeability by introducing a pressure pulse into the sample and monitoring the rate at which the pressure equilibrates, providing insights into the fluid flow characteristics of the rock.|PulseDecay|Workbook ReferenceValues/Published/PermeabilityMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SteadyState|SteadyState|Steady State|-|Permeability measurement in which the flow rate of fluid passing through the sample is steady (no change with time) for a constant applied at the ends of the sample|SteadyState|Workbook ReferenceValues/Published/PermeabilityMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|UnsteadyState|UnsteadyState|Unsteady State|-|Permeability measurement in which the flow rate of fluid passing through the sample is not steady (changes with time)|UnsteadyState|Workbook ReferenceValues/Published/PermeabilityMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# PermeabilityMeasurementMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

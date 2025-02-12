@@ -11,6 +11,7 @@ The technique used to remove oil or water from the rock sample, usually in prepa
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [DesaturationMethod.1.xlsx](../../ReferenceValues/Published/DesaturationMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DesaturationMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-DesaturationMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DesaturationMethod.1.0.0.json](../../Authoring/reference-data/DesaturationMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema DesaturationMethod.1.0.0.json](../../Generated/reference-data/DesaturationMethod.1.0.0.json)
@@ -133,6 +134,38 @@ The technique used to remove oil or water from the rock sample, usually in prepa
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for DesaturationMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DesaturationMethod](../../ReferenceValues/Manifests/reference-data/OPEN/DesaturationMethod.1.json).
+* Link to the reference value workbook for &rarr; [DesaturationMethod.1.xlsx](../../ReferenceValues/Published/DesaturationMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--DesaturationMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CentrifugeGasWaterOil|CentrifugeGasWaterOil|Centrifuge Gas Water Oil|-|This method involves using a centrifuge to apply high-speed rotational forces to a rock sample saturated with fluid. The centrifugal force drives the fluid through the rock&#x27;s pore network, allowing for the measurement of permeability and fluid saturation properties under varying pressures and saturations that simulate subsurface conditions.|CentrifugeGasWaterOil|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CentrifugeGasWater|CentrifugeGasWater|Centrifuge Gas Water|-|This method involves using a centrifuge to apply high-speed rotational forces to a rock sample saturated with fluid. The centrifugal force drives the fluid through the rock&#x27;s pore network, allowing for the measurement of permeability and fluid saturation properties under varying pressures and saturations that simulate subsurface conditions.|CentrifugeGasWater|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CentrifugeOilWater|CentrifugeOilWater|Centrifuge Oil Water|-|This method involves using a centrifuge to apply high-speed rotational forces to a rock sample saturated with fluid. The centrifugal force drives the fluid through the rock&#x27;s pore network, allowing for the measurement of permeability and fluid saturation properties under varying pressures and saturations that simulate subsurface conditions.|CentrifugeOilWater|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Centrifuge|Centrifuge|Centrifuge|-|This method involves using a centrifuge to apply high-speed rotational forces to a rock sample saturated with fluid. The centrifugal force drives the fluid through the rock&#x27;s pore network, allowing for the measurement of permeability and fluid saturation properties under varying pressures and saturations that simulate subsurface conditions.|Centrifuge|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|FloodGas|FloodGas|Flood Gas|-|The flood method, often referred to as flooding or flow testing, involves injecting fluids (water, oil, or gas) into a rock sample at controlled rates and pressures.|FloodGas|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|FloodOilWater|FloodOilWater|Flood Oil Water|-|The flood method, often referred to as flooding or flow testing, involves injecting fluids (water, oil, or gas) into a rock sample at controlled rates and pressures.|FloodOilWater|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|FloodOil|FloodOil|Flood Oil|-|The flood method, often referred to as flooding or flow testing, involves injecting fluids (water, oil, or gas) into a rock sample at controlled rates and pressures.|FloodOil|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PorousPlateGasWaterOil|PorousPlateGasWaterOil|Porous Plate Gas Water Oil|-|In the porous plate method, a rock sample is placed on a porous ceramic plate connected to a water reservoir. The capillary pressure required to force water into the rock pores is measured as water moves through the plate into the sample.|PorousPlateGasWaterOil|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PorousPlateGasWater|PorousPlateGasWater|Porous Plate Gas Water|-|In the porous plate method, a rock sample is placed on a porous ceramic plate connected to a water reservoir. The capillary pressure required to force water into the rock pores is measured as water moves through the plate into the sample.|PorousPlateGasWater|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PorousPlateOilWater|PorousPlateOilWater|Porous Plate Oil Water|-|In the porous plate method, a rock sample is placed on a porous ceramic plate connected to a water reservoir. The capillary pressure required to force water into the rock pores is measured as water moves through the plate into the sample.|PorousPlateOilWater|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|PorousPlate|PorousPlate|Porous Plate|-|In the porous plate method, a rock sample is placed on a porous ceramic plate connected to a water reservoir. The capillary pressure required to force water into the rock pores is measured as water moves through the plate into the sample.|PorousPlate|Workbook ReferenceValues/Published/DesaturationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# DesaturationMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

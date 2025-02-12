@@ -11,6 +11,7 @@ Types of non-gas compounds, such as aromatics, saturates, water or bitumen, used
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [NonGasIsotopeComponents.1.xlsx](../../ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NonGasIsotopeComponents.1.0.0.xlsx](../../Proposals/reference-data/schema-NonGasIsotopeComponents.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NonGasIsotopeComponents.1.0.0.json](../../Authoring/reference-data/NonGasIsotopeComponents.1.0.0.json)
 * Link to &rarr; [Generated Schema NonGasIsotopeComponents.1.0.0.json](../../Generated/reference-data/NonGasIsotopeComponents.1.0.0.json)
@@ -133,6 +134,38 @@ Types of non-gas compounds, such as aromatics, saturates, water or bitumen, used
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for NonGasIsotopeComponents
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [NonGasIsotopeComponents](../../ReferenceValues/Manifests/reference-data/OPEN/NonGasIsotopeComponents.1.json).
+* Link to the reference value workbook for &rarr; [NonGasIsotopeComponents.1.xlsx](../../ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--NonGasIsotopeComponents:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Aromatic|Aromatic|Aromatic|-|Aromatics are hydrocarbons characterized by one or more benzene rings, known for their distinct smell and used in chemical synthesis and as solvents.|Aromatic|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Asphaltene|Asphaltene|Asphaltene|-|Asphaltenes are high-molecular-weight compounds found in crude oil that are insoluble in light n-alkanes but soluble in aromatic solvents, affecting oil viscosity and flow.|Asphaltene|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Bitumen|Bitumen|Bitumen|-|Bitumen is a viscous mixture of hydrocarbons derived from petroleum, used primarily for road surfacing and roofing due to its waterproofing and adhesive properties.|Bitumen|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|BulkRock|BulkRock|Bulk Rock|-|Bulk rock refers to the total rock material, including all mineral and organic components, used in geological and geochemical analysis to assess composition and properties.|BulkRock|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Carbonate|Carbonate|Carbonate|-|Carbonate refers to minerals and rocks composed primarily of carbonate ions and cations, important in geological formations and as a reservoir rock in the oil and gas industry.|Carbonate|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ExtractTop|ExtractTop|Extract Top|-|Extract Top typically refers to the lighter, more volatile components removed from crude oil or other mixtures during the extraction process.|ExtractTop|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Kerogen|Kerogen|Kerogen|-|Kerogen is the portion of organic matter in sedimentary rocks that is insoluble in normal organic solvents, playing a key role in the generation of oil and gas upon heating.|Kerogen|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Polar|Polar|Polar|-|Polar compounds in oil are chemically active due to their electrical charge distribution, making them crucial in interactions and transformations in oil chemistry.|Polar|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Saturate|Saturate|Saturate|-|Saturates are hydrocarbons that consist only of single bonds between carbon atoms, typically found in crude oil and are known for their stability.|Saturate|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Water|Water|Water|-|Water is a polar molecule essential for life, commonly analyzed for its properties and interactions in various scientific and industrial contexts.|Water|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|WholeOil|WholeOil|Whole Oil|-|Whole oil refers to the unrefined, untreated crude oil as it is extracted, containing a complex mixture of hydrocarbons and other organic and inorganic compounds.|WholeOil|Workbook ReferenceValues/Published/NonGasIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# NonGasIsotopeComponents.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

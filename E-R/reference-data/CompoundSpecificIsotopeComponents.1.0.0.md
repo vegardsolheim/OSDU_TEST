@@ -11,6 +11,7 @@ Specific chemical compounds, such as alkanes, hopanes and steranes, used in Isot
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [CompoundSpecificIsotopeComponents.1.xlsx](../../ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CompoundSpecificIsotopeComponents.1.0.0.xlsx](../../Proposals/reference-data/schema-CompoundSpecificIsotopeComponents.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CompoundSpecificIsotopeComponents.1.0.0.json](../../Authoring/reference-data/CompoundSpecificIsotopeComponents.1.0.0.json)
 * Link to &rarr; [Generated Schema CompoundSpecificIsotopeComponents.1.0.0.json](../../Generated/reference-data/CompoundSpecificIsotopeComponents.1.0.0.json)
@@ -133,6 +134,129 @@ Specific chemical compounds, such as alkanes, hopanes and steranes, used in Isot
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for CompoundSpecificIsotopeComponents
+
+* Status: Published
+* Governance: OPEN
+* The table below **is truncated** and shows only 100 of total 153 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CompoundSpecificIsotopeComponents](../../ReferenceValues/Manifests/reference-data/OPEN/CompoundSpecificIsotopeComponents.1.json).
+* Link to the reference value workbook for &rarr; [CompoundSpecificIsotopeComponents.1.xlsx](../../ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--CompoundSpecificIsotopeComponents:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|benz|benz|BENZ|-|Benzene|benz|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|c25hbi|c25hbi|C25HBI|-|Highly branched isoprenoid C25|c25hbi|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ch|ch|CH|-|Cyclohexane|ch|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|cis12dmch|cis12dmch|CIS12DMCH|-|cis-1,2-dimethylcyclohexane|cis12dmch|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|cis13dmcp|cis13dmcp|CIS13DMCP|-|cis-1,3-dimethylcyclopentane|cis13dmcp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|cp|cp|CP|-|Cyclopentane|cp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmb22|dmb22|DMB22|-|2,2-dimethylbutane|dmb22|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmb23cp|dmb23cp|DMB23CP|-|2,3-dimethylbutane + Cyclopentane|dmb23cp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmb23|dmb23|DMB23|-|2,3-dimethylbutane|dmb23|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmcp11|dmcp11|DMCP11|-|1,1-dimethylcyclopentane|dmcp11|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmo36|dmo36|DMO36|-|3,6-dimethyloctane|dmo36|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmp22|dmp22|DMP22|-|2,2-dimethylpentane|dmp22|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmp23|dmp23|DMP23|-|2,3-dimethylpentane|dmp23|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmp24|dmp24|DMP24|-|2,4-dimethylpentane|dmp24|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|dmp33|dmp33|DMP33|-|3,3-dimethylpentane|dmp33|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|eb|eb|EB|-|Ethylbenzene|eb|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ecp|ecp|ECP|-|Ethylcyclopentane|ecp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ep3|ep3|EP3|-|3-ethylpentane|ep3|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic10|ic10|IC10|-|C1 isoprenoid|ic10|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic11|ic11|IC11|-|C11 isoprenoid|ic11|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic13|ic13|IC13|-|C13 isoprenoid|ic13|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic14|ic14|IC14|-|C14 isoprenoid|ic14|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic15|ic15|IC15|-|C15 isoprenoid|ic15|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic16|ic16|IC16|-|C16 isoprenoid|ic16|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic18|ic18|IC18|-|C18 isoprenoid|ic18|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic4|ic4|IC4|-|iso-Butane|ic4|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic5|ic5|IC5|-|iso-Pentane|ic5|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ic9|ic9|IC9|-|Iso Nonane|ic9|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ip12|ip12|IP12|-|C12 isoprenoid|ip12|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mc72|mc72|MC72|-|2-methylheptane|mc72|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mc7312mp3|mc7312mp3|MC7312MP3|-|3-methylheptane + 1,2-3-methylcyclopentane|mc7312mp3|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mch|mch|MCH|-|Methylcyclohexane|mch|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mcp|mcp|MCP|-|Methylcyclopentane|mcp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|md4|md4|MD4|-|4-methyldecane|md4|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mh2|mh2|MH2|-|2-methylhexane|mh2|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mh3|mh3|MH3|-|3-methylhexane|mh3|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mn2|mn2|MN2|-|2-methylnonane|mn2|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mo24|mo24|MO24|-|2 + 4-Methyloctane|mo24|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mo3|mo3|MO3|-|3-methyloctane|mo3|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mp2|mp2|MP2|-|2-methylphenanthrene|mp2|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mp3|mp3|MP3|-|3-methylphenanthrene|mp3|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mu4|mu4|MU4|-|4-methylundecane|mu4|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|mxyl|mxyl|MXYL|-|Meta-xylene|mxyl|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc10|nc10|NC10|-|Normal Alkane C1|nc10|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc11|nc11|NC11|-|Normal Alkane C11|nc11|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc12|nc12|NC12|-|C12 normal alkane|nc12|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc13|nc13|NC13|-|Normal Alkane C13|nc13|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc14|nc14|NC14|-|C14 normal alkane|nc14|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc15|nc15|NC15|-|Normal Alkane C15|nc15|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc16|nc16|NC16|-|C16 normal alkane|nc16|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc17|nc17|NC17|-|C17 normal alkane|nc17|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc18|nc18|NC18|-|C18 normal alkane|nc18|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc19|nc19|NC19|-|C19 normal alkane|nc19|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc20|nc20|NC20|-|C2 normal alkane|nc20|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc21|nc21|NC21|-|C21 normal alkane|nc21|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc22|nc22|NC22|-|C22 normal alkane|nc22|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc23|nc23|NC23|-|C23 normal alkane|nc23|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc24|nc24|NC24|-|C24 normal alkane|nc24|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc25|nc25|NC25|-|C25 normal alkane|nc25|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc26|nc26|NC26|-|C26 normal alkane|nc26|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc27|nc27|NC27|-|C27 normal alkane|nc27|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc28|nc28|NC28|-|C28 normal alkane|nc28|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc29|nc29|NC29|-|C29 normal alkane|nc29|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc2|nc2|NC2|-|C2 normal alkane (ethane)|nc2|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc30|nc30|NC30|-|C3 normal alkane|nc30|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc31|nc31|NC31|-|C31 normal alkane|nc31|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc32|nc32|NC32|-|C32 normal alkane|nc32|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc33|nc33|NC33|-|C33 normal alkane|nc33|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc34|nc34|NC34|-|C34 normal alkane|nc34|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc35|nc35|NC35|-|C35 normal alkane|nc35|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc36|nc36|NC36|-|C36 normal alkane|nc36|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc37|nc37|NC37|-|C37 normal alkane|nc37|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc38|nc38|NC38|-|C38 normal alkane|nc38|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc3|nc3|NC3|-|Normal propane|nc3|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc4|nc4|NC4|-|Normal butane|nc4|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc5|nc5|NC5|-|Normal pentane|nc5|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc6|nc6|NC6|-|Normal hexane|nc6|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc7|nc7|NC7|-|Normal heptane|nc7|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc8|nc8|NC8|-|Normal octane|nc8|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|nc9|nc9|NC9|-|C9 normal alkane|nc9|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|npch|npch|NPCH|-|n-Propylcyclohexane|npch|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|npcp|npcp|NPCP|-|n-Propylcyclopentane|npcp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|oee|oee|OEE|-|Ortho-ethyl-toluene|oee|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|oxyl|oxyl|OXYL|-|Ortho-xylene|oxyl|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|phen|phen|PHEN|-|Phenanthrene|phen|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|phytane|phytane|PHYTANE|-|C2 isoprenoid (phytane)|phytane|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|pmxyl|pmxyl|PMXYL|-|Para/Meta-xylene|pmxyl|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|pristane|pristane|PRISTANE|-|C19 isoprenoid (pristane)|pristane|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|pxyl|pxyl|PXYL|-|Para-xylene|pxyl|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|sbcp|sbcp|SBCP|-|Secbutylcyclopentane|sbcp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tbcp|tbcp|TBCP|-|Tertbutylcyclopentane|tbcp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tmb223|tmb223|TMB223|-|2,2,3-trimethylbutane|tmb223|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tmch113|tmch113|TMCH113|-|1,1,3-trimethylcyclohexane|tmch113|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tmcp113|tmcp113|TMCP113|-|1,1,3-trimethylcyclopentane|tmcp113|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tmcp123|tmcp123|TMCP123|-|1,2,3-trimethylcyclopentane|tmcp123|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tmcp124|tmcp124|TMCP124|-|1,2,4-trimethylcyclopentane|tmcp124|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|tol|tol|TOL|-|Toluene|tol|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|trans12dmcp|trans12dmcp|TRANS12DMCP|-|trans-1,2-dimethylcyclopentane|trans12dmcp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|trans13dmcp|trans13dmcp|TRANS13DMCP|-|trans-1,3-dimethylcyclopentane|trans13dmcp|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|xyl|xyl|XYL|-|Xylene|xyl|Workbook ReferenceValues/Published/CompoundSpecificIsotopeComponents.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+**_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
+
+
+# CompoundSpecificIsotopeComponents.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

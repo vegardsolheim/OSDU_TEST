@@ -11,6 +11,7 @@ The methods and related tools used to determine the pH value of a sample.
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [PHMeasurementMethod.1.xlsx](../../ReferenceValues/Published/PHMeasurementMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PHMeasurementMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-PHMeasurementMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PHMeasurementMethod.1.0.0.json](../../Authoring/reference-data/PHMeasurementMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema PHMeasurementMethod.1.0.0.json](../../Generated/reference-data/PHMeasurementMethod.1.0.0.json)
@@ -133,6 +134,32 @@ The methods and related tools used to determine the pH value of a sample.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for PHMeasurementMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [PHMeasurementMethod](../../ReferenceValues/Manifests/reference-data/OPEN/PHMeasurementMethod.1.json).
+* Link to the reference value workbook for &rarr; [PHMeasurementMethod.1.xlsx](../../ReferenceValues/Published/PHMeasurementMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--PHMeasurementMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|GlassElectrode|GlassElectrode|Glass Electrode|-|Glass electrodes are sensitive to hydrogen ions and are widely used in pH meters to provide accurate and continuous pH measurements in various solutions.|GlassElectrode|Workbook ReferenceValues/Published/PHMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IndicatorPaper|IndicatorPaper|Indicator Paper|-|Indicator paper, or pH paper, is impregnated with pH-sensitive dyes that change color when dipped into a solution, providing a quick and approximate measure of its pH.|IndicatorPaper|Workbook ReferenceValues/Published/PHMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IndicatorSolution|IndicatorSolution|Indicator Solution|-|Indicator solutions are chemical compounds that change color at a specific pH value, used to visually determine the pH of a solution by comparison with a color chart.|IndicatorSolution|Workbook ReferenceValues/Published/PHMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MetalElectrode|MetalElectrode|Metal Electrode|-|Metal electrodes, such as silver/silver chloride or calomel electrodes, are used as reference electrodes in pH measurement setups involving electrochemical cells.|MetalElectrode|Workbook ReferenceValues/Published/PHMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Sensor|Sensor|Sensor|-|pH sensors typically refer to electronic devices that incorporate electrodes (often glass) and other components to measure and output the pH value digitally, suitable for continuous monitoring in diverse environments.|Sensor|Workbook ReferenceValues/Published/PHMeasurementMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# PHMeasurementMethod.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

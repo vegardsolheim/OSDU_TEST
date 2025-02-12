@@ -11,6 +11,7 @@ Experiment methods used to separate and identify individual components from a sa
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FractionationMethod.1.xlsx](../../ReferenceValues/Published/FractionationMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FractionationMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-FractionationMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FractionationMethod.1.0.0.json](../../Authoring/reference-data/FractionationMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema FractionationMethod.1.0.0.json](../../Generated/reference-data/FractionationMethod.1.0.0.json)
@@ -133,6 +134,43 @@ Experiment methods used to separate and identify individual components from a sa
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for FractionationMethod
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 22 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FractionationMethod](../../ReferenceValues/Manifests/reference-data/OPEN/FractionationMethod.1.json).
+* Link to the reference value workbook for &rarr; [FractionationMethod.1.xlsx](../../ReferenceValues/Published/FractionationMethod.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--FractionationMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Adsorption|Adsorption|Adsorption|-|Uses solid adsorbents to selectively adsorb certain components from a mixture, which can then be desorbed and collected.|Adsorption|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|AffinityChromatography|AffinityChromatography|Affinity Chromatography|-|Uses a specific interaction between a molecule and a ligand attached to a stationary phase to separate components. Commonly used for protein purification.|AffinityChromatography|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|AzeotropicDistillation|AzeotropicDistillation|Azeotropic Distillation|-|Uses an additional substance (entrainer) to break azeotropes and separate components that have similar boiling points.|AzeotropicDistillation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CentrifugalSeparation|CentrifugalSeparation|Centrifugal Separation|-|Employs centrifugal force to separate components based on differences in density.|CentrifugalSeparation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Crystallization|Crystallization|Crystallization|-|Separates components based on differences in their solubility in a solvent, forming crystals of the desired component.|Crystallization|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|ExtractiveDistillation|ExtractiveDistillation|Extractive Distillation|-|Involves adding a solvent to selectively dissolve one or more components of a mixture, facilitating their separation based on differences in solubility.|ExtractiveDistillation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|FractionalDistillation|FractionalDistillation|Fractional Distillation|-|Separates crude oil into different fractions based on their boiling points. Each fraction contains hydrocarbons with similar boiling points.|FractionalDistillation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|GravimetricTechnique|GravimetricTechnique|Gravimetric Technique|-|Measures the mass of precipitated asphaltenes after separation. This method is often used to quantify the amount of asphaltenes in the sample.|GravimetricTechnique|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|HPLC|HPLC|High-Performance Liquid Chromatography (HPLC)|-|Uses high pressure to push solvents and samples through a column packed with a solid adsorbent, separating components based on their interactions with the adsorbent.|HPLC|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Iatroscan|Iatroscan|Iatroscan|-|Combines Thin Layer Chromatography (TLC) with Flame Ionization Detection (FID) or Flame Photometric Detection (FPD) to analyze and quantify organic compounds.|Iatroscan|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|IonExchangeChromatography|IonExchangeChromatography|Ion Exchange Chromatography|-|Separates ions and polar molecules based on their affinity to ion exchangers. Used for water purification and protein separation.|IonExchangeChromatography|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|LC|LC|Open Column Liquid Chromatography (LC)|-|Uses gravity to pass the mobile phase through a column packed with a solid adsorbent, separating components based on their interactions with the adsorbent.|LC|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MembraneSeparation|MembraneSeparation|Membrane Separation|-|Utilizes semi-permeable membranes to separate components based on differences in molecular size or chemical properties.|MembraneSeparation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|MolecularDistillation|MolecularDistillation|Molecular Distillation|-|A type of vacuum distillation performed at very low pressures, allowing for the separation of high molecular weight and thermally sensitive compounds.|MolecularDistillation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|n-HeptanePrecipitation|n-HeptanePrecipitation|n-Heptane Precipitation|-|Asphaltenes are precipitated by adding n-heptane to the crude oil sample. The mixture is stirred and allowed to settle, and the precipitated asphaltenes are filtered out.|n-HeptanePrecipitation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|n-HexanePrecipitation|n-HexanePrecipitation|n-Hexane Precipitation|-|Asphaltenes are precipitated by adding n-hexane to the crude oil sample. The mixture is stirred, allowed to settle, and the precipitated asphaltenes are filtered out.|n-HexanePrecipitation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|n-PentanePrecipitation|n-PentanePrecipitation|n-Pentane Precipitation|-|Similar to n-heptane precipitation, but n-pentane is used as the precipitating solvent. The mixture is stirred, allowed to settle, and the asphaltenes are filtered out.|n-PentanePrecipitation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SEC|SEC|Size Exclusion Chromatography (SEC)|-|Separates molecules based on their size by passing them through a column filled with porous beads.|SEC|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|SteamDistillation|SteamDistillation|Steam Distillation|-|Uses steam to lower the boiling points of the components, allowing for the separation of heat-sensitive materials.|SteamDistillation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|TLC|TLC|Thin-Layer Chromatography (TLC)|-|Separates components of a mixture based on their different rates of migration across a thin layer of adsorbent material.|TLC|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|TolueneRe-dissolution|TolueneRe-dissolution|Toluene Re-dissolution|-|After precipitation with n-alkanes (e.g., n-heptane, n-pentane, or n-hexane), the asphaltenes can be re-dissolved in toluene for further analysis or separation.|TolueneRe-dissolution|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|VacuumDistillation|VacuumDistillation|Vacuum Distillation|-|Similar to fractional distillation but performed under reduced pressure to lower the boiling points of the fractions.|VacuumDistillation|Workbook ReferenceValues/Published/FractionationMethod.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

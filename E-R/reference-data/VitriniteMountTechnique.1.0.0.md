@@ -11,6 +11,7 @@ The technique or medium used to mount a vitrinite sample for analysis, e.g. epox
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [VitriniteMountTechnique.1.xlsx](../../ReferenceValues/Published/VitriniteMountTechnique.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-VitriniteMountTechnique.1.0.0.xlsx](../../Proposals/reference-data/schema-VitriniteMountTechnique.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema VitriniteMountTechnique.1.0.0.json](../../Authoring/reference-data/VitriniteMountTechnique.1.0.0.json)
 * Link to &rarr; [Generated Schema VitriniteMountTechnique.1.0.0.json](../../Generated/reference-data/VitriniteMountTechnique.1.0.0.json)
@@ -133,6 +134,31 @@ The technique or medium used to mount a vitrinite sample for analysis, e.g. epox
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for VitriniteMountTechnique
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [VitriniteMountTechnique](../../ReferenceValues/Manifests/reference-data/OPEN/VitriniteMountTechnique.1.json).
+* Link to the reference value workbook for &rarr; [VitriniteMountTechnique.1.xlsx](../../ReferenceValues/Published/VitriniteMountTechnique.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--VitriniteMountTechnique:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CarbonCoating|CarbonCoating|Carbon Coating|-|Carbon Coating: a thin layer of carbon is applied onto the vitrinite surface.|CarbonCoating|Workbook ReferenceValues/Published/VitriniteMountTechnique.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|CoverSlip|CoverSlip|Cover Slip|-|Cover Slip Mounting: a small amount of mounting medium (such as Canada balsam) is applied to a glass slide and the vitrinite sample is placed on the medium.|CoverSlip|Workbook ReferenceValues/Published/VitriniteMountTechnique.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|EpoxyResin|EpoxyResin|Epoxy Resin|-|Epoxy Resin Mounting: the vitrinite sample is embedded in a liquid epoxy resin within a mold.|EpoxyResin|Workbook ReferenceValues/Published/VitriniteMountTechnique.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+|Impregnation|Impregnation|Impregnation|-|Impregnation Techniques: the vitrinite sample is immersed in a low-viscosity liquid, such as a low-melting-point wax or resin.|Impregnation|Workbook ReferenceValues/Published/VitriniteMountTechnique.1.xlsx; commit SHA 08e1c4c5.|2025-02-09T17:44:00+00:00|
+
+
+# VitriniteMountTechnique.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

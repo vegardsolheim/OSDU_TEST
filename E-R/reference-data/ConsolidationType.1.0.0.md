@@ -11,6 +11,7 @@ Identifies the way in which soil or rock was compacted in the context of triaxia
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ConsolidationType.1.xlsx](../../ReferenceValues/Published/ConsolidationType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ConsolidationType.1.0.0.xlsx](../../Proposals/reference-data/schema-ConsolidationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConsolidationType.1.0.0.json](../../Authoring/reference-data/ConsolidationType.1.0.0.json)
 * Link to &rarr; [Generated Schema ConsolidationType.1.0.0.json](../../Generated/reference-data/ConsolidationType.1.0.0.json)
@@ -133,6 +134,28 @@ Identifies the way in which soil or rock was compacted in the context of triaxia
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for ConsolidationType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 1 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ConsolidationType](../../ReferenceValues/Manifests/reference-data/OPEN/ConsolidationType.1.json).
+* Link to the reference value workbook for &rarr; [ConsolidationType.1.xlsx](../../ReferenceValues/Published/ConsolidationType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--ConsolidationType:`|Code|Name|NameAlias|Description|InactiveIndicator|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Isotropic|~~Isotropic~~|~~Isotropic~~|~~-~~|~~Isotropic consolidation refers to the process in which a soil or sediment sample undergoes compression uniformly from all directions under increased confining pressure, while maintaining constant water content.~~|~~True~~|~~Workbook ReferenceValues/Published/ConsolidationType.1.xlsx; commit SHA 08e1c4c5.~~|~~2025-02-09T17:44:00+00:00~~|
+
+
+# ConsolidationType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
