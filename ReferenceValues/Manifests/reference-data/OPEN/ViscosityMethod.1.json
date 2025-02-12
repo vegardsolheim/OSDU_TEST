@@ -1,0 +1,353 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:CambridgeElectromagneticViscometer",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cambridge Electromagnetic Viscometer",
+        "ID": "CambridgeElectromagneticViscometer",
+        "InactiveIndicator": true,
+        "Description": "CambridgeElectromagneticViscometer",
+        "Code": "Cambridge Electromagnetic Viscometer",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:Calculated",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Calculated",
+        "ID": "Calculated",
+        "InactiveIndicator": true,
+        "Description": "Calculated",
+        "Code": "Calculated",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:RotationalViscometer",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotational Viscometer",
+        "ID": "RotationalViscometer",
+        "InactiveIndicator": true,
+        "Description": "RotationalViscometer",
+        "Code": "Rotational Viscometer",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:CarrKobayashiBurrows",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carr-Kobayashi-Burrows",
+        "ID": "CarrKobayashiBurrows",
+        "InactiveIndicator": true,
+        "Description": "CarrKobayashiBurrows",
+        "Code": "Carr-Kobayashi-Burrows",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:LeeEtAl",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lee et al.",
+        "ID": "LeeEtAl",
+        "InactiveIndicator": true,
+        "Description": "LeeEtAl",
+        "Code": "Lee et al.",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:PressurizedCapillary",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pressurized capillary",
+        "ID": "PressurizedCapillary",
+        "InactiveIndicator": true,
+        "Description": "PressurizedCapillary",
+        "Code": "Pressurized capillary",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:RunningOrOscillatingPiston",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Running or Oscillating Piston",
+        "ID": "RunningOrOscillatingPiston",
+        "InactiveIndicator": true,
+        "Description": "RunningOrOscillatingPiston",
+        "Code": "Running or Oscillating Piston",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:GravimetricCapillaries",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravimetric capillaries",
+        "ID": "GravimetricCapillaries",
+        "InactiveIndicator": true,
+        "Description": "GravimetricCapillaries",
+        "Code": "Gravimetric capillaries",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:FlowCups",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flow cups",
+        "ID": "FlowCups",
+        "InactiveIndicator": true,
+        "Description": "FlowCups",
+        "Code": "Flow cups",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:FallingSinkerBall",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Falling sinker/ball",
+        "ID": "FallingSinkerBall",
+        "InactiveIndicator": true,
+        "Description": "FallingSinkerBall",
+        "Code": "Falling sinker/ball",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:RotationalOrOscillational",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotational or oscillational",
+        "ID": "RotationalOrOscillational",
+        "InactiveIndicator": true,
+        "Description": "RotationalOrOscillational",
+        "Code": "Rotational or oscillational",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ViscosityMethod:MethodUnknown",
+      "kind": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Method Unknown",
+        "ID": "MethodUnknown",
+        "InactiveIndicator": true,
+        "Description": "MethodUnknown",
+        "Code": "Method Unknown",
+        "Source": "Workbook ReferenceValues/Published/ViscosityMethod.1.xlsx; commit SHA e270142c.",
+        "CommitDate": "2025-02-10T17:57:39+00:00"
+      }
+    }
+  ]
+}
