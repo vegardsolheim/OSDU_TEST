@@ -2,6 +2,37 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:content--DdmsFootprint:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "content--DdmsFootprint major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:content--DdmsFootprint:1\".",
+        "Code": "osdu:wks:content--DdmsFootprint:1",
+        "MinimumKindVersion": "osdu:wks:content--DdmsFootprint:1.0.0",
+        "PreferredKindVersion": "osdu:wks:content--DdmsFootprint:1.0.0",
+        "MaximumKindVersion": "osdu:wks:content--DdmsFootprint:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:content--SeismicHistogram:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -2663,8 +2694,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--SeismicProcessingProject:1.4.0",
         "MaximumKindVersion": "osdu:wks:master-data--SeismicProcessingProject:1.4.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -3877,6 +3908,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--AromaticGCMSCompounds:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--AromaticGCMSCompounds major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--AromaticGCMSCompounds:1\".",
+        "Code": "osdu:wks:reference-data--AromaticGCMSCompounds:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ArtefactRole:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -4618,6 +4680,37 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--BulkPyrolysisMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--BulkPyrolysisMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--BulkPyrolysisMethod:1\".",
+        "Code": "osdu:wks:reference-data--BulkPyrolysisMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -5861,6 +5954,68 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--CompoundSpecificIsotopeComponents major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1\".",
+        "Code": "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CompressibilityMeasurementType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--CompressibilityMeasurementType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--CompressibilityMeasurementType:1\".",
+        "Code": "osdu:wks:reference-data--CompressibilityMeasurementType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CompressionMethodType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -5889,6 +6044,68 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ConductivityMeasurementMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--ConductivityMeasurementMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--ConductivityMeasurementMethod:1\".",
+        "Code": "osdu:wks:reference-data--ConductivityMeasurementMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ConsolidationType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--ConsolidationType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--ConsolidationType:1\".",
+        "Code": "osdu:wks:reference-data--ConsolidationType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--ConsolidationType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--ConsolidationType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--ConsolidationType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -6264,6 +6481,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CutFluidType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--CutFluidType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--CutFluidType:1\".",
+        "Code": "osdu:wks:reference-data--CutFluidType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--CutFluidType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--CutFluidType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--CutFluidType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DataGovernanceRoleType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -6321,8 +6569,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--DataQualityRule:1.1.0",
         "MaximumKindVersion": "osdu:wks:reference-data--DataQualityRule:1.1.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -6636,6 +6884,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DesaturationMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--DesaturationMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--DesaturationMethod:1\".",
+        "Code": "osdu:wks:reference-data--DesaturationMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--DesaturationMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--DesaturationMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--DesaturationMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DimensionType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -6726,6 +7005,37 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DisplacedFluidType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--DisplacedFluidType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--DisplacedFluidType:1\".",
+        "Code": "osdu:wks:reference-data--DisplacedFluidType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--DisplacedFluidType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--DisplacedFluidType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--DisplacedFluidType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -7008,6 +7318,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DrainageCondition:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--DrainageCondition major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--DrainageCondition:1\".",
+        "Code": "osdu:wks:reference-data--DrainageCondition:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--DrainageCondition:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--DrainageCondition:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--DrainageCondition:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DrillingActivityClassType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -7132,6 +7473,99 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ElementalAnalysisMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--ElementalAnalysisMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--ElementalAnalysisMethod:1\".",
+        "Code": "osdu:wks:reference-data--ElementalAnalysisMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ElementalMeasurementMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--ElementalMeasurementMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--ElementalMeasurementMethod:1\".",
+        "Code": "osdu:wks:reference-data--ElementalMeasurementMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--Elements:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--Elements major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--Elements:1\".",
+        "Code": "osdu:wks:reference-data--Elements:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--Elements:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--Elements:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--Elements:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--EncodingFormatType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -7160,6 +7594,37 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--EndFaceEstimationMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--EndFaceEstimationMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--EndFaceEstimationMethod:1\".",
+        "Code": "osdu:wks:reference-data--EndFaceEstimationMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -7814,6 +8279,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--FluidPhasesPresent:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--FluidPhasesPresent major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--FluidPhasesPresent:1\".",
+        "Code": "osdu:wks:reference-data--FluidPhasesPresent:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--FluidPhasesPresent:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--FluidPhasesPresent:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--FluidPhasesPresent:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--FluidPhaseType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -7907,6 +8403,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--FluidResistivityMeasurementMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--FluidResistivityMeasurementMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--FluidResistivityMeasurementMethod:1\".",
+        "Code": "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--FluidRheologicalModelType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -7997,6 +8524,68 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--FluidSaturantType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--FluidSaturantType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--FluidSaturantType:1\".",
+        "Code": "osdu:wks:reference-data--FluidSaturantType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--FluidSaturantType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--FluidSaturantType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--FluidSaturantType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--FluidSystemAnalysisType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--FluidSystemAnalysisType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--FluidSystemAnalysisType:1\".",
+        "Code": "osdu:wks:reference-data--FluidSystemAnalysisType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -8248,6 +8837,99 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--FractionationComponent:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--FractionationComponent major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--FractionationComponent:1\".",
+        "Code": "osdu:wks:reference-data--FractionationComponent:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--FractionationComponent:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--FractionationComponent:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--FractionationComponent:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--FractionationMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--FractionationMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--FractionationMethod:1\".",
+        "Code": "osdu:wks:reference-data--FractionationMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--FractionationMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--FractionationMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--FractionationMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--GasIsotopeComponents:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--GasIsotopeComponents major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--GasIsotopeComponents:1\".",
+        "Code": "osdu:wks:reference-data--GasIsotopeComponents:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--GasIsotopeComponents:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--GasIsotopeComponents:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--GasIsotopeComponents:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--GasReadingType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -8276,6 +8958,68 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--GCMSCompoundsRatios:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--GCMSCompoundsRatios major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--GCMSCompoundsRatios:1\".",
+        "Code": "osdu:wks:reference-data--GCMSCompoundsRatios:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--GCMSMSCompounds:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--GCMSMSCompounds major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--GCMSMSCompounds:1\".",
+        "Code": "osdu:wks:reference-data--GCMSMSCompounds:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--GCMSMSCompounds:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--GCMSMSCompounds:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--GCMSMSCompounds:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -9209,6 +9953,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--IsotopeRatioElements:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--IsotopeRatioElements major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--IsotopeRatioElements:1\".",
+        "Code": "osdu:wks:reference-data--IsotopeRatioElements:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--IsotopeRatioElements:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--IsotopeRatioElements:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--IsotopeRatioElements:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--KDirectionType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -9767,6 +10542,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--Minerals:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--Minerals major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--Minerals:1\".",
+        "Code": "osdu:wks:reference-data--Minerals:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--Minerals:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--Minerals:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--Minerals:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--MudBaseType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -9857,6 +10663,68 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--NMRTestCondition:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--NMRTestCondition major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--NMRTestCondition:1\".",
+        "Code": "osdu:wks:reference-data--NMRTestCondition:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--NMRTestCondition:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--NMRTestCondition:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--NMRTestCondition:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--NonGasIsotopeComponents:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--NonGasIsotopeComponents major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--NonGasIsotopeComponents:1\".",
+        "Code": "osdu:wks:reference-data--NonGasIsotopeComponents:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -10759,6 +11627,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--PermeabilityMeasurementMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--PermeabilityMeasurementMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--PermeabilityMeasurementMethod:1\".",
+        "Code": "osdu:wks:reference-data--PermeabilityMeasurementMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--PermeabilityMeasurementType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -10880,6 +11779,37 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--PHMeasurementMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--PHMeasurementMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--PHMeasurementMethod:1\".",
+        "Code": "osdu:wks:reference-data--PHMeasurementMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--PHMeasurementMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--PHMeasurementMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--PHMeasurementMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13048,8 +13978,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleImageBeamType:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleImageBeamType:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13079,8 +14009,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleImageColourSpace:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleImageColourSpace:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13110,8 +14040,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13141,8 +14071,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13172,8 +14102,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13203,8 +14133,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13234,8 +14164,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleImageResolutionSource:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleImageResolutionSource:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13265,8 +14195,70 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleImageXRayDetector:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleImageXRayDetector:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SampleInjectionFluidType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SampleInjectionFluidType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SampleInjectionFluidType:1\".",
+        "Code": "osdu:wks:reference-data--SampleInjectionFluidType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SampleOrganicCompositionComponent:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SampleOrganicCompositionComponent major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SampleOrganicCompositionComponent:1\".",
+        "Code": "osdu:wks:reference-data--SampleOrganicCompositionComponent:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -13425,6 +14417,99 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SampleStressLoadingMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SampleStressLoadingMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SampleStressLoadingMethod:1\".",
+        "Code": "osdu:wks:reference-data--SampleStressLoadingMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SampleStressLoadingStage:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SampleStressLoadingStage major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SampleStressLoadingStage:1\".",
+        "Code": "osdu:wks:reference-data--SampleStressLoadingStage:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SampleTestCondition:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SampleTestCondition major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SampleTestCondition:1\".",
+        "Code": "osdu:wks:reference-data--SampleTestCondition:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SampleTestCondition:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SampleTestCondition:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SampleTestCondition:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SampleType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -13549,6 +14634,99 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SaturateGCMSCompounds:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SaturateGCMSCompounds major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SaturateGCMSCompounds:1\".",
+        "Code": "osdu:wks:reference-data--SaturateGCMSCompounds:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SaturationFluidType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SaturationFluidType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SaturationFluidType:1\".",
+        "Code": "osdu:wks:reference-data--SaturationFluidType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SaturationFluidType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SaturationFluidType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SaturationFluidType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SaturationMeasurementLocation:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SaturationMeasurementLocation major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SaturationMeasurementLocation:1\".",
+        "Code": "osdu:wks:reference-data--SaturationMeasurementLocation:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SaturationMethodType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -13577,6 +14755,68 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SaturationPressureType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SaturationPressureType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SaturationPressureType:1\".",
+        "Code": "osdu:wks:reference-data--SaturationPressureType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SaturationPressureType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SaturationPressureType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SaturationPressureType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SaturationProcessMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--SaturationProcessMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--SaturationProcessMethod:1\".",
+        "Code": "osdu:wks:reference-data--SaturationProcessMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--SaturationProcessMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--SaturationProcessMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--SaturationProcessMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -15316,6 +16556,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--TensileStrengthMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--TensileStrengthMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--TensileStrengthMethod:1\".",
+        "Code": "osdu:wks:reference-data--TensileStrengthMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--TensileStrengthMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--TensileStrengthMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--TensileStrengthMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--TestApprovalStatus:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -15967,6 +17238,68 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--UniaxialCycleType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--UniaxialCycleType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--UniaxialCycleType:1\".",
+        "Code": "osdu:wks:reference-data--UniaxialCycleType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--UniaxialCycleType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--UniaxialCycleType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--UniaxialCycleType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--UniaxialTestControlType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--UniaxialTestControlType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--UniaxialTestControlType:1\".",
+        "Code": "osdu:wks:reference-data--UniaxialTestControlType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--UniaxialTestControlType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--UniaxialTestControlType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--UniaxialTestControlType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--UnitOfMeasure:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -16277,6 +17610,99 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ViscosityMethod:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--ViscosityMethod major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--ViscosityMethod:1\".",
+        "Code": "osdu:wks:reference-data--ViscosityMethod:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--ViscosityMethod:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--VitriniteMountTechnique:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--VitriniteMountTechnique major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--VitriniteMountTechnique:1\".",
+        "Code": "osdu:wks:reference-data--VitriniteMountTechnique:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--VitriniteReflectancePopulationType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--VitriniteReflectancePopulationType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--VitriniteReflectancePopulationType:1\".",
+        "Code": "osdu:wks:reference-data--VitriniteReflectancePopulationType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--VolumeFlowMeasurementType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -16336,6 +17762,37 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 1f4ec740.",
         "CommitDate": "2025-01-17T06:12:30+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--WaterSaturationCompositionComponent:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--WaterSaturationCompositionComponent major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--WaterSaturationCompositionComponent:1\".",
+        "Code": "osdu:wks:reference-data--WaterSaturationCompositionComponent:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -17917,6 +19374,99 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--WettabilityIndexType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--WettabilityIndexType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--WettabilityIndexType:1\".",
+        "Code": "osdu:wks:reference-data--WettabilityIndexType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--WettabilityIndexType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--WettabilityIndexType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--WettabilityIndexType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--WettabilityPhaseType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--WettabilityPhaseType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--WettabilityPhaseType:1\".",
+        "Code": "osdu:wks:reference-data--WettabilityPhaseType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--WettabilityPhaseType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--WettabilityPhaseType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--WettabilityPhaseType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--WOGnCycleNotation:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--WOGnCycleNotation major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--WOGnCycleNotation:1\".",
+        "Code": "osdu:wks:reference-data--WOGnCycleNotation:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--WOGnCycleNotation:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--WOGnCycleNotation:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--WOGnCycleNotation:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {
@@ -19527,8 +21077,8 @@
         "PreferredKindVersion": "osdu:wks:work-product-component--SampleImage:1.1.0",
         "MaximumKindVersion": "osdu:wks:work-product-component--SampleImage:1.1.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 2cc8e28d.",
-        "CommitDate": "2025-02-11T12:40:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA c1aa1992.",
+        "CommitDate": "2025-02-12T11:26:38+00:00"
       }
     },
     {

@@ -13,7 +13,7 @@ Changes between [osdu:wks:master-data--SeismicProcessingProject:1.3.0](../../../
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.SeismicLineGeometryIDs[]<br> &rarr; [SeismicLineGeometry](../../../E-R/work-product-component/SeismicLineGeometry.1.2.0.md)|string|Seismic LineGeometry IDs|For 2D seismic processing projects, this property references the SeismicLineGeometry entities associated with the project. One or more 2D seismic lines may be included.|Added property|
+|data.SeismicLineGeometryIDs[]<br> &rarr; [SeismicLineGeometry](../../../E-R/work-product-component/SeismicLineGeometry.1.2.0.md)|string|Seismic LineGeometry IDs|For 2D seismic processing projects, this property references the definitive SeismicLineGeometry entities associated with the project. One or more 2D seismic lines may be included.|Added property|
 
 [Back to TOC](#TOC)
 
