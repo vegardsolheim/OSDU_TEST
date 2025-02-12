@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-02-12T11:26:38+00:00 UTC**
+**Youngest commit date for all manifests: 2025-02-12T13:20:02+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -147,7 +147,7 @@ There are some interdependencies between different reference value types, which 
 |EdsExternalProcessType:1.0.0|FIXED|Published|2|`2937cdc4`|Committed|&rarr; [EdsExternalProcessType.1.xlsx](../Published/EdsExternalProcessType.1.xlsx)|&rarr; [EdsExternalProcessType.1.json](reference-data/FIXED/EdsExternalProcessType.1.json) [140]|<tt>2025&#8209;01&#8209;13T07:17:59</tt>|
 |ElementalAnalysisMethod:1.0.0|OPEN|Published|6|`e270142c`|Committed|&rarr; [ElementalAnalysisMethod.1.xlsx](../Published/ElementalAnalysisMethod.1.xlsx)|&rarr; [ElementalAnalysisMethod.1.json](reference-data/OPEN/ElementalAnalysisMethod.1.json) [141]|<tt>2025&#8209;02&#8209;10T17:57:39</tt>|
 |ElementalMeasurementMethod:1.0.0|OPEN|Published|3|`e270142c`|Committed|&rarr; [ElementalMeasurementMethod.1.xlsx](../Published/ElementalMeasurementMethod.1.xlsx)|&rarr; [ElementalMeasurementMethod.1.json](reference-data/OPEN/ElementalMeasurementMethod.1.json) [142]|<tt>2025&#8209;02&#8209;10T17:57:39</tt>|
-|Elements:1.0.0|OPEN|Published|84|`9e066c2c`|Committed|&rarr; [Elements.1.xlsx](../Published/Elements.1.xlsx)|&rarr; [Elements.1.json](reference-data/OPEN/Elements.1.json) [143]|<tt>2025&#8209;02&#8209;12T07:13:10</tt>|
+|Elements:1.0.0|OPEN|Published|84|`119f8be3`|Committed|&rarr; [Elements.1.xlsx](../Published/Elements.1.xlsx)|&rarr; [Elements.1.json](reference-data/OPEN/Elements.1.json) [143]|<tt>2025&#8209;02&#8209;12T13:20:02</tt>|
 |EncodingFormatType:1.0.0|OPEN|Published|13|`3636b9ca`|Committed|&rarr; [EncodingFormatType.1.xlsx](../Published/EncodingFormatType.1.xlsx)|&rarr; [EncodingFormatType.1.json](reference-data/OPEN/EncodingFormatType.1.json) [144]|<tt>2024&#8209;04&#8209;07T11:34:40</tt>|
 |EndFaceEstimationMethod:1.0.0|OPEN|Published|2|`08e1c4c5`|Committed|&rarr; [EndFaceEstimationMethod.1.xlsx](../Published/EndFaceEstimationMethod.1.xlsx)|&rarr; [EndFaceEstimationMethod.1.json](reference-data/OPEN/EndFaceEstimationMethod.1.json) [145]|<tt>2025&#8209;02&#8209;09T17:44:00</tt>|
 |ExistenceKind:1.0.0|OPEN|Published|8|`56f7c736`|Committed|&rarr; [ExistenceKind.1.xlsx](../Published/ExistenceKind.1.xlsx)|&rarr; [ExistenceKind.1.json](reference-data/OPEN/ExistenceKind.1.json)<br>merged into<br>&rarr; [ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json](reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json) [0]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
