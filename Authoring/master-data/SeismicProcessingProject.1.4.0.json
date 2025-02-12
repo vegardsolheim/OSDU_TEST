@@ -53,7 +53,7 @@
         "SeismicLineGeometryIDs": {
           "type": "array",
           "title": "Seismic LineGeometry IDs",
-          "description": "For 2D seismic processing projects, this property references the SeismicLineGeometry entities associated with the project. One or more 2D seismic lines may be included.",
+          "description": "For 2D seismic processing projects, this property references the definitive SeismicLineGeometry entities associated with the project. One or more 2D seismic lines may be included.",
           "example": [
             "namespace:work-product-component--SeismicLineGeometry:SeismicLineGeometry-32d4b6e8-45f1-4c78-98ab-12cd34ef5678:",
             "namespace:work-product-component--SeismicLineGeometry:SeismicLineGeometry-bca9d8e7-65f4-4ab2-bc12-3456de78f9ab:",
