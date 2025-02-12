@@ -215,6 +215,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.2.0](master-data/SeismicProcessingProject.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.3.0](master-data/SeismicProcessingProject.1.3.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--StorageFacility:1.1.0](master-data/StorageFacility.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--StorageFacility:1.2.0](master-data/StorageFacility.1.2.0.md) |  data.SpatialLocation | data.FacilityName | |

@@ -77,6 +77,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SampleImageParameters.1.0.0](../reference-data/SampleImageParameters.1.0.0.md) | allOf | one |  |
 | Included by | [SampleImageResolutionSource.1.0.0](../reference-data/SampleImageResolutionSource.1.0.0.md) | allOf | one |  |
 | Included by | [SampleImageXRayDetector.1.0.0](../reference-data/SampleImageXRayDetector.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicProcessingProject.1.4.0](../master-data/SeismicProcessingProject.1.4.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -19,6 +19,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--SeismicProcessingProject:1 | master-data--SeismicProcessingProject major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--SeismicProcessingProject:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DataQualityRule:1 | reference-data--DataQualityRule major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--DataQualityRule:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SampleImageBeamType:1 | reference-data--SampleImageBeamType major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--SampleImageBeamType:1". | Value added. |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SampleImageColourSpace:1 | reference-data--SampleImageColourSpace major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--SampleImageColourSpace:1". | Value added. |

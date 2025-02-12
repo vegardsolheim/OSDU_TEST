@@ -5571,6 +5571,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--SeismicProcessingProject:1.4.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--SeismicProcessingProject:1.4.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--SeismicProcessingProject:1.3.0 to osdu:wks:master-data--SeismicProcessingProject:1.4.0",
+        "Code": "osdu:wks:master-data--SeismicProcessingProject:1.4.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--SeismicProcessingProject:1.4.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--SeismicProcessingProject:1\\.4\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--SeismicProcessingProject:1.3.0",
+        "TargetKind": "osdu:wks:master-data--SeismicProcessingProject:1.4.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a5f2d15d.",
+        "CommitDate": "2025-02-11T12:07:39+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--StorageFacility:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -8019,8 +8066,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
         "TargetKind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 117d4303.",
-        "CommitDate": "2025-02-07T03:50:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a5f2d15d.",
+        "CommitDate": "2025-02-11T12:07:39+00:00"
       }
     },
     {
@@ -15709,8 +15756,8 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--SampleImage:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--SampleImage:1.1.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 117d4303.",
-        "CommitDate": "2025-02-07T03:50:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a5f2d15d.",
+        "CommitDate": "2025-02-11T12:07:39+00:00"
       }
     },
     {
