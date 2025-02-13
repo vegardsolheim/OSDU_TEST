@@ -22,11 +22,10 @@
       },
       "data": {
         "Name": "Isotropic",
-        "InactiveIndicator": true,
         "Description": "Isotropic consolidation refers to the process in which a soil or sediment sample undergoes compression uniformly from all directions under increased confining pressure, while maintaining constant water content.",
         "Code": "Isotropic",
-        "Source": "Workbook ReferenceValues/Published/ConsolidationType.1.xlsx; commit SHA 08e1c4c5.",
-        "CommitDate": "2025-02-09T17:44:00+00:00"
+        "Source": "Workbook ReferenceValues/Published/ConsolidationType.1.xlsx; commit SHA c0fd3250.",
+        "CommitDate": "2025-02-13T11:59:38+00:00"
       }
     }
   ]

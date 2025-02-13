@@ -585,7 +585,7 @@
     "kind": "reference-data--ConsolidationType:1.0.0",
     "Key": "ConsolidationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ConsolidationType.1.json",
-    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+    "LastCommitDate": "2025-02-13T11:59:38+00:00"
   },
   {
     "kind": "reference-data--ContactRoleType:1.0.0",
@@ -2679,7 +2679,7 @@
     "kind": "reference-data--ViscosityMethod:1.0.0",
     "Key": "ViscosityMethod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ViscosityMethod.1.json",
-    "LastCommitDate": "2025-02-10T17:57:39+00:00"
+    "LastCommitDate": "2025-02-13T11:59:38+00:00"
   },
   {
     "kind": "reference-data--VitriniteMountTechnique:1.0.0",

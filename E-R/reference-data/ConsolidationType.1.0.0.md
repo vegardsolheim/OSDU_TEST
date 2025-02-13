@@ -146,9 +146,9 @@ Identifies the way in which soil or rock was compacted in the context of triaxia
 * Link to the full reference value manifest for &rarr; [ConsolidationType](../../ReferenceValues/Manifests/reference-data/OPEN/ConsolidationType.1.json).
 * Link to the reference value workbook for &rarr; [ConsolidationType.1.xlsx](../../ReferenceValues/Published/ConsolidationType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ConsolidationType:`|Code|Name|NameAlias|Description|InactiveIndicator|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Isotropic|~~Isotropic~~|~~Isotropic~~|~~-~~|~~Isotropic consolidation refers to the process in which a soil or sediment sample undergoes compression uniformly from all directions under increased confining pressure, while maintaining constant water content.~~|~~True~~|~~Workbook ReferenceValues/Published/ConsolidationType.1.xlsx; commit SHA 08e1c4c5.~~|~~2025-02-09T17:44:00+00:00~~|
+|`id` with prefix `namespace:reference-data--ConsolidationType:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Isotropic|Isotropic|Isotropic|-|Isotropic consolidation refers to the process in which a soil or sediment sample undergoes compression uniformly from all directions under increased confining pressure, while maintaining constant water content.|Workbook ReferenceValues/Published/ConsolidationType.1.xlsx; commit SHA c0fd3250.|2025-02-13T11:59:38+00:00|
 
 
 # ConsolidationType.1.0.0 DDMS Coverage
