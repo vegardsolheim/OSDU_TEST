@@ -108,6 +108,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--AromaticGCMSCompounds:1.0.0",
+    "Key": "AromaticGCMSCompounds.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AromaticGCMSCompounds.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--ArtefactRole:1.0.1",
     "Key": "ArtefactRole.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ArtefactRole.1.json",
@@ -268,6 +274,12 @@
     "Key": "BoundaryRelationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/BoundaryRelationType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--BulkPyrolysisMethod:1.0.0",
+    "Key": "BulkPyrolysisMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BulkPyrolysisMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--BusinessAssociateServiceQualityType:1.0.0",
@@ -546,10 +558,34 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--CompoundSpecificIsotopeComponents:1.0.0",
+    "Key": "CompoundSpecificIsotopeComponents.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CompoundSpecificIsotopeComponents.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--CompressibilityMeasurementType:1.0.0",
+    "Key": "CompressibilityMeasurementType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CompressibilityMeasurementType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--CompressionMethodType:1.0.1",
     "Key": "CompressionMethodType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CompressionMethodType.1.json",
     "LastCommitDate": "2023-12-16T06:25:43+00:00"
+  },
+  {
+    "kind": "reference-data--ConductivityMeasurementMethod:1.0.0",
+    "Key": "ConductivityMeasurementMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ConductivityMeasurementMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--ConsolidationType:1.0.0",
+    "Key": "ConsolidationType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ConsolidationType.1.json",
+    "LastCommitDate": "2025-02-13T11:59:38+00:00"
   },
   {
     "kind": "reference-data--ContactRoleType:1.0.0",
@@ -616,6 +652,12 @@
     "Key": "CustodyEventType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CustodyEventType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--CutFluidType:1.0.0",
+    "Key": "CutFluidType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CutFluidType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--DataGovernanceRoleType:1.0.0",
@@ -690,6 +732,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--DesaturationMethod:1.0.0",
+    "Key": "DesaturationMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DesaturationMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--DimensionType:1.0.0",
     "Key": "DimensionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DimensionType.1.json",
@@ -706,6 +754,12 @@
     "Key": "DiscretisationSchemeType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DiscretisationSchemeType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--DisplacedFluidType:1.0.0",
+    "Key": "DisplacedFluidType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DisplacedFluidType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--DispositionType:1.0.0",
@@ -762,6 +816,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--DrainageCondition:1.0.0",
+    "Key": "DrainageCondition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DrainageCondition.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--DrillingActivityClassType:1.0.0",
     "Key": "DrillingActivityClassType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DrillingActivityClassType.1.json",
@@ -786,10 +846,34 @@
     "LastCommitDate": "2025-01-13T07:17:59+00:00"
   },
   {
+    "kind": "reference-data--ElementalAnalysisMethod:1.0.0",
+    "Key": "ElementalAnalysisMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ElementalAnalysisMethod.1.json",
+    "LastCommitDate": "2025-02-10T17:57:39+00:00"
+  },
+  {
+    "kind": "reference-data--ElementalMeasurementMethod:1.0.0",
+    "Key": "ElementalMeasurementMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ElementalMeasurementMethod.1.json",
+    "LastCommitDate": "2025-02-10T17:57:39+00:00"
+  },
+  {
+    "kind": "reference-data--Elements:1.0.0",
+    "Key": "Elements.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/Elements.1.json",
+    "LastCommitDate": "2025-02-12T13:20:02+00:00"
+  },
+  {
     "kind": "reference-data--EncodingFormatType:1.0.0",
     "Key": "EncodingFormatType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.json",
     "LastCommitDate": "2024-04-07T11:34:40+00:00"
+  },
+  {
+    "kind": "reference-data--EndFaceEstimationMethod:1.0.0",
+    "Key": "EndFaceEstimationMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EndFaceEstimationMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--ExternalCatalogNamespace:1.0.0",
@@ -900,6 +984,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--FluidPhasesPresent:1.0.0",
+    "Key": "FluidPhasesPresent.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidPhasesPresent.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--FluidPropertyFacetName:1.0.0",
     "Key": "FluidPropertyFacetName.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyFacetName.1.json",
@@ -910,6 +1000,12 @@
     "Key": "FluidPropertyName.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyName.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--FluidResistivityMeasurementMethod:1.0.0",
+    "Key": "FluidResistivityMeasurementMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidResistivityMeasurementMethod.1.json",
+    "LastCommitDate": "2025-02-11T14:59:58+00:00"
   },
   {
     "kind": "reference-data--FluidRheologicalModelType:1.0.1",
@@ -928,6 +1024,12 @@
     "Key": "FluidRole.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidRole.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--FluidSystemAnalysisType:1.0.0",
+    "Key": "FluidSystemAnalysisType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidSystemAnalysisType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--FluidType:1.0.2",
@@ -976,6 +1078,36 @@
     "Key": "FossilRecovery.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FossilRecovery.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--FractionationComponent:1.0.0",
+    "Key": "FractionationComponent.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FractionationComponent.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--FractionationMethod:1.0.0",
+    "Key": "FractionationMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FractionationMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--GCMSCompoundsRatios:1.0.0",
+    "Key": "GCMSCompoundsRatios.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GCMSCompoundsRatios.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--GCMSMSCompounds:1.0.0",
+    "Key": "GCMSMSCompounds.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GCMSMSCompounds.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--GasIsotopeComponents:1.0.0",
+    "Key": "GasIsotopeComponents.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GasIsotopeComponents.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--GasReadingType:1.0.0",
@@ -1158,6 +1290,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--IsotopeRatioElements:1.0.0",
+    "Key": "IsotopeRatioElements.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsotopeRatioElements.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--KDirectionType:1.0.0",
     "Key": "KDirectionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/KDirectionType.1.json",
@@ -1266,6 +1404,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--Minerals:1.0.0",
+    "Key": "Minerals.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/Minerals.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--MudBaseType:1.0.0",
     "Key": "MudBaseType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudBaseType.1.json",
@@ -1282,6 +1426,18 @@
     "Key": "MudTracerType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudTracerType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--NMRTestCondition:1.0.0",
+    "Key": "NMRTestCondition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NMRTestCondition.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--NonGasIsotopeComponents:1.0.0",
+    "Key": "NonGasIsotopeComponents.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NonGasIsotopeComponents.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--OAuth2FlowType:1.0.0",
@@ -1336,6 +1492,12 @@
     "Key": "OsduDomain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--PHMeasurementMethod:1.0.0",
+    "Key": "PHMeasurementMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PHMeasurementMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--PPFGContextType:1.0.0",
@@ -1500,6 +1662,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--PermeabilityMeasurementMethod:1.0.0",
+    "Key": "PermeabilityMeasurementMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--PermeabilityMeasurementType:1.0.1",
     "Key": "PermeabilityMeasurementType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.json",
@@ -1551,7 +1719,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-02-11T12:40:51+00:00"
+    "LastCommitDate": "2025-02-12T11:26:38+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1896,6 +2064,18 @@
     "LastCommitDate": "2025-02-08T04:51:45+00:00"
   },
   {
+    "kind": "reference-data--SampleInjectionFluidType:1.0.0",
+    "Key": "SampleInjectionFluidType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleInjectionFluidType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--SampleOrganicCompositionComponent:1.0.0",
+    "Key": "SampleOrganicCompositionComponent.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleOrganicCompositionComponent.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--SampleOrientationType:1.0.1",
     "Key": "SampleOrientationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.json",
@@ -1918,6 +2098,24 @@
     "Key": "SamplePreparationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--SampleStressLoadingMethod:1.0.0",
+    "Key": "SampleStressLoadingMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleStressLoadingMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--SampleStressLoadingStage:1.0.0",
+    "Key": "SampleStressLoadingStage.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleStressLoadingStage.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--SampleTestCondition:1.0.0",
+    "Key": "SampleTestCondition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleTestCondition.1.json",
+    "LastCommitDate": "2025-02-10T17:57:39+00:00"
   },
   {
     "kind": "reference-data--SampleType:1.0.0",
@@ -1950,10 +2148,40 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--SaturateGCMSCompounds:1.0.0",
+    "Key": "SaturateGCMSCompounds.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturateGCMSCompounds.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--SaturationFluidType:1.0.0",
+    "Key": "SaturationFluidType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturationFluidType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--SaturationMeasurementLocation:1.0.0",
+    "Key": "SaturationMeasurementLocation.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturationMeasurementLocation.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--SaturationMethodType:1.0.1",
     "Key": "SaturationMethodType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.json",
     "LastCommitDate": "2023-11-09T16:22:08+00:00"
+  },
+  {
+    "kind": "reference-data--SaturationPressureType:1.0.0",
+    "Key": "SaturationPressureType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturationPressureType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--SaturationProcessMethod:1.0.0",
+    "Key": "SaturationProcessMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturationProcessMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--SchemaFormatType:1.0.0",
@@ -2262,6 +2490,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--TensileStrengthMethod:1.0.0",
+    "Key": "TensileStrengthMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TensileStrengthMethod.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--TestApprovalStatus:1.0.0",
     "Key": "TestApprovalStatus.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TestApprovalStatus.1.json",
@@ -2382,6 +2616,18 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--UniaxialCycleType:1.0.0",
+    "Key": "UniaxialCycleType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/UniaxialCycleType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--UniaxialTestControlType:1.0.0",
+    "Key": "UniaxialTestControlType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/UniaxialTestControlType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--UnitOfMeasureConfiguration:1.0.0",
     "Key": "UnitOfMeasureConfiguration.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/UnitOfMeasureConfiguration.1.json",
@@ -2430,6 +2676,24 @@
     "LastCommitDate": "2023-10-19T17:27:07+00:00"
   },
   {
+    "kind": "reference-data--ViscosityMethod:1.0.0",
+    "Key": "ViscosityMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ViscosityMethod.1.json",
+    "LastCommitDate": "2025-02-13T11:59:38+00:00"
+  },
+  {
+    "kind": "reference-data--VitriniteMountTechnique:1.0.0",
+    "Key": "VitriniteMountTechnique.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VitriniteMountTechnique.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--VitriniteReflectancePopulationType:1.0.0",
+    "Key": "VitriniteReflectancePopulationType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VitriniteReflectancePopulationType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--VolumeFlowMeasurementType:1.0.0",
     "Key": "VolumeFlowMeasurementType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VolumeFlowMeasurementType.1.json",
@@ -2440,6 +2704,12 @@
     "Key": "VshCalculationModel.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VshCalculationModel.1.json",
     "LastCommitDate": "2024-12-19T10:06:26+00:00"
+  },
+  {
+    "kind": "reference-data--WOGnCycleNotation:1.0.0",
+    "Key": "WOGnCycleNotation.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WOGnCycleNotation.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
     "kind": "reference-data--WeatherType:1.0.0",
@@ -2742,6 +3012,18 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--WettabilityIndexType:1.0.0",
+    "Key": "WettabilityIndexType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WettabilityIndexType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--WettabilityPhaseType:1.0.0",
+    "Key": "WettabilityPhaseType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WettabilityPhaseType.1.json",
+    "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
     "kind": "reference-data--WorkflowPersonaType:1.0.1",
     "Key": "WorkflowPersonaType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.json",
@@ -2763,6 +3045,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-02-11T12:07:39+00:00"
+    "LastCommitDate": "2025-02-12T11:23:50+00:00"
   }
 ]

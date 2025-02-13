@@ -3230,6 +3230,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -3447,6 +3455,14 @@
       }
     ],
     "osdu:wks:reference-data--BoundaryRelationType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -3790,6 +3806,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -3799,6 +3831,22 @@
       }
     ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConsolidationType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -3934,6 +3982,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CutFluidType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -4046,6 +4102,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DimensionType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -4063,6 +4127,14 @@
       }
     ],
     "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--DisplacedFluidType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -4150,6 +4222,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DrainageCondition:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -4182,7 +4262,39 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--Elements:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -4382,6 +4494,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--FluidPhasesPresent:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -4391,6 +4511,14 @@
       }
     ],
     "osdu:wks:reference-data--FluidPropertyName:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -4431,6 +4559,22 @@
       }
     ],
     "osdu:wks:reference-data--FluidRole:1.0.1": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSaturantType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -4511,6 +4655,46 @@
       }
     ],
     "osdu:wks:reference-data--FossilRecovery:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationComponent:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSMSCompounds:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GasIsotopeComponents:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -4782,6 +4966,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -4958,6 +5150,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--Minerals:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--MudBaseType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -4983,6 +5183,22 @@
       }
     ],
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -5071,6 +5287,14 @@
       }
     ],
     "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PHMeasurementMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -5311,6 +5535,14 @@
       }
     ],
     "osdu:wks:reference-data--PerforationPillType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -6046,6 +6278,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -6079,6 +6327,30 @@
       }
     ],
     "osdu:wks:reference-data--SamplePreparationType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -6126,6 +6398,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -6135,6 +6431,22 @@
       }
     ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationPressureType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationProcessMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -6694,6 +7006,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--TensileStrengthMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--TestApprovalStatus:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -6886,6 +7206,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--UniaxialCycleType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--UniaxialTestControlType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--UnitOfMeasure:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -7022,6 +7358,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ViscosityMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -7031,6 +7391,22 @@
       }
     ],
     "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WOGnCycleNotation:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -7455,6 +7831,22 @@
       }
     ],
     "osdu:wks:reference-data--WellheadConnection:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityIndexType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityPhaseType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -9008,6 +9400,7 @@
     ]
   },
   "AquiferStrengthType": {},
+  "AromaticGCMSCompounds": {},
   "ArtefactRole": {
     "osdu:wks:work-product-component--Activity:1.0.0": [
       {
@@ -15366,6 +15759,7 @@
       }
     ]
   },
+  "BulkPyrolysisMethod": {},
   "BusinessAssociateServiceQualityType": {
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
       {
@@ -16880,6 +17274,8 @@
       }
     ]
   },
+  "CompoundSpecificIsotopeComponents": {},
+  "CompressibilityMeasurementType": {},
   "CompressionMethodType": {
     "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": [
       {
@@ -16930,6 +17326,8 @@
       }
     ]
   },
+  "ConductivityMeasurementMethod": {},
+  "ConsolidationType": {},
   "ContactRoleType": {
     "osdu:wks:master-data--ActivityPlan:1.2.0": [
       {
@@ -32499,6 +32897,7 @@
       }
     ]
   },
+  "CutFluidType": {},
   "DataGovernanceRoleType": {
     "osdu:wks:master-data--ActivityPlan:1.2.0": [
       {
@@ -39034,6 +39433,7 @@
       }
     ]
   },
+  "DesaturationMethod": {},
   "DimensionType": {
     "osdu:wks:work-product-component--VelocityModeling:1.0.0": [
       {
@@ -39136,6 +39536,7 @@
       }
     ]
   },
+  "DisplacedFluidType": {},
   "DispositionType": {
     "osdu:wks:work-product-component--FlowTest:1.0.0": [
       {
@@ -39690,6 +40091,7 @@
       }
     ]
   },
+  "DrainageCondition": {},
   "DrillingActivityClassType": {
     "osdu:wks:master-data--OperationsReport:1.0.0": [
       {
@@ -39866,6 +40268,9 @@
       }
     ]
   },
+  "ElementalAnalysisMethod": {},
+  "ElementalMeasurementMethod": {},
+  "Elements": {},
   "EncodingFormatType": {
     "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": [
       {
@@ -40676,6 +41081,7 @@
       }
     ]
   },
+  "EndFaceEstimationMethod": {},
   "ExistenceKind": {
     "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": [
       {
@@ -42837,6 +43243,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -43054,6 +43468,14 @@
       }
     ],
     "osdu:wks:reference-data--BoundaryRelationType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -43397,6 +43819,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -43406,6 +43844,22 @@
       }
     ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConsolidationType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -43541,6 +43995,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CutFluidType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -43653,6 +44115,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DimensionType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -43670,6 +44140,14 @@
       }
     ],
     "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--DisplacedFluidType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -43757,6 +44235,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DrainageCondition:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -43789,7 +44275,39 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--Elements:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -43989,6 +44507,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--FluidPhasesPresent:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -43998,6 +44524,14 @@
       }
     ],
     "osdu:wks:reference-data--FluidPropertyName:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -44038,6 +44572,22 @@
       }
     ],
     "osdu:wks:reference-data--FluidRole:1.0.1": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSaturantType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -44118,6 +44668,46 @@
       }
     ],
     "osdu:wks:reference-data--FossilRecovery:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationComponent:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationMethod:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSMSCompounds:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -44389,6 +44979,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -44565,6 +45163,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--Minerals:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--MudBaseType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -44590,6 +45196,22 @@
       }
     ],
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -44678,6 +45300,14 @@
       }
     ],
     "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PHMeasurementMethod:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -44918,6 +45548,14 @@
       }
     ],
     "osdu:wks:reference-data--PerforationPillType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -45653,6 +46291,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -45686,6 +46340,30 @@
       }
     ],
     "osdu:wks:reference-data--SamplePreparationType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -45733,6 +46411,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -45742,6 +46444,22 @@
       }
     ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationPressureType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationProcessMethod:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -46301,6 +47019,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--TensileStrengthMethod:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--TestApprovalStatus:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -46493,6 +47219,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--UniaxialCycleType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--UniaxialTestControlType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--UnitOfMeasure:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -46629,6 +47371,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ViscosityMethod:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -46638,6 +47404,22 @@
       }
     ],
     "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WOGnCycleNotation:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -47062,6 +47844,22 @@
       }
     ],
     "osdu:wks:reference-data--WellheadConnection:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityIndexType:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityPhaseType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -50865,6 +51663,7 @@
       }
     ]
   },
+  "FluidPhasesPresent": {},
   "FluidPropertyFacetName": {
     "osdu:wks:master-data--FluidsProgram:1.0.0": [
       {
@@ -50926,6 +51725,7 @@
       }
     ]
   },
+  "FluidResistivityMeasurementMethod": {},
   "FluidRheologicalModelType": {
     "osdu:wks:master-data--PlannedCementJob:1.0.0": [
       {
@@ -51072,6 +51872,8 @@
       }
     ]
   },
+  "FluidSaturantType": {},
+  "FluidSystemAnalysisType": {},
   "FluidType": {
     "osdu:wks:master-data--FluidsProgram:1.0.0": [
       {
@@ -51326,6 +52128,11 @@
   },
   "FossilPreservation": {},
   "FossilRecovery": {},
+  "FractionationComponent": {},
+  "FractionationMethod": {},
+  "GCMSCompoundsRatios": {},
+  "GCMSMSCompounds": {},
+  "GasIsotopeComponents": {},
   "GasReadingType": {
     "osdu:wks:master-data--OperationsReport:1.0.0": [
       {
@@ -56418,6 +57225,7 @@
       }
     ]
   },
+  "IsotopeRatioElements": {},
   "KDirectionType": {
     "osdu:wks:work-product-component--GpGridRepresentation:1.0.0": [
       {
@@ -59359,6 +60167,7 @@
       }
     ]
   },
+  "Minerals": {},
   "MudBaseType": {
     "osdu:wks:master-data--Sample:2.0.0": [
       {
@@ -59509,6 +60318,8 @@
       }
     ]
   },
+  "NMRTestCondition": {},
+  "NonGasIsotopeComponents": {},
   "OAuth2FlowType": {
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
       {
@@ -63333,6 +64144,20 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -63712,6 +64537,20 @@
       }
     ],
     "osdu:wks:reference-data--BoundaryRelationType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -64313,6 +65152,34 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -64328,6 +65195,34 @@
       }
     ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConsolidationType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -64565,6 +65460,20 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CutFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -64761,6 +65670,20 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DimensionType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -64790,6 +65713,20 @@
       }
     ],
     "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--DisplacedFluidType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -64943,6 +65880,20 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DrainageCondition:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -64999,7 +65950,63 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--Elements:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -65349,6 +66356,20 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--FluidPhasesPresent:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -65364,6 +66385,20 @@
       }
     ],
     "osdu:wks:reference-data--FluidPropertyName:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -65434,6 +66469,34 @@
       }
     ],
     "osdu:wks:reference-data--FluidRole:1.0.1": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSaturantType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -65574,6 +66637,76 @@
       }
     ],
     "osdu:wks:reference-data--FossilRecovery:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationComponent:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationMethod:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -66049,6 +67182,20 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -66357,6 +67504,20 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--Minerals:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--MudBaseType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -66400,6 +67561,34 @@
       }
     ],
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -66554,6 +67743,20 @@
       }
     ],
     "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PHMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -66974,6 +68177,20 @@
       }
     ],
     "osdu:wks:reference-data--PerforationPillType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -68261,6 +69478,34 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -68318,6 +69563,48 @@
       }
     ],
     "osdu:wks:reference-data--SamplePreparationType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -68401,6 +69688,48 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -68416,6 +69745,34 @@
       }
     ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationPressureType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationProcessMethod:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -69395,6 +70752,20 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--TensileStrengthMethod:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--TestApprovalStatus:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -69731,6 +71102,34 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--UniaxialCycleType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--UniaxialTestControlType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--UnitOfMeasure:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -69969,6 +71368,48 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ViscosityMethod:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
@@ -69984,6 +71425,34 @@
       }
     ],
     "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WOGnCycleNotation:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -70726,6 +72195,34 @@
       }
     ],
     "osdu:wks:reference-data--WellheadConnection:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityIndexType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityPhaseType:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -74832,6 +76329,7 @@
       }
     ]
   },
+  "PHMeasurementMethod": {},
   "PPFGContextType": {
     "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
       {
@@ -76858,6 +78356,7 @@
       }
     ]
   },
+  "PermeabilityMeasurementMethod": {},
   "PermeabilityMeasurementType": {
     "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
       {
@@ -104126,6 +105625,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -104343,6 +105850,14 @@
       }
     ],
     "osdu:wks:reference-data--BoundaryRelationType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -104686,6 +106201,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -104695,6 +106226,22 @@
       }
     ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConsolidationType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -104830,6 +106377,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CutFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -104942,6 +106497,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DimensionType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -104959,6 +106522,14 @@
       }
     ],
     "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--DisplacedFluidType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -105046,6 +106617,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DrainageCondition:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -105078,7 +106657,39 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--Elements:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -105278,6 +106889,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--FluidPhasesPresent:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -105287,6 +106906,14 @@
       }
     ],
     "osdu:wks:reference-data--FluidPropertyName:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -105327,6 +106954,22 @@
       }
     ],
     "osdu:wks:reference-data--FluidRole:1.0.1": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSaturantType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -105407,6 +107050,46 @@
       }
     ],
     "osdu:wks:reference-data--FossilRecovery:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationComponent:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationMethod:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -105678,6 +107361,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -105854,6 +107545,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--Minerals:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--MudBaseType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -105879,6 +107578,22 @@
       }
     ],
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -105967,6 +107682,14 @@
       }
     ],
     "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PHMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -106207,6 +107930,14 @@
       }
     ],
     "osdu:wks:reference-data--PerforationPillType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -106942,6 +108673,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -106975,6 +108722,30 @@
       }
     ],
     "osdu:wks:reference-data--SamplePreparationType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -107022,6 +108793,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -107031,6 +108826,22 @@
       }
     ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationPressureType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationProcessMethod:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -107590,6 +109401,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--TensileStrengthMethod:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--TestApprovalStatus:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -107782,6 +109601,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--UniaxialCycleType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--UniaxialTestControlType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--UnitOfMeasure:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -107918,6 +109753,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ViscosityMethod:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -107927,6 +109786,22 @@
       }
     ],
     "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WOGnCycleNotation:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -108351,6 +110226,22 @@
       }
     ],
     "osdu:wks:reference-data--WellheadConnection:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityIndexType:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityPhaseType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -112640,6 +114531,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -112857,6 +114756,14 @@
       }
     ],
     "osdu:wks:reference-data--BoundaryRelationType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -113200,6 +115107,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -113209,6 +115132,22 @@
       }
     ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConsolidationType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -113344,6 +115283,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CutFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -113456,6 +115403,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DimensionType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -113473,6 +115428,14 @@
       }
     ],
     "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--DisplacedFluidType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -113560,6 +115523,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DrainageCondition:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -113592,7 +115563,39 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--Elements:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -113792,6 +115795,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--FluidPhasesPresent:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -113801,6 +115812,14 @@
       }
     ],
     "osdu:wks:reference-data--FluidPropertyName:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -113841,6 +115860,22 @@
       }
     ],
     "osdu:wks:reference-data--FluidRole:1.0.1": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSaturantType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -113921,6 +115956,46 @@
       }
     ],
     "osdu:wks:reference-data--FossilRecovery:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationComponent:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationMethod:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -114192,6 +116267,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -114368,6 +116451,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--Minerals:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--MudBaseType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -114393,6 +116484,22 @@
       }
     ],
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -114481,6 +116588,14 @@
       }
     ],
     "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PHMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -114721,6 +116836,14 @@
       }
     ],
     "osdu:wks:reference-data--PerforationPillType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -115456,6 +117579,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -115489,6 +117628,30 @@
       }
     ],
     "osdu:wks:reference-data--SamplePreparationType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -115536,6 +117699,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -115545,6 +117732,22 @@
       }
     ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationPressureType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationProcessMethod:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -116104,6 +118307,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--TensileStrengthMethod:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--TestApprovalStatus:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -116296,6 +118507,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--UniaxialCycleType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--UniaxialTestControlType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--UnitOfMeasure:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -116432,6 +118659,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ViscosityMethod:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -116441,6 +118692,22 @@
       }
     ],
     "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WOGnCycleNotation:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -116865,6 +119132,22 @@
       }
     ],
     "osdu:wks:reference-data--WellheadConnection:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityIndexType:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityPhaseType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -121154,6 +123437,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -121371,6 +123662,14 @@
       }
     ],
     "osdu:wks:reference-data--BoundaryRelationType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -121714,6 +124013,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -121723,6 +124038,22 @@
       }
     ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConsolidationType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -121858,6 +124189,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CutFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -121970,6 +124309,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DimensionType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -121987,6 +124334,14 @@
       }
     ],
     "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--DisplacedFluidType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -122074,6 +124429,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DrainageCondition:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -122106,7 +124469,39 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--Elements:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -122306,6 +124701,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--FluidPhasesPresent:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -122315,6 +124718,14 @@
       }
     ],
     "osdu:wks:reference-data--FluidPropertyName:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -122355,6 +124766,22 @@
       }
     ],
     "osdu:wks:reference-data--FluidRole:1.0.1": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSaturantType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -122435,6 +124862,46 @@
       }
     ],
     "osdu:wks:reference-data--FossilRecovery:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationComponent:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationMethod:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -122706,6 +125173,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -122882,6 +125357,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--Minerals:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--MudBaseType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -122907,6 +125390,22 @@
       }
     ],
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -122995,6 +125494,14 @@
       }
     ],
     "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PHMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -123235,6 +125742,14 @@
       }
     ],
     "osdu:wks:reference-data--PerforationPillType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -123970,6 +126485,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -124003,6 +126534,30 @@
       }
     ],
     "osdu:wks:reference-data--SamplePreparationType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -124050,6 +126605,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -124059,6 +126638,22 @@
       }
     ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationPressureType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationProcessMethod:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -124618,6 +127213,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--TensileStrengthMethod:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--TestApprovalStatus:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -124810,6 +127413,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--UniaxialCycleType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--UniaxialTestControlType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--UnitOfMeasure:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -124946,6 +127565,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ViscosityMethod:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -124955,6 +127598,22 @@
       }
     ],
     "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WOGnCycleNotation:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -125379,6 +128038,22 @@
       }
     ],
     "osdu:wks:reference-data--WellheadConnection:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityIndexType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityPhaseType:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -128086,6 +130761,8 @@
       }
     ]
   },
+  "SampleInjectionFluidType": {},
+  "SampleOrganicCompositionComponent": {},
   "SampleOrientationType": {
     "osdu:wks:master-data--RockSample:1.0.0": [
       {
@@ -128198,6 +130875,9 @@
       }
     ]
   },
+  "SampleStressLoadingMethod": {},
+  "SampleStressLoadingStage": {},
+  "SampleTestCondition": {},
   "SampleType": {
     "osdu:wks:master-data--Sample:2.0.0": [
       {
@@ -128304,6 +130984,9 @@
       }
     ]
   },
+  "SaturateGCMSCompounds": {},
+  "SaturationFluidType": {},
+  "SaturationMeasurementLocation": {},
   "SaturationMethodType": {
     "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
       {
@@ -128338,6 +131021,8 @@
       }
     ]
   },
+  "SaturationPressureType": {},
+  "SaturationProcessMethod": {},
   "SchemaFormatType": {
     "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": [
       {
@@ -143682,6 +146367,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -143899,6 +146592,14 @@
       }
     ],
     "osdu:wks:reference-data--BoundaryRelationType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -144242,6 +146943,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -144251,6 +146968,22 @@
       }
     ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConsolidationType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -144386,6 +147119,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CutFluidType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -144498,6 +147239,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DimensionType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -144515,6 +147264,14 @@
       }
     ],
     "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--DisplacedFluidType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -144602,6 +147359,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DrainageCondition:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -144634,7 +147399,39 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--Elements:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -144840,6 +147637,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--FluidPhasesPresent:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -144849,6 +147654,14 @@
       }
     ],
     "osdu:wks:reference-data--FluidPropertyName:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -144889,6 +147702,22 @@
       }
     ],
     "osdu:wks:reference-data--FluidRole:1.0.1": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSaturantType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -144969,6 +147798,46 @@
       }
     ],
     "osdu:wks:reference-data--FossilRecovery:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationComponent:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSMSCompounds:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GasIsotopeComponents:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -145240,6 +148109,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -145422,6 +148299,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--Minerals:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--MudBaseType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -145447,6 +148332,22 @@
       }
     ],
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -145535,6 +148436,14 @@
       }
     ],
     "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PHMeasurementMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -145775,6 +148684,14 @@
       }
     ],
     "osdu:wks:reference-data--PerforationPillType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -146510,6 +149427,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -146543,6 +149476,30 @@
       }
     ],
     "osdu:wks:reference-data--SamplePreparationType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -146590,6 +149547,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -146599,6 +149580,22 @@
       }
     ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationPressureType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationProcessMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -147158,6 +150155,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--TensileStrengthMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--TestApprovalStatus:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -147350,6 +150355,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--UniaxialCycleType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--UniaxialTestControlType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--UnitOfMeasure:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -147486,6 +150507,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ViscosityMethod:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -147495,6 +150540,22 @@
       }
     ],
     "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WOGnCycleNotation:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -147919,6 +150980,22 @@
       }
     ],
     "osdu:wks:reference-data--WellheadConnection:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityIndexType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityPhaseType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -153920,6 +156997,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -154137,6 +157222,14 @@
       }
     ],
     "osdu:wks:reference-data--BoundaryRelationType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -154480,6 +157573,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -154489,6 +157598,22 @@
       }
     ],
     "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ConsolidationType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -154624,6 +157749,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--CutFluidType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DataGovernanceRoleType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -154736,6 +157869,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DimensionType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -154753,6 +157894,14 @@
       }
     ],
     "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--DisplacedFluidType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -154840,6 +157989,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--DrainageCondition:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -154872,7 +158029,39 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--Elements:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -155072,6 +158261,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--FluidPhasesPresent:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -155081,6 +158278,14 @@
       }
     ],
     "osdu:wks:reference-data--FluidPropertyName:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -155121,6 +158326,22 @@
       }
     ],
     "osdu:wks:reference-data--FluidRole:1.0.1": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSaturantType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -155201,6 +158422,46 @@
       }
     ],
     "osdu:wks:reference-data--FossilRecovery:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationComponent:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--FractionationMethod:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GCMSMSCompounds:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--GasIsotopeComponents:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -155472,6 +158733,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -155648,6 +158917,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--Minerals:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--MudBaseType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -155673,6 +158950,22 @@
       }
     ],
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -155761,6 +159054,14 @@
       }
     ],
     "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PHMeasurementMethod:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -156001,6 +159302,14 @@
       }
     ],
     "osdu:wks:reference-data--PerforationPillType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -156736,6 +160045,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SampleInjectionFluidType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -156769,6 +160094,30 @@
       }
     ],
     "osdu:wks:reference-data--SamplePreparationType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleStressLoadingStage:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -156816,6 +160165,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -156825,6 +160198,22 @@
       }
     ],
     "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationPressureType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--SaturationProcessMethod:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -157384,6 +160773,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--TensileStrengthMethod:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--TestApprovalStatus:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -157576,6 +160973,22 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--UniaxialCycleType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--UniaxialTestControlType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--UnitOfMeasure:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -157712,6 +161125,30 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ViscosityMethod:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteMountTechnique:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
@@ -157721,6 +161158,22 @@
       }
     ],
     "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WOGnCycleNotation:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -158145,6 +161598,22 @@
       }
     ],
     "osdu:wks:reference-data--WellheadConnection:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityIndexType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--WettabilityPhaseType:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -161883,6 +165352,7 @@
       }
     ]
   },
+  "TensileStrengthMethod": {},
   "TestApprovalStatus": {
     "osdu:wks:work-product-component--FlowTest:1.0.0": [
       {
@@ -162703,6 +166173,8 @@
       }
     ]
   },
+  "UniaxialCycleType": {},
+  "UniaxialTestControlType": {},
   "UnitOfMeasure": {
     "osdu:wks:content--SeismicHistogram:1.0.0": [
       {
@@ -177801,6 +181273,9 @@
       }
     ]
   },
+  "ViscosityMethod": {},
+  "VitriniteMountTechnique": {},
+  "VitriniteReflectancePopulationType": {},
   "VolumeFlowMeasurementType": {
     "osdu:wks:work-product-component--FlowTest:1.0.0": [
       {
@@ -177828,6 +181303,8 @@
     ]
   },
   "VshCalculationModel": {},
+  "WOGnCycleNotation": {},
+  "WaterSaturationCompositionComponent": {},
   "WeatherType": {
     "osdu:wks:master-data--OperationsReport:1.0.0": [
       {
@@ -179754,6 +183231,8 @@
       }
     ]
   },
+  "WettabilityIndexType": {},
+  "WettabilityPhaseType": {},
   "WordFormatType": {
     "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": [
       {
