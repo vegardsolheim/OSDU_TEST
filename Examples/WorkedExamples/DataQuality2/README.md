@@ -467,7 +467,7 @@ example Technical Assurance results using the Source Rock Screening data rule-se
 The [DataQuality schema](../../../E-R/work-product-component/DataQuality.2.0.0.md) contains a number of optional
 properties, which are intended as de-normalized values derived from
 [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md)s and
-the [reference-data--DataQualityRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md)s at the time of assessment.
+the [reference-data--DataQualityRule](../../../E-R/reference-data/DataQualityRule.1.1.0.md)s at the time of assessment.
 The `data.DataRules[].DataQualityRuleID` is mandatory for each element in the array of `data.DataRules[]`.
 
 ### De-Normalizations in DataQuality
@@ -477,9 +477,9 @@ descriptions as follows (DataQuality `DeNormalizedPropertyName` &larr; SourceKin
 
 1. `data.DataRules[].DataRulePurposeTypeID` &larr; [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md) `data.DataRules[].DataRulePurposeTypeID`; _this DataQualityRuleSet may be nested_.
 2. `data.DataRules[].Weight` &larr; [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md) `data.DataRules[].Weight`; _this DataQualityRuleSet may be nested_.
-3. `data.DataRules[].DataRuleStatement` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleStatement`
-4. `data.DataRules[].DataRuleDimensionTypeID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleDimensionTypeID`
-5. `data.DataRules[].DataQualityRuleStatusID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleStatus`
+3. `data.DataRules[].DataRuleStatement` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.1.0.md) `data.DataRuleStatement`
+4. `data.DataRules[].DataRuleDimensionTypeID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.1.0.md) `data.DataRuleDimensionTypeID`
+5. `data.DataRules[].DataQualityRuleStatusID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.1.0.md) `data.DataRuleStatus`
 
 Note that the DataQualityRuleSet supports composition, that means, a DataQualityRuleSet can aggregate DataQualityRules
 and other DataQualityRuleSets, each of them can exist in multiple record versions.
@@ -614,7 +614,6 @@ DataQualitySummary "id": "namespace:work-product-component--DataQualitySummary:w
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
@@ -1141,7 +1140,7 @@ manifest. The individual rules are:
   "ReferenceData": [
     {
       "id": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "data": {
         "Source": "Alloy",
         "AttributionAuthority": "Alloy",
@@ -1184,7 +1183,7 @@ manifest. The individual rules are:
   "ReferenceData": [
     {
       "id": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "data": {
         "Source": "Alloy",
         "AttributionAuthority": "Alloy",
@@ -1227,7 +1226,7 @@ manifest. The individual rules are:
   "ReferenceData": [
     {
       "id": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "data": {
         "Source": "Alloy",
         "AttributionAuthority": "Alloy",

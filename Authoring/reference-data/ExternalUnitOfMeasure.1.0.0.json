@@ -6,6 +6,7 @@
   "title": "ExternalUnitOfMeasure",
   "description": "A unit of measure description belonging to an external system, which is intended to be mapped or related to a platform-standard UnitOfMeasure record. Mappings can be exact or not. This is expressed by he MapStatus. MapStatus:identical means that the external unit reference can be swapped out by the platform standard reference. MapStatus:corrected indicates same concept but differences in the conversion parameters. Data must be treated or re-labeled; the decision can only be taken on a case by case basis. Finally  MapStatus:unsupported means that there is no equivalent platform standard reference. An ExternalUnitOfMeasure record can be seen as an 'alias' for the UnitOfMeasureID it refers to. Adding NameAliases to UnitOfMeasure is, however, not recommended because local overrides may be lost when new OSDU updates are shipped.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

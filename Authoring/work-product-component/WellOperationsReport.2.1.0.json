@@ -26,6 +26,7 @@
       ]
     }
   },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
@@ -51,15 +52,6 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "1.0.0",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellActivity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "WellboreID": {
-          "type": "string",
-          "title": "Wellbore ID",
-          "description": "A link to the wellbore that was active at the end of this reporting period.",
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ReportNumber": {
           "type": "string",
@@ -96,6 +88,15 @@
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen"
+        },
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "A link to the wellbore that was active at the end of this reporting period.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "BitRecord": {
           "type": "array",
@@ -3182,9 +3183,9 @@
         }
       },
       "required": [
-        "WellboreID",
         "StartDateTime",
-        "EndDateTime"
+        "EndDateTime",
+        "WellboreID"
       ]
     }
   ]

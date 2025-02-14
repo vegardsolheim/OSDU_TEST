@@ -9,6 +9,7 @@
   "title": "Well Activity Phase Type",
   "description": "Key milestones in a well activity program, usually based on the major sections of the well or non well-related work",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

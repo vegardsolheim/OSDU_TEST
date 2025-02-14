@@ -9,6 +9,7 @@
   "title": "FluidRheologicalModelType",
   "description": "Mathematical model used in cement calculations",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

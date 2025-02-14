@@ -1556,6 +1556,9 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        included as single object or as part of an array of remarks.
     2. Corrected descriptions
        in [AbstractWPCActivity:1.2.1](../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md).
+    3. The `ResourceSecurityClassification` property in [AbstractCommonResources.1.0.1](./abstract/AbstractCommonResources.1.0.1.md)
+       is deprecated as it is not used by the platform core services. Instead, root properties `legal.legaltags[]` are
+       evaluated by platform services.
 6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
@@ -2224,27 +2227,29 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
             <br>
             Considerable documentation is in [Production Issue 2](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/production/docs/-/issues/2) and in the [Worked Examples](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/Examples/WorkedExamples/ReservoirManagement).
            <br> The detailed list of
-           removed and added properties is presented 
+           removed and added properties is presented
            [here for **AbstractGenericReservoirUnit:2.0.0**](../Guides/MigrationGuides/M25.3/abstract--AbstractGenericReservoirUnit.1.1.0.md), [documentation](./abstract/AbstractGenericReservoirUnit.2.0.0.md).<br>
            As a consequence the following master-data type Reservoir and ReservoirSegment are also upgraded to new major
            version 2.0.0:
-        2. Detailed changes for 
+        2. Detailed changes for
            [**master-data--Reservoir:2.0.0**](../Guides/MigrationGuides/M25.3/master-data--Reservoir.1.2.0.md), [documentation](./master-data/Reservoir.2.0.0.md).
-        3. Detailed changes for 
+        3. Detailed changes for
            [**master-data--ReservoirSegment:2.0.0**](../Guides/MigrationGuides/M25.3/master-data--ReservoirSegment.1.2.0.md), [documentation](./master-data/ReservoirSegment.2.0.0.md).
-        4. Reference values for ReservoirStatus are superseded by a new reference value list 
+        4. Reference values for ReservoirStatus are superseded by a new reference value list
            [**reference-data--ReservoirLifeCycleStatus:1.0.0**](./reference-data/ReservoirLifeCycleStatus.1.0.0.md),
            migration instructions for the
            deprecated [ReservoirStatusType:1.0.0 here](../Guides/MigrationGuides/M25.3/reference-data--ReservoirStatusType.1.0.0.md)
- 
+
    2. **Geophysics**<br>
-      1.   **New** [SeismicFault.2.0.0](./work-product-component/SeismicFault.2.0.0.md) schema added, superseding the previous [SeismicFault.1.3.0.](./work-product-component/SeismicFault.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.3/work-product-component--SeismicFault.1.3.0.md).
+      1. New major version of the [SeismicFault.2.0.0](./work-product-component/SeismicFault.2.0.0.md) work-product-component schema added, superseding the previous [SeismicFault.1.3.0.](./work-product-component/SeismicFault.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.3/work-product-component--SeismicFault.1.3.0.md).
+      2. New [FileCollection.TGS.MDIO](./dataset/FileCollection.TGS.MDIO.1.0.0.md) dataset schema added. The dataset representation for optimized seismic access using the Multi-dimensional input-output (MDIO) framework.
+
 
    3. **Reservoir**<br>
-        1. Revised [FaultInterpretation.1.3.0](./work-product-component/FaultInterpretation.1.3.0.md) schema by adding three new fault description properties: 
+        1. Revised [FaultInterpretation.1.3.0](./work-product-component/FaultInterpretation.1.3.0.md) schema by adding three new fault description properties:
            * `FaultLength`
            * `MaximumFaultStrikeSlip`
-           * `SurfaceArea`     
+           * `SurfaceArea`
 
    4. **Geology Petrophysics**
       1. Replaced and deprecated the below reference values from `SampleAnalysisType` and `SampleAnalysisSubFamily` reference value lists, removing the `%252D` encoding from the previous codes. The revised superseded codes are:
@@ -2252,9 +2257,9 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
          * `EDSMapping`
          * `AmottHarvey`
          * `AmottUSBM`
-      2. Deprecated the `Recombined` [SampleOriginType](./reference-data/SampleOriginType.1.0.0.md) reference value, superseded with a new  `Combined` reference value  
+      2. Deprecated the `Recombined` [SampleOriginType](./reference-data/SampleOriginType.1.0.0.md) reference value, superseded with a new  `Combined` reference value
       3. Added a specialised **Activity Template** developed by the OSDU Forum to support the basic volume of shale calculation process using gamma ray measurements through the [VolumeOfShaleCalculation-GR.1](../OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.1.md) Activity Template. A corresponding [WorkedExample](../Examples/WorkedExamples/OsduStandardActivityExamples/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR_Example.1.json) record has also been included for reference and guidance.
-     
+
 2. **Well**
      1. **Well Equipment**<br>
         Revised Codes and extended coverage for:
@@ -2270,4 +2275,111 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
 4. **New: Osdu Standard Records**
    1. Added a [OsduStandardRecords](../OsduStandardRecords) level 1 folder and a [ActivityTemplates](../OsduStandardRecords/ActivityTemplates) level 2 folder to the OSDU Data Definitions GitLab structure to accommodate OSDU Standard records, such as Activity Templates. The [ActivityTemplates](../OsduStandardRecords/ActivityTemplates) folder is further organised using the `<Level 1>.<Level 2>` OSDU Domain hierarchy. For example, the `Subsurface.Geology-Petrophysics` subfolder contains specialised Activity Template records along with their accompanying documentation.
    2. Created a new [OsduStandardActivityExamples](../Examples/WorkedExamples/OsduStandardActivityExamples) folder within the `WorkedExamples` directory. This folder is similarly classified using the `<Level 1>.<Level 2>` OSDU Domain hierarchy and contains worked examples accompanying the specialised Activity Templates.
- 
+
+
+
+# Milestone M25.4 Tag v0.28.4
+
+Detailed report of changes _after_ [2025-01-17](./_ChangeReports/ChangeReport-2025-01-17.md).
+
+In [M20](#milestone-m20-tag-v0230) AbstractCommonResources was revised to version 1.0.1 - to deprecate
+`ResourceSecurityClassification` since it is not used by the core platform services. This version, however, was
+not included by any newer schemas as the 1.0.0 fragment was included programmatically. Newer schema proposals contained
+the instruction to include the 1.0.1 version, but this never happened. As a correction, the proposals for schemas
+created before M25.4 are changed to refer to the actually included AbstractCommonResources.1.0.0. As a side effect,
+the Authoring schemas are augmented with an extension property to determine the AbstractCommonResources version to
+include in the final schemas. No final schemas or schema registration resources are changed. From M25.4 on the
+AbstractCommonResources.1.0.1 is included. All example records are changed to drop the deprecated
+`ResourceSecurityClassification` to avoid confusion.
+
+1. **Generic**
+   1. DataQualityRuleSet.1.0.0 revised to [DataQualityRuleSet.1.1.0](../Guides/MigrationGuides/M25.4/reference-data--DataQualityRule.1.0.0.md) with an added `EvaluatedKind` property. EvaluatedKind identifies the kind that a ruleset applies.
+   2. **Catalogs:** Content updates for
+      1. Energistics Unit of Measure 1.0.1 update for
+         [reference-data--UnitQuantity](../Guides/MigrationGuides/M25.4/reference-data--UnitQuantity.1.0.0.md),
+         [reference-data--UnitOfMeasure](../Guides/MigrationGuides/M25.4/reference-data--UnitOfMeasure.1.0.0.md) and
+         related [reference-data--UnitOfMeasureConfiguration](../Guides/MigrationGuides/M25.4/reference-data--UnitOfMeasureConfiguration.1.0.0.md).
+      2. Snapshot update for Energistics PWLS Property 3.1 [reference-data--PropertyType](../Guides/MigrationGuides/M25.4/reference-data--PropertyType.1.0.0.md).
+2. **Subsurface Geology Petrophysics**
+   1. Added [SampleImage.1.1.0](../E-R/work-product-component/SampleImage.1.1.0.md) following Forum member contributions and feedback, and the schema `STATUS` changed to **PUBLISHED** with the following significant changes:
+      1. Added a nested object of `ImageParameters[]` to capture an array of parameters associated with an image
+      2. Added the `ImageParameters[].ImageParameterTypeID` property and an **OPEN** reference value list [SampleImageParameters](../E-R/reference-data/SampleImageParameters.1.0.0.md)
+      3. Restricted the `ParameterValueType` values to "Numeric", "Boolean" or "String"
+      4. Added the related ImageParameterType value fields:
+         - `ImageParameters[].NumericParameterValue`
+         - `ImageParameters[].BooleanParameterValue`
+         - `ImageParameters[].StringParameterValue`
+      6. Added a nested object of `ImageReferenceParameters` which contain the below reference value parameters:
+         - `ImageReferenceParameters.ResolutionSourceTypeID` property along with an **OPEN** reference value list [SampleImageResolutionSource](../E-R/reference-data/SampleImageResolutionSource.1.0.0.md)
+         - `ImageReferenceParameters.ColourSpaceTypeID` property along with an **OPEN** reference value list [SampleImageColourSpace](../E-R/reference-data/SampleImageColourSpace.1.0.0.md)
+         - `ImageReferenceParameters.OpticalLightPathTypeID` property along with an **OPEN** reference value list [OpticalLightPathTypeID](../E-R/reference-data/SampleImageOpticalLightPath.1.0.0.md)
+         - `ImageReferenceParameters.OpticalLightFilterTypeID` property along with an **OPEN** reference value list [SampleImageOpticalLightFilter](../E-R/reference-data/SampleImageOpticalLightFilter.1.0.0.md)
+         - `ImageReferenceParameters.BeamTypeID` property along with an **OPEN** reference value list [SampleImageBeamType](../E-R/reference-data/SampleImageBeamType.1.0.0.md)
+         - `ImageReferenceParameters.XRayDetectorTypeID` property along with an **OPEN** reference value list [SampleImageXRayDetector](../E-R/reference-data/SampleImageBeamType.1.0.0.md)
+         - `ImageReferenceParameters.LightingConditionTypeID`, existing reference value list
+      7. The following image properties (parameters) that were previously located at the `.data` level are **DEPRECATED**:
+         - `data.Magnification` - Relocated to the `ImageParameters[].ImageParameterType` reference value of `Magnification` along with the `ImageParameterNumericValue`
+         - `data.LightingConditionID` -  Relocated to the `ImageReferenceParameters.LightingConditionTypeID` and added a new (Non PPDM governed) reference value list of [SampleImageLightingCondition](../E-R/reference-data/SampleImageLightingCondition.1.0.0.md)
+         - `data.Remark` - Replaced with the more structured `Remarks[]` and the [AbstractRemark](../E-R/abstract/AbstractRemark.1.0.0.md) fragment which is flattened for search
+   2. Creation of 49 reference-data lists for the **Rock and Fluid Sample DDMS** content usage. All lists are under OPEN governance:
+      1. [`osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0`](./reference-data/AromaticGCMSCompounds.1.0.0.md)
+      2. [`osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0`](./reference-data/BulkPyrolysisMethod.1.0.0.md)
+      3. [`osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0`](./reference-data/CompoundSpecificIsotopeComponents.1.0.0.md)
+      4. [`osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0`](./reference-data/CompressibilityMeasurementType.1.0.0.md)
+      5. [`osdu:wks:reference-data--ConductivityMeasurementMethod:1.0.0`](./reference-data/ConductivityMeasurementMethod.1.0.0.md)
+      6. [`osdu:wks:reference-data--ConsolidationType:1.0.0`](./reference-data/ConsolidationType.1.0.0.md)
+      7. [`osdu:wks:reference-data--CutFluidType:1.0.0`](./reference-data/CutFluidType.1.0.0.md)
+      8. [`osdu:wks:reference-data--DesaturationMethod:1.0.0`](./reference-data/DesaturationMethod.1.0.0.md)
+      9. [`osdu:wks:reference-data--DisplacedFluidType:1.0.0`](./reference-data/DisplacedFluidType.1.0.0.md)
+      10. [`osdu:wks:reference-data--DrainageCondition:1.0.0`](./reference-data/DrainageCondition.1.0.0.md)
+      11. [`osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0`](./reference-data/ElementalAnalysisMethod.1.0.0.md)
+      12. [`osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0`](./reference-data/ElementalMeasurementMethod.1.0.0.md)
+      13. [`osdu:wks:reference-data--Elements:1.0.0`](./reference-data/Elements.1.0.0.md)
+      14. [`osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0`](./reference-data/EndFaceEstimationMethod.1.0.0.md)
+      15. [`osdu:wks:reference-data--FluidPhasesPresent:1.0.0`](./reference-data/FluidPhasesPresent.1.0.0.md)
+      16. [`osdu:wks:reference-data--FluidResistivityMeasurementMethod:1.0.0`](./reference-data/FluidResistivityMeasurementMethod.1.0.0.md)
+      17. [`osdu:wks:reference-data--FluidSaturantType:1.0.0`](./reference-data/FluidSaturantType.1.0.0.md)
+      18. [`osdu:wks:reference-data--FluidSystemAnalysisType:1.0.0`](./reference-data/FluidSystemAnalysisType.1.0.0.md)
+      19. [`osdu:wks:reference-data--FractionationComponent:1.0.0`](./reference-data/FractionationComponent.1.0.0.md)
+      20. [`osdu:wks:reference-data--FractionationMethod:1.0.0`](./reference-data/FractionationMethod.1.0.0.md)
+      21. [`osdu:wks:reference-data--GCMSCompoundsRatios:1.0.0`](./reference-data/GCMSCompoundsRatios.1.0.0.md)
+      22. [`osdu:wks:reference-data--GCMSMSCompounds:1.0.0`](./reference-data/GCMSMSCompounds.1.0.0.md)
+      23. [`osdu:wks:reference-data--GasIsotopeComponents:1.0.0`](./reference-data/GasIsotopeComponents.1.0.0.md)
+      24. [`osdu:wks:reference-data--IsotopeRatioElements:1.0.0`](./reference-data/IsotopeRatioElements.1.0.0.md)
+      25. [`osdu:wks:reference-data--Minerals:1.0.0`](./reference-data/Minerals.1.0.0.md)
+      26. [`osdu:wks:reference-data--NMRTestCondition:1.0.0`](./reference-data/NMRTestCondition.1.0.0.md)
+      27. [`osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0`](./reference-data/NonGasIsotopeComponents.1.0.0.md)
+      28. [`osdu:wks:reference-data--PHMeasurementMethod:1.0.0`](./reference-data/PHMeasurementMethod.1.0.0.md)
+      29. [`osdu:wks:reference-data--PermeabilityMeasurementMethod:1.0.0`](./reference-data/PermeabilityMeasurementMethod.1.0.0.md)
+      30. [`osdu:wks:reference-data--SampleInjectionFluidType:1.0.0`](./reference-data/SampleInjectionFluidType.1.0.0.md)
+      31. [`osdu:wks:reference-data--SampleOrganicCompositionComponent:1.0.0`](./reference-data/SampleOrganicCompositionComponent.1.0.0.md)
+      32. [`osdu:wks:reference-data--SampleStressLoadingMethod:1.0.0`](./reference-data/SampleStressLoadingMethod.1.0.0.md)
+      33. [`osdu:wks:reference-data--SampleStressLoadingStage:1.0.0`](./reference-data/SampleStressLoadingStage.1.0.0.md)
+      34. [`osdu:wks:reference-data--SampleTestCondition:1.0.0`](./reference-data/SampleTestCondition.1.0.0.md)
+      35. [`osdu:wks:reference-data--SaturateGCMSCompounds:1.0.0`](./reference-data/SaturateGCMSCompounds.1.0.0.md)
+      36. [`osdu:wks:reference-data--SaturationFluidType:1.0.0`](./reference-data/SaturationFluidType.1.0.0.md)
+      37. [`osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0`](./reference-data/SaturationMeasurementLocation.1.0.0.md)
+      38. [`osdu:wks:reference-data--SaturationPressureType:1.0.0`](./reference-data/SaturationPressureType.1.0.0.md)
+      39. [`osdu:wks:reference-data--SaturationProcessMethod:1.0.0`](./reference-data/SaturationProcessMethod.1.0.0.md)
+      40. [`osdu:wks:reference-data--TensileStrengthMethod:1.0.0`](./reference-data/TensileStrengthMethod.1.0.0.md)
+      41. [`osdu:wks:reference-data--UniaxialCycleType:1.0.0`](./reference-data/UniaxialCycleType.1.0.0.md)
+      42. [`osdu:wks:reference-data--UniaxialTestControlType:1.0.0`](./reference-data/UniaxialTestControlType.1.0.0.md)
+      43. [`osdu:wks:reference-data--ViscosityMethod:1.0.0`](./reference-data/ViscosityMethod.1.0.0.md)
+      44. [`osdu:wks:reference-data--VitriniteMountTechnique:1.0.0`](./reference-data/VitriniteMountTechnique.1.0.0.md)
+      45. [`osdu:wks:reference-data--VitriniteReflectancePopulationType:1.0.0`](./reference-data/VitriniteReflectancePopulationType.1.0.0.md)
+      46. [`osdu:wks:reference-data--WOGnCycleNotation:1.0.0`](./reference-data/WOGnCycleNotation.1.0.0.md)
+      47. [`osdu:wks:reference-data--WaterSaturationCompositionComponent:1.0.0`](./reference-data/WaterSaturationCompositionComponent.1.0.0.md)
+      48. [`osdu:wks:reference-data--WettabilityIndexType:1.0.0`](./reference-data/WettabilityIndexType.1.0.0.md)
+      49. [`osdu:wks:reference-data--WettabilityPhaseType:1.0.0`](./reference-data/WettabilityPhaseType.1.0.0.md)
+3. OSDU Capability Mapping
+    1. Added a content schema [DdmsFootprint](./content/DdmsFootprint.1.0.0.md), which enables eventually DDMS
+       implementations to publish their provided content associated to the co-called 'catalog' schemas provided by OSDU
+       Data Definitions. Currently, the DDMS footprints are kept as a copy in
+       the [WorkedExamples](../Examples/WorkedExamples/Capabilities/records) folder. Eventually, they will be downloaded
+       from the DDMS implementation repositories. More details in the
+       [WorkedExamples](../Examples/WorkedExamples/Capabilities/README.md) section.
+
+
+# Milestone M25.5 Tag v0.28.5
+
+Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-2025-02-14.md).

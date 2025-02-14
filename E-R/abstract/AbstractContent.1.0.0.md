@@ -13,7 +13,6 @@ The common properties used in content schemas.
 * Link to &rarr; [Authoring Schema AbstractContent.1.0.0.json](../../Authoring/abstract/AbstractContent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractContent.1.0.0.json](../../Generated/abstract/AbstractContent.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractContent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractContent.1.0.0.json)
-* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -64,7 +63,7 @@ The common properties used in content schemas.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [ColumnBasedTable.1.0.0](../content/ColumnBasedTable.1.0.0.md) | allOf | one |  |
+| Included by | [DdmsFootprint.1.0.0](../content/DdmsFootprint.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHistogram.1.0.0](../content/SeismicHistogram.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceNavigation.1.0.0](../content/SeismicTraceNavigation.1.0.0.md) | allOf | one |  |
 

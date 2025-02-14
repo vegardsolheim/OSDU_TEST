@@ -41,7 +41,6 @@
     }
   ],
   "data": {
-    "ResourceSecurityClassification": "osduprod-opendes:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "TotalEnergiesHQ-MDM",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
     "GeoContexts": [

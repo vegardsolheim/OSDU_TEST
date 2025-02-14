@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 415 configurations defined.
+There are 418 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -128,6 +128,7 @@ There are 415 configurations defined.
 |[osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--SeismicProcessingProject:1.2.0](master-data/SeismicProcessingProject.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--SeismicProcessingProject:1.3.0](master-data/SeismicProcessingProject.1.3.0.json)|_Default_|
+|[osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--StorageFacility:1.1.0](master-data/StorageFacility.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--StorageFacility:1.2.0](master-data/StorageFacility.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--SurveyProgram:1.1.0](master-data/SurveyProgram.1.1.0.json)|_Default_|
@@ -179,6 +180,7 @@ There are 415 configurations defined.
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--DataQualityRule:1.1.0](reference-data/DataQualityRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data/DataQualityRuleSet.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DocumentType:1.0.1](reference-data/DocumentType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FacetRole:1.1.0](reference-data/FacetRole.1.1.0.json)|_Default_|
@@ -341,6 +343,7 @@ There are 415 configurations defined.
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.1.0](work-product-component/RockSampleAnalysis.1.1.0.json)|**Customized**|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.2.0](work-product-component/RockSampleAnalysis.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](work-product-component/RockSampleAnalysis.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--SampleImage:1.1.0](work-product-component/SampleImage.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.1.0](work-product-component/SealedSurfaceFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedVolumeFramework:1.1.0](work-product-component/SealedVolumeFramework.1.1.0.json)|_Default_|

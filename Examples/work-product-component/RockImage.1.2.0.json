@@ -49,7 +49,6 @@
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
@@ -337,7 +336,7 @@
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
-    "RockImageTypeID": "namespace:reference-data--RockImageType:Photo:",
+    "RockImageTypeID": "namespace:reference-data--RockImageType:Micro.CrossedPolar:",
     "TopDepthMeasuredDepth": 3000.0,
     "BaseDepthMeasuredDepth": 3000.0,
     "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",

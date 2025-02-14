@@ -328,6 +328,12 @@ This object captures attributes of a sample/ specimen (rock or fluid) acquired e
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
+# Sample.2.1.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
@@ -338,6 +344,7 @@ This object captures attributes of a sample/ specimen (rock or fluid) acquired e
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | ParentSampleIDs[] | many (as array) |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | SampleID | one |  |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | SampleIDs[] | many (as array) |  |
+| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | SampleIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | SampleIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | SampleIDs[] | many (as array) |  |
 

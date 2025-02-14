@@ -9,6 +9,7 @@
   "title": "SeismicAcquisitionType",
   "description": "The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

@@ -9,6 +9,7 @@
   "title": "Reason Trip Type",
   "description": "BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

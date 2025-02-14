@@ -5,6 +5,7 @@
   "title": "NumericalAquiferRepresentation",
   "description": "A numerical aquifer representation defines the geometry of the aquifer as IJK grid cell indices.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

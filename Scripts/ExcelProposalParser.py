@@ -236,6 +236,7 @@ class ExcelProposalParser(object):
             self.schema[Constants.OSDU_VIRTUAL_PROPERTIES] = self.virtual_properties.get_virtual_property_as_json()
         if not isinstance(sheet_group_type, str):
             return False
+        self.__set_common_resources_version(sheet_group_type)
         container = self.__find_one_of()
         if container is not None:
             self.schema[Constants.ONE_OF] = container
@@ -246,6 +247,11 @@ class ExcelProposalParser(object):
             container[Constants.REQUIRED] = required
         self.__check_side_car()
         return True
+
+    def __set_common_resources_version(self, group_type: str):
+        if group_type not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+            common_resources_version = self.include_fragments.get_fragment_version(Constants.ABSTRACT_COMMON_RESOURCES)
+            self.schema[Constants.X_COMMON_RESOURCES_VERSION] = common_resources_version
 
     def __check_side_car(self):
         sc = None
@@ -472,32 +478,42 @@ class ExcelProposalParser(object):
         sub_type = sheet_group_type.split('/')[-1]
         self.is_side_car = sub_type == Constants.SIDE_CAR
         all_of = []
-        if group_type == 'master-data':
+        if group_type == Constants.MASTER_DATA_GROUP_TYPE:
             if self.__must_add_abstract_master(self.current_workbook, sub_type):
-                all_of.append({Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractMaster')})
+                all_of.append({Constants.D_REF:
+                                   self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_MASTER)})
             if sub_type == 'Facility':
-                all_of.append({Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractFacility')})
+                all_of.append({Constants.D_REF:
+                                   self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_FACILITY)})
             elif sub_type == 'Project':
-                all_of.append({Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractProject')})
-        elif group_type == 'reference-data':
-            all_of.append({Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractReferenceType')})
+                all_of.append({Constants.D_REF:
+                                   self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_PROJECT)})
+        elif group_type == Constants.REFERENCE_DATA_GROUP_TYPE:
+            all_of.append({Constants.D_REF:
+                               self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_REFERENCE_DATA)})
         elif group_type == 'work-product-component':
             all_of.extend([
-                {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractWPCGroupType')},
-                {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractWorkProductComponent')}
+                {Constants.D_REF:
+                     self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_WPC_GROUP_TYPE)},
+                {Constants.D_REF:
+                     self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_WORK_PRODUCT_COMPONENT)}
             ])
             if sub_type == 'Activity':
                 all_of.append(
-                    {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractWPCActivity')})
-        elif group_type == 'dataset':
+                    {Constants.D_REF:
+                         self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_WPC_ACTIVITY)})
+        elif group_type == Constants.DATASET_DATA_GROUP_TYPE:
             all_of.append(
-                {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractDataset')})
+                {Constants.D_REF:
+                     self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_DATASET)})
             if sub_type == 'File':
                 all_of.append(
-                    {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractFile')})
+                    {Constants.D_REF:
+                         self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_FILE)})
             elif sub_type == 'FileCollection':
                 all_of.append(
-                    {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractFileCollection')})
+                    {Constants.D_REF:
+                         self.include_fragments.set_fragment_version_path(Constants.ABSTRACT_FILE_COLLECTION)})
         return all_of
 
     @staticmethod

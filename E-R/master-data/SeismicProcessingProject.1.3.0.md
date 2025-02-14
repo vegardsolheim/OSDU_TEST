@@ -10,6 +10,8 @@ A seismic processing project is a type of business project which manages the cre
 * Schema status: PUBLISHED
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--SeismicProcessingProject:1.4.0`](SeismicProcessingProject.1.4.0.md)
+* **Migration Guide (M25.4)** [`osdu:wks:master-data--SeismicProcessingProject:1.3.0` &rarr; `osdu:wks:master-data--SeismicProcessingProject:1.4.0`](../../Guides/MigrationGuides/M25.4/master-data--SeismicProcessingProject.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--SeismicProcessingProject:1.2.0` &rarr; `osdu:wks:master-data--SeismicProcessingProject:1.3.0`](../../Guides/MigrationGuides/M19/master-data--SeismicProcessingProject.1.2.0.md)
 * Link to &rarr; Proposal workbook [SeismicProcessingProject.1.3.0.xlsx](../../Proposals/master-data/SeismicProcessingProject.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicProcessingProject.1.3.0.json](../../Authoring/master-data/SeismicProcessingProject.1.3.0.json)

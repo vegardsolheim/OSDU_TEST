@@ -271,7 +271,6 @@
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
@@ -555,6 +554,7 @@
       }
     ],
     "JobName": "Plug & Perf Chemical Frac",
+    "JobTypeID": "namespace:reference-data--StimJobType:Fracture.Slickwater:",
     "WellboreID": "namespace:master-data--Wellbore:11000091175501:",
     "WellActivityID": "namespace:master-data--WellActivity:110000911755.COM:",
     "VerticalMeasurement": {
@@ -563,7 +563,6 @@
     },
     "WellboreTubularID": "namespace:master-data--TubularAssembly:7inProdLiner:",
     "HoleSectionID": "namespace:master-data--HoleSection:11000091175501.6inHoleSect:",
-    "JobTypeID": "namespace:reference-data--StimJobType:Fracture.Slickwater:",
     "JobStartDateTime": "2020-05-01T07:00:00+0000",
     "JobEndDateTime": "2020-05-04T21:00:00+0000",
     "ArrivalDateTime": "2020-04-29T12:00:00+0000",

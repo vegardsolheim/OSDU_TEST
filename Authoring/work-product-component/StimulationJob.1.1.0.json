@@ -29,6 +29,7 @@
       ]
     }
   },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
@@ -44,6 +45,16 @@
           "title": "Job Name",
           "description": "Name of the stimulation job.",
           "example": "Plug & Perf Chemical Frac"
+        },
+        "JobTypeID": {
+          "type": "string",
+          "title": "Job Type ID",
+          "description": "Identifier of the type of well stimulation job",
+          "example": "namespace:reference-data--StimJobType:Fracture.Slickwater:",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "WITSML StimJob.Kind",
+          "x-osdu-attribution-revision": "v2.0",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StimJobType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellboreID": {
           "type": "string",
@@ -83,16 +94,6 @@
           "example": "namespace:master-data--HoleSection:11000091175501.6inHoleSect:",
           "x-osdu-existing-standard": "Y",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "JobTypeID": {
-          "type": "string",
-          "title": "Job Type ID",
-          "description": "Identifier of the type of well stimulation job",
-          "example": "namespace:reference-data--StimJobType:Fracture.Slickwater:",
-          "x-osdu-attribution-authority": "Energistics",
-          "x-osdu-attribution-publication": "WITSML StimJob.Kind",
-          "x-osdu-attribution-revision": "v2.0",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StimJobType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "JobStartDateTime": {
           "type": "string",
@@ -405,8 +406,8 @@
         }
       },
       "required": [
-        "WellboreID",
-        "JobTypeID"
+        "JobTypeID",
+        "WellboreID"
       ]
     }
   ]

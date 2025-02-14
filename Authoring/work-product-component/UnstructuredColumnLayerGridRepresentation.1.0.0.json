@@ -5,6 +5,7 @@
   "title": "UnstructuredColumnLayerGridRepresentation",
   "description": "Definition of a collection of polyhedra which are only organized by column.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

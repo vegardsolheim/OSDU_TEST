@@ -240,6 +240,12 @@ One of potentially many geobody interpretations as a single consistent descripti
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
+# GeobodyInterpretation.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md), Version: DDMS Version 1.1<br>Description: _The data footprint declared by the Reservoir DDMS as capability._ | [Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_GeobodyInterpretation](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-100-0-R-sv2010.html)<br>Energistics RESQML _RESQML 2.2_: resqml22.GeobodyInterpretation |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 

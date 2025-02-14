@@ -1,0 +1,78 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-supported-file-formats": [
+    "MDIO"
+  ],
+  "x-osdu-governance-authorities": [
+    "TGS"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.TGS.MDIO.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileCollection.TGS.MDIO",
+  "description": "The dataset representation for optimized seismic access using the (Multi-dimensional input-output) framework.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.1.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFileCollection.1.0.1.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ChunkSize": {
+          "type": "array",
+          "description": "The size of the data chunks (commonly called \"brick size\") into which the seismic data is divided. Populate one array entry per dimension.",
+          "format": "integer",
+          "pattern": "^[0-9]+$",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "IsLossless": {
+          "type": "boolean",
+          "description": "A \"true\" flag indicates that the data compression applied does not lose data (aka lossless), and therefore can be perfectly reconstructed. \"False\" indicates the compression is \"lossy\"."
+        },
+        "CompressionTolerance": {
+          "type": "number",
+          "description": "This tolerance ensures that values (e.g. seismic amplitudes) in the decompressed array differ from the input array by no more than this tolerance. CompressionTolerance is only used when IsLossless = false."
+        },
+        "GridOverrides": {
+          "type": "object",
+          "description": "GridOverrides supports processes to re-index and sort seismic data to a logical grid (e.g. 3D Shot Grid or CDP Grid) for SEGY files that lack certain required information in their headers. This is usually used for prestack seismic data.",
+          "title": "Grid Overrides",
+          "properties": {
+            "ApplyChannelWrap": {
+              "type": "boolean",
+              "description": "Setting this to \u201ctrue\u201d directs the system to apply a transformation that maps unwrapped (e.g. one cable ends at channel 20, next cable starts at channel 21) sequential channel header \"channel\" into a wrapped layout (meaning every cable starts at channel 1) when converting from SEGY to MDIO. This process relies on the total number of channels per cable, specified by \u201cChannelsPerCable.\u201d Because it overrides the default header-parsing logic, it cannot be enabled at the same time as \u201cAutoChannelWrap.\u201d\n\nIt is recommended to use ApplyChannelWrap when ingesting 3D Streamer Shots with sequential \"channel\" numbers in the headers and unknown \"cable\" number identifiers. Designed to be run in after (and in conjunction with) \"CalculateCable\"."
+            },
+            "ChannelsPerCable": {
+              "type": "number",
+              "description": "This attribute specifies the total number of channels (often corresponding to receivers) in each cable used for 3D seismic streamer acquisition. This number is required whenever \u201cApplyChannelWrap\u201d or \"CalculateCable\" are \"true\", as it determines how unwrapped (e.g. one cable ends at channel 20, next cable starts at channel 21) channel numbers are folded into their corresponding cables."
+            },
+            "CalculateCable": {
+              "type": "boolean",
+              "description": "Setting this to \u201ctrue\u201d directs the system to compute the cable number identifier using the unwrapped (e.g. one cable ends at 20, next cable starts at 21) channel index and the \u201cChannelsPerCable.\u201d This calculation helps ensure each channel is assigned to the correct cable.\n\nIt is recommended to use this setting when ingesting 3D Streamer Shots with sequential \"channel\" numbers in the headers and unknown \"cable\" number identifiers. Designed to be run in prior to (and in conjunction with) \"ApplyChannelWrap\" when cable numbers are needed."
+            },
+            "ApplyAutoChannelWrap": {
+              "type": "boolean",
+              "description": "Setting this to \u201ctrue\u201d directs the system to apply a channel-numbering transformation based solely on values found in the seismic headers. Unlike \u201cApplyChannelWrap,\u201d which requires an explicit \u201cChannelsPerCable\u201d value, \u201cAutoChannelWrap\u201d uses built-in header data (cable number key \"cable\" and channel header key \"channel\"). Cannot be enabled at the same time as \u201cApplyChannelWrap.\u201d"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

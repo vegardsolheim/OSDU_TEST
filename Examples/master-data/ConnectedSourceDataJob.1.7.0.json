@@ -48,7 +48,6 @@
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "NameAliases": [
@@ -345,7 +344,7 @@
     "TriggerNaturalizationDAG": true,
     "ExternalProcesses": [
       {
-        "SecuritySchemaName": "Example Security Schema Name",
+        "SecuritySchemeName": "Example Security Scheme Name",
         "Url": "Example Endpoint Url",
         "EdsExternalProcessTypeID": "namespace:reference-data--EdsExternalProcessType:PostIngestion:"
       }

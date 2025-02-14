@@ -699,6 +699,9 @@ class ChangeReport(object):
     __MISSING_LINK = '|`'
     __FIXED_TAG = '`'
     __BR = '<br />'
+    __MILESTONE_PATCHES_PATH = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER,
+                                                'MilestonePatches.json'))
+    __MILESTONE_PATCHES = {}
 
     @staticmethod
     def get_change_report_path() -> str:
@@ -836,11 +839,15 @@ class ChangeReport(object):
     @staticmethod
     def __check_semantic_version(older: str, younger: str, force: bool) -> str:
         kind = Constants.path_to_kind(younger)
-        if published_schema_changes := ChangeReport.__catch_changes_of_published_schemas(kind, younger):
-            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS,
-                                                      ChangeReport.__trace_to_source_schema(younger))
-            Logger.log_error_or_warning(published_schema_changes)
-            return ChangeReport.__BR + published_schema_changes.replace('\n', ChangeReport.__BR)
+        patched_in_milestone = ChangeReport.__is_patched(kind)
+        if patched_in_milestone:
+            print(f'*** kind {kind} is patched in milestone tag {patched_in_milestone}')
+        else:
+            if published_schema_changes := ChangeReport.__catch_changes_of_published_schemas(kind, younger):
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS,
+                                                          ChangeReport.__trace_to_source_schema(younger))
+                Logger.log_error_or_warning(published_schema_changes)
+                return ChangeReport.__BR + published_schema_changes.replace('\n', ChangeReport.__BR)
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
@@ -859,7 +866,10 @@ class ChangeReport(object):
                 result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', ChangeReport.__BR))
             else:
                 result = msg or '; Conformal with semantic versioning'
-            MigrationGuide(older, younger)
+            if patched_in_milestone:
+                result = f'{result}; patched in {patched_in_milestone}'
+            else:
+                MigrationGuide(older, younger)
             Logger.stage_info_pop()
         return result
 
@@ -935,6 +945,8 @@ class ChangeReport(object):
     def __analyse(self, kind: str, schema: dict) -> str:
         if Constants.is_generic_entity_type(kind):
             return 'Original version 1.0.0 frozen'
+        if _ := ChangeReport.__is_patched(kind):
+            return 'Patched'  # there is already a note about the which milestone was patched
         self.home_group_type = EntityInfo.from_kind(kind).group_type
         b_schema = Utility.load_json(self.baseline_schemas[kind])
         self.__swap_file_with_kind_reference(schema)
@@ -1070,6 +1082,17 @@ class ChangeReport(object):
                     return str(file)
                 else:
                     return ''
+        return ''
+
+    @staticmethod
+    def __is_patched(kind: str) -> str:
+        if not ChangeReport.__MILESTONE_PATCHES:
+            ChangeReport.__MILESTONE_PATCHES = Utility.load_json(ChangeReport.__MILESTONE_PATCHES_PATH)
+            if ChangeReport.__MILESTONE_PATCHES is None:
+                ChangeReport.__MILESTONE_PATCHES = {}
+        for milestone, patches in ChangeReport.__MILESTONE_PATCHES.items():
+            if kind in patches:
+                return milestone
         return ''
 
 
