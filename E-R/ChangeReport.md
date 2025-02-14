@@ -1556,8 +1556,8 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        included as single object or as part of an array of remarks.
     2. Corrected descriptions
        in [AbstractWPCActivity:1.2.1](../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md).
-    3. The `ResourceSecurityClassification` property in [AbstractCommonResources.1.0.1](./abstract/AbstractCommonResources.1.0.1.md) 
-       is deprecated as it is not used by the platform core services. Instead, root properties `legal.legaltags[]` are 
+    3. The `ResourceSecurityClassification` property in [AbstractCommonResources.1.0.1](./abstract/AbstractCommonResources.1.0.1.md)
+       is deprecated as it is not used by the platform core services. Instead, root properties `legal.legaltags[]` are
        evaluated by platform services.
 6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
@@ -2282,22 +2282,22 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2025-01-17](./_ChangeReports/ChangeReport-2025-01-17.md).
 
-In [M20](#milestone-m20-tag-v0230) AbstractCommonResources was revised to version 1.0.1 - to deprecate 
+In [M20](#milestone-m20-tag-v0230) AbstractCommonResources was revised to version 1.0.1 - to deprecate
 `ResourceSecurityClassification` since it is not used by the core platform services. This version, however, was
 not included by any newer schemas as the 1.0.0 fragment was included programmatically. Newer schema proposals contained
 the instruction to include the 1.0.1 version, but this never happened. As a correction, the proposals for schemas
-created before M25.4 are changed to refer to the actually included AbstractCommonResources.1.0.0. As a side effect, 
-the Authoring schemas are augmented with an extension property to determine the AbstractCommonResources version to 
+created before M25.4 are changed to refer to the actually included AbstractCommonResources.1.0.0. As a side effect,
+the Authoring schemas are augmented with an extension property to determine the AbstractCommonResources version to
 include in the final schemas. No final schemas or schema registration resources are changed. From M25.4 on the
-AbstractCommonResources.1.0.1 is included. All example records are changed to drop the deprecated 
+AbstractCommonResources.1.0.1 is included. All example records are changed to drop the deprecated
 `ResourceSecurityClassification` to avoid confusion.
 
 1. **Generic**
    1. DataQualityRuleSet.1.0.0 revised to [DataQualityRuleSet.1.1.0](../Guides/MigrationGuides/M25.4/reference-data--DataQualityRule.1.0.0.md) with an added `EvaluatedKind` property. EvaluatedKind identifies the kind that a ruleset applies.
    2. **Catalogs:** Content updates for
-      1. Energistics Unit of Measure 1.0.1 update for 
+      1. Energistics Unit of Measure 1.0.1 update for
          [reference-data--UnitQuantity](../Guides/MigrationGuides/M25.4/reference-data--UnitQuantity.1.0.0.md),
-         [reference-data--UnitOfMeasure](../Guides/MigrationGuides/M25.4/reference-data--UnitOfMeasure.1.0.0.md) and 
+         [reference-data--UnitOfMeasure](../Guides/MigrationGuides/M25.4/reference-data--UnitOfMeasure.1.0.0.md) and
          related [reference-data--UnitOfMeasureConfiguration](../Guides/MigrationGuides/M25.4/reference-data--UnitOfMeasureConfiguration.1.0.0.md).
       2. Snapshot update for Energistics PWLS Property 3.1 [reference-data--PropertyType](../Guides/MigrationGuides/M25.4/reference-data--PropertyType.1.0.0.md).
 2. **Subsurface Geology Petrophysics**
@@ -2311,16 +2311,16 @@ AbstractCommonResources.1.0.1 is included. All example records are changed to dr
          - `ImageParameters[].StringParameterValue`
       6. Added a nested object of `ImageReferenceParameters` which contain the below reference value parameters:
          - `ImageReferenceParameters.ResolutionSourceTypeID` property along with an **OPEN** reference value list [SampleImageResolutionSource](../E-R/reference-data/SampleImageResolutionSource.1.0.0.md)
-         - `ImageReferenceParameters.ColourSpaceTypeID` property along with an **OPEN** reference value list [SampleImageColourSpace](../E-R/reference-data/SampleImageColourSpace.1.0.0.md) 
-         - `ImageReferenceParameters.OpticalLightPathTypeID` property along with an **OPEN** reference value list [OpticalLightPathTypeID](../E-R/reference-data/SampleImageOpticalLightPath.1.0.0.md) 
-         - `ImageReferenceParameters.OpticalLightFilterTypeID` property along with an **OPEN** reference value list [SampleImageOpticalLightFilter](../E-R/reference-data/SampleImageOpticalLightFilter.1.0.0.md) 
-         - `ImageReferenceParameters.BeamTypeID` property along with an **OPEN** reference value list [SampleImageBeamType](../E-R/reference-data/SampleImageBeamType.1.0.0.md) 
-         - `ImageReferenceParameters.XRayDetectorTypeID` property along with an **OPEN** reference value list [SampleImageXRayDetector](../E-R/reference-data/SampleImageBeamType.1.0.0.md) 
+         - `ImageReferenceParameters.ColourSpaceTypeID` property along with an **OPEN** reference value list [SampleImageColourSpace](../E-R/reference-data/SampleImageColourSpace.1.0.0.md)
+         - `ImageReferenceParameters.OpticalLightPathTypeID` property along with an **OPEN** reference value list [OpticalLightPathTypeID](../E-R/reference-data/SampleImageOpticalLightPath.1.0.0.md)
+         - `ImageReferenceParameters.OpticalLightFilterTypeID` property along with an **OPEN** reference value list [SampleImageOpticalLightFilter](../E-R/reference-data/SampleImageOpticalLightFilter.1.0.0.md)
+         - `ImageReferenceParameters.BeamTypeID` property along with an **OPEN** reference value list [SampleImageBeamType](../E-R/reference-data/SampleImageBeamType.1.0.0.md)
+         - `ImageReferenceParameters.XRayDetectorTypeID` property along with an **OPEN** reference value list [SampleImageXRayDetector](../E-R/reference-data/SampleImageBeamType.1.0.0.md)
          - `ImageReferenceParameters.LightingConditionTypeID`, existing reference value list
       7. The following image properties (parameters) that were previously located at the `.data` level are **DEPRECATED**:
          - `data.Magnification` - Relocated to the `ImageParameters[].ImageParameterType` reference value of `Magnification` along with the `ImageParameterNumericValue`
          - `data.LightingConditionID` -  Relocated to the `ImageReferenceParameters.LightingConditionTypeID` and added a new (Non PPDM governed) reference value list of [SampleImageLightingCondition](../E-R/reference-data/SampleImageLightingCondition.1.0.0.md)
-         - `data.Remark` - Replaced with the more structured `Remarks[]` and the [AbstractRemark](../E-R/abstract/AbstractRemark.1.0.0.md) fragment which is flattened for search 
+         - `data.Remark` - Replaced with the more structured `Remarks[]` and the [AbstractRemark](../E-R/abstract/AbstractRemark.1.0.0.md) fragment which is flattened for search
    2. Creation of 49 reference-data lists for the **Rock and Fluid Sample DDMS** content usage. All lists are under OPEN governance:
       1. [`osdu:wks:reference-data--AromaticGCMSCompounds:1.0.0`](./reference-data/AromaticGCMSCompounds.1.0.0.md)
       2. [`osdu:wks:reference-data--BulkPyrolysisMethod:1.0.0`](./reference-data/BulkPyrolysisMethod.1.0.0.md)
@@ -2376,5 +2376,10 @@ AbstractCommonResources.1.0.1 is included. All example records are changed to dr
        implementations to publish their provided content associated to the co-called 'catalog' schemas provided by OSDU
        Data Definitions. Currently, the DDMS footprints are kept as a copy in
        the [WorkedExamples](../Examples/WorkedExamples/Capabilities/records) folder. Eventually, they will be downloaded
-       from the DDMS implementation repositories. More details in the 
+       from the DDMS implementation repositories. More details in the
        [WorkedExamples](../Examples/WorkedExamples/Capabilities/README.md) section.
+
+
+# Milestone M25.5 Tag v0.28.5
+
+Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-2025-02-14.md).
