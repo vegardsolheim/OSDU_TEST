@@ -87,7 +87,7 @@ class RvConstants(object):
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)',
-                        META_KEY, 'Comment']
+                        META_KEY, 'Comment', WorkbookReader.WORKBOOK_ROW_NUMBER]
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
     EXCLUDED_WORKBOOKS = [Constants.ALL_REFERENCE_VALUES_WB,
@@ -1100,7 +1100,7 @@ class ManifestGenerator(object):
                     m_path = self.__determine_manifest_path(key)
                     records = ReferenceCatalogs.load_manifest_records(m_path)
                     kind = records[0].get(Constants.SYS_KIND, '') if records else ''
-                    self.__handle_item_required(path, self.SKIPPED, kind)
+                    self.__handle_item_required(path, self.SKIPPED, kind, False)
                     continue
                 RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...')
                 reader = WorkbookReader(path,
@@ -1227,11 +1227,11 @@ class ManifestGenerator(object):
         previous_count = len(previous_records)
         records = []
         ids = []
-        n = reader.header_rows + 1
         kind = None
+        has_errors = False
         for row in reader.table:
-            identity = self.__make_id(reader, row, n)
-            n += 1
+            identity, id_error = self.__make_id(reader, row)
+            has_errors = has_errors or id_error
             if identity is not None:
                 Logger.CONTEXT = identity
                 data, add_me = self.__create_data_block(row)
@@ -1243,7 +1243,9 @@ class ManifestGenerator(object):
                     self.__report_changes(new_record, data)
                     records.append(new_record)
                     if identity in ids:
-                        Logger.log_error_or_warning(f'Error: duplicate id: {identity}')
+                        has_errors = True
+                        row_no = row.get(WorkbookReader.WORKBOOK_ROW_NUMBER, 'Unknown row number')
+                        Logger.log_error_or_warning(f'Error: duplicate id: {identity} in row {row_no}')
                     else:
                         ids.append(identity)
                     kind = new_record.get(Constants.SYS_KIND)
@@ -1257,8 +1259,8 @@ class ManifestGenerator(object):
         wrote = Utility.save_json({Constants.SYS_KIND: RvConstants.MANIFEST_KIND,
                                    RvConstants.REFERENCE_DATA: records},
                                   file_path)
-        if wrote or sha == GitScanner.NO_SHA or ManifestGenerator.__has_spelling_issues(reader.path):
-            self.__handle_item_required(reader.path, sha, kind)
+        if wrote or sha == GitScanner.NO_SHA or ManifestGenerator.__has_spelling_issues(reader.path) or has_errors:
+            self.__handle_item_required(reader.path, sha, kind, has_errors)
         else:
             ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
                                                             reader.path)
@@ -1468,7 +1470,8 @@ class ManifestGenerator(object):
                 'acl': RvConstants.ACL, 'legal': RvConstants.LEGAL, Constants.SYS_DATA: data_block}
 
     @staticmethod
-    def __make_id(reader: WorkbookReader, row: dict, n: int) -> Union[str, None]:
+    def __make_id(reader: WorkbookReader, row: dict) -> Tuple[Union[str, None], bool]:
+        row_no = row.get(WorkbookReader.WORKBOOK_ROW_NUMBER, 'Unknown row number')
         column = reader.DEFAULT_PRP[reader.ID]
         is_unit = RvConstants.UNIT in reader.entity
         id_candidate = row.get(column, row.get(column.lower()))
@@ -1479,8 +1482,8 @@ class ManifestGenerator(object):
             )
 
         if id_candidate is None:
-            print(f'Warning: workbook # {n} row did not yield an id: {reader.entity}')
-            return None
+            print(f'Warning: workbook row {row_no} row did not yield an id: {reader.entity}')
+            return None, False
         else:
             proposed = id_candidate
             id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
@@ -1488,12 +1491,13 @@ class ManifestGenerator(object):
             id_candidate = RvConstants.create_id(id_candidate)
             matches = ManifestGenerator.__ID_CHECK.search(str(id_candidate)) is not None
             if not matches:
-                print(
-                    f'Error: Entity: {reader.entity} invalid id; code: "{proposed}"  generated id: "{id_candidate}"')
-                exit(-1)
+                msg = (f'Error: Entity: {reader.entity} invalid id; code: "{proposed}" '
+                       f'generated id: "{id_candidate}" in row {row_no}')
+                Logger.log_error_or_warning(msg)
+                return None, True
         en = ManifestGenerator.__strip_version_from_entity_version(reader.entity)
         return (f'{RvConstants.SRN_NAMESPACE_PREFIX}:{Constants.REFERENCE_DATA_GROUP_TYPE}'
-                f'{Constants.SEPARATOR_UNESCAPED}{en}:{id_candidate}')
+                f'{Constants.SEPARATOR_UNESCAPED}{en}:{id_candidate}'), False
 
     @staticmethod
     def __strip_version_from_entity_version(entity_version: str) -> str:
@@ -1525,14 +1529,14 @@ class ManifestGenerator(object):
         return file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
 
     @staticmethod
-    def __handle_item_required(file_path: str, sha: str, kind: Union[str, None] = None):
+    def __handle_item_required(file_path: str, sha: str, kind: Union[str, None], has_errors: bool):
         file_path = file_path.replace('/', os.sep)  # standardise to git path
         bn = os.path.basename(os.path.splitext(file_path)[0])
         if kind is not None:
             entity_major = TypeCatalog.manifest_major_for_kind(kind)
             if entity_major != bn:  # this ignores all special files (Cost units CRS catalog helpers,...)
                 return  # example base_name='UnitOfMeasure.1.0.0', bn='UnitOfMeasure.1.0.0.CostUnits' => ignore
-        if ManifestGenerator.__has_spelling_issues(file_path):
+        if ManifestGenerator.__has_spelling_issues(file_path) or has_errors:
             #  redo this workbook
             ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
             return  # get the reference-value list fixed first

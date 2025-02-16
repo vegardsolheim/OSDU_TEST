@@ -390,6 +390,7 @@ class WorkbookReader(object):
                    'EffectiveDateTime', 'TerminationDateTime', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
                    'AttributionRevision', 'Action']
+    WORKBOOK_ROW_NUMBER = 'WorkbookRowNumber'
     NAME = 0
     ALIAS_NAMES = DEFAULT_PRP[1]
     ALIAS_NAME_TYPES = DEFAULT_PRP[2]
@@ -443,7 +444,9 @@ class WorkbookReader(object):
                 header_complete = self.__create_columns_look_up(look_up, v_types, t_types, row)
             else:
                 record = {}
+                row_no = 'No row number'
                 for cell in row:
+                    row_no = str(cell.row)
                     if cell.value is not None:
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
@@ -452,6 +455,7 @@ class WorkbookReader(object):
                         if final_value is not None:
                             record[col_name] = final_value
                 if record:
+                    record[WorkbookReader.WORKBOOK_ROW_NUMBER] = row_no
                     self.table.append(record)
         if not header_complete:
             self.__report_header_problem(look_up)
