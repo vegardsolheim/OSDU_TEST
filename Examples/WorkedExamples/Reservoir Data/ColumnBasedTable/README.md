@@ -484,7 +484,7 @@ For the entire example record, please refer to [ColumnBasedTable JSON record](./
 
 With [ColumnBasedTableTemplate](../../../../E-R/master-data/ColumnBasedTableTemplate.1.0.0.md), belonging to the
 group-type master-data, it is possible to define reusable column definitions, which can be referred to by multiple
-instances of [ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md)
+instances of [ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md)
 work-product-components and/or entities including the schema fragment
 [AbstractColumnBasedTable](../../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md).
 
@@ -497,7 +497,7 @@ and other types like [WellboreIntervalSet](../../../../E-R/work-product-componen
 via [AbstractColumnBasedTable](../../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md).
 
 The new `ColumnBasedTableTemplateID` in
-[ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md) and
+[ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md) and
 [AbstractColumnBasedTable](../../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md) allows to group tables with
 similar, compatible column definitions. This way it is much easier to find tables or tabular data, which can provide
 the same kind of data for multiple sources, e.g., for data analytics.
