@@ -10,7 +10,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 * Schema status: PUBLISHED
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.1.0`](ColumnBasedTable.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](ColumnBasedTable.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.1.0`](ColumnBasedTable.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](ColumnBasedTable.1.4.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.1.0`](../../Guides/MigrationGuides/M17/ColumnBasedTable.1.0.0.md)
 * Link to &rarr; Proposal workbook [ColumnBasedTable.1.0.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.0.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.0.0.json)
@@ -272,6 +272,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

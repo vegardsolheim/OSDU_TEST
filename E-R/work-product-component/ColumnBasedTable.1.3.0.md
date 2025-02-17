@@ -10,13 +10,14 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 * Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](ColumnBasedTable.1.4.0.md)
+* **Migration Guide (M25.5)** [`osdu:wks:work-product-component--ColumnBasedTable:1.3.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](../../Guides/MigrationGuides/M25.5/work-product-component--ColumnBasedTable.1.3.0.md)
 * **Migration Guide (M24.2)** [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](../../Guides/MigrationGuides/M24.2/work-product-component--ColumnBasedTable.1.2.0.md)
 * Link to &rarr; Proposal workbook [ColumnBasedTable.1.3.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.3.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.3.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTable.1.3.0.json](../../Generated/work-product-component/ColumnBasedTable.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ColumnBasedTable.1.3.0.json)
 * Link to &rarr; [Example Record ColumnBasedTable.1.3.0.json](../../Examples/work-product-component/ColumnBasedTable.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--ColumnBasedTable:1.*`](../../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -298,6 +299,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

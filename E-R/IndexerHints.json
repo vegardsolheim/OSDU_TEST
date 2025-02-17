@@ -252,6 +252,13 @@
     "data.TraceHeaderOverrides[].OverrideByExpressions[]": "object",
     "data.BinaryHeaderOverrides[]": "object"
   },
+  "osdu:wks:dataset--File.TabularData:1.0.0": {
+    "data.KeyColumns[]": "object",
+    "data.KeyColumns[].FacetIDs[]": "object",
+    "data.Columns[]": "object",
+    "data.Columns[].FacetIDs[]": "object",
+    "data.ColumnSpecifications[]": "object"
+  },
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
@@ -4704,6 +4711,21 @@
     "data.ColumnValues[]": "object"
   },
   "osdu:wks:work-product-component--ColumnBasedTable:1.3.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.KeyColumns[]": "object",
+    "data.KeyColumns[].FacetIDs[]": "object",
+    "data.Columns[]": "object",
+    "data.Columns[].FacetIDs[]": "object",
+    "data.ColumnValues[]": "object"
+  },
+  "osdu:wks:work-product-component--ColumnBasedTable:1.4.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",

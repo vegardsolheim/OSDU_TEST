@@ -82,6 +82,7 @@ Schema fragment holding properties common for all datasets.
 | Included by | [File.PRODML.1.1.0](../dataset/File.PRODML.1.1.0.md) | allOf | one |  |
 | Included by | [File.SeismicHistogram.1.1.0](../dataset/File.SeismicHistogram.1.1.0.md) | allOf | one |  |
 | Included by | [File.SeismicLineGeometry.1.1.0](../dataset/File.SeismicLineGeometry.1.1.0.md) | allOf | one |  |
+| Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | allOf | one |  |
 | Included by | [File.WITSML.1.1.0](../dataset/File.WITSML.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Bluware.OpenVDS.1.2.0](../dataset/FileCollection.Bluware.OpenVDS.1.2.0.md) | allOf | one |  |
 | Included by | [FileCollection.EPC.1.0.1](../dataset/FileCollection.EPC.1.0.1.md) | allOf | one |  |

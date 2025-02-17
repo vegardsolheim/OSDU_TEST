@@ -5856,6 +5856,78 @@
       }
     ]
   },
+  "dataset--File.TabularData.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1",
+      "AbstractReferencePropertyType.1.2.0"
+    ],
+    "entity_name": "File.TabularData",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.TabularData:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableTemplateID",
+        "targetEntity": "ColumnBasedTableTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableType",
+        "targetEntity": "ColumnBasedTableType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "dataset--File.WITSML.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -48039,7 +48111,7 @@
       }
     ],
     "superseded_by": "work-product-component--ColumnBasedTable.1.1.0",
-    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.3.0"
+    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.4.0"
   },
   "work-product-component--ColumnBasedTable.1.1.0": {
     "dependencies": [
@@ -48102,7 +48174,7 @@
       }
     ],
     "superseded_by": "work-product-component--ColumnBasedTable.1.2.0",
-    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.3.0"
+    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.4.0"
   },
   "work-product-component--ColumnBasedTable.1.2.0": {
     "dependencies": [
@@ -48165,7 +48237,7 @@
       }
     ],
     "superseded_by": "work-product-component--ColumnBasedTable.1.3.0",
-    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.3.0"
+    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.4.0"
   },
   "work-product-component--ColumnBasedTable.1.3.0": {
     "dependencies": [
@@ -48204,6 +48276,90 @@
         "targetEntity": "AbstractWorkProductComponent.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableType",
+        "targetEntity": "ColumnBasedTableType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableTemplateID",
+        "targetEntity": "ColumnBasedTableTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--ColumnBasedTable.1.4.0",
+    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.4.0"
+  },
+  "work-product-component--ColumnBasedTable.1.4.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractReferencePropertyType.1.2.0"
+    ],
+    "entity_name": "ColumnBasedTable",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ColumnBasedTable:1.4.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "MasterDataID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WorkProductComponentID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       },
       {
         "cardinality": "*",

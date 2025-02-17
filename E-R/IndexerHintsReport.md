@@ -176,6 +176,11 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md)|data.TraceHeaderOverrides[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md)|data.TraceHeaderOverrides[].OverrideByExpressions[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md)|data.BinaryHeaderOverrides[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.TabularData:1.0.0](dataset/File.TabularData.1.0.0.md)|data.KeyColumns[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.TabularData:1.0.0](dataset/File.TabularData.1.0.0.md)|data.KeyColumns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.TabularData:1.0.0](dataset/File.TabularData.1.0.0.md)|data.Columns[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.TabularData:1.0.0](dataset/File.TabularData.1.0.0.md)|data.Columns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--File.TabularData:1.0.0](dataset/File.TabularData.1.0.0.md)|data.ColumnSpecifications[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0](dataset/FileCollection.Bluware.OpenVDS.1.2.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
@@ -2978,6 +2983,19 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.3.0](work-product-component/ColumnBasedTable.1.3.0.md)|data.Columns[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.3.0](work-product-component/ColumnBasedTable.1.3.0.md)|data.Columns[].FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.3.0](work-product-component/ColumnBasedTable.1.3.0.md)|data.ColumnValues[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.KeyColumns[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.KeyColumns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.Columns[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.Columns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.md)|data.ColumnValues[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

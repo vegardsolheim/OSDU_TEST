@@ -15,6 +15,7 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 * Link to &rarr; [Generated Schema ColumnBasedTableTemplate.1.0.0.json](../../Generated/master-data/ColumnBasedTableTemplate.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ColumnBasedTableTemplate.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ColumnBasedTableTemplate.1.0.0.json)
 * Link to &rarr; [Example Record ColumnBasedTableTemplate.1.0.0.json](../../Examples/master-data/ColumnBasedTableTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--ColumnBasedTable:1.*`](../../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -235,6 +236,8 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnBasedTable.1.2.0](../abstract/AbstractColumnBasedTable.1.2.0.md) | ColumnBasedTableTemplateID | one |  |
 | Referred to by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | ColumnBasedTableTemplateID | one |  |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | ColumnBasedTableTemplateID | one |  |
+| Referred to by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | ColumnBasedTableTemplateID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -248,6 +251,7 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

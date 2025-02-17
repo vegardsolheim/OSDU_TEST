@@ -193,6 +193,8 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 | Referred to by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | ColumnBasedTableType | one |  |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | ColumnBasedTableType | one |  |
+| Referred to by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | ColumnBasedTableType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

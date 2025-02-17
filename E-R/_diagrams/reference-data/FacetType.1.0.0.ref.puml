@@ -48,6 +48,8 @@ ColumnBasedTableTemplate  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTableTemplate  →  KeyColumns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetTypeID
+File.TabularData  →  Columns[].FacetIDs[].FacetTypeID
+File.TabularData  →  KeyColumns[].FacetIDs[].FacetTypeID
 GenericProperty  →  FacetIDs[].FacetTypeID
 GeoLabelType  →  FacetIDs[].FacetTypeID
 }
