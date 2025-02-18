@@ -12,8 +12,6 @@ Used to describe the type of name aliases.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AliasNameType.1.xlsx](../../ReferenceValues/Published/AliasNameType.1.xlsx)
-* **Migration Guide (M25.5)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--AliasNameType.1.0.0.md)
-* **Migration Guide (M25.2)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--AliasNameType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--AliasNameType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AliasNameType.1.0.0.md)
 * Link to &rarr; [Authoring Schema AliasNameType.1.0.0.json](../../Authoring/reference-data/AliasNameType.1.0.0.json)
