@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-02-13T11:59:38+00:00 UTC**
+**Youngest commit date for all manifests: 2025-02-18T08:27:24+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -250,7 +250,7 @@ There are some interdependencies between different reference value types, which 
 |NonGasIsotopeComponents:1.0.0|OPEN|Published|11|`08e1c4c5`|Committed|&rarr; [NonGasIsotopeComponents.1.xlsx](../Published/NonGasIsotopeComponents.1.xlsx)|&rarr; [NonGasIsotopeComponents.1.json](reference-data/OPEN/NonGasIsotopeComponents.1.json) [239]|<tt>2025&#8209;02&#8209;09T17:44:00</tt>|
 |OAuth2FlowType:1.0.0|OPEN|Published|5|`56f7c736`|Committed|&rarr; [OAuth2FlowType.1.xlsx](../Published/OAuth2FlowType.1.xlsx)|&rarr; [OAuth2FlowType.1.json](reference-data/OPEN/OAuth2FlowType.1.json) [240]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |OSDUJsonExtensions:1.0.0|FIXED|Published|19|`56f7c736`|Committed|&rarr; [OSDUJsonExtensions.1.xlsx](../Published/OSDUJsonExtensions.1.xlsx)|&rarr; [OSDUJsonExtensions.1.json](reference-data/FIXED/OSDUJsonExtensions.1.json) [241]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
-|OSDURegion:1.0.0|LOCAL|Published|4|`56f7c736`|Committed|&rarr; [OSDURegion.1.xlsx](../Published/OSDURegion.1.xlsx)|&rarr; [OSDURegion.1.json](reference-data/LOCAL/OSDURegion.1.json)<br>merged into<br>&rarr; [ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json](reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json) [0]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
+|OSDURegion:1.0.0|LOCAL|Published|5|`4df70b7c`|Committed|&rarr; [OSDURegion.1.xlsx](../Published/OSDURegion.1.xlsx)|&rarr; [OSDURegion.1.json](reference-data/LOCAL/OSDURegion.1.json)<br>merged into<br>&rarr; [ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json](reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json) [0]|<tt>2025&#8209;02&#8209;18T08:27:24</tt>|
 |ObjectiveType:1.0.0|OPEN|Published|4|`56f7c736`|Committed|&rarr; [ObjectiveType.1.xlsx](../Published/ObjectiveType.1.xlsx)|&rarr; [ObjectiveType.1.json](reference-data/OPEN/ObjectiveType.1.json) [242]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |ObligationType:1.0.1|OPEN|-|20|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Provision_Condition)|&rarr; [ObligationType.1.json](reference-data/OPEN/ObligationType.1.json) [243]|<tt>2023&#8209;10&#8209;19T17:24:12</tt>|
 |OfficeType:1.0.0|OPEN|Authoring|3|`56f7c736`|Committed|&rarr; [OfficeType.1.xlsx](../Authoring/OfficeType.1.xlsx)|&rarr; [OfficeType.1.json](reference-data/OPEN/OfficeType.1.json) [244]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
