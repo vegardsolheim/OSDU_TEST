@@ -82,6 +82,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ElementalMeasurementMethod.1.0.0](../reference-data/ElementalMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [Elements.1.0.0](../reference-data/Elements.1.0.0.md) | allOf | one |  |
 | Included by | [EndFaceEstimationMethod.1.0.0](../reference-data/EndFaceEstimationMethod.1.0.0.md) | allOf | one |  |
+| Included by | [FileCollection.NEMA.DICOM.1.0.0](../dataset/FileCollection.NEMA.DICOM.1.0.0.md) | allOf | one |  |
 | Included by | [FluidPhasesPresent.1.0.0](../reference-data/FluidPhasesPresent.1.0.0.md) | allOf | one |  |
 | Included by | [FluidResistivityMeasurementMethod.1.0.0](../reference-data/FluidResistivityMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [FluidSaturantType.1.0.0](../reference-data/FluidSaturantType.1.0.0.md) | allOf | one |  |

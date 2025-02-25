@@ -1,0 +1,113 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-supported-file-formats": [
+    "DCM"
+  ],
+  "x-osdu-governance-authorities": [
+    "NEMA"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.NEMA.DICOM.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileCollection.NEMA.DICOM",
+  "description": "A file collection dataset schema that captures the metadata information extracted from DICOM `.DCM`  dataset.  The modality of these datasets are primarily Computed Tomography (CT).",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.1.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFileCollection.1.0.1.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Modality": {
+          "type": "string",
+          "description": "Specifies the imaging modality, fixed as \"CT\" for Computed Tomography. Corresponds to DICOM Tag (0008,0060)"
+        },
+        "SliceThickness": {
+          "type": "number",
+          "description": "Thickness of each CT slice in millimetres. Corresponds to DICOM Tag (0018,0050).",
+          "example": 1.25
+        },
+        "PixelSpacing": {
+          "type": "array",
+          "description": "Spacing between pixels in millimetres, typically [row spacing, column spacing]. Corresponds to DICOM Tag (0028,0030).",
+          "example": [
+            0.976,
+            0.976
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "ImageOrientation": {
+          "type": "array",
+          "description": "Direction cosines of the first row and first column, defining image orientation. Corresponds to DICOM Tag (0020,0037).",
+          "example": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "NumberOfImages": {
+          "type": "number",
+          "description": "Total number of images in the series, indicating volume size. Corresponds to DICOM Tag (0020,1002)",
+          "example": 150
+        },
+        "MinPixelValue": {
+          "type": "number",
+          "description": "The minimum pixel intensity value across all images in the series. Corresponds to the lowest Hounsfield Unit (HU) value. Corresponds to DICOM Tag (0028,0106)",
+          "example": -1024
+        },
+        "MaxPixelValue": {
+          "type": "number",
+          "description": "The maximum pixel intensity value across the series, representing the highest HU value. Corresponds to DICOM Tag (0028,0107)",
+          "example": 3071
+        },
+        "MeanPixelValue": {
+          "type": "number",
+          "description": "The average pixel intensity value across all images, providing an overall measure of image brightness or density. Corresponds to DICOM Tag (0028,1052)",
+          "example": 120
+        },
+        "BitsAllocated": {
+          "type": "integer",
+          "description": "Number of bits allocated for each pixel sample. Corresponds to DICOM Tag (0028,0100)",
+          "example": 16
+        },
+        "BitsStored": {
+          "type": "integer",
+          "description": "Number of bits actually used to store each pixel sample. Corresponds to DICOM Tag (0028,0101)",
+          "example": 12
+        },
+        "HighBit": {
+          "type": "integer",
+          "description": "Most significant bit for pixel sample data. Corresponds to DICOM Tag (0028,0102)",
+          "example": 11
+        },
+        "PixelRepresentation": {
+          "type": "integer",
+          "description": "Data representation of pixel samples (0 = unsigned, 1 = signed). Corresponds to DICOM Tag (0028,0103)",
+          "example": 0
+        }
+      }
+    }
+  ]
+}

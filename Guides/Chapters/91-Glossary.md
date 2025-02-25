@@ -1084,6 +1084,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Collection Generic**<br>
   (OSDU entity type **FileCollection.Generic** in group-type dataset) Description: _The generic file collection template._<br>
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Generic](../../E-R/dataset/FileCollection.Generic.1.1.0.md)
+<a name="File-Collection-NEMADICOM"></a>
+* **File Collection NEMADICOM**<br>
+  (OSDU entity type **FileCollection.NEMA.DICOM** in group-type dataset) Description: _A file collection dataset schema that captures the metadata information extracted from DICOM `.DCM`  dataset.  The modality of these datasets are primarily Computed Tomography (CT)._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.NEMA.DICOM](../../E-R/dataset/FileCollection.NEMA.DICOM.1.0.0.md)
 <a name="File-Collection-SEGA"></a>
 * **File Collection SEGA**<br>
   (OSDU entity type **FileCollection.SEGA** in group-type dataset) Description: _A representation for a SEG Format A dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._<br>

@@ -186,6 +186,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0](dataset/FileCollection.Esri.Shape.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.0](dataset/FileCollection.Generic.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.1.0](dataset/FileCollection.Generic.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0](dataset/FileCollection.NEMA.DICOM.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGA:1.0.0](dataset/FileCollection.SEGA.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGA:1.0.0](dataset/FileCollection.SEGA.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGA:1.1.0](dataset/FileCollection.SEGA.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|

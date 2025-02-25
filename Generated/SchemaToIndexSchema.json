@@ -41,6 +41,7 @@
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0": "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
   "osdu:wks:dataset--FileCollection.Generic:1.0.0": "osdu:wks:dataset--FileCollection.Generic:1.1.0",
   "osdu:wks:dataset--FileCollection.Generic:1.1.0": "osdu:wks:dataset--FileCollection.Generic:1.1.0",
+  "osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0": "osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0",
   "osdu:wks:dataset--FileCollection.SEGA:1.0.0": "osdu:wks:dataset--FileCollection.SEGA:1.1.0",
   "osdu:wks:dataset--FileCollection.SEGA:1.1.0": "osdu:wks:dataset--FileCollection.SEGA:1.1.0",
   "osdu:wks:dataset--FileCollection.SEGB:1.0.0": "osdu:wks:dataset--FileCollection.SEGB:1.1.0",

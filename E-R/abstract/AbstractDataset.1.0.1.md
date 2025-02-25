@@ -88,6 +88,7 @@ Schema fragment holding properties common for all datasets.
 | Included by | [FileCollection.EPC.1.0.2](../dataset/FileCollection.EPC.1.0.2.md) | allOf | one |  |
 | Included by | [FileCollection.Esri.Shape.1.1.0](../dataset/FileCollection.Esri.Shape.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Generic.1.1.0](../dataset/FileCollection.Generic.1.1.0.md) | allOf | one |  |
+| Included by | [FileCollection.NEMA.DICOM.1.0.0](../dataset/FileCollection.NEMA.DICOM.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGA.1.1.0](../dataset/FileCollection.SEGA.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGB.1.1.0](../dataset/FileCollection.SEGB.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGD.1.2.0](../dataset/FileCollection.SEGD.1.2.0.md) | allOf | one |  |

@@ -282,6 +282,9 @@
   "osdu:wks:dataset--FileCollection.Generic:1.1.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object"
+  },
   "osdu:wks:dataset--FileCollection.SEGA:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object",
     "data.VectorHeaderMapping[]": "object"

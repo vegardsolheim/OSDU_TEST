@@ -153,7 +153,7 @@ Total number of schemas in this group-type: 1
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 27
+Total number of schemas in this group-type: 28
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
@@ -177,6 +177,7 @@ Total number of schemas in this group-type: 27
 * [FileCollection.EPC.1.0.2](dataset/FileCollection.EPC.1.0.2.md) &mdash; _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._
 * [FileCollection.Esri.Shape.1.1.0](dataset/FileCollection.Esri.Shape.1.1.0.md) &mdash; _A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._
 * [FileCollection.Generic.1.1.0](dataset/FileCollection.Generic.1.1.0.md) &mdash; _The generic file collection template._
+* [FileCollection.NEMA.DICOM.1.0.0](dataset/FileCollection.NEMA.DICOM.1.0.0.md) &mdash; _A file collection dataset schema that captures the metadata information extracted from DICOM `.DCM`  dataset.  The modality of these datasets are primarily Computed Tomography (CT)._
 * [FileCollection.SEGA.1.1.0](dataset/FileCollection.SEGA.1.1.0.md) &mdash; _A representation for a SEG Format A dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._
 * [FileCollection.SEGB.1.1.0](dataset/FileCollection.SEGB.1.1.0.md) &mdash; _A representation for a SEG Format B dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._
 * [FileCollection.SEGD.1.2.0](dataset/FileCollection.SEGD.1.2.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
