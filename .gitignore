@@ -15,6 +15,9 @@ Experiment.py
 /ReferenceValues/Resources/PPDM/Cache/
 /ReferenceValues/Resources/PPDM/ReferenceValueListURLs/
 
+# DDMS Footprint cache
+/_doc/_DDMS/Cache/
+
 # words, which have not passed spell checking
 /Proposals/osdu-spelling.new.dictionary
 osdu-spelling-error-report.txt

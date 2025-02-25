@@ -142,6 +142,21 @@ class SchemaUtilityUnitTest(unittest.TestCase):
                                                key=CreateReferenceValueUpgradeResources.LOOK_UP)
         self.assertEqual(label, '')
 
+    def test_utility_url_retrieve_file(self):
+        url = 'https://refval.ppdm.org/dist/reflists/sheets/Contract_Type_NM_20231019.xlsx'
+        target_path = str(os.path.join(Constants.SCHEMA_ROOT, 'ContractType.1.xlsx'))
+        self.assertFalse(os.path.isfile(target_path))
+        Utility.url_retrieve_file(url, target_path)
+        self.assertTrue(os.path.isfile(target_path))
+        os.remove(target_path)
+        self.assertFalse(os.path.isfile(target_path))
+        url = 'https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/raw/main/docs/rafs_ddms_footprint_v0.28.json'
+        target_path = os.path.basename(url)
+        Utility.url_retrieve_file(url, target_path)
+        self.assertTrue(os.path.isfile(target_path))
+        os.remove(target_path)
+        self.assertFalse(os.path.isfile(target_path))
+
     def test_find_files_in_utility(self):
         files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         self.assertIsNotNone(files)
@@ -285,4 +300,5 @@ class SchemaUtilityUnitTest(unittest.TestCase):
             self.assertIsNotNone(lines)
             self.assertGreater(len(lines), 0)
             Utility.save_md(lines, os.path.join(Constants.SCHEMA_ROOT, *Constants.DDMS_FOOTPRINT_CACHE_FOLDER, wks+'.md'))
-
+            ddms_name = DdmsFootprintInventory.wks_covered_by_ddms(wks)
+            self.assertGreater(len(ddms_name), 0)
