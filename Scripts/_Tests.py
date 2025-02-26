@@ -300,5 +300,5 @@ class SchemaUtilityUnitTest(unittest.TestCase):
             self.assertIsNotNone(lines)
             self.assertGreater(len(lines), 0)
             Utility.save_md(lines, os.path.join(Constants.SCHEMA_ROOT, *Constants.DDMS_FOOTPRINT_CACHE_FOLDER, wks+'.md'))
-            ddms_name = DdmsFootprintInventory.wks_covered_by_ddms(wks)
+            ddms_name = DdmsFootprintInventory.wks_covered_by_ddms_info(wks)
             self.assertGreater(len(ddms_name), 0)

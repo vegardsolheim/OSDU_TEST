@@ -386,7 +386,10 @@ class DdmsFootprintInventory(object):
         return DdmsFootprintInventory.__find_matching_version_key(kind) != ''
 
     @staticmethod
-    def wks_covered_by_ddms(kind: str) -> str:
+    def wks_covered_by_ddms_info(kind: str) -> str:
+        """If a kind is covered by one or more DDMSs, an informative text is returned,
+        starting with a forced line break, which can be used in the domain coverage reports.
+        Otherwise, the returned string is empty ''."""
         ddms_list = []
         matching_wks = DdmsFootprintInventory.__find_matching_version_key(kind)
         if wks_info := DdmsFootprintInventory.__SCHEMA_TO_DDMS.get(matching_wks, {}):

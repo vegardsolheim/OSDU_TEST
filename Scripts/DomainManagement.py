@@ -194,7 +194,7 @@ class EntityDomainAssignments(object):
                     da.group_type__entity_type(),
                     os.path.dirname(path)):
             lines.extend(
-                f'* {self.__LINK.format(da.group_type__entity_type(), kind, description_and_path.get(Constants.RELATIVE_PATH, ""), description_and_path.get(Constants.DESCRIPTION, ""), DdmsFootprintInventory.wks_covered_by_ddms(kind))}'
+                f'* {self.__LINK.format(da.group_type__entity_type(), kind, description_and_path.get(Constants.RELATIVE_PATH, ""), description_and_path.get(Constants.DESCRIPTION, ""), DdmsFootprintInventory.wks_covered_by_ddms_info(kind))}'
                 for kind, description_and_path in kind_path_dict.items()
             )
 
