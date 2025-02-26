@@ -390,6 +390,8 @@ class DdmsFootprintInventory(object):
         """If a kind is covered by one or more DDMSs, an informative text is returned,
         starting with a forced line break, which can be used in the domain coverage reports.
         Otherwise, the returned string is empty ''."""
+        if not DdmsFootprintInventory.__SCHEMA_TO_DDMS:
+            DdmsFootprintInventory()
         ddms_list = []
         matching_wks = DdmsFootprintInventory.__find_matching_version_key(kind)
         if wks_info := DdmsFootprintInventory.__SCHEMA_TO_DDMS.get(matching_wks, {}):
