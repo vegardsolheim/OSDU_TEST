@@ -1,3 +1,6 @@
+#Linux Pycharm wrapper to remove GTK error
+run_osdu.sh
+
 # Python virtualenv
 /venv39/
 
