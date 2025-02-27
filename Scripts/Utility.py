@@ -346,6 +346,7 @@ class Utility(object):
     def url_retrieve_file(url: str, target_file_path: str):
         n = 0
         msg = ''
+        os.makedirs(os.path.dirname(target_file_path), exist_ok=True)
         ssl._create_default_https_context = ssl._create_unverified_context
         while n < 3:
             try:
