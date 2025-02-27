@@ -379,12 +379,23 @@ class OsduSchemaComposer(object):
         self.__group_type_migrations(names)
         for entity, item in self.entity_dependencies.items():
             name = Constants.entity_name_from_entity_version(entity)
-            if versions := names.get(name, []):
+            if versions := self.__superseded_versions(entity, names):
                 superseded = EntityDependencies.kind_by_entity_key(versions[0])
                 if superseded and superseded != item.get(Constants.SYS_KIND, ''):
                     item[Constants.SUPERSEDED_BY_LATEST] = versions[0]
                     if idx := versions.index(entity) if entity in versions else None:
                         item[Constants.SUPERSEDED_BY] = versions[max(idx - 1, 0)]
+
+    @staticmethod
+    def __superseded_versions(entity_version: str, names: dict[str, list[str]]) -> list[str]:
+        result = []
+        gt = entity_version.split(Constants.SEPARATOR_UNESCAPED)[0]
+        name = Constants.entity_name_from_entity_version(entity_version)
+        for e_v in names.get(name, []):
+            e_v_gt = e_v.split(Constants.SEPARATOR_UNESCAPED)[0]
+            if e_v_gt == gt or Constants.group_types_supporting_group_type_migration(gt, e_v_gt):
+                result.append(e_v)
+        return result if len(result) > 1 else []
 
     def __group_type_migrations(self, names):
         for entity, dep in self.entity_dependencies.items():

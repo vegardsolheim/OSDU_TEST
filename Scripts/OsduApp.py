@@ -403,7 +403,7 @@ class NewMilestone(wx.Dialog):
 
 
 class ProposalSelector(wx.Dialog):
-    PATTERN = "^[\w\-\.]+.[0-9]+.[0-9]+.[0-9]+$"
+    PATTERN = "^[\\w\\-\\.]+.[0-9]+.[0-9]+.[0-9]+$"
     VERSION_PATTERN = "^[0-9]+.[0-9]+.[0-9]+$"
     NEW_TYPE = 'NewType'
     UPD_TYPE = 'UpdateType'
@@ -1299,6 +1299,7 @@ class OsduApp(wx.Frame):
     @staticmethod
     def __report_active_entities_preferred(mid):
         PreferredSchemaVersion()
+        DomainDescriptions().report()  # also update the report by linking the to the latest schema versions
 
     @staticmethod
     def __make_all_reference_value_workbook(mid, write_file=True) -> bool:

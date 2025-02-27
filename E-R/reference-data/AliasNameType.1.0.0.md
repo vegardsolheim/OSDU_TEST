@@ -12,7 +12,6 @@ Used to describe the type of name aliases.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AliasNameType.1.xlsx](../../ReferenceValues/Published/AliasNameType.1.xlsx)
-* **Migration Guide (M25.2)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--AliasNameType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--AliasNameType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AliasNameType.1.0.0.md)
 * Link to &rarr; [Authoring Schema AliasNameType.1.0.0.json](../../Authoring/reference-data/AliasNameType.1.0.0.json)
@@ -171,12 +170,6 @@ Used to describe the type of name aliases.
 |UniqueIdentifier|UniqueIdentifier|Unique Identifier|-|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore)|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook ReferenceValues/Published/AliasNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 |WellboreNumber|WellboreNumber|Wellbore Number|-|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook ReferenceValues/Published/AliasNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
-
-# AliasNameType.1.0.0 DDMS Coverage
-
-| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
-|---|---|
-| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -56,9 +56,8 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
-    DDMS_FOOTPRINT_CACHE_FOLDER = ['Examples', 'WorkedExamples', 'Capabilities', 'records']
-    # once the content is really owned by the DDMSs, this can move into a real cache
-    # ['SelfContainedSchemas', 'DdmsFootprintCache']  # ignored in .gitignore
+    DDMS_FOOTPRINT_CACHE_FOLDER = ['_doc', '_DDMS', 'Cache']
+    DDMS_FOOTPRINT_INVENTORY_FILE = os.path.join(SCHEMA_ROOT, '_doc', '_DDMS', 'DdmsFootprintInventory.json')
     CHANGE_LOGS = 'ChangeLogs'
     SCHEMA_UPGRADE_RESOURCES = 'SchemaUpgradeResources'
     SCHEMA_UPGRADE_RESOURCES_FOLDER = str(os.path.join(SCHEMA_ROOT, SCHEMA_UPGRADE_RESOURCES))
@@ -571,6 +570,11 @@ class Constants(object):
     def entity_name_from_entity_version(entity_version: str) -> str:
         parts = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')
         return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
+
+    @staticmethod
+    def group_types_supporting_group_type_migration(group_type1: str, group_type2: str) -> bool:
+        supported = [Constants.MASTER_DATA_GROUP_TYPE, Constants.WPC_GROUP_TYPE]
+        return group_type1 in supported and group_type2 in supported
 
     @staticmethod
     def kind_to_entity_name(kind: str) -> str:

@@ -151,12 +151,6 @@ List of higher level grouping terms for rock and fluid sample analyses that are 
 |GreenCompany.SCAL|GreenCompany.SCAL|GreenCompany&#x27;s SCAL Tag|-|SCAL has a specific meaning for the GreenCompany. It is expected that GreenCompany explains the expected content of Special Core Analysis here in this description. Since the term SCAL is used by other organizations the Code is prefixed by the organization&#x27;s name.|Workbook ReferenceValues/Published/SamplesAnalysisCategoryTag.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
-# SamplesAnalysisCategoryTag.1.0.0 DDMS Coverage
-
-| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
-|---|---|
-| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
-
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
