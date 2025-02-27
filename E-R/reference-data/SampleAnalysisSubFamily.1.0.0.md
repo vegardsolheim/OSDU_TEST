@@ -254,12 +254,6 @@ The lower level of the hierarchy in organising sample analysis data for the purp
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 
 
-# SampleAnalysisSubFamily.1.0.0 DDMS Coverage
-
-| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
-|---|---|
-| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
-
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 

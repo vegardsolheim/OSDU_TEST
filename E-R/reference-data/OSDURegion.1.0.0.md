@@ -143,7 +143,7 @@ Used to describe the OSDU regions.
 |AWSEuropeMilano|AWSEuropeMilano|AWSEuropeMilano|-|Amazon Web Services - European Region for Milano area|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 |AzureAustralia|AzureAustralia|AzureAustralia|-|Microsoft Azure region for Australia|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 |AzureNorthEurope|AzureNorthEurope|AzureNorthEurope|-|Microsoft Azure region for Northern Europe|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|IBMQatar|IBMQatar|IBMOcpQatar|-|IBM region for Qatar|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA No SHA yet.|-|
+|IBMQatar|IBMQatar|IBMOcpQatar|-|IBM region for Qatar|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA 4df70b7c.|2025-02-18T08:27:24+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

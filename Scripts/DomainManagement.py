@@ -5,6 +5,7 @@ from typing import Tuple, Union  # , Self in 3.11
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.DdmsFootprint import DdmsFootprintInventory
 
 
 class DomainConstants(object):
@@ -134,7 +135,7 @@ class EntityDomainAssignments(object):
     __CONSUMED_UNI = 'ConsumedUniversally'
     __SEP = '; '
     __DUPLICATION = ' duplication: '
-    __LINK = '**{}** &mdash; [{}]({})<br>_{}_'
+    __LINK = '**{}** &mdash; [{}]({})<br>_{}_{}'
     __BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---']
 
     def __init__(self):
@@ -193,7 +194,7 @@ class EntityDomainAssignments(object):
                     da.group_type__entity_type(),
                     os.path.dirname(path)):
             lines.extend(
-                f'* {self.__LINK.format(da.group_type__entity_type(), kind, description_and_path.get(Constants.RELATIVE_PATH, ""), description_and_path.get(Constants.DESCRIPTION, ""))}'
+                f'* {self.__LINK.format(da.group_type__entity_type(), kind, description_and_path.get(Constants.RELATIVE_PATH, ""), description_and_path.get(Constants.DESCRIPTION, ""), DdmsFootprintInventory.wks_covered_by_ddms_info(kind))}'
                 for kind, description_and_path in kind_path_dict.items()
             )
 
