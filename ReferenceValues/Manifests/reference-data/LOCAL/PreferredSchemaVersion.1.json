@@ -715,6 +715,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:dataset--FileCollection.NEMA.DICOM:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dataset--FileCollection.NEMA.DICOM major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:dataset--FileCollection.NEMA.DICOM:1\".",
+        "Code": "osdu:wks:dataset--FileCollection.NEMA.DICOM:1",
+        "MinimumKindVersion": "osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0",
+        "PreferredKindVersion": "osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0",
+        "MaximumKindVersion": "osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 8827e7fb.",
+        "CommitDate": "2025-02-25T04:08:10+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:dataset--FileCollection.SEGA:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
