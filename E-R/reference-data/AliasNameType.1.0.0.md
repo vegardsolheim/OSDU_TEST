@@ -171,12 +171,6 @@ Used to describe the type of name aliases.
 |WellboreNumber|WellboreNumber|Wellbore Number|-|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook ReferenceValues/Published/AliasNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
-# AliasNameType.1.0.0 DDMS Coverage
-
-| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
-|---|---|
-| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
-
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 

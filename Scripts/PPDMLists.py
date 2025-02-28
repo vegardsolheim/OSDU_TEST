@@ -175,7 +175,6 @@ class PPDMLists(object):
                 ppdm_dt = PPDMList.ppdm_time_as_utc(lup)
                 if not os.path.isfile(path) or ppdm_dt > self.__last_update:
                     print(f'PPDM Downloading {entity_version}')
-                    os.makedirs(os.path.dirname(path), exist_ok=True)
                     Logger.stage_info_push(f'{os.path.basename(path)}', True)
                     # urllib.request.urlretrieve(url, path)
                     Utility.url_retrieve_file(url, path)

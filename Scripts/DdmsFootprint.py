@@ -1,5 +1,6 @@
 import contextlib
 import json
+import os.path
 import re
 
 from Scripts.Constants import Constants
@@ -227,7 +228,7 @@ def ddms_footprint_content_to_dict(x: DdmsFootprintContent) -> Any:
 class DdmsFootprintInventory(object):
     __SCHEMA_TO_DDMS = {}
     __DDMS_AUTHORITY_TO_SCHEMA = {}
-    __WKS_PATTERN = re.compile(r'^([\w\-\.]+):([\w\-\.]+):([\w\-\.]+):([0-9]+)?\.?([0-9]+)?\.?([0-9]+)?$')
+    __WKS_PATTERN = re.compile(r'^([\w\-\.]+):([\w\-\.]+):([\w\-\.]+):([0-9]+|\*)?\.?([0-9]+|\*)?\.?([0-9]+|\*)?$')
     __WKS_COVERED_BY_DDMS_REPORT_HEADER = \
         ['| DDMS<br>(Domain Data Management Service) | '
          'Content Type Name<br>(If empty, the kind is only used by reference) |',
@@ -235,12 +236,22 @@ class DdmsFootprintInventory(object):
 
     def __init__(self):
         if not DdmsFootprintInventory.__SCHEMA_TO_DDMS or not DdmsFootprintInventory.__DDMS_AUTHORITY_TO_SCHEMA:
+            self.__download()
             self.__load()
 
     @staticmethod
     def reset():
         DdmsFootprintInventory.__SCHEMA_TO_DDMS = {}
         DdmsFootprintInventory.__DDMS_AUTHORITY_TO_SCHEMA = {}
+
+    @staticmethod
+    def __download():
+        inventory = Utility.load_json(Constants.DDMS_FOOTPRINT_INVENTORY_FILE)
+        if inventory and isinstance(inventory, list):
+            for item in inventory:
+                name = os.path.basename(item)
+                target = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.DDMS_FOOTPRINT_CACHE_FOLDER, name))
+                Utility.url_retrieve_file(item, target)
 
     def __load(self):
         capability_files = Utility.find_files(Constants.DDMS_FOOTPRINT_CACHE_FOLDER, Constants.SCHEMA_ROOT)
@@ -301,14 +312,17 @@ class DdmsFootprintInventory(object):
         return result
 
     @staticmethod
-    def __unpack_ddms_info(ddms_info: str) -> str:
+    def __unpack_ddms_info(ddms_info: str, details: bool) -> str:
         info = json.loads(ddms_info)
         name = info.get(Constants.NAME, '')
         version = info.get(Constants.VERSION, '')
         description = info.get(Constants.DESCRIPTION, '')
         url = info.get(Constants.URL, '')
         name = f'[{name}]({url})' if url else name
-        return f'DDMS: {name}, Version: {version}<br>Description: _{description}_'
+        if details:
+            return f'DDMS: {name}, Version: {version}<br>Description: _{description}_'
+        else:
+            return f'DDMS: {name} {version}' if version else f'DDMS: {name}'
 
     @staticmethod
     def __unpack_authority_dict(authority_dict: dict) -> str:
@@ -359,7 +373,7 @@ class DdmsFootprintInventory(object):
         if wks_info := DdmsFootprintInventory.__SCHEMA_TO_DDMS.get(matching_wks, {}):
             cells = []
             for ddms_info, content_types in wks_info.items():
-                cells.append(DdmsFootprintInventory.__unpack_ddms_info(ddms_info))
+                cells.append(DdmsFootprintInventory.__unpack_ddms_info(ddms_info, details=True))
                 rows = DdmsFootprintInventory.__unpack_content_types(content_types)
                 cells.append('<br>'.join(rows))
                 lines.append('| ' + ' | '.join(cells) + ' |')
@@ -370,3 +384,20 @@ class DdmsFootprintInventory(object):
     @staticmethod
     def is_wks_covered_by_ddms(kind: str) -> bool:
         return DdmsFootprintInventory.__find_matching_version_key(kind) != ''
+
+    @staticmethod
+    def wks_covered_by_ddms_info(kind: str) -> str:
+        """If a kind is covered by one or more DDMSs, an informative text is returned,
+        starting with a forced line break, which can be used in the domain coverage reports.
+        Otherwise, the returned string is empty ''."""
+        if not DdmsFootprintInventory.__SCHEMA_TO_DDMS:
+            DdmsFootprintInventory()
+        ddms_list = []
+        matching_wks = DdmsFootprintInventory.__find_matching_version_key(kind)
+        if wks_info := DdmsFootprintInventory.__SCHEMA_TO_DDMS.get(matching_wks, {}):
+            for ddms_info, content_types in wks_info.items():
+                ddms_list.append(DdmsFootprintInventory.__unpack_ddms_info(ddms_info, details=False))
+        if ddms_list:
+            return '<br>' + ', '.join(ddms_list)
+        else:
+            return ''

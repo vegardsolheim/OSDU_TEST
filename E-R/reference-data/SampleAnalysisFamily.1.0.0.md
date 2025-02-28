@@ -179,12 +179,6 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 |Wettability|Wettability|Wettability|-|Wettability is the ability of one fluid to spread on or adhere to (that is, maintain contact with) a solid surface in the presence of other immiscible fluids. Typically, this is measured as water/oil interaction with a rock sample.|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
 
 
-# SampleAnalysisFamily.1.0.0 DDMS Coverage
-
-| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
-|---|---|
-| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
-
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
