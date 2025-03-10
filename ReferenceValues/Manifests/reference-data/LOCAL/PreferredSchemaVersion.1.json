@@ -7437,7 +7437,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--DurationContext:1.0.1",
         "MaximumKindVersion": "osdu:wks:reference-data--DurationContext:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 8d1c1c7d.",
+        "CommitDate": "2025-03-10T11:19:46+00:00"
       }
     },
     {
@@ -12954,7 +12955,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "MaximumKindVersion": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 8d1c1c7d.",
+        "CommitDate": "2025-03-10T11:19:46+00:00"
       }
     },
     {

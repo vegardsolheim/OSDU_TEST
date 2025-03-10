@@ -20,6 +20,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DurationContext:1 | reference-data--DurationContext major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--DurationContext:1". | Changes in PreferredKindVersion, MaximumKindVersion |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ReportingPeriod:1 | reference-data--ReportingPeriod major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--ReportingPeriod:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 
 # Value Spreadsheet and Manifest
 
