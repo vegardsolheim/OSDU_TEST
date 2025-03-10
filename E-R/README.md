@@ -422,7 +422,7 @@ Total number of schemas in this group-type: 522
 * [DrainageCondition.1.0.0](reference-data/DrainageCondition.1.0.0.md) &mdash; _Identifies whether a physical rock sample has been drained of fluid as a part of rock analysis such as triaxial testing._
 * [DrillingActivityClassType.1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) &mdash; _The type of drilling activity classes_
 * [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
-* [DurationContext.1.0.0](reference-data/DurationContext.1.0.0.md) &mdash; _The explicit duration of activity within a nominal reporting period._
+* [DurationContext.1.0.1](reference-data/DurationContext.1.0.1.md) &mdash; _The explicit duration within a nominal reporting period._ **(PPDM governed)**
 * [EdsExternalProcessType.1.0.0](reference-data/EdsExternalProcessType.1.0.0.md) &mdash; _Type of processing applied by external data source ingestion system._
 * [ElementalAnalysisMethod.1.0.0](reference-data/ElementalAnalysisMethod.1.0.0.md) &mdash; _The technique used to detect an element in a specimen._
 * [ElementalMeasurementMethod.1.0.0](reference-data/ElementalMeasurementMethod.1.0.0.md) &mdash; _The list of methods used to quantify elemental concentrations._
@@ -598,7 +598,7 @@ Total number of schemas in this group-type: 522
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
 * [ReferenceDataIndexTemplate.1.0.0](reference-data/ReferenceDataIndexTemplate.1.0.0.md) &mdash; _The formal indexing schema for all reference-data entities, which do not contain any individual properties. ReferenceDataIndexTemplate is not supposed to be populated with reference values. No manifest is provided by OSDU._
 * [ReferenceValueUpgradeLookUp.2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
-* [ReportingPeriod.1.0.0](reference-data/ReportingPeriod.1.0.0.md) &mdash; _The time period covered by a production value record. Examples include Day, Month, Year._
+* [ReportingPeriod.1.0.1](reference-data/ReportingPeriod.1.0.1.md) &mdash; _A time interval associated with a numeric value for production reporting purposes._ **(PPDM governed)**
 * [RepresentationRole.1.0.0](reference-data/RepresentationRole.1.0.0.md) &mdash; _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._
 * [RepresentationType.1.0.0](reference-data/RepresentationType.1.0.0.md) &mdash; _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._
 * [ReservoirDriveMechanismType.1.0.0](reference-data/ReservoirDriveMechanismType.1.0.0.md) &mdash; _A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery._

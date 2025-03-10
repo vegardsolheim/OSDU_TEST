@@ -25,7 +25,6 @@
 * [Content change in osdu:wks:reference-data--CellShapeType:1.0.0](reference-data--CellShapeType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ColumnShapeType:1.0.0](reference-data--ColumnShapeType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0](reference-data--DiscoverabilityBySearch.1.0.0.md)
-* [Content change in osdu:wks:reference-data--DurationContext:1.0.0](reference-data--DurationContext.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ExistenceKind:1.0.0](reference-data--ExistenceKind.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0](reference-data--ExternalUnitOfMeasure.1.0.0.md)
 * [Content change in osdu:wks:reference-data--FluidPropertyName:1.0.0](reference-data--FluidPropertyName.1.0.0.md)
