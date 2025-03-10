@@ -1,0 +1,5 @@
+{
+  "{{NAMESPACE}}:reference-data--DurationContext:Calendar%20Days:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--DurationContext:CalendarDays:"
+  }
+}

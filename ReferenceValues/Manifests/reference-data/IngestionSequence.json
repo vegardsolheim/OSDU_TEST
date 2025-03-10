@@ -834,10 +834,10 @@
     "LastCommitDate": "2024-02-17T16:50:07+00:00"
   },
   {
-    "kind": "reference-data--DurationContext:1.0.0",
+    "kind": "reference-data--DurationContext:1.0.1",
     "Key": "DurationContext.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DurationContext.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-03-03T16:51:43+00:00"
   },
   {
     "kind": "reference-data--EdsExternalProcessType:1.0.0",
@@ -1719,7 +1719,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-02-12T11:26:38+00:00"
+    "LastCommitDate": "2025-03-10T10:36:09+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1824,10 +1824,10 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--ReportingPeriod:1.0.0",
+    "kind": "reference-data--ReportingPeriod:1.0.1",
     "Key": "ReportingPeriod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReportingPeriod.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-03-03T21:33:08+00:00"
   },
   {
     "kind": "reference-data--RepresentationRole:1.0.0",
@@ -2193,13 +2193,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-02-11T12:07:39+00:00"
+    "LastCommitDate": "2025-03-10T10:36:09+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-02-11T12:07:39+00:00"
+    "LastCommitDate": "2025-03-10T10:36:09+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3045,6 +3045,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-02-12T11:23:50+00:00"
+    "LastCommitDate": "2025-03-10T10:36:09+00:00"
   }
 ]

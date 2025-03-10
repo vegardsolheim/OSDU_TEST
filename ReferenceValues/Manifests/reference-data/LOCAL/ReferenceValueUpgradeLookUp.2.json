@@ -1005,6 +1005,57 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:DurationContext",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DurationContext",
+        "Description": "Reference value upgrade look-up table and usage references for DurationContext.",
+        "Code": "DurationContext",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--DurationContext:Calendar%20Days:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DurationContext:CalendarDays:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
+            {
+              "Path": "data.DurationContextIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.1.0": [
+            {
+              "Path": "data.DurationContextIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 1a64d7fe.",
+        "CommitDate": "2025-03-10T10:36:09+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:FacetRole",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
       "acl": {
@@ -18652,6 +18703,81 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:ReportingPeriod",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReportingPeriod",
+        "Description": "Reference value upgrade look-up table and usage references for ReportingPeriod.",
+        "Code": "ReportingPeriod",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:CU:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Cumulative:"
+          },
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:DY:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Day:"
+          },
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:FQ:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:FiscalQuarter:"
+          },
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:FY:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:FiscalYear:"
+          },
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:HR:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Hour:"
+          },
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:MO:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Month:"
+          },
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:QT:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Quarter:"
+          },
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:WK:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Week:"
+          },
+          "{{NAMESPACE}}:reference-data--ReportingPeriod:YR:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Year:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
+            {
+              "Path": "data.NominalPeriodIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.1.0": [
+            {
+              "Path": "data.NominalPeriodIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 1a64d7fe.",
+        "CommitDate": "2025-03-10T10:36:09+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:ReservoirStatusType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
       "acl": {
@@ -22070,6 +22196,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DurationContext:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -23695,6 +23829,14 @@
             }
           ],
           "osdu:wks:reference-data--ReportingPeriod:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReportingPeriod:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -27791,8 +27933,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fb1d30d9.",
-        "CommitDate": "2025-02-12T11:23:50+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 1a64d7fe.",
+        "CommitDate": "2025-03-10T10:36:09+00:00"
       }
     },
     {
@@ -31021,6 +31163,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DurationContext:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -32646,6 +32796,14 @@
             }
           ],
           "osdu:wks:reference-data--ReportingPeriod:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReportingPeriod:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -36742,8 +36900,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fb1d30d9.",
-        "CommitDate": "2025-02-12T11:23:50+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 1a64d7fe.",
+        "CommitDate": "2025-03-10T10:36:09+00:00"
       }
     },
     {
@@ -39963,6 +40121,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DurationContext:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -41588,6 +41754,14 @@
             }
           ],
           "osdu:wks:reference-data--ReportingPeriod:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReportingPeriod:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -45684,8 +45858,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fb1d30d9.",
-        "CommitDate": "2025-02-12T11:23:50+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 1a64d7fe.",
+        "CommitDate": "2025-03-10T10:36:09+00:00"
       }
     },
     {
