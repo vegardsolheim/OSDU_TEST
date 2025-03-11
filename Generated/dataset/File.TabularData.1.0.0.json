@@ -143,6 +143,12 @@
                 "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
               }
             },
+            "ColumnNamesInFirstRow": {
+              "type": "boolean",
+              "title": "Column Names In First Row",
+              "description": "If set to true, the first row contains the ColumnName values.",
+              "example": false
+            },
             "ColumnSpecifications": {
               "type": "array",
               "title": "Column Specifications",
@@ -198,6 +204,12 @@
               "type": "integer",
               "title": "Number of Rows to skip",
               "description": "Sometimes the data file contains header records, which do not contain row data. NumberOfRowsToSkip avoids parsing header rows as data rows. If absent, the default value is 0."
+            },
+            "NumberOfLinesPerRow": {
+              "type": "integer",
+              "title": "Number of Lines per Row",
+              "description": "If a table row is represented by multiple lines in the dataset, NumberOfLinesPerRow indicates how many lines have to be parsed to fill a complete row in the table. Default is 1.",
+              "example": 1
             }
           },
           "title": "IndividualProperties"

@@ -140,6 +140,7 @@ The time period covered by a production value record. Examples include Day, Mont
 
 # Reference Values for ReportingPeriod
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ReportingPeriod:1.0.1`.
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.

@@ -103,6 +103,7 @@
         "ColumnName": "Dip"
       }
     ],
+    "ColumnNamesInFirstRow": false,
     "ColumnSpecifications": [
       {
         "ColumnName": "Example Column Name",
@@ -114,6 +115,7 @@
     ],
     "ColumnSeparator": ",",
     "NumberOfRowsToSkip": 2,
+    "NumberOfLinesPerRow": 1,
     "ExtensionProperties": {}
   }
 }

@@ -141,6 +141,7 @@ The explicit duration of activity within a nominal reporting period.
 
 # Reference Values for DurationContext
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--DurationContext:1.0.1`.
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
