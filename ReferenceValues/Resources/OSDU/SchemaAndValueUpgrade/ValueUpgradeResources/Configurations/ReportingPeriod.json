@@ -1,0 +1,29 @@
+{
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:CU:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Cumulative:"
+  },
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:DY:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Day:"
+  },
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:FQ:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:FiscalQuarter:"
+  },
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:FY:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:FiscalYear:"
+  },
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:HR:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Hour:"
+  },
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:MO:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Month:"
+  },
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:QT:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Quarter:"
+  },
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:WK:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Week:"
+  },
+  "{{NAMESPACE}}:reference-data--ReportingPeriod:YR:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReportingPeriod:Year:"
+  }
+}

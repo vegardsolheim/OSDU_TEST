@@ -904,8 +904,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
 <a name="Duration-Context"></a>
 * **Duration Context**<br>
-  (OSDU entity type **DurationContext** in group-type reference-data) Description: _The explicit duration of activity within a nominal reporting period._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DurationContext](../../E-R/reference-data/DurationContext.1.0.0.md)
+  (OSDU entity type **DurationContext** in group-type reference-data) Description: _The explicit duration within a nominal reporting period._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DurationContext](../../E-R/reference-data/DurationContext.1.0.1.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -2388,8 +2388,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _Schema Usage Guide:_ [6.4 How to form Relationships](06-LifecycleProperties.md#64-how-to-form-relationships), [Appendix D.3.2 `x-osdu-relationship` - Relationship Decorators](93-OSDU-Schemas.md#appendix-d32-x-osdu-relationship-relationship-decorators)
 <a name="Reporting-Period"></a>
 * **Reporting Period**<br>
-  (OSDU entity type **ReportingPeriod** in group-type reference-data) Description: _The time period covered by a production value record. Examples include Day, Month, Year._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ReportingPeriod](../../E-R/reference-data/ReportingPeriod.1.0.0.md)
+  (OSDU entity type **ReportingPeriod** in group-type reference-data) Description: _A time interval associated with a numeric value for production reporting purposes._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReportingPeriod](../../E-R/reference-data/ReportingPeriod.1.0.1.md)
 <a name="Representation-Role"></a>
 * **Representation Role**<br>
   (OSDU entity type **RepresentationRole** in group-type reference-data) Description: _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._<br>

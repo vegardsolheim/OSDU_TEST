@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 418 configurations defined.
+There are 420 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -183,6 +183,7 @@ There are 418 configurations defined.
 |[osdu:wks:reference-data--DataQualityRule:1.1.0](reference-data/DataQualityRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data/DataQualityRuleSet.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DocumentType:1.0.1](reference-data/DocumentType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--DurationContext:1.0.1](reference-data/DurationContext.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FacetRole:1.1.0](reference-data/FacetRole.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--FlowTestType:1.0.1](reference-data/FlowTestType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.json)|_Default_|
@@ -212,6 +213,7 @@ There are 418 configurations defined.
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|**Customized**|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)|_Default_|
+|[osdu:wks:reference-data--ReportingPeriod:1.0.1](reference-data/ReportingPeriod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReservoirSegmentType:1.0.1](reference-data/ReservoirSegmentType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReservoirStatusType:1.0.1](reference-data/ReservoirStatusType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReservoirType:1.0.1](reference-data/ReservoirType.1.0.1.json)|_Default_|

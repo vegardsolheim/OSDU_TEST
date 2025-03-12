@@ -17000,14 +17000,14 @@
       },
       "data": {
         "Name": "DurationContext",
-        "Description": "The explicit duration of activity within a nominal reporting period.",
+        "Description": "The explicit duration within a nominal reporting period.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DurationContext.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DurationContext:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DurationContext.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--DurationContext:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -17037,14 +17037,14 @@
       },
       "data": {
         "Name": "DurationContext.1",
-        "Description": "The explicit duration of activity within a nominal reporting period.",
+        "Description": "The explicit duration within a nominal reporting period.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DurationContext.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DurationContext:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DurationContext.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--DurationContext:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -30103,14 +30103,14 @@
       },
       "data": {
         "Name": "ReportingPeriod",
-        "Description": "The time period covered by a production value record. Examples include Day, Month, Year.",
+        "Description": "A time interval associated with a numeric value for production reporting purposes.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReportingPeriod.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReportingPeriod.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "Energistics"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -30140,14 +30140,14 @@
       },
       "data": {
         "Name": "ReportingPeriod.1",
-        "Description": "The time period covered by a production value record. Examples include Day, Month, Year.",
+        "Description": "A time interval associated with a numeric value for production reporting purposes.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReportingPeriod.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReportingPeriod.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "Energistics"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
