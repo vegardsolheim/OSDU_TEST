@@ -17,7 +17,7 @@ Total number of PPDM governed reference value lists: 61.
 * [CorePreservationType.1.0.1](reference-data/CorePreservationType.1.0.1.md) &mdash; _The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [DocumentType.1.0.1](reference-data/DocumentType.1.0.1.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._
-* [DurationContext.1.0.0](reference-data/DurationContext.1.0.0.md) &mdash; _The explicit duration of activity within a nominal reporting period._
+* [DurationContext.1.0.1](reference-data/DurationContext.1.0.1.md) &mdash; _The explicit duration within a nominal reporting period._
 * [FacilityStateType.1.0.0](reference-data/FacilityStateType.1.0.0.md) &mdash; _Life Cycle [Facility State Type] is a set of major phases that are significant to regulators and/or business stakeholders. Life Cycle may apply to a well or its components [or other facility]._
 * [FlowTestType.1.0.1](reference-data/FlowTestType.1.0.1.md) &mdash; _A test of flow rate, pressure and fluids to determine the capability of a well._
 * [GrainDensityMeasurementType.1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.md) &mdash; _The type of measurement used to calculate the mass of solid material within a sample relative to the volume of the sample._
@@ -36,7 +36,7 @@ Total number of PPDM governed reference value lists: 61.
 * [ProspectType.1.1.0](reference-data/ProspectType.1.1.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
 * [QualitativeSpatialAccuracyType.1.0.1](reference-data/QualitativeSpatialAccuracyType.1.0.1.md) &mdash; _The level of confidence that the spatial feature is correctly located._
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._
-* [ReportingPeriod.1.0.0](reference-data/ReportingPeriod.1.0.0.md) &mdash; _The time period covered by a production value record. Examples include Day, Month, Year._
+* [ReportingPeriod.1.0.1](reference-data/ReportingPeriod.1.0.1.md) &mdash; _A time interval associated with a numeric value for production reporting purposes._
 * [ReservoirType.1.0.1](reference-data/ReservoirType.1.0.1.md) &mdash; _A general kind of reservoir based on the business or technical requirement._
 * [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._
 * [SaturationMethodType.1.0.1](reference-data/SaturationMethodType.1.0.1.md) &mdash; _The method used to measure water saturation in routine core analysis._

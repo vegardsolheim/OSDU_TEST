@@ -426,6 +426,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--DrillingActivityClassType:1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DrillingReasonType:1.0.0](reference-data/DrillingReasonType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DurationContext:1.0.0](reference-data/DurationContext.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--DurationContext:1.0.1](reference-data/DurationContext.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--EdsExternalProcessType:1.0.0](reference-data/EdsExternalProcessType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0](reference-data/ElementalAnalysisMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0](reference-data/ElementalMeasurementMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -631,6 +632,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReportingPeriod:1.0.0](reference-data/ReportingPeriod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--ReportingPeriod:1.0.1](reference-data/ReportingPeriod.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--RepresentationRole:1.0.0](reference-data/RepresentationRole.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--RepresentationType:1.0.0](reference-data/RepresentationType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0](reference-data/ReservoirDriveMechanismType.1.0.0.md) |  - | data.Name | No location defined in schema|

@@ -79,6 +79,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [DesaturationMethod.1.0.0](../reference-data/DesaturationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [DisplacedFluidType.1.0.0](../reference-data/DisplacedFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [DrainageCondition.1.0.0](../reference-data/DrainageCondition.1.0.0.md) | allOf | one |  |
+| Included by | [DurationContext.1.0.1](../reference-data/DurationContext.1.0.1.md) | allOf | one |  |
 | Included by | [ElementalAnalysisMethod.1.0.0](../reference-data/ElementalAnalysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ElementalMeasurementMethod.1.0.0](../reference-data/ElementalMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [Elements.1.0.0](../reference-data/Elements.1.0.0.md) | allOf | one |  |
@@ -99,6 +100,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [NonGasIsotopeComponents.1.0.0](../reference-data/NonGasIsotopeComponents.1.0.0.md) | allOf | one |  |
 | Included by | [PermeabilityMeasurementMethod.1.0.0](../reference-data/PermeabilityMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [PHMeasurementMethod.1.0.0](../reference-data/PHMeasurementMethod.1.0.0.md) | allOf | one |  |
+| Included by | [ReportingPeriod.1.0.1](../reference-data/ReportingPeriod.1.0.1.md) | allOf | one |  |
 | Included by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | allOf | one |  |
 | Included by | [SampleImageBeamType.1.0.0](../reference-data/SampleImageBeamType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleImageColourSpace.1.0.0](../reference-data/SampleImageColourSpace.1.0.0.md) | allOf | one |  |

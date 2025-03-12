@@ -276,3 +276,72 @@
 |4D|2024-11-12|PPDM work group revised definition|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--DurationContext:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|CalendarDays|2025-02-21|Revised definition and added comment| |
+|Calendar%20Days|2025-02-21|-|CalendarDays|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ReportingPeriod:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Cumulative|2025-01-31|Correction to NAME 4 code| |
+|Day|2025-01-31|Correction to NAME 4 code, added alias| |
+|FiscalQuarter|2025-01-31|Correction to NAME 4 code| |
+|FiscalQuarterToDate|2025-01-31|New Value| |
+|FiscalYear|2025-01-31|Correction to NAME 4 code| |
+|FiscalYearToDate|2025-01-31|New Value| |
+|Hour|2025-01-31|Correction to NAME 4 code, added alias| |
+|Month|2025-01-31|Correction to NAME 4 code, added alias| |
+|MonthToDate|2025-01-31|New Value| |
+|Quarter|2025-01-31|Correction to NAME 4 code, added alias| |
+|QuarterToDate|2025-01-31|New Value| |
+|Week|2025-01-31|Correction to NAME 4 code, added alias| |
+|Year|2025-01-31|Correction to NAME 4 code, added alias| |
+|YearToDate|2025-01-31|New Value| |
+|CU|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Cumulative|
+|DY|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Day|
+|FQ|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|FiscalQuarter|
+|FY|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|FiscalYear|
+|HR|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Hour|
+|MO|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Month|
+|QT|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Quarter|
+|WK|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Week|
+|YR|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Year|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ReportingPeriod:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Cumulative|2025-01-31|Correction to NAME 4 code| |
+|Day|2025-01-31|Correction to NAME 4 code, added alias| |
+|FiscalQuarter|2025-01-31|Correction to NAME 4 code| |
+|FiscalQuarterToDate|2025-01-31|New Value| |
+|FiscalYear|2025-01-31|Correction to NAME 4 code| |
+|FiscalYearToDate|2025-01-31|New Value| |
+|Hour|2025-01-31|Correction to NAME 4 code, added alias| |
+|Month|2025-01-31|Correction to NAME 4 code, added alias| |
+|MonthToDate|2025-01-31|New Value| |
+|Quarter|2025-01-31|Correction to NAME 4 code, added alias| |
+|QuarterToDate|2025-01-31|New Value| |
+|Week|2025-01-31|Correction to NAME 4 code, added alias| |
+|Year|2025-01-31|Correction to NAME 4 code, added alias| |
+|YearToDate|2025-01-31|New Value| |
+|CU|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Cumulative|
+|DY|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Day|
+|FQ|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|FiscalQuarter|
+|FY|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|FiscalYear|
+|HR|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Hour|
+|MO|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Month|
+|QT|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Quarter|
+|WK|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Week|
+|YR|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Year|
+
+[Back to TOC](#TOC)

@@ -261,7 +261,7 @@ Total number of schemas in this group-type: 120
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 85
+Total number of schemas in this group-type: 87
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -283,6 +283,7 @@ Total number of schemas in this group-type: 85
 * [DataQualityRule.1.0.0](reference-data/DataQualityRule.1.0.0.md) &mdash; _A reference value describing a data quality rule._
 * [DataQualityRuleSet.1.0.0](reference-data/DataQualityRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_
 * [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._
+* [DurationContext.1.0.0](reference-data/DurationContext.1.0.0.md) &mdash; _The explicit duration of activity within a nominal reporting period._
 * [FacetRole.1.0.0](reference-data/FacetRole.1.0.0.md) &mdash; _The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate._
 * [FlowTestType.1.0.0](reference-data/FlowTestType.1.0.0.md) &mdash; _The method used to produce an instance of a flow test record_
 * [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
@@ -312,6 +313,7 @@ Total number of schemas in this group-type: 85
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [QualityDataRuleSet.2.0.0](reference-data/QualityDataRuleSet.2.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
+* [ReportingPeriod.1.0.0](reference-data/ReportingPeriod.1.0.0.md) &mdash; _The time period covered by a production value record. Examples include Day, Month, Year._
 * [ReservoirSegmentType.1.0.0](reference-data/ReservoirSegmentType.1.0.0.md) &mdash; _List of brief reservoir segment description such as intent/purpose/use_
 * [ReservoirStatusType.1.0.0](reference-data/ReservoirStatusType.1.0.0.md) &mdash; _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._
 * [ReservoirType.1.0.0](reference-data/ReservoirType.1.0.0.md) &mdash; _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._

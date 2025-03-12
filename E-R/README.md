@@ -153,7 +153,7 @@ Total number of schemas in this group-type: 1
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 28
+Total number of schemas in this group-type: 27
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
@@ -172,7 +172,6 @@ Total number of schemas in this group-type: 28
 * [File.PRODML.1.1.0](dataset/File.PRODML.1.1.0.md) &mdash; _A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions._
 * [File.SeismicHistogram.1.1.0](dataset/File.SeismicHistogram.1.1.0.md) &mdash; _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._
 * [File.SeismicLineGeometry.1.1.0](dataset/File.SeismicLineGeometry.1.1.0.md) &mdash; _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._
-* [File.TabularData.1.0.0](dataset/File.TabularData.1.0.0.md) &mdash; _A dataset record representing tabular data. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Each data row contains all columns. Column metadata are_
 * [File.WITSML.1.1.0](dataset/File.WITSML.1.1.0.md) &mdash; _Schema describing a WITSML file resource._
 * [FileCollection.Bluware.OpenVDS.1.2.0](dataset/FileCollection.Bluware.OpenVDS.1.2.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
 * [FileCollection.EPC.1.0.2](dataset/FileCollection.EPC.1.0.2.md) &mdash; _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._
@@ -423,7 +422,7 @@ Total number of schemas in this group-type: 522
 * [DrainageCondition.1.0.0](reference-data/DrainageCondition.1.0.0.md) &mdash; _Identifies whether a physical rock sample has been drained of fluid as a part of rock analysis such as triaxial testing._
 * [DrillingActivityClassType.1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) &mdash; _The type of drilling activity classes_
 * [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
-* [DurationContext.1.0.0](reference-data/DurationContext.1.0.0.md) &mdash; _The explicit duration of activity within a nominal reporting period._ **(PPDM governed)**
+* [DurationContext.1.0.1](reference-data/DurationContext.1.0.1.md) &mdash; _The explicit duration within a nominal reporting period._ **(PPDM governed)**
 * [EdsExternalProcessType.1.0.0](reference-data/EdsExternalProcessType.1.0.0.md) &mdash; _Type of processing applied by external data source ingestion system._
 * [ElementalAnalysisMethod.1.0.0](reference-data/ElementalAnalysisMethod.1.0.0.md) &mdash; _The technique used to detect an element in a specimen._
 * [ElementalMeasurementMethod.1.0.0](reference-data/ElementalMeasurementMethod.1.0.0.md) &mdash; _The list of methods used to quantify elemental concentrations._
@@ -599,7 +598,7 @@ Total number of schemas in this group-type: 522
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
 * [ReferenceDataIndexTemplate.1.0.0](reference-data/ReferenceDataIndexTemplate.1.0.0.md) &mdash; _The formal indexing schema for all reference-data entities, which do not contain any individual properties. ReferenceDataIndexTemplate is not supposed to be populated with reference values. No manifest is provided by OSDU._
 * [ReferenceValueUpgradeLookUp.2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
-* [ReportingPeriod.1.0.0](reference-data/ReportingPeriod.1.0.0.md) &mdash; _The time period covered by a production value record. Examples include Day, Month, Year._ **(PPDM governed)**
+* [ReportingPeriod.1.0.1](reference-data/ReportingPeriod.1.0.1.md) &mdash; _A time interval associated with a numeric value for production reporting purposes._ **(PPDM governed)**
 * [RepresentationRole.1.0.0](reference-data/RepresentationRole.1.0.0.md) &mdash; _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._
 * [RepresentationType.1.0.0](reference-data/RepresentationType.1.0.0.md) &mdash; _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._
 * [ReservoirDriveMechanismType.1.0.0](reference-data/ReservoirDriveMechanismType.1.0.0.md) &mdash; _A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery._
@@ -837,7 +836,7 @@ Total number of schemas in this group-type: 79
 * [AquiferInterpretation.1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [CementJob.1.3.0](work-product-component/CementJob.1.3.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [CollaborationProjectCollection.1.0.0](work-product-component/CollaborationProjectCollection.1.0.0.md) &mdash; _A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement"._
-* [ColumnBasedTable.1.4.0](work-product-component/ColumnBasedTable.1.4.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
+* [ColumnBasedTable.1.3.0](work-product-component/ColumnBasedTable.1.3.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.2.0.0](work-product-component/DataQuality.2.0.0.md) &mdash; _This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
 * [DataQualitySummary.1.0.0](work-product-component/DataQualitySummary.1.0.0.md) &mdash; _This is used to store the latest summary of data quality evaluation results for each RuleSet and is associated by reference to a work product component or master data object. Only 1 DataQualitySummary per WPC/Master Object_
 * [Document.1.3.0](work-product-component/Document.1.3.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._

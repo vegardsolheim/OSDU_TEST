@@ -3085,6 +3085,9 @@
   "osdu:wks:reference-data--DurationContext:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DurationContext:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3714,6 +3717,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReportingPeriod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReportingPeriod:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RepresentationRole:1.0.0": {

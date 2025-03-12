@@ -2383,3 +2383,9 @@ AbstractCommonResources.1.0.1 is included. All example records are changed to dr
 # Milestone M25.5 Tag v0.28.5
 
 Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-2025-02-14.md).
+
+1. **Production Accounting**<br>
+   Two reference value types changed governance from OSDU to PPDM requiring a schema version patch. Some values 
+   originally published by OSDU are superseded. Details are documented in:
+   1. [`osdu:wks:reference-data--DurationContext:1.0.1`](../Guides/MigrationGuides/M25.5/reference-data--DurationContext.1.0.0.md) 
+   2. [`osdu:wks:reference-data--ReportingPeriod:1.0.1`](../Guides/MigrationGuides/M25.5/reference-data--ReportingPeriod.1.0.0.md)
