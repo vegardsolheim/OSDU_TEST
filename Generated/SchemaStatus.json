@@ -1171,6 +1171,7 @@
   "osdu:wks:work-product-component--SeismicTraceData:1.4.0": "PUBLISHED",
   "osdu:wks:work-product-component--SeismicTraceData:1.5.0": "PUBLISHED",
   "osdu:wks:work-product-component--SeismicTraceData:1.5.1": "PUBLISHED",
+  "osdu:wks:work-product-component--SeismicTraceData:1.6.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--SoilGasMonitoring:1.0.0": "PUBLISHED",
   "osdu:wks:work-product-component--SoilGasMonitoring:1.1.0": "PUBLISHED",
   "osdu:wks:work-product-component--StimulationJob:1.0.0": "PUBLISHED",

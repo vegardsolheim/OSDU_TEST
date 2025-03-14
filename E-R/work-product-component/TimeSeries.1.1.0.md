@@ -251,6 +251,7 @@ Stores an ordered list of times, for example used for time-dependent properties 
 | Referred to by | [SeismicTraceData.1.4.0](SeismicTraceData.1.4.0.md) | TimeLapse.TimeSeriesID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](SeismicTraceData.1.5.0.md) | TimeLapse.TimeSeriesID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](SeismicTraceData.1.5.1.md) | TimeLapse.TimeSeriesID | one |  |
+| Referred to by | [SeismicTraceData.1.6.0](SeismicTraceData.1.6.0.md) | TimeLapse.TimeSeriesID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

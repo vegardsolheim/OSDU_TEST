@@ -180,6 +180,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [SeismicLineGeometry.1.2.0](../work-product-component/SeismicLineGeometry.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | allOf | one |  |
+| Included by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | allOf | one |  |
 | Included by | [SoilGasMonitoring.1.1.0](../work-product-component/SoilGasMonitoring.1.1.0.md) | allOf | one |  |
 | Included by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | allOf | one |  |
 | Included by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | allOf | one |  |

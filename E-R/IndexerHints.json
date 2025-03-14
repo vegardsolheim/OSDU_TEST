@@ -6454,6 +6454,20 @@
     "data.StackAzimuthRanges[]": "object",
     "data.StackOffsetRanges[]": "object"
   },
+  "osdu:wks:work-product-component--SeismicTraceData:1.6.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.ProcessingParameters[]": "object",
+    "data.StackAngleRanges[]": "object",
+    "data.StackAzimuthRanges[]": "object",
+    "data.StackOffsetRanges[]": "object"
+  },
   "osdu:wks:work-product-component--SoilGasMonitoring:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
