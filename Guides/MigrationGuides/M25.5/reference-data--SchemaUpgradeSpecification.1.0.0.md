@@ -21,6 +21,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--SchemaUpgradeSpecif
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--DurationContext:1.0.1 | osdu:wks:reference-data--DurationContext:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--DurationContext:1.0.0 to osdu:wks:reference-data--DurationContext:1.0.1 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ReportingPeriod:1.0.1 | osdu:wks:reference-data--ReportingPeriod:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--ReportingPeriod:1.0.0 to osdu:wks:reference-data--ReportingPeriod:1.0.1 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0 | osdu:wks:work-product-component--SeismicTraceData:1.6.0 | Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--SeismicTraceData:1.5.1 to osdu:wks:work-product-component--SeismicTraceData:1.6.0 | Value added. |
 
 # Value Spreadsheet and Manifest
 

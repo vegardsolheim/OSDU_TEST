@@ -8207,8 +8207,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--DurationContext:1.0.0",
         "TargetKind": "osdu:wks:reference-data--DurationContext:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 1a64d7fe.",
-        "CommitDate": "2025-03-10T10:36:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA c16ecbfc.",
+        "CommitDate": "2025-03-14T04:49:07+00:00"
       }
     },
     {
@@ -9620,8 +9620,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
         "TargetKind": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 1a64d7fe.",
-        "CommitDate": "2025-03-10T10:36:09+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA c16ecbfc.",
+        "CommitDate": "2025-03-14T04:49:07+00:00"
       }
     },
     {
@@ -17070,6 +17070,53 @@
         "TargetKind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA f0648c6b.",
         "CommitDate": "2024-11-15T08:41:24+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--SeismicTraceData:1.5.1 to osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+        "Code": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--SeismicTraceData:1\\.6\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "TargetKind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA c16ecbfc.",
+        "CommitDate": "2025-03-14T04:49:07+00:00"
       }
     },
     {

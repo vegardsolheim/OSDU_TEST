@@ -11,14 +11,7 @@ Changes between [osdu:wks:work-product-component--SeismicTraceData:1.5.1](../../
 
 # Schema Changes
 
-|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
-|-----|-----|-----|-----|-----|
-|data.TraceCount|integer|Trace Count|How many traces are in the volume|Changes in: Pattern, Format|
-
-[Back to TOC](#TOC)
-
----
-
+**_No Schema Changes._**
 
 [//]: # "End of section Schema Changes"
 
