@@ -44,7 +44,7 @@
           "title": "Key columns",
           "description": "A column whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
           "items": {
-            "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
+            "$ref": "../abstract/AbstractReferencePropertyType.1.2.1.json"
           }
         },
         "Columns": {
@@ -52,7 +52,7 @@
           "title": "Common columns",
           "description": "A common column storing values of a particular property kind. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
           "items": {
-            "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
+            "$ref": "../abstract/AbstractReferencePropertyType.1.2.1.json"
           }
         },
         "ColumnNamesInFirstRow": {

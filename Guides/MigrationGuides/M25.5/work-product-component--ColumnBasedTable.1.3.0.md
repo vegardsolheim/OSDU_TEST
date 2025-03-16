@@ -15,6 +15,8 @@ Changes between [osdu:wks:work-product-component--ColumnBasedTable:1.3.0](../../
 |-----|-----|-----|-----|-----|
 |data.MasterDataID|string|Master Data ID|The master-data record, e.g., project or survey, which provides further context to the tabular data.|Added property|
 |data.WorkProductComponentID|string|Work Product Component ID|The work-product-component record, e.g., activity, which provides further context to the tabular data.|Added property|
+|data.KeyColumns[].ValueType|string|Value Type|The type of value to expect for this reference property, either "number" (floating point number), "integer",  "string", or "boolean".|Changes in: Included Schema Fragment Version, Pattern|
+|data.Columns[].ValueType|string|Value Type|The type of value to expect for this reference property, either "number" (floating point number), "integer",  "string", or "boolean".|Changes in: Included Schema Fragment Version, Pattern|
 
 [Back to TOC](#TOC)
 
