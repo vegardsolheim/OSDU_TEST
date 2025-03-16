@@ -11,7 +11,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `RESQML`, `csv`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](WellboreMarkerSet.1.5.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](WellboreMarkerSet.1.5.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.1`](WellboreMarkerSet.1.5.1.md)
 * **Migration Guide (M24.2)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.4.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](../../Guides/MigrationGuides/M24.2/work-product-component--WellboreMarkerSet.1.4.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.3.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.4.0`](../../Guides/MigrationGuides/M19/work-product-component--WellboreMarkerSet.1.3.0.md)
 * Link to &rarr; Proposal workbook [WellboreMarkerSet.1.4.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -296,6 +296,8 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StopMarkerSetID | one |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].StartMarkerSetID | one |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].StopMarkerSetID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].StartMarkerSetID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].StopMarkerSetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | WellboreMarkerSetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | WellboreMarkerSetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | WellboreMarkerSetID | one |  |

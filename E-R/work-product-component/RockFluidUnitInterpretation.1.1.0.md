@@ -279,6 +279,7 @@ A type of rock fluid feature-interpretation , this class identifies a rock fluid
 | Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

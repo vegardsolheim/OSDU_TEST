@@ -10,6 +10,8 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 * Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1`](ColumnBasedTableTemplate.1.0.1.md)
+* **Migration Guide (M25.5)** [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0` &rarr; `osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1`](../../Guides/MigrationGuides/M25.5/master-data--ColumnBasedTableTemplate.1.0.0.md)
 * Link to &rarr; Proposal workbook [ColumnBasedTableTemplate.1.0.0.xlsx](../../Proposals/master-data/ColumnBasedTableTemplate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTableTemplate.1.0.0.json](../../Authoring/master-data/ColumnBasedTableTemplate.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTableTemplate.1.0.0.json](../../Generated/master-data/ColumnBasedTableTemplate.1.0.0.json)
@@ -235,6 +237,7 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnBasedTable.1.2.0](../abstract/AbstractColumnBasedTable.1.2.0.md) | ColumnBasedTableTemplateID | one |  |
+| Referred to by | [AbstractColumnBasedTable.1.2.1](../abstract/AbstractColumnBasedTable.1.2.1.md) | ColumnBasedTableTemplateID | one |  |
 | Referred to by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | ColumnBasedTableTemplateID | one |  |
 | Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | ColumnBasedTableTemplateID | one |  |
 | Referred to by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | ColumnBasedTableTemplateID | one |  |

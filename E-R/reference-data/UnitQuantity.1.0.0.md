@@ -278,6 +278,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 | Referred to by | [AbstractReferencePropertyType.1.0.0](../abstract/AbstractReferencePropertyType.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [AbstractReferencePropertyType.1.1.0](../abstract/AbstractReferencePropertyType.1.1.0.md) | UnitQuantityID | one |  |
 | Referred to by | [AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md) | UnitQuantityID | one |  |
+| Referred to by | [AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md) | UnitQuantityID | one |  |
 | Referred to by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].UnitQuantityID | one |  |
 | Referred to by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].UnitQuantityID | one |  |
 | Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | UnitQuantityID | one |  |

@@ -167,6 +167,7 @@ The kind of quantity being recorded for a product.
 |-----|-----|-----|-----|-----|
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | PropertyIDs[] | many (as array) |  |
 | Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | PropertyIDs[] | many (as array) |  |
+| Referred to by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | PropertyIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

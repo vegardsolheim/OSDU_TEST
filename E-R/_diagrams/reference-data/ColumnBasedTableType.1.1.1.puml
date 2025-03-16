@@ -1,0 +1,58 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "ColumnBasedTableType Outgoing Relationships View" <<rectangle>>
+{
+class "<size:16>ColumnBasedTableType</size>" as ColumnBasedTableType <<reference-data>>
+class "Organisation" <<master-data>>
+abstract "NameAlias[]" <<nested array>>
+"ColumnBasedTableType" *-- "*" "NameAlias[]"
+"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.Columns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.Columns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.Columns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.Columns[].UnitOfMeasureID" → UnitOfMeasure
+"data.Columns[].UnitQuantityID" → UnitQuantity
+==
+"data.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.KeyColumns[].UnitOfMeasureID" → UnitOfMeasure
+"data.KeyColumns[].UnitQuantityID" → UnitQuantity
+}
+"ColumnBasedTableType" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"ColumnBasedTableType" -right-|>  "AbstractCommonResources"
+abstract "AbstractReferenceType" <<Abstraction>>
+"ColumnBasedTableType" -right-|>  "AbstractReferenceType"
+}
+@enduml

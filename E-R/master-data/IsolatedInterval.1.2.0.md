@@ -294,6 +294,7 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 | Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | IsolatedIntervalID | one |  |
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | ReportingEntityID | one |  |
+| Referred to by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | ReportingEntityID | one |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | IsolatedIntervalIDs[] | many (as array) |  |

@@ -142,6 +142,7 @@ Properties shared with all master-data schema instances.
 | Included by | [CasingDesign.1.2.0](../master-data/CasingDesign.1.2.0.md) | allOf | one |  |
 | Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableTemplate.1.0.0](../master-data/ColumnBasedTableTemplate.1.0.0.md) | allOf | one |  |
+| Included by | [ColumnBasedTableTemplate.1.0.1](../master-data/ColumnBasedTableTemplate.1.0.1.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.5.0](../master-data/ConnectedSourceDataJob.1.5.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.6.0](../master-data/ConnectedSourceDataJob.1.6.0.md) | allOf | one |  |

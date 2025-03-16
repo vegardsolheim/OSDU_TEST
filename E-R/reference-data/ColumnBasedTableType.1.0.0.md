@@ -12,7 +12,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ColumnBasedTableType.1.xlsx](../../ReferenceValues/Published/ColumnBasedTableType.1.xlsx)
-* **Superseded by** &rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](ColumnBasedTableType.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](ColumnBasedTableType.1.1.0.md); **latest version**  &rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.1`](ColumnBasedTableType.1.1.1.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0` &rarr; `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../../Guides/MigrationGuides/M23.0/reference-data--ColumnBasedTableType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ColumnBasedTableType.1.0.0.xlsx](../../Proposals/reference-data/schema-ColumnBasedTableType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTableType.1.0.0.json](../../Authoring/reference-data/ColumnBasedTableType.1.0.0.json)
@@ -164,7 +164,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 
 # Reference Values for ColumnBasedTableType
 
-* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ColumnBasedTableType:1.1.1`.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
@@ -189,6 +189,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 | Referred to by | [AbstractColumnBasedTable.1.0.0](../abstract/AbstractColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [AbstractColumnBasedTable.1.1.0](../abstract/AbstractColumnBasedTable.1.1.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [AbstractColumnBasedTable.1.2.0](../abstract/AbstractColumnBasedTable.1.2.0.md) | ColumnBasedTableType | one |  |
+| Referred to by | [AbstractColumnBasedTable.1.2.1](../abstract/AbstractColumnBasedTable.1.2.1.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | ColumnBasedTableType | one |  |

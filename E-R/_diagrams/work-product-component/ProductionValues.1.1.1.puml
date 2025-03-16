@@ -1,0 +1,128 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "ProductionValues Outgoing Relationships View" <<rectangle>>
+{
+class "<size:48>ProductionValues</size>" as ProductionValues <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"ProductionValues" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"ProductionValues" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"ProductionValues" --> "*" "AnyDataset" : "Datasets[]"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"ProductionValues" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "ColumnBasedTableTemplate" <<master-data>>
+abstract "ProductionValuesObservationDescription" <<nested>>
+"ProductionValues" *-- "1" "ProductionValuesObservationDescription"
+"ProductionValuesObservationDescription" --> "1" "ColumnBasedTableTemplate" : "ColumnBasedTableTemplateID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+"ProductionValues" --> "1" "Field" : "ReportingEntityID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "IsolatedInterval" <<master-data>>
+"ProductionValues" --> "1" "IsolatedInterval" : "ReportingEntityID"
+class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"ProductionValues" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"ProductionValues" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Reservoir" <<master-data>>
+"ProductionValues" --> "1" "Reservoir" : "ReportingEntityID"
+class "ReservoirSegment" <<master-data>>
+"ProductionValues" --> "1" "ReservoirSegment" : "ReportingEntityID"
+class "Well" <<master-data>>
+"ProductionValues" --> "1" "Well" : "ReportingEntityID"
+class "Wellbore" <<master-data>>
+"ProductionValues" --> "1" "Wellbore" : "ReportingEntityID"
+class "WellboreOpening" <<master-data>>
+"ProductionValues" --> "1" "WellboreOpening" : "ReportingEntityID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "DowntimeEvent" <<work-product-component>>
+abstract "ValueContexts[]" <<nested array>>
+"ProductionValues" *-- "*" "ValueContexts[]"
+"ValueContexts[]" --> "1" "DowntimeEvent" : "DowntimeEventID"
+class "ReservoirModelScenario" <<work-product-component>>
+"ProductionValues" --> "1" "ReservoirModelScenario" : "ReservoirModelScenarioID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.AmendReasonID" → AmendReason
+"data.DispositionIDs[]" → DispositionType
+"data.DurationContextIDs[]" → DurationContext
+"data.NominalPeriodIDs[]" → ReportingPeriod
+"data.ProductIDs[]" → ProductKind
+==
+"data.ProductionValuesObservationDescription.ColumnBasedTableType" → ColumnBasedTableType
+==
+"data.ProductionValuesObservationDescription.Columns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.ProductionValuesObservationDescription.Columns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.ProductionValuesObservationDescription.Columns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.ProductionValuesObservationDescription.Columns[].UnitOfMeasureID" → UnitOfMeasure
+"data.ProductionValuesObservationDescription.Columns[].UnitQuantityID" → UnitQuantity
+==
+"data.ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.ProductionValuesObservationDescription.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.ProductionValuesObservationDescription.KeyColumns[].UnitOfMeasureID" → UnitOfMeasure
+"data.ProductionValuesObservationDescription.KeyColumns[].UnitQuantityID" → UnitQuantity
+==
+"data.PropertyIDs[]" → ProductionPropertyType
+"data.QuantityMethodIDs[]" → QuantityMethod
+"data.VolumeFlowMeasurementTypeIDs[]" → VolumeFlowMeasurementType
+}
+"ProductionValues" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"ProductionValues" -right-|>  "AbstractCommonResources"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"ProductionValues" -right-|>  "AbstractWPCGroupType"
+abstract "AbstractWorkProductComponent" <<Abstraction>>
+"ProductionValues" -right-|>  "AbstractWorkProductComponent"
+}
+@enduml

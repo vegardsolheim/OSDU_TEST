@@ -9,6 +9,8 @@ The purpose of this schema is best understood in the context of a columnar datas
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferencePropertyType:1.2.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M19, tag v0.22.0
+* **Superseded by** &rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.1`](AbstractReferencePropertyType.1.2.1.md)
+* **Migration Guide (M25.5)** [`osdu:wks:AbstractReferencePropertyType:1.2.0` &rarr; `osdu:wks:AbstractReferencePropertyType:1.2.1`](../../Guides/MigrationGuides/M25.5/abstract--AbstractReferencePropertyType.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:AbstractReferencePropertyType:1.1.0` &rarr; `osdu:wks:AbstractReferencePropertyType:1.2.0`](../../Guides/MigrationGuides/M19/abstract--AbstractReferencePropertyType.1.1.0.md)
 * Link to &rarr; Proposal workbook [AbstractReferencePropertyType.1.2.0.xlsx](../../Proposals/abstract/AbstractReferencePropertyType.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferencePropertyType.1.2.0.json](../../Authoring/abstract/AbstractReferencePropertyType.1.2.0.json)
@@ -80,14 +82,10 @@ The purpose of this schema is best understood in the context of a columnar datas
 | Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | Columns[] | many (as array) |  |
-| Included by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | KeyColumns[] | many (as array) |  |
-| Included by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTableTemplate.1.0.0](../master-data/ColumnBasedTableTemplate.1.0.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTableTemplate.1.0.0](../master-data/ColumnBasedTableTemplate.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | Columns[] | many (as array) |  |
-| Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | KeyColumns[] | many (as array) |  |
-| Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [GeoLabelType.1.0.0](../reference-data/GeoLabelType.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
