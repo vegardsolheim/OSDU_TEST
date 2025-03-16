@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 420 configurations defined.
+There are 428 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -55,6 +55,7 @@ There are 420 configurations defined.
 |[osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1](master-data/ColumnBasedTableTemplate.1.0.1.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.1.0](master-data/ConnectedSourceDataJob.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.2.0](master-data/ConnectedSourceDataJob.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.3.0](master-data/ConnectedSourceDataJob.1.3.0.json)|_Default_|
@@ -175,6 +176,7 @@ There are 420 configurations defined.
 |[osdu:wks:reference-data--BitType:1.0.2](reference-data/BitType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--ChronoStratigraphy:1.1.0](reference-data/ChronoStratigraphy.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data/ColumnBasedTableType.1.1.0.json)|_Default_|
+|[osdu:wks:reference-data--ColumnBasedTableType:1.1.1](reference-data/ColumnBasedTableType.1.1.1.json)|_Default_|
 |[osdu:wks:reference-data--CompressionMethodType:1.0.1](reference-data/CompressionMethodType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
@@ -190,6 +192,7 @@ There are 420 configurations defined.
 |[osdu:wks:reference-data--FluidRole:1.0.1](reference-data/FluidRole.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidType:1.0.2](reference-data/FluidType.1.0.2.json)|_Default_|
+|[osdu:wks:reference-data--GeoLabelType:1.0.1](reference-data/GeoLabelType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ImageLightingCondition:1.0.1](reference-data/ImageLightingCondition.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--LithologyType:1.1.0](reference-data/LithologyType.1.1.0.json)|_Default_|
@@ -264,6 +267,7 @@ There are 420 configurations defined.
 |[osdu:wks:work-product-component--ColumnBasedTable:1.1.0](work-product-component/ColumnBasedTable.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.2.0](work-product-component/ColumnBasedTable.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.3.0](work-product-component/ColumnBasedTable.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component/ColumnBasedTable.1.4.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.1.0](work-product-component/DataQuality.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.2.0](work-product-component/DataQuality.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.3.0](work-product-component/DataQuality.1.3.0.json)|_Default_|
@@ -331,9 +335,11 @@ There are 420 configurations defined.
 |[osdu:wks:work-product-component--ProcessedInSAR:1.1.0](work-product-component/ProcessedInSAR.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--ProcessedInSAR:1.2.0](work-product-component/ProcessedInSAR.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--ProductionValues:1.1.0](work-product-component/ProductionValues.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--ProductionValues:1.1.1](work-product-component/ProductionValues.1.1.1.json)|_Default_|
 |[osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.1.0](work-product-component/ReservoirCompartmentInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.2.0](work-product-component/ReservoirCompartmentInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0](work-product-component/ReservoirEstimatedVolumes.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1](work-product-component/ReservoirEstimatedVolumes.1.1.1.json)|_Default_|
 |[osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.1.0](work-product-component/RockFluidOrganizationInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.2.0](work-product-component/RockFluidOrganizationInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockFluidUnitInterpretation:1.1.0](work-product-component/RockFluidUnitInterpretation.1.1.0.json)|_Default_|
@@ -413,12 +419,14 @@ There are 420 configurations defined.
 |[osdu:wks:work-product-component--WellboreIntervalSet:1.1.0](work-product-component/WellboreIntervalSet.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreIntervalSet:1.2.0](work-product-component/WellboreIntervalSet.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreIntervalSet:1.3.0](work-product-component/WellboreIntervalSet.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--WellboreIntervalSet:1.3.1](work-product-component/WellboreIntervalSet.1.3.1.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.1.0](work-product-component/WellboreMarkerSet.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.2.0](work-product-component/WellboreMarkerSet.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.2.1](work-product-component/WellboreMarkerSet.1.2.1.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.3.0](work-product-component/WellboreMarkerSet.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.4.0](work-product-component/WellboreMarkerSet.1.4.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.5.0](work-product-component/WellboreMarkerSet.1.5.0.json)|_Default_|
+|[osdu:wks:work-product-component--WellboreMarkerSet:1.5.1](work-product-component/WellboreMarkerSet.1.5.1.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreTrajectory:1.2.0](work-product-component/WellboreTrajectory.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreTrajectory:1.3.0](work-product-component/WellboreTrajectory.1.3.0.json)|_Default_|
