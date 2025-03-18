@@ -191,7 +191,7 @@
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.1.0`](../dataset/File.SeismicHistogram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.0.0`](../dataset/File.SeismicLineGeometry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.1.0`](../dataset/File.SeismicLineGeometry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](../dataset/File.WITSML.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.1.0`](../dataset/File.WITSML.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0`](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1334,7 +1334,7 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.1`](../abstract/AbstractColumnBasedTable.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.1`](../abstract/AbstractReferencePropertyType.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1`](../master-data/ColumnBasedTableTemplate.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.1`](../reference-data/ColumnBasedTableType.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.1`](../reference-data/DurationContext.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

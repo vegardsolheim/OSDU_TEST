@@ -31,7 +31,7 @@ class "ColumnBasedTableTemplate" <<master-data>>
 "File·TabularData" --> "1" "ColumnBasedTableTemplate" : "ColumnBasedTableTemplateID"
 
 class "Reference Data Relationships" <<reference-data>> {
-"data.ColumnBasedTableType" → ColumnBasedTableType
+"data.ColumnBasedTableTypeID" → ColumnBasedTableType
 ==
 "data.Columns[].FacetIDs[].FacetRoleID" → FacetRole
 "data.Columns[].FacetIDs[].FacetTypeID" → FacetType

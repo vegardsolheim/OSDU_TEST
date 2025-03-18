@@ -5990,7 +5990,7 @@
       },
       {
         "cardinality": "1",
-        "name": "ColumnBasedTableType",
+        "name": "ColumnBasedTableTypeID",
         "targetEntity": "ColumnBasedTableType",
         "targetGroup": "reference-data",
         "type": "relation"

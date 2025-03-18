@@ -41,7 +41,7 @@ WellboreMarkerSet  →  MarkerProperties.ColumnBasedTableType
 package "dataset Entities" as Dataset <<frame>>
 {
 class "File·TabularData" <<dataset>> {
-ColumnBasedTableType
+ColumnBasedTableTypeID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
