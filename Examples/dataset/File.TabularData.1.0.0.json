@@ -62,7 +62,7 @@
     },
     "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
     "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:SomeUniqueColumnBasedTableTemplateID:",
-    "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
+    "ColumnBasedTableTypeID": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
     "KeyColumns": [
       {
         "ValueType": "string",
@@ -108,14 +108,14 @@
       {
         "ColumnName": "Example Column Name",
         "ColumnFormat": "F10.2",
-        "ColumnSize": 16,
-        "ColumnStart": 10,
+        "ColumnByteCount": 10,
+        "ColumnStartByte": 10,
         "AbsentValue": "-999.25"
       }
     ],
     "ColumnSeparator": ",",
     "NumberOfRowsToSkip": 2,
-    "NumberOfLinesPerRow": 1,
+    "CommentIndicator": "#",
     "ExtensionProperties": {}
   }
 }

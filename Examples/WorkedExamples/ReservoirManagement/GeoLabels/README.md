@@ -19,7 +19,7 @@ The following diagram shows the main relationships specific to
   [AbstractLabelAndValue](../../../../E-R/abstract/AbstractLabelAndValue.1.0.0.md).
   * An individual label is identified by the `GeoLabelTypeID`.
   * Given the metadata in the associated
-    [GeoLabelType `data.ValueType`](../../../../E-R/reference-data/GeoLabelType.1.0.0.md), one for the value types is populated:
+    [GeoLabelType `data.ValueType`](../../../../E-R/reference-data/GeoLabelType.1.0.1.md), one for the value types is populated:
     * `ValueAsNumber` — a floating point number
     * `ValueAsInteger`
     * `ValueAsBoolean` — true or false
@@ -304,14 +304,14 @@ demonstrated below.
 The OSDU GeoLabelSets [record BLOK-F-SAND-1](./records/GeoLabelSet-BLOK-F-SAND-1.json) and
 [BLOK-F-234-2](./records/GeoLabelSet-BLOK-F-234-2.json) don't easily explain all the features and
 interplay between [work-product-component--GeoLabelSet](../../../../E-R/work-product-component/GeoLabelSet.1.1.0.md)
-and [reference-data--GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md). The following sections
+and [reference-data--GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.1.md). The following sections
 highlight some of the important details.
 
 ### 3.1. Simple, Numeric Value Label
 
 #### 3.1.1 GeoLabelType Metadata
 
-The label metadata are defined by the [GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md), in this case
+The label metadata are defined by the [GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.1.md), in this case
 the "Area":
 
 <details>

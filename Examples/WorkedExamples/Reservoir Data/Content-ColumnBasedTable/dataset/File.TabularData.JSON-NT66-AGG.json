@@ -63,7 +63,7 @@
     },
     "Checksum": "068ae640de896024a4a71027e05771c5",
     "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:ASEG-GDF2-NT66-AGD:",
-    "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
+    "ColumnBasedTableTypeID": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
     "Columns": [
       {
         "ColumnName": "RT",

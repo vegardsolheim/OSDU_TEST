@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--ColumnBasedTableTemplate:4fd4fc40-11f1-4244-b684-d2e7676fec8e",
-  "kind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0",
+  "kind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [

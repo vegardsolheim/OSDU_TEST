@@ -63,7 +63,7 @@
     },
     "Checksum": "068ae640de896024a4a71027e05771c5",
     "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:ASEG-GDF2-NT66-AGD:",
-    "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
+    "ColumnBasedTableTypeID": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
     "Columns": [
       {
         "ColumnName": "RT",
@@ -321,258 +321,258 @@
       {
         "ColumnName": "RT",
         "ColumnFormat": "A4",
-        "ColumnSize": 4,
-        "ColumnStart": 0
+        "ColumnByteCount": 4,
+        "ColumnStartByte": 0
       },
       {
         "ColumnName": "FLTLINE: Line number",
         "ColumnFormat": "F10.1",
-        "ColumnSize": 10,
-        "ColumnStart": 4
+        "ColumnByteCount": 10,
+        "ColumnStartByte": 4
       },
       {
         "ColumnName": "ALTITUDE: Sensor Height above WGS84 ellipsoid with Geoid (EGM96) correcti",
         "ColumnFormat": "F7.2",
-        "ColumnSize": 7,
-        "ColumnStart": 14,
+        "ColumnByteCount": 7,
+        "ColumnStartByte": 14,
         "AbsentValue": "-99.99"
       },
       {
         "ColumnName": "Clearance_Bath: Aircraft Clearance above Bathymetry surface (m)",
         "ColumnFormat": "F18.2",
-        "ColumnSize": 18,
-        "ColumnStart": 21,
+        "ColumnByteCount": 18,
+        "ColumnStartByte": 21,
         "AbsentValue": "-9999999999999.99"
       },
       {
         "ColumnName": "DEM: Terrain Height above WGS84 ellipsoid with Geoid (EGM96) correct",
         "ColumnFormat": "F8.2",
-        "ColumnSize": 8,
-        "ColumnStart": 39,
+        "ColumnByteCount": 8,
+        "ColumnStartByte": 39,
         "AbsentValue": "-999.99"
       },
       {
         "ColumnName": "DRAPESURFACE_EQUIV_120M: Drape surface for equivalent source construction (m)",
         "ColumnFormat": "F7.2",
-        "ColumnSize": 7,
-        "ColumnStart": 47,
+        "ColumnByteCount": 7,
+        "ColumnStartByte": 47,
         "AbsentValue": "-99.99"
       },
       {
         "ColumnName": "DRAPESURFACE_FOURIER_120M: Drape surface for fourier reconstruction (m)",
         "ColumnFormat": "F7.2",
-        "ColumnSize": 7,
-        "ColumnStart": 54,
+        "ColumnByteCount": 7,
+        "ColumnStartByte": 54,
         "AbsentValue": "-99.99"
       },
       {
         "ColumnName": "EAST: WGS84 SUTM55 Easting",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 61,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 61,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "FIDUCIAL: Fiducial (seconds)",
         "ColumnFormat": "F14.1",
-        "ColumnSize": 14,
-        "ColumnStart": 81,
+        "ColumnByteCount": 14,
+        "ColumnStartByte": 81,
         "AbsentValue": "-9999999999.9"
       },
       {
         "ColumnName": "gD_EQUIV_2p2: Equivalent source derived vertical gravity (mGal)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 95,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 95,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "gD_EQUIV_2p2_120M_GG: Equivalent source derived vertical gravity (mGal)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 115,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 115,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "gD_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived vertical Gravity(mGal)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 135,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 135,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "gD_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived vertical Gravity(mGal)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 155,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 155,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "GDD_EQUIV_2p2: Equivalent source derived vertical gravity gradient(Eotvos)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 175,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 175,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "GDD_EQUIV_2p2_120M_GG: Equivalent source derived vertical gravity gradient(Eotvos)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 195,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 195,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "GDD_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived vertical gravity gradient(Eotvos)",
         "ColumnFormat": "F6.2",
-        "ColumnSize": 6,
-        "ColumnStart": 215,
+        "ColumnByteCount": 6,
+        "ColumnStartByte": 215,
         "AbsentValue": "-9.99"
       },
       {
         "ColumnName": "GDD_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived vertical gravity gradient(Eotvos)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 221,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 221,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "GDD_SPATIAL_2p2_2000x2800: Spatially derived vertical gravity gradient",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 241,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 241,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "GDD_SPATIAL_2p2_DT_2000x2800: 1D Detrended Spatially derived vertical gravity gradient",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 261,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 261,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "GNE_EQUIV_2p2: Equivalent source derived Gne curvature gradient(Eotvos)",
         "ColumnFormat": "F17.2",
-        "ColumnSize": 17,
-        "ColumnStart": 281,
+        "ColumnByteCount": 17,
+        "ColumnStartByte": 281,
         "AbsentValue": "-999999999999.99"
       },
       {
         "ColumnName": "GNE_EQUIV_2p2_120M_GG: Equivalent source derived Gne curvature gradient(Eotvos)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 298,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 298,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "GNE_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived Gne curvature gradient(Eotvos)",
         "ColumnFormat": "F6.2",
-        "ColumnSize": 6,
-        "ColumnStart": 318,
+        "ColumnByteCount": 6,
+        "ColumnStartByte": 318,
         "AbsentValue": "-9.99"
       },
       {
         "ColumnName": "GNE_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived Gne curvature gradient(Eotvos)",
         "ColumnFormat": "F6.2",
-        "ColumnSize": 6,
-        "ColumnStart": 324,
+        "ColumnByteCount": 6,
+        "ColumnStartByte": 324,
         "AbsentValue": "-9.99"
       },
       {
         "ColumnName": "GUV_EQUIV_2p2: Equivalent source derived Guv curvature gradient(Eotvos)",
         "ColumnFormat": "F6.2",
-        "ColumnSize": 6,
-        "ColumnStart": 330,
+        "ColumnByteCount": 6,
+        "ColumnStartByte": 330,
         "AbsentValue": "-9.99"
       },
       {
         "ColumnName": "GUV_EQUIV_2p2_120M_GG: Equivalent source derived Guv curvature gradient(Eotvos)",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 336,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 336,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "GUV_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived Guv curvature gradient(Eotvos)",
         "ColumnFormat": "F6.2",
-        "ColumnSize": 6,
-        "ColumnStart": 356,
+        "ColumnByteCount": 6,
+        "ColumnStartByte": 356,
         "AbsentValue": "-9.99"
       },
       {
         "ColumnName": "GUV_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived Guv curvature gradient(Eotvos)",
         "ColumnFormat": "F6.2",
-        "ColumnSize": 6,
-        "ColumnStart": 362,
+        "ColumnByteCount": 6,
+        "ColumnStartByte": 362,
         "AbsentValue": "-9.99"
       },
       {
         "ColumnName": "LATITUDE: WGS84 Latitude",
         "ColumnFormat": "F10.6",
-        "ColumnSize": 10,
-        "ColumnStart": 368,
+        "ColumnByteCount": 10,
+        "ColumnStartByte": 368,
         "AbsentValue": "-9.999999"
       },
       {
         "ColumnName": "LONGITUD: WGS84 Longitude",
         "ColumnFormat": "F10.6",
-        "ColumnSize": 10,
-        "ColumnStart": 378,
+        "ColumnByteCount": 10,
+        "ColumnStartByte": 378,
         "AbsentValue": "-9.999999"
       },
       {
         "ColumnName": "NORTH: WGS84 SUTM55 Northing",
         "ColumnFormat": "F11.2",
-        "ColumnSize": 11,
-        "ColumnStart": 388,
+        "ColumnByteCount": 11,
+        "ColumnStartByte": 388,
         "AbsentValue": "-999999.99"
       },
       {
         "ColumnName": "ON_LINE: AGG on line indicator",
         "ColumnFormat": "F11.0",
-        "ColumnSize": 11,
-        "ColumnStart": 399,
+        "ColumnByteCount": 11,
+        "ColumnStartByte": 399,
         "AbsentValue": "-99999999."
       },
       {
         "ColumnName": "RADAR: Radar Altimeter (m)",
         "ColumnFormat": "F7.2",
-        "ColumnSize": 7,
-        "ColumnStart": 410,
+        "ColumnByteCount": 7,
+        "ColumnStartByte": 410,
         "AbsentValue": "-99.99"
       },
       {
         "ColumnName": "surf_grv_plus_trend: surf_grv_plus_trend",
         "ColumnFormat": "F20.2",
-        "ColumnSize": 20,
-        "ColumnStart": 417,
+        "ColumnByteCount": 20,
+        "ColumnStartByte": 417,
         "AbsentValue": "-999999999999999.99"
       },
       {
         "ColumnName": "T_DD: SeaLevel Terrain effect calculated for DD(assumes density corre",
         "ColumnFormat": "F5.1",
-        "ColumnSize": 5,
-        "ColumnStart": 437,
+        "ColumnByteCount": 5,
+        "ColumnStartByte": 437,
         "AbsentValue": "-9.9"
       },
       {
         "ColumnName": "T_NE: SeaLevel Terrain effect calculated for NE(assumes density corre",
         "ColumnFormat": "F4.1",
-        "ColumnSize": 4,
-        "ColumnStart": 442,
+        "ColumnByteCount": 4,
+        "ColumnStartByte": 442,
         "AbsentValue": "-.9"
       },
       {
         "ColumnName": "T_UV: SeaLevel Terrain effect calculated for UV(assumes density corre",
         "ColumnFormat": "F9.1",
-        "ColumnSize": 9,
-        "ColumnStart": 446,
+        "ColumnByteCount": 9,
+        "ColumnStartByte": 446,
         "AbsentValue": "-99999.9"
       },
       {
         "ColumnName": "TURBULENCE: Estimated vertical platform turbulence (mg)",
         "ColumnFormat": "F6.2",
-        "ColumnSize": 6,
-        "ColumnStart": 455,
+        "ColumnByteCount": 6,
+        "ColumnStartByte": 455,
         "AbsentValue": "-9.99"
       }
     ],

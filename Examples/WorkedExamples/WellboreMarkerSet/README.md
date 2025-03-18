@@ -88,7 +88,7 @@ To make this dataset discoverable, it needs to be referred to by a
 
 * `work-product-component--WellboreMarkerSet` [record](dataset_and_wpc/MarkerSet-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json).
   This record follows the
-  schema [WellboreMarkerSet](../../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md) or higher.
+  schema [WellboreMarkerSet](../../../E-R/work-product-component/WellboreMarkerSet.1.5.1.md) or higher.
 
 <details>
 
@@ -728,7 +728,7 @@ structures. The map location appears to be here:
 Starting
 with [M24.2](../../../Guides/MigrationGuides/M24.2), [WellboreMarkerSet](../../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md)
 has been extended to match the capabilities
-of [WellboreIntervalSet](../../../E-R/work-product-component/WellboreIntervalSet.1.3.0.md), which supports an embedded
+of [WellboreIntervalSet](../../../E-R/work-product-component/WellboreIntervalSet.1.3.1.md), which supports an embedded
 column based table for `data.MarkerProperties`. In the diagram above the newly added elements are marked with a red star. Both elements are implemented as schema fragments, i.e., [AbstractColumnBasedTable](../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md) and [AbstractTimeSeriesLink](../../../E-R/abstract/AbstractTimeSeriesLink.1.0.0.md).
 
 ### Important Usage Rule for `MarkerID`
