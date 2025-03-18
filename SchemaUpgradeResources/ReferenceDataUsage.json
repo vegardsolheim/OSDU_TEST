@@ -17297,7 +17297,7 @@
   "ColumnBasedTableType": {
     "osdu:wks:dataset--File.TabularData:1.0.0": [
       {
-        "Path": "data.ColumnBasedTableType",
+        "Path": "data.ColumnBasedTableTypeID",
         "SearchModeIDs": [
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
