@@ -114,9 +114,9 @@
                 }
               ]
             },
-            "ColumnBasedTableType": {
+            "ColumnBasedTableTypeID": {
               "type": "string",
-              "title": "The type of the column based table",
+              "title": "Column based Table Type ID",
               "description": "Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.",
               "example": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ColumnBasedTableType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -146,7 +146,7 @@
             "ColumnNamesInFirstRow": {
               "type": "boolean",
               "title": "Column Names In First Row",
-              "description": "If set to true, the first row contains the ColumnName values.",
+              "description": "If set to true, the first data row contains the ColumnName values or labels for the purpose of checking/constraining the ColumnName in Columns[]/KeyColumns[].",
               "example": false
             },
             "ColumnSpecifications": {
@@ -156,29 +156,29 @@
               "items": {
                 "type": "object",
                 "title": "ColumnSpecification",
-                "description": "Selection criteria to define a subset of a file to represent the dataset referred to by the work-product-component.",
+                "description": "Selection criteria to define a subset of a text file row in order to represent the row value in the table column indentified by ColumnName.",
                 "properties": {
                   "ColumnName": {
                     "type": "string",
                     "title": "Column Name",
-                    "description": "The unique name of the column as defined in the column metadata, e.g., the work-product-component--TabularData record. ColumnName is mandatory."
+                    "description": "The unique name of the column as defined in the column metadata, e.g. dataset--TabularData record. ColumnName is mandatory."
                   },
                   "ColumnFormat": {
                     "type": "string",
                     "title": "Column Format",
                     "description": "The fixed format code, I for integer, A for string, F for floating point numbers, followed by a n integer number describing the field length. For floating point numbers (F), the number of decimals is indicated after the decimal point, i.e., F9.2 meaning field length 9 characters including sign and 2 characters behind the decimal point. The value type is defined in the column  metadata.",
                     "example": "F10.2",
-                    "pattern": "^(F\\d+.\\d)|(A\\d+)|(I\\d+)$"
+                    "pattern": "^F\\d+.\\d+$|^A\\d+$|^I\\d+$"
                   },
-                  "ColumnSize": {
+                  "ColumnByteCount": {
                     "type": "integer",
-                    "title": "Column Size",
+                    "title": "Column Byte Count",
                     "description": "Only used for fixed format parsing, i.e., when ColumnFormat is populated. It described the length (in bytes) of the column in the table row.",
-                    "example": 16
+                    "example": 10
                   },
-                  "ColumnStart": {
+                  "ColumnStartByte": {
                     "type": "integer",
-                    "title": "Column Start",
+                    "title": "Column Start Byte",
                     "description": "Only used for fixed format parsing, i.e., when ColumnFormat is populated. It defined the start byte (starting with 0) to read the table cell value from.",
                     "example": 10
                   },
@@ -205,11 +205,11 @@
               "title": "Number of Rows to skip",
               "description": "Sometimes the data file contains header records, which do not contain row data. NumberOfRowsToSkip avoids parsing header rows as data rows. If absent, the default value is 0."
             },
-            "NumberOfLinesPerRow": {
-              "type": "integer",
-              "title": "Number of Lines per Row",
-              "description": "If a table row is represented by multiple lines in the dataset, NumberOfLinesPerRow indicates how many lines have to be parsed to fill a complete row in the table. Default is 1.",
-              "example": 1
+            "CommentIndicator": {
+              "type": "string",
+              "title": "Comment Indicator",
+              "description": "The start of a comment line, which should be skipped.",
+              "example": "#"
             }
           },
           "title": "IndividualProperties"
@@ -232,7 +232,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",

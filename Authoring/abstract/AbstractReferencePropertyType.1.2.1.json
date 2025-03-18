@@ -14,7 +14,7 @@
       "title": "Value Type",
       "description": "The type of value to expect for this reference property, either \"number\" (floating point number), \"integer\",  \"string\", or \"boolean\".",
       "example": "string",
-      "pattern": "^string|number|integer|boolean$"
+      "pattern": "^string$|^number$|^integer$|^boolean$"
     },
     "ValueCount": {
       "type": "integer",
