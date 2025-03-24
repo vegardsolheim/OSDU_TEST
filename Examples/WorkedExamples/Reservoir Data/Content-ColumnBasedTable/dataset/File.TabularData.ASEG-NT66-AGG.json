@@ -317,6 +317,7 @@
         "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mGal:"
       }
     ],
+    "ColumnNamesInFirstRow": false,
     "ColumnSpecifications": [
       {
         "ColumnName": "RT",
@@ -578,6 +579,7 @@
     ],
     "ColumnSeparator": "",
     "NumberOfRowsToSkip": 0,
+    "CommentIndicator": "",
     "ExtensionProperties": {}
   }
 }
