@@ -19,7 +19,6 @@ A reference value list to categorize GeoLabels (used by work-product-component--
 * Link to &rarr; [Generated Schema GeoLabelType.1.0.0.json](../../Generated/reference-data/GeoLabelType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeoLabelType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GeoLabelType.1.0.0.json)
 * Link to &rarr; [Example Record GeoLabelType.1.0.0.json](../../Examples/reference-data/GeoLabelType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: GeoLabelSet Usage](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

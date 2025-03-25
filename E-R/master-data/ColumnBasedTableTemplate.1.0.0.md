@@ -17,8 +17,6 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 * Link to &rarr; [Generated Schema ColumnBasedTableTemplate.1.0.0.json](../../Generated/master-data/ColumnBasedTableTemplate.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ColumnBasedTableTemplate.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ColumnBasedTableTemplate.1.0.0.json)
 * Link to &rarr; [Example Record ColumnBasedTableTemplate.1.0.0.json](../../Examples/master-data/ColumnBasedTableTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--ColumnBasedTable:1.*`](../../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
