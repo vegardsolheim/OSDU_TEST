@@ -93,15 +93,15 @@ The file will be uploaded and OSDU ingestion will be started (and data will be r
 ```
 </details>
 
-      1. Iterate over the items in the manifest, for each item
-         1. Resolve the item `kind` with the Schema Service to obtain the item schema.
-         1. Validate the item against the item resolved schema.
-   1. Iterate over the items in the manifest, for each item
-      1. Determine whether a specific workflow has been registered with
-         the `kind`.
-         * if yes, invoke the workflow with the item in context
-         * else, invoke a default workflow, which simply sends the item to the Storage Service.
+5. Iterate over the items in the manifest, for each item
+   1. Resolve the item `kind` with the Schema Service to obtain the item schema.
+   1. Validate the item against the item resolved schema.
+6. Iterate over the items in the manifest, for each item
+   1. Determine whether a specific workflow has been registered with
+      the `kind`.
+      * if yes, invoke the workflow with the item in context
+      * else, invoke a default workflow, which simply sends the item to the Storage Service.
 
-4.	In parallel of RESQML workflow ingestion, data (.hdf5 + .epc) is sent to ReservoirDDMS
-a.	ETP API is used for communication to the Reservoir DDMS 
-b.	.xml documents (zippes in .epc file) and binary data arrays are sent and stored to ReservoirDDMS tables
+7. In parallel of RESQML workflow ingestion, data (.hdf5 + .epc) is sent to ReservoirDDMS
+   1. ETP API is used for communication to the Reservoir DDMS 
+   2. xml documents (zipped in .epc file) and binary data arrays are sent and stored to ReservoirDDMS tables

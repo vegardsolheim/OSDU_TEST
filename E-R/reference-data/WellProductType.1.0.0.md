@@ -211,6 +211,7 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 |-----|-----|-----|-----|-----|
 | Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | HydrocarbonTypeIDs[] | many (as array) |  |
 | Referred to by | [ReservoirEstimatedVolumes.1.1.0](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md) | HydrocarbonTypeIDs[] | many (as array) |  |
+| Referred to by | [ReservoirEstimatedVolumes.1.1.1](../work-product-component/ReservoirEstimatedVolumes.1.1.1.md) | HydrocarbonTypeIDs[] | many (as array) |  |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.GrossFluidKindID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.GrossFluidKindID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | PrimaryProductTypeID | one |  |

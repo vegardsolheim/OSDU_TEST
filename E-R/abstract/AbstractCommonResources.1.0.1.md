@@ -69,6 +69,9 @@ Common resources to be injected at root 'data' level for every entity, which is 
 |-----|-----|-----|-----|-----|
 | Included by | [AromaticGCMSCompounds.1.0.0](../reference-data/AromaticGCMSCompounds.1.0.0.md) | allOf | one |  |
 | Included by | [BulkPyrolysisMethod.1.0.0](../reference-data/BulkPyrolysisMethod.1.0.0.md) | allOf | one |  |
+| Included by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | allOf | one |  |
+| Included by | [ColumnBasedTableTemplate.1.0.1](../master-data/ColumnBasedTableTemplate.1.0.1.md) | allOf | one |  |
+| Included by | [ColumnBasedTableType.1.1.1](../reference-data/ColumnBasedTableType.1.1.1.md) | allOf | one |  |
 | Included by | [CompoundSpecificIsotopeComponents.1.0.0](../reference-data/CompoundSpecificIsotopeComponents.1.0.0.md) | allOf | one |  |
 | Included by | [CompressibilityMeasurementType.1.0.0](../reference-data/CompressibilityMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [ConductivityMeasurementMethod.1.0.0](../reference-data/ConductivityMeasurementMethod.1.0.0.md) | allOf | one |  |
@@ -83,6 +86,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ElementalMeasurementMethod.1.0.0](../reference-data/ElementalMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [Elements.1.0.0](../reference-data/Elements.1.0.0.md) | allOf | one |  |
 | Included by | [EndFaceEstimationMethod.1.0.0](../reference-data/EndFaceEstimationMethod.1.0.0.md) | allOf | one |  |
+| Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | allOf | one |  |
 | Included by | [FluidPhasesPresent.1.0.0](../reference-data/FluidPhasesPresent.1.0.0.md) | allOf | one |  |
 | Included by | [FluidResistivityMeasurementMethod.1.0.0](../reference-data/FluidResistivityMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [FluidSaturantType.1.0.0](../reference-data/FluidSaturantType.1.0.0.md) | allOf | one |  |
@@ -92,13 +96,16 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [GasIsotopeComponents.1.0.0](../reference-data/GasIsotopeComponents.1.0.0.md) | allOf | one |  |
 | Included by | [GCMSCompoundsRatios.1.0.0](../reference-data/GCMSCompoundsRatios.1.0.0.md) | allOf | one |  |
 | Included by | [GCMSMSCompounds.1.0.0](../reference-data/GCMSMSCompounds.1.0.0.md) | allOf | one |  |
+| Included by | [GeoLabelType.1.0.1](../reference-data/GeoLabelType.1.0.1.md) | allOf | one |  |
 | Included by | [IsotopeRatioElements.1.0.0](../reference-data/IsotopeRatioElements.1.0.0.md) | allOf | one |  |
 | Included by | [Minerals.1.0.0](../reference-data/Minerals.1.0.0.md) | allOf | one |  |
 | Included by | [NMRTestCondition.1.0.0](../reference-data/NMRTestCondition.1.0.0.md) | allOf | one |  |
 | Included by | [NonGasIsotopeComponents.1.0.0](../reference-data/NonGasIsotopeComponents.1.0.0.md) | allOf | one |  |
 | Included by | [PermeabilityMeasurementMethod.1.0.0](../reference-data/PermeabilityMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [PHMeasurementMethod.1.0.0](../reference-data/PHMeasurementMethod.1.0.0.md) | allOf | one |  |
+| Included by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | allOf | one |  |
 | Included by | [ReportingPeriod.1.0.1](../reference-data/ReportingPeriod.1.0.1.md) | allOf | one |  |
+| Included by | [ReservoirEstimatedVolumes.1.1.1](../work-product-component/ReservoirEstimatedVolumes.1.1.1.md) | allOf | one |  |
 | Included by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | allOf | one |  |
 | Included by | [SampleImageBeamType.1.0.0](../reference-data/SampleImageBeamType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleImageColourSpace.1.0.0](../reference-data/SampleImageColourSpace.1.0.0.md) | allOf | one |  |
@@ -126,6 +133,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [VitriniteMountTechnique.1.0.0](../reference-data/VitriniteMountTechnique.1.0.0.md) | allOf | one |  |
 | Included by | [VitriniteReflectancePopulationType.1.0.0](../reference-data/VitriniteReflectancePopulationType.1.0.0.md) | allOf | one |  |
 | Included by | [WaterSaturationCompositionComponent.1.0.0](../reference-data/WaterSaturationCompositionComponent.1.0.0.md) | allOf | one |  |
+| Included by | [WellboreIntervalSet.1.3.1](../work-product-component/WellboreIntervalSet.1.3.1.md) | allOf | one |  |
+| Included by | [WellboreMarkerSet.1.5.1](../work-product-component/WellboreMarkerSet.1.5.1.md) | allOf | one |  |
 | Included by | [WettabilityIndexType.1.0.0](../reference-data/WettabilityIndexType.1.0.0.md) | allOf | one |  |
 | Included by | [WettabilityPhaseType.1.0.0](../reference-data/WettabilityPhaseType.1.0.0.md) | allOf | one |  |
 | Included by | [WOGnCycleNotation.1.0.0](../reference-data/WOGnCycleNotation.1.0.0.md) | allOf | one |  |

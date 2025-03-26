@@ -38,6 +38,12 @@ WellboreIntervalSet  →  IntervalProperties.ColumnBasedTableTemplateID
 WellboreMarkerSet  →  MarkerProperties.ColumnBasedTableTemplateID
 }
 }
+package "dataset Entities" as Dataset <<frame>>
+{
+class "File·TabularData" <<dataset>> {
+ColumnBasedTableTemplateID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "ColumnBasedTable" <<work-product-component>> {
@@ -45,6 +51,7 @@ ColumnBasedTableTemplateID
 }
 }
 "Abstract" -->  "ColumnBasedTableTemplate"
+"Dataset" -->  "ColumnBasedTableTemplate"
 "WorkProductComponent" -->  "ColumnBasedTableTemplate"
 abstract "AbstractCommonResources" <<Abstraction>>
 "ColumnBasedTableTemplate" -right-|>  "AbstractCommonResources"

@@ -546,7 +546,7 @@
     "LastCommitDate": "2024-03-19T12:14:48+00:00"
   },
   {
-    "kind": "reference-data--ColumnBasedTableType:1.1.0",
+    "kind": "reference-data--ColumnBasedTableType:1.1.1",
     "Key": "ColumnBasedTableType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.json",
     "LastCommitDate": "2024-06-29T15:07:19+00:00"
@@ -1116,7 +1116,7 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--GeoLabelType:1.0.0",
+    "kind": "reference-data--GeoLabelType:1.0.1",
     "Key": "GeoLabelType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
@@ -1719,7 +1719,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-03-10T11:19:46+00:00"
+    "LastCommitDate": "2025-03-25T10:13:28+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -2193,13 +2193,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-03-10T10:36:09+00:00"
+    "LastCommitDate": "2025-03-16T10:24:30+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-03-10T10:36:09+00:00"
+    "LastCommitDate": "2025-03-16T10:24:30+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3045,6 +3045,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-03-10T10:36:09+00:00"
+    "LastCommitDate": "2025-03-16T10:24:30+00:00"
   }
 ]

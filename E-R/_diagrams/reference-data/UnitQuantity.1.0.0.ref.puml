@@ -48,6 +48,8 @@ ColumnBasedTableTemplate  →  Columns[].UnitQuantityID
 ColumnBasedTableTemplate  →  KeyColumns[].UnitQuantityID
 ColumnBasedTableType  →  Columns[].UnitQuantityID
 ColumnBasedTableType  →  KeyColumns[].UnitQuantityID
+File.TabularData  →  Columns[].UnitQuantityID
+File.TabularData  →  KeyColumns[].UnitQuantityID
 GenericProperty  →  UnitQuantityID
 GeoLabelType  →  UnitQuantityID
 MarkerPropertyType  →  UnitQuantityID

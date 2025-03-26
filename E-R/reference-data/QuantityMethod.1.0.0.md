@@ -167,6 +167,7 @@ The context as to how a production metric value was captured or created and the 
 |-----|-----|-----|-----|-----|
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | QuantityMethodIDs[] | many (as array) |  |
 | Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | QuantityMethodIDs[] | many (as array) |  |
+| Referred to by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | QuantityMethodIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -120,6 +120,8 @@ ColumnBasedTableTemplate  →  Columns[].UnitOfMeasureID
 ColumnBasedTableTemplate  →  KeyColumns[].UnitOfMeasureID
 ColumnBasedTableType  →  Columns[].UnitOfMeasureID
 ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
+File.TabularData  →  Columns[].UnitOfMeasureID
+File.TabularData  →  KeyColumns[].UnitOfMeasureID
 GeoLabelType  →  UnitOfMeasureID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {

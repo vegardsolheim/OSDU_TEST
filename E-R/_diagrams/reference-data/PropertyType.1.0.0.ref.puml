@@ -56,6 +56,8 @@ ColumnBasedTableTemplate  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableTemplate  →  KeyColumns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  KeyColumns[].PropertyType.PropertyTypeID
+File.TabularData  →  Columns[].PropertyType.PropertyTypeID
+File.TabularData  →  KeyColumns[].PropertyType.PropertyTypeID
 GenericProperty  →  PropertyType.PropertyTypeID
 GeoLabelType  →  PropertyType.PropertyTypeID
 MarkerPropertyType  →  PropertyType.PropertyTypeID

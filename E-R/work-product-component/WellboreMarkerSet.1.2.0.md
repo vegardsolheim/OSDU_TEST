@@ -11,7 +11,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `RESQML`, `csv`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](WellboreMarkerSet.1.2.1.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](WellboreMarkerSet.1.5.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](WellboreMarkerSet.1.2.1.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.1`](WellboreMarkerSet.1.5.1.md)
 * **Migration Guide (M14)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](../../Guides/MigrationGuides/M14/WellboreMarkerSet.1.2.0.md)
 * **Migration Guide (M11)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](../../Guides/MigrationGuides/M11/WellboreMarkerSet.1.1.0.md)
 * Link to &rarr; Proposal workbook [WellboreMarkerSet.1.2.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -275,6 +275,8 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StopMarkerSetID | one |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].StartMarkerSetID | one |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].StopMarkerSetID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].StartMarkerSetID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].StopMarkerSetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | WellboreMarkerSetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | WellboreMarkerSetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | WellboreMarkerSetID | one |  |
@@ -294,6 +296,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
