@@ -23,9 +23,10 @@
       "data": {
         "Name": "Standard Quartz",
         "ID": "StandardQuartz",
+        "Description": "Generic \"Standard Quartz\" type gauge",
         "Code": "StandardQuartz",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -50,9 +51,10 @@
       "data": {
         "Name": "Improved Quartz",
         "ID": "ImprovedQuartz",
+        "Description": "Generic \"Improved Quartz\" type gauge",
         "Code": "ImprovedQuartz",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -77,9 +79,10 @@
       "data": {
         "Name": "Sapphire Strain",
         "ID": "SapphireStrain",
+        "Description": "Generic \"Sapphire Strain\" type gauge",
         "Code": "SapphireStrain",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -104,9 +107,10 @@
       "data": {
         "Name": "Improved Strain",
         "ID": "ImprovedStrain",
+        "Description": "Generic \"Improved Strain\" type gauge",
         "Code": "ImprovedStrain",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -131,9 +135,10 @@
       "data": {
         "Name": "Capacitance",
         "ID": "Capacitance",
+        "Description": "Generic Capacitance Measurement Gauge",
         "Code": "Capacitance",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -158,9 +163,10 @@
       "data": {
         "Name": "Strain",
         "ID": "Strain",
+        "Description": "Generic \"Conventional Strain\" type gauge",
         "Code": "Strain",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -185,9 +191,10 @@
       "data": {
         "Name": "Mechanical",
         "ID": "Mechanical",
+        "Description": "Generic \"Mechanical\" type gauge ",
         "Code": "Mechanical",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -212,9 +219,10 @@
       "data": {
         "Name": "Unknown",
         "ID": "Unknown",
+        "Description": "Unkown type of gauge",
         "Code": "Unknown",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -239,9 +247,10 @@
       "data": {
         "Name": "Time",
         "ID": "Time",
+        "Description": "Generic Time Measurement and Synchronizing Gauge",
         "Code": "Time",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -266,9 +275,11 @@
       "data": {
         "Name": "DD Pressure",
         "ID": "DD Pressure",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"DDPressure\" with Name=\"DD Pressure\" instead.",
         "Code": "DD Pressure",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -293,9 +304,11 @@
       "data": {
         "Name": "DD Volume",
         "ID": "DD Volume",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"DDVolume\" with Name=\"DD Volume\" instead.",
         "Code": "DD Volume",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -320,9 +333,10 @@
       "data": {
         "Name": "Pumpout",
         "ID": "Pumpout",
+        "Description": "Generic Pumpout Volume Measurement Gauge",
         "Code": "Pumpout",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -347,9 +361,10 @@
       "data": {
         "Name": "Depth",
         "ID": "Depth",
+        "Description": "Generic Depth Measurement Gauge",
         "Code": "Depth",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -374,9 +389,10 @@
       "data": {
         "Name": "PAQP",
         "ID": "PAQP",
+        "Description": "SLB specific Quartz Gauge Pressure used as source",
         "Code": "PAQP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -401,9 +417,11 @@
       "data": {
         "Name": "MRPQ",
         "ID": "MRPQ",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED",
         "Code": "MRPQ",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -428,9 +446,10 @@
       "data": {
         "Name": "PQQP",
         "ID": "PQQP",
+        "Description": "SLB specific Quartz Gauge Pressure",
         "Code": "PQQP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
-        "CommitDate": "2024-11-15T07:25:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     },
     {
@@ -515,6 +534,118 @@
         "Code": "Piezoresistive",
         "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.",
         "CommitDate": "2024-11-15T07:25:12+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestGaugeType:Temperature",
+      "kind": "osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Temperature",
+        "ID": "Temperature",
+        "Description": "Generic Transducer Temperature Measurement Gauge",
+        "Code": "Temperature",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestGaugeType:Resistivity",
+      "kind": "osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Resistivity",
+        "ID": "Resistivity",
+        "Description": "Generic Resistivity Measurement Gauge",
+        "Code": "Resistivity",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestGaugeType:DDPressure",
+      "kind": "osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DD Pressure",
+        "ID": "DDPressure",
+        "Description": "Generic \"DrawDown Pressure\" type gauge",
+        "Code": "DDPressure",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestGaugeType:DDVolume",
+      "kind": "osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DD Volume",
+        "ID": "DDVolume",
+        "Description": "Generic \"DrawDown Volume\" type gauge",
+        "Code": "DDVolume",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.",
+        "CommitDate": "2025-03-28T17:52:09+00:00"
       }
     }
   ]

@@ -36,6 +36,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].FacetIDs
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetRoleID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].FacetIDs[].FacetRoleID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].FacetIDs[].FacetRoleID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].FacetIDs[].FacetRoleID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].FacetIDs[].FacetRoleID
 WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetRoleID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].FacetIDs[].FacetRoleID
 WellboreMarkerSet  →  MarkerProperties.Columns[].FacetIDs[].FacetRoleID
