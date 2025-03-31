@@ -2395,6 +2395,9 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
       1. Revised [work-product-component--ColumnBasedTable:1.4.0](../Guides/MigrationGuides/M25.5/work-product-component--ColumnBasedTable.1.3.0.md) 
          with additional relationships to the subject (work-product-component or master-data) the table offers context to. 
       2. Patched [work-product-componentReservoirEstimatedVolumes:1.1.1](../Guides/MigrationGuides/M25.5/work-product-component--ReservoirEstimatedVolumes.1.1.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
+      3. Updated Well Pressure Tests Capability to support Build Ups Pressure Tests
+         1. [master-data--WellPressureTestAcquisitionJob:1.1.0](./master-data/WellPressureTestAcquisitionJob.1.1.0.md) & [work-product-component--WellPressureTestRawMeasurement:1.2.0](./work-product-component/WellPressureTestRawMeasurement.1.2.0.md) - with upgrade of Pre-Test concept to MeasurementPeriod (associated WellPressureTestMeasurementPeriodKind reference data object & list)
+         2. Updated and curated reference values lists for WellPressureTestValidityStatus, WellPressureTestToolName, WellPressureTestprobeType & WellPressureTestGaugeType
    2. **Geology/Petrophysics** 
       1. Patched [work-product-component--WellboreIntervalSet:1.3.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreIntervalSet.1.3.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
       2. Patched [work-product-component--WellboreIntervalSet:1.5.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreMarkerSet.1.5.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
