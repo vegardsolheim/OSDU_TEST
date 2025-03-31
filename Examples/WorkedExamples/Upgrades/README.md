@@ -138,7 +138,8 @@ Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, wh
         "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
         "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0"
       ],
-      "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
+      "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 9c650dd9.",
+      "CommitDate": "2025-03-28T20:51:40+00:00"
     }
   }
 }
