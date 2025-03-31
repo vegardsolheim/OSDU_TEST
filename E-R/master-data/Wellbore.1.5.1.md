@@ -360,6 +360,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.1.0](BHARun.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | WellboreID | one |  |
+| Referred to by | [BiostratigraphicDataSet.1.0.0](../work-product-component/BiostratigraphicDataSet.1.0.0.md) | WellboreIDs[] | many (as array) |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.1.0](CasingDesign.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.2.0](CasingDesign.1.2.0.md) | WellboreID | one |  |

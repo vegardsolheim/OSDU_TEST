@@ -15,6 +15,7 @@ Entities belonging to the work-product-component group-type are usually associat
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](AquiferInterpretation.1.0.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.1.0](AquiferInterpretation.1.1.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.2.0](AquiferInterpretation.1.2.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
+|&rarr; [osdu:wks:work-product-component--BiostratigraphicDataSet:1.0.0](BiostratigraphicDataSet.1.0.0.md)|Enter a meaningful description for BiostratigraphicDataSet.||
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](CementJob.1.0.0.md)|An actual single cement job post-job report/description/summary.|`WITSML`|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](CementJob.1.1.0.md)|An actual single cement job post-job report/description/summary.|`WITSML`|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.2.0](CementJob.1.2.0.md)|An actual single cement job post-job report/description/summary.|`WITSML`|

@@ -40,6 +40,9 @@ SampleID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "BiostratigraphicDataSet" <<work-product-component>> {
+SampleIDs[]
+}
 class "SampleImage" <<work-product-component>> {
 SampleIDs[]
 }
