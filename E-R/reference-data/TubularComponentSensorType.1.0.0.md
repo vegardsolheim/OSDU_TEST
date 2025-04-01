@@ -142,6 +142,7 @@ Type of Sensor installed in TubularComponent
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | Sensors[].SensorTypeID | one |  |
+| Referred to by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | Sensors[].SensorTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

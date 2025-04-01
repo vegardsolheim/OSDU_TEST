@@ -21274,7 +21274,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.1.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "master-data--TubularComponent.2.1.0": {
     "dependencies": [
@@ -21379,7 +21379,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.2.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "master-data--TubularComponent.2.2.0": {
     "dependencies": [
@@ -21509,6 +21509,147 @@
         "targetEntity": "WellLogToolCode",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--TubularComponent.2.3.0",
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+  },
+  "master-data--TubularComponent.2.3.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractMaster.1.2.0",
+      "AbstractTubularComponentConnection.1.0.0"
+    ],
+    "entity_name": "TubularComponent",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--TubularComponent:2.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupplierID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "TubularSectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTypeID",
+        "targetEntity": "TubularComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentMaterialTypeID",
+        "targetEntity": "TubularMaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTubingGradeID",
+        "targetEntity": "TubularComponentGrade",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentBoxPinConfigID",
+        "targetEntity": "TubularComponentPinBoxType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTopConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentBottomConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Nozzles[].NozzleTypeID",
+        "targetEntity": "TubularComponentNozzleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Sensors[].SensorTypeID",
+        "targetEntity": "TubularComponentSensorType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Sensors[].ToolClassIDs[]",
+        "targetEntity": "WellLogToolClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Sensors[].ToolCodeIDs[]",
+        "targetEntity": "WellLogToolCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Connections[]",
+        "targetEntity": "AbstractTubularComponentConnection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -34043,6 +34184,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--HoleOpenerType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "HoleOpenerType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--HoleOpenerType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -67879,7 +68051,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.1.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "work-product-component--TubularComponent.1.1.0": {
     "dependencies": [
@@ -67997,7 +68169,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.2.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "work-product-component--TubularComponent.1.2.0": {
     "dependencies": [
@@ -68115,7 +68287,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.3.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "work-product-component--TubularComponent.1.3.0": {
     "dependencies": [
@@ -68240,7 +68412,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.0.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "work-product-component--TubularExternalComponent.1.0.0": {
     "dependencies": [

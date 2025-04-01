@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--HoleOpenerType:UnderReamer",
-      "kind": "",
+      "kind": "osdu:wks:reference-data--HoleOpenerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -40,7 +40,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--HoleOpenerType:FixedBlade",
-      "kind": "",
+      "kind": "osdu:wks:reference-data--HoleOpenerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

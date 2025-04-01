@@ -212,6 +212,7 @@ Properties shared with all master-data schema instances.
 | Included by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | allOf | one |  |
 | Included by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | allOf | one |  |
 | Included by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | allOf | one |  |
+| Included by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | allOf | one |  |
 | Included by | [TubularExternalComponent.2.0.0](../master-data/TubularExternalComponent.2.0.0.md) | allOf | one |  |
 | Included by | [TubularUmbilical.2.0.0](../master-data/TubularUmbilical.2.0.0.md) | allOf | one |  |
 | Included by | [UserProfile.1.0.0](../master-data/UserProfile.1.0.0.md) | allOf | one |  |

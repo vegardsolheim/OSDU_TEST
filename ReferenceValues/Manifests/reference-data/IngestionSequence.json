@@ -234,6 +234,12 @@
     "LastCommitDate": "2024-10-25T11:50:52+00:00"
   },
   {
+    "kind": "reference-data--BitFormationType:1.0.0",
+    "Key": "BitFormationType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitFormationType.1.json",
+    "LastCommitDate": "2025-04-01T11:20:06+00:00"
+  },
+  {
     "kind": "reference-data--BitReasonPulled:1.0.0",
     "Key": "BitReasonPulled.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/BitReasonPulled.1.json",
@@ -1296,6 +1302,18 @@
     "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
+    "kind": "reference-data--JarActionType:1.0.0",
+    "Key": "JarActionType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/JarActionType.1.json",
+    "LastCommitDate": "2025-04-01T11:02:35+00:00"
+  },
+  {
+    "kind": "reference-data--JarType:1.0.0",
+    "Key": "JarType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/JarType.1.json",
+    "LastCommitDate": "2025-04-01T11:02:35+00:00"
+  },
+  {
     "kind": "reference-data--KDirectionType:1.0.0",
     "Key": "KDirectionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/KDirectionType.1.json",
@@ -1420,6 +1438,12 @@
     "Key": "MudClass.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudClass.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--MudMotorBearingType:1.0.0",
+    "Key": "MudMotorBearingType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudMotorBearingType.1.json",
+    "LastCommitDate": "2025-04-01T11:02:35+00:00"
   },
   {
     "kind": "reference-data--MudTracerType:1.0.1",
@@ -1962,6 +1986,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--RotarySteerableDeflectionMethod:1.0.0",
+    "Key": "RotarySteerableDeflectionMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/RotarySteerableDeflectionMethod.1.json",
+    "LastCommitDate": "2025-04-01T11:02:35+00:00"
+  },
+  {
     "kind": "reference-data--WordFormatType:1.0.0",
     "Key": "WordFormatType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WordFormatType.1.json",
@@ -2388,6 +2418,24 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--StabiliserBladeDesignType:1.0.0",
+    "Key": "StabiliserBladeDesignType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StabiliserBladeDesignType.1.json",
+    "LastCommitDate": "2025-04-01T11:29:31+00:00"
+  },
+  {
+    "kind": "reference-data--StabiliserOperatingDesign:1.0.0",
+    "Key": "StabiliserOperatingDesign.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StabiliserOperatingDesign.1.json",
+    "LastCommitDate": "2025-04-01T11:20:06+00:00"
+  },
+  {
+    "kind": "reference-data--StabiliserType:1.0.0",
+    "Key": "StabiliserType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StabiliserType.1.json",
+    "LastCommitDate": "2025-04-01T11:20:06+00:00"
+  },
+  {
     "kind": "reference-data--StimAdditiveType:1.0.0",
     "Key": "StimAdditiveType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimAdditiveType.1.json",
@@ -2536,6 +2584,12 @@
     "Key": "TubularAssemblyType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularAssemblyType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--TubularComponentCXNPosition:1.0.0",
+    "Key": "TubularComponentCXNPosition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularComponentCXNPosition.1.json",
+    "LastCommitDate": "2025-04-01T11:02:35+00:00"
   },
   {
     "kind": "reference-data--TubularComponentConnectionType:1.0.0",

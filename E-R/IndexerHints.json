@@ -179,6 +179,15 @@
   "osdu:wks:AbstractTrigger:1.0.0": {
     "Remarks[]": "flattened"
   },
+  "osdu:wks:AbstractTubularComponentMWDTool:1.0.0": {
+    "PressureLossCurve[]": "object"
+  },
+  "osdu:wks:AbstractTubularComponentMotor:1.0.0": {
+    "PressureLossCurve[]": "object"
+  },
+  "osdu:wks:AbstractTubularComponentRSS:1.0.0": {
+    "PressureLossCurve[]": "object"
+  },
   "osdu:wks:AbstractVectorHeaderMapping:1.0.0": {
     "VectorHeaderMapping[]": "object"
   },
@@ -2143,6 +2152,17 @@
     "data.Nozzles[]": "nested",
     "data.Sensors[]": "nested"
   },
+  "osdu:wks:master-data--TubularComponent:2.3.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Nozzles[]": "nested",
+    "data.Sensors[]": "nested",
+    "data.Connections[]": "nested"
+  },
   "osdu:wks:master-data--TubularExternalComponent:2.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -2785,6 +2805,9 @@
   "osdu:wks:reference-data--BitDullLocationCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--BitFormationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--BitReasonPulled:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3358,6 +3381,9 @@
   "osdu:wks:reference-data--HeaderKeyName:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--HoleOpenerType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--HydrocarbonSealType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3412,6 +3438,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--JarActionType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--JarType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--KDirectionType:1.0.0": {
@@ -3487,6 +3519,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--MudClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--MudMotorBearingType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--MudTracerType:1.0.0": {
@@ -3873,6 +3908,9 @@
   "osdu:wks:reference-data--RockSampleType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0": {
     "data.NameAlias[]": "nested",
     "data.VectorHeaderMapping[]": "object"
@@ -4131,6 +4169,15 @@
   "osdu:wks:reference-data--SpatialParameterType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--StabiliserType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--StandardsOrganisation:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -4225,6 +4272,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--TubularAssemblyType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--TubularComponentConnectionType:1.0.0": {
