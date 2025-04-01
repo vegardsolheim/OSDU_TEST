@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 806-well-pressure-test-mvp1-upgrades-v1-1</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 804-tubularcomponent-schema-extensions</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-02-14T04:26:48+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|023759fbd5de75413c14d03c99105e57a644400c|_To be updated manually when publishing to the community repository._|
@@ -122,6 +122,16 @@
 |&rarr; [`osdu:wks:AbstractTechnicalAssurance:1.2.0`](../abstract/AbstractTechnicalAssurance.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTimeSeriesLink:1.0.0`](../abstract/AbstractTimeSeriesLink.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTrigger:1.0.0`](../abstract/AbstractTrigger.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:AbstractTubularComponentBend:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentBitRecord:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentConnection:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentHoleOpener:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentJar:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentMWDTool:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentMotor:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentPressureLoss:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentRSS:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentStabiliser:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0`](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractUnstructuredGridPatch:1.0.0`](../abstract/AbstractUnstructuredGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractVectorHeaderMapping:1.0.0`](../abstract/AbstractVectorHeaderMapping.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1331,12 +1341,22 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 16**
+**Number of new Schemas: 26**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.1`](../abstract/AbstractColumnBasedTable.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.1`](../abstract/AbstractReferencePropertyType.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentBend:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentBitRecord:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentConnection:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentHoleOpener:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentJar:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentMWDTool:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentMotor:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentPressureLoss:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentRSS:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractTubularComponentStabiliser:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1`](../master-data/ColumnBasedTableTemplate.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](../master-data/WellPressureTestAcquisitionJob.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

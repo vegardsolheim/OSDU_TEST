@@ -1,0 +1,22 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractTubularComponentPressureLoss.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Abstract Tubular Component Pressure Loss",
+  "description": "Tubular Component Measured Pressure Losses - Flow rate versus Pressure",
+  "type": "object",
+  "properties": {
+    "FlowRate": {
+      "type": "number",
+      "title": "Flow Rate",
+      "description": "Flow rate when pressure loss measured.",
+      "x-osdu-frame-of-reference": "UOM:volume per time"
+    },
+    "PressureLoss": {
+      "type": "number",
+      "title": "Pressure Loss",
+      "description": "Measured pressure loss for corresponding flow rate.",
+      "x-osdu-frame-of-reference": "UOM:pressure"
+    }
+  }
+}
