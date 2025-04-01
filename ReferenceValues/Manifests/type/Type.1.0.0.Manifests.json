@@ -46193,7 +46193,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:BiostratigraphicDataSet",
+      "id": "{{NAMESPACE}}:type--Type:BiostratigraphicStudy",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -46212,11 +46212,11 @@
         ]
       },
       "data": {
-        "Name": "BiostratigraphicDataSet",
-        "Description": "Enter a meaningful description for BiostratigraphicDataSet.",
+        "Name": "BiostratigraphicStudy",
+        "Description": "A biostratigraphic study, containing sample fossil counts, interpretations and event correlations. This work product component documents fossil data across stratigraphic sections to identify bioevents and establish temporal relationships between rock layers.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/BiostratigraphicDataSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--BiostratigraphicDataSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/BiostratigraphicStudy.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -46225,7 +46225,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:BiostratigraphicDataSet.1",
+      "id": "{{NAMESPACE}}:type--Type:BiostratigraphicStudy.1",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -46244,11 +46244,11 @@
         ]
       },
       "data": {
-        "Name": "BiostratigraphicDataSet.1",
-        "Description": "Enter a meaningful description for BiostratigraphicDataSet.",
+        "Name": "BiostratigraphicStudy.1",
+        "Description": "A biostratigraphic study, containing sample fossil counts, interpretations and event correlations. This work product component documents fossil data across stratigraphic sections to identify bioevents and establish temporal relationships between rock layers.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/BiostratigraphicDataSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--BiostratigraphicDataSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/BiostratigraphicStudy.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

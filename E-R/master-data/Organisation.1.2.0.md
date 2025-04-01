@@ -239,7 +239,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageOrganisationID | one |  |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [Agreement.1.1.0](Agreement.1.1.0.md) | Counterparties[] | many (as array) |  |
-| Referred to by | [BiostratigraphicDataSet.1.0.0](../work-product-component/BiostratigraphicDataSet.1.0.0.md) | AnalysisOrganisationID | one |  |
+| Referred to by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [BlowoutPreventer.1.0.0](BlowoutPreventer.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [BlowoutPreventerComponent.1.0.0](BlowoutPreventerComponent.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | OrganisationID | one |  |

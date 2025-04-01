@@ -1058,7 +1058,7 @@
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](../work-product-component/AquiferInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.1.0`](../work-product-component/AquiferInterpretation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.2.0`](../work-product-component/AquiferInterpretation.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--BiostratigraphicDataSet:1.0.0`](../work-product-component/BiostratigraphicDataSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0`](../work-product-component/BiostratigraphicStudy.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--CementJob:1.0.0`](../work-product-component/CementJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--CementJob:1.1.0`](../work-product-component/CementJob.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--CementJob:1.2.0`](../work-product-component/CementJob.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1326,4 +1326,4 @@
 |&rarr; [`osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0`](../reference-data/BiostratigraphicInterpretationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.1`](../reference-data/DurationContext.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReportingPeriod:1.0.1`](../reference-data/ReportingPeriod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--BiostratigraphicDataSet:1.0.0`](../work-product-component/BiostratigraphicDataSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0`](../work-product-component/BiostratigraphicStudy.1.0.0.md)|**New schema**|DEVELOPMENT|-|

@@ -4574,7 +4574,7 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened"
   },
-  "osdu:wks:work-product-component--BiostratigraphicDataSet:1.0.0": {
+  "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",

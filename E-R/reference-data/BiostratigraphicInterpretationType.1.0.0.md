@@ -13,6 +13,7 @@ Enter a meaningful description for BiostratigraphicInterpretationType.
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [BiostratigraphicInterpretationType.1.xlsx](../../ReferenceValues/Authoring/BiostratigraphicInterpretationType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-BiostratigraphicInterpretationType.1.0.0.xlsx](../../Proposals/reference-data/schema-BiostratigraphicInterpretationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BiostratigraphicInterpretationType.1.0.0.json](../../Authoring/reference-data/BiostratigraphicInterpretationType.1.0.0.json)
 * Link to &rarr; [Generated Schema BiostratigraphicInterpretationType.1.0.0.json](../../Generated/reference-data/BiostratigraphicInterpretationType.1.0.0.json)
@@ -135,6 +136,22 @@ Enter a meaningful description for BiostratigraphicInterpretationType.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for BiostratigraphicInterpretationType
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 1 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BiostratigraphicInterpretationType](../../ReferenceValues/Manifests/reference-data/LOCAL/BiostratigraphicInterpretationType.1.json).
+* Link to the reference value workbook for &rarr; [BiostratigraphicInterpretationType.1.xlsx](../../ReferenceValues/Authoring/BiostratigraphicInterpretationType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--BiostratigraphicInterpretationType:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|%3C%3CMARCUS%20to%20populate%3E%3E|&lt;&lt;MARCUS to populate&gt;&gt;|&lt;&lt;MARCUS to populate&gt;&gt;|-|&lt;&lt;MARCUS to populate&gt;&gt;|Workbook ReferenceValues/Authoring/BiostratigraphicInterpretationType.1.xlsx; commit SHA acd56188.|2025-03-31T08:33:35+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -215,6 +215,16 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Biostratigraphic Event Type**<br>
   (OSDU entity type **BiostratigraphicEventType** in group-type reference-data) Description: _Definitions of various types of biostratigraphic events, such as the first downhole occurrence of an event taxa._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicEventType](../../E-R/reference-data/BiostratigraphicEventType.1.0.0.md)
+<a name="Biostratigraphic-Interpretation-Type"></a>
+* **Biostratigraphic Interpretation Type**<br>
+  (OSDU entity type **BiostratigraphicInterpretationType** in group-type reference-data) Description: _Enter a meaningful description for BiostratigraphicInterpretationType.<br>
+  <br>
+  <<MARCUS TO FILL IN>>_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicInterpretationType](../../E-R/reference-data/BiostratigraphicInterpretationType.1.0.0.md)
+<a name="Biostratigraphic-Study"></a>
+* **Biostratigraphic Study**<br>
+  (OSDU entity type **BiostratigraphicStudy** in group-type work-product-component) Description: _A biostratigraphic study, containing sample fossil counts, interpretations and event correlations. This work product component documents fossil data across stratigraphic sections to identify bioevents and establish temporal relationships between rock layers._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--BiostratigraphicStudy](../../E-R/work-product-component/BiostratigraphicStudy.1.0.0.md)
 <a name="Biozone"></a>
 * **Biozone**<br>
   (OSDU entity type **Biozone** in group-type reference-data) Description: _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._<br>

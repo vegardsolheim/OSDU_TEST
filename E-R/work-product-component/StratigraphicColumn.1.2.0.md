@@ -253,7 +253,7 @@ Representation describing the vertical location of rock units in a particular ar
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWellLicenseCondition.1.0.0](../abstract/AbstractWellLicenseCondition.1.0.0.md) | StratigraphicColumnID | one |  |
-| Referred to by | [BiostratigraphicDataSet.1.0.0](BiostratigraphicDataSet.1.0.0.md) | StratigraphicColumnIDs[] | many (as array) |  |
+| Referred to by | [BiostratigraphicStudy.1.0.0](BiostratigraphicStudy.1.0.0.md) | StratigraphicColumnIDs[] | many (as array) |  |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | StratigraphicColumnID | one |  |
