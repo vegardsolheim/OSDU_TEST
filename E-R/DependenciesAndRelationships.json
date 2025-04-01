@@ -27822,6 +27822,37 @@
       }
     ]
   },
+  "reference-data--BitFormationType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BitFormationType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BitFormationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--BitReasonPulled.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -34589,6 +34620,68 @@
       }
     ]
   },
+  "reference-data--JarActionType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "JarActionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--JarActionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--JarType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "JarType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--JarType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--KDirectionType.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -35402,6 +35495,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--MudClass:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--MudMotorBearingType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "MudMotorBearingType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--MudMotorBearingType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -39463,6 +39587,37 @@
       }
     ]
   },
+  "reference-data--RotarySteerableDeflectionMethod.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RotarySteerableDeflectionMethod",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--SEGY-HeaderMappingTemplate.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -42180,6 +42335,99 @@
       }
     ]
   },
+  "reference-data--StabiliserBladeDesignType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StabiliserBladeDesignType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--StabiliserOperatingDesign.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StabiliserOperatingDesign",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--StabiliserType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StabiliserType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StabiliserType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--StandardsOrganisation.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -43190,6 +43438,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--TubularComponentCXNPosition.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularComponentCXNPosition",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0",
     "relations": [
       {
         "cardinality": "1",
