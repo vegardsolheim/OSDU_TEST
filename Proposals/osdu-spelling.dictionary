@@ -1371,6 +1371,7 @@ bhct
 bhcx
 bhcy
 bhd
+bhdd
 bhdcb
 bhdcbm
 bhdgt
@@ -1382,7 +1383,11 @@ bhgfy
 bhgt
 bhk
 bhkgr
+bhlc
+bhlco
+bhlg
 bhm
+bhmb
 bho
 bhof
 bhofw
@@ -2536,6 +2541,7 @@ clt
 cltm
 cltp
 cltw
+clup
 clv
 cm
 cmag
@@ -2609,7 +2615,12 @@ cmsx
 cmt
 cmtb
 cmtc
+cmteqp
+cmtfs
+cmtnp
+cmtsqz
 cmtt
+cmttbp
 cmv
 cmvb
 cmvpos
@@ -2825,6 +2836,7 @@ countrate
 covalently
 covar
 covellite
+covid
 covo
 covp
 coyr
@@ -5322,6 +5334,7 @@ eventu
 evlv
 evnt
 evr
+evwl
 ewb
 ewdr
 ewf
@@ -7673,6 +7686,7 @@ hvrs
 hvsm
 hw
 hwd
+hwdp
 hwec
 hwer
 hwst
@@ -9826,6 +9840,7 @@ miocene
 miospores
 miquelon
 misassignment
+misc
 miscibility
 miscible
 mises
@@ -12574,6 +12589,7 @@ pseudorutile
 pseudosteady
 psf
 psfl
+psfr
 psgp
 psgr
 psgt
@@ -12585,6 +12601,7 @@ psig
 psih
 psii
 psim
+psir
 psiz
 psk
 pskerr
@@ -12604,6 +12621,7 @@ psmed
 psmi
 psmic
 psmir
+psmr
 psmo
 psmoc
 psmor
@@ -12646,6 +12664,7 @@ psus
 psv
 psw
 pswc
+pswr
 psx
 psxo
 pt
@@ -14066,6 +14085,7 @@ rirm
 risat
 riserless
 risf
+risr
 riss
 rixd
 rixm
@@ -18611,6 +18631,7 @@ wndsu
 wnhc
 wnsp
 wntcr
+woa
 wob
 wobcr
 wobcx
@@ -18619,11 +18640,17 @@ wobposr
 wobpres
 wobpresvolt
 woc
+wocy
+wofm
 wofti
+wolg
 wollastonite
 wonokan
 wonti
 woodhouseite
+wopf
+wopm
+wopo
 wopt
 wordian
 workflows
@@ -18685,6 +18712,7 @@ wsam
 wsan
 wsaz
 wsc
+wsf
 wsha
 wsi
 wsid
@@ -18696,6 +18724,7 @@ wslmt
 wsm
 wsncr
 wsrb
+wsr
 wss
 wst
 wsta
@@ -18716,6 +18745,7 @@ wtcyc
 wtd
 wtemp
 wtep
+wtest
 wtfl
 wtgr
 wtht

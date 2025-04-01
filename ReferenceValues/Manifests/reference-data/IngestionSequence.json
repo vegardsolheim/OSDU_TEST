@@ -1206,6 +1206,12 @@
     "LastCommitDate": "2024-02-28T14:01:34+00:00"
   },
   {
+    "kind": "reference-data--HoleOpenerType:1.0.0",
+    "Key": "HoleOpenerType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HoleOpenerType.1.json",
+    "LastCommitDate": "2025-04-01T11:02:35+00:00"
+  },
+  {
     "kind": "reference-data--HydrocarbonSealType:1.0.0",
     "Key": "HydrocarbonSealType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HydrocarbonSealType.1.json",

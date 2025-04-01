@@ -1,0 +1,63 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--NPTRiskAssessmentType:RR",
+      "kind": "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Realized Risk",
+        "ID": "RR",
+        "Description": "Risk was anticipated prior to well activity",
+        "Code": "RR",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/NPTRiskAssessmentType.1.xlsx; commit SHA f9ca09c4.",
+        "CommitDate": "2025-04-01T16:01:34+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--NPTRiskAssessmentType:UA",
+      "kind": "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unanticipated",
+        "ID": "UA",
+        "Description": "Risk was not anticipated prior to well activity",
+        "Code": "UA",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/NPTRiskAssessmentType.1.xlsx; commit SHA f9ca09c4.",
+        "CommitDate": "2025-04-01T16:01:34+00:00"
+      }
+    }
+  ]
+}

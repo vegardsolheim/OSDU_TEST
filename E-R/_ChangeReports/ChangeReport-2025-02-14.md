@@ -722,6 +722,15 @@
 |&rarr; [`osdu:wks:reference-data--MudTracerType:1.0.0`](../reference-data/MudTracerType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MudTracerType:1.0.1`](../reference-data/MudTracerType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--NMRTestCondition:1.0.0`](../reference-data/NMRTestCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:reference-data--NPTCauseSubType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTCauseType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTEquipmentType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTRootCauseType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTSeverityLevel:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTUnplannedEventType:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0`](../reference-data/NonGasIsotopeComponents.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](../reference-data/OAuth2FlowType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../reference-data/OSDUJsonExtensions.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1013,6 +1022,7 @@
 |&rarr; [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../reference-data/WellBusinessIntention.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellCondition:1.0.0`](../reference-data/WellCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:reference-data--WellControlEventClassification:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellFluidDirection:1.0.0`](../reference-data/WellFluidDirection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellFluidRole:1.0.0`](../reference-data/WellFluidRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellFluidType:1.0.0`](../reference-data/WellFluidType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1352,7 +1362,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 37**
+**Number of new Schemas: 47**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1380,12 +1390,22 @@
 |&rarr; [`osdu:wks:reference-data--JarActionType:1.0.0`](../reference-data/JarActionType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--JarType:1.0.0`](../reference-data/JarType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--MudMotorBearingType:1.0.0`](../reference-data/MudMotorBearingType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTCauseSubType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTCauseType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTEquipmentType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTRootCauseType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTSeverityLevel:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--NPTUnplannedEventType:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReportingPeriod:1.0.1`](../reference-data/ReportingPeriod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0`](../reference-data/RotarySteerableDeflectionMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0`](../reference-data/StabiliserBladeDesignType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0`](../reference-data/StabiliserOperatingDesign.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--StabiliserType:1.0.0`](../reference-data/StabiliserType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0`](../reference-data/TubularComponentCXNPosition.1.0.0.md)|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--WellControlEventClassification:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestMeasurementPeriodKind:1.0.0`](../reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](../work-product-component/ColumnBasedTable.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--ProductionValues:1.1.1`](../work-product-component/ProductionValues.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
