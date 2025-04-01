@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 428 configurations defined.
+There are 430 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -166,6 +166,7 @@ There are 428 configurations defined.
 |[osdu:wks:master-data--WellPlanningWellbore:1.1.0](master-data/WellPlanningWellbore.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWellbore:1.2.0](master-data/WellPlanningWellbore.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data/WellPlanningWellbore.1.3.0.json)|_Default_|
+|[osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--ActivityCode:1.0.1](reference-data/ActivityCode.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ActivityType:1.0.1](reference-data/ActivityType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
@@ -439,3 +440,4 @@ There are 428 configurations defined.
 |[osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellOperationsReport:2.1.0](work-product-component/WellOperationsReport.2.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0](work-product-component/WellPressureTestRawMeasurement.1.1.0.json)|_Default_|

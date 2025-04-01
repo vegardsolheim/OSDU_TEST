@@ -12,6 +12,7 @@ Describes the specific type of gauge installed in an acquisition string and usab
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellPressureTestGaugeType.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx)
+* **Migration Guide (M25.5)** [`osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--WellPressureTestGaugeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellPressureTestGaugeType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureTestGaugeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestGaugeType.1.0.0.json](../../Authoring/reference-data/WellPressureTestGaugeType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestGaugeType.1.0.0.json](../../Generated/reference-data/WellPressureTestGaugeType.1.0.0.json)
@@ -142,31 +143,35 @@ Describes the specific type of gauge installed in an acquisition string and usab
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 19 values in the reference-values repository's manifest.
+* The table below shows all 23 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellPressureTestGaugeType](../../ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestGaugeType.1.json).
 * Link to the reference value workbook for &rarr; [WellPressureTestGaugeType.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellPressureTestGaugeType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|BourdonTube|BourdonTube|Bourdon Tube|-|A Bourdon Tube gauge measures pressure by using a curved tube that straightens under pressure and shows the reading on a dial|BourdonTube|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|Capacitance|Capacitance|Capacitance|-|-|Capacitance|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|DD%20Pressure|DD Pressure|DD Pressure|-|-|DD Pressure|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|DD%20Volume|DD Volume|DD Volume|-|-|DD Volume|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|DeadWeight|DeadWeight|Dead Weight|-|A deadweight tester is a calibration standard that uses the principle of a pressure balance to calibrate pressure measuring instruments|DeadWeight|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|Depth|Depth|Depth|-|-|Depth|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|ImprovedQuartz|ImprovedQuartz|Improved Quartz|-|-|ImprovedQuartz|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|ImprovedStrain|ImprovedStrain|Improved Strain|-|-|ImprovedStrain|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|Mechanical|Mechanical|Mechanical|-|-|Mechanical|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|MRPQ|MRPQ|MRPQ|-|-|MRPQ|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|PAQP|PAQP|PAQP|-|-|PAQP|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|Piezoresistive|Piezoresistive|Piezoresistive|-|Piezo-electric transducers are a type of electro-acoustic transducer that convert the electrical charges produced by some forms of solid materials into energy.|Piezoresistive|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|PQQP|PQQP|PQQP|-|-|PQQP|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|Pumpout|Pumpout|Pumpout|-|-|Pumpout|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|SapphireStrain|SapphireStrain|Sapphire Strain|-|-|SapphireStrain|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|StandardQuartz|StandardQuartz|Standard Quartz|-|-|StandardQuartz|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|Strain|Strain|Strain|-|-|Strain|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|Time|Time|Time|-|-|Time|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
-|Unknown|Unknown|Unknown|-|-|Unknown|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|
+|`id` with prefix `namespace:reference-data--WellPressureTestGaugeType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|BourdonTube|BourdonTube|Bourdon Tube|-|A Bourdon Tube gauge measures pressure by using a curved tube that straightens under pressure and shows the reading on a dial|BourdonTube|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|-|
+|Capacitance|Capacitance|Capacitance|-|Generic Capacitance Measurement Gauge|Capacitance|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|DD%20Pressure|~~DD Pressure~~|~~DD Pressure~~|~~-~~|~~DEPRECATED: Please use Code=&quot;DDPressure&quot; with Name=&quot;DD Pressure&quot; instead.~~|~~DD Pressure~~|~~Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.~~|~~2025-03-28T17:52:09+00:00~~|~~True~~|
+|DD%20Volume|~~DD Volume~~|~~DD Volume~~|~~-~~|~~DEPRECATED: Please use Code=&quot;DDVolume&quot; with Name=&quot;DD Volume&quot; instead.~~|~~DD Volume~~|~~Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.~~|~~2025-03-28T17:52:09+00:00~~|~~True~~|
+|DDPressure|DDPressure|DD Pressure|-|Generic &quot;DrawDown Pressure&quot; type gauge|DDPressure|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|DDVolume|DDVolume|DD Volume|-|Generic &quot;DrawDown Volume&quot; type gauge|DDVolume|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|DeadWeight|DeadWeight|Dead Weight|-|A deadweight tester is a calibration standard that uses the principle of a pressure balance to calibrate pressure measuring instruments|DeadWeight|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|-|
+|Depth|Depth|Depth|-|Generic Depth Measurement Gauge|Depth|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|ImprovedQuartz|ImprovedQuartz|Improved Quartz|-|Generic &quot;Improved Quartz&quot; type gauge|ImprovedQuartz|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|ImprovedStrain|ImprovedStrain|Improved Strain|-|Generic &quot;Improved Strain&quot; type gauge|ImprovedStrain|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|Mechanical|Mechanical|Mechanical|-|Generic &quot;Mechanical&quot; type gauge|Mechanical|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|MRPQ|~~MRPQ~~|~~MRPQ~~|~~-~~|~~DEPRECATED~~|~~MRPQ~~|~~Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.~~|~~2025-03-28T17:52:09+00:00~~|~~True~~|
+|PAQP|PAQP|PAQP|-|SLB specific Quartz Gauge Pressure used as source|PAQP|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|Piezoresistive|Piezoresistive|Piezoresistive|-|Piezo-electric transducers are a type of electro-acoustic transducer that convert the electrical charges produced by some forms of solid materials into energy.|Piezoresistive|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 3071b281.|2024-11-15T07:25:12+00:00|-|
+|PQQP|PQQP|PQQP|-|SLB specific Quartz Gauge Pressure|PQQP|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|Pumpout|Pumpout|Pumpout|-|Generic Pumpout Volume Measurement Gauge|Pumpout|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|Resistivity|Resistivity|Resistivity|-|Generic Resistivity Measurement Gauge|Resistivity|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|SapphireStrain|SapphireStrain|Sapphire Strain|-|Generic &quot;Sapphire Strain&quot; type gauge|SapphireStrain|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|StandardQuartz|StandardQuartz|Standard Quartz|-|Generic &quot;Standard Quartz&quot; type gauge|StandardQuartz|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|Strain|Strain|Strain|-|Generic &quot;Conventional Strain&quot; type gauge|Strain|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|Temperature|Temperature|Temperature|-|Generic Transducer Temperature Measurement Gauge|Temperature|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|Time|Time|Time|-|Generic Time Measurement and Synchronizing Gauge|Time|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
+|Unknown|Unknown|Unknown|-|Unkown type of gauge|Unknown|Workbook ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx; commit SHA 4d5d4bd5.|2025-03-28T17:52:09+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -177,7 +182,9 @@ Describes the specific type of gauge installed in an acquisition string and usab
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Measurements[].ActiveGaugeID | one |  |
+| Referred to by | [WellPressureTestRawMeasurement.1.1.0](../work-product-component/WellPressureTestRawMeasurement.1.1.0.md) | Measurements[].ActiveGaugeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

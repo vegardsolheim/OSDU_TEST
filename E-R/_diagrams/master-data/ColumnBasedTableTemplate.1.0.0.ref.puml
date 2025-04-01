@@ -34,6 +34,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractColumnBasedTable" <<abstract>> {
 ProductionValues  →  ProductionValuesObservationDescription.ColumnBasedTableTemplateID
 ReservoirEstimatedVolumes  →  Volumes.ColumnBasedTableTemplateID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.ColumnBasedTableTemplateID
 WellboreIntervalSet  →  IntervalProperties.ColumnBasedTableTemplateID
 WellboreMarkerSet  →  MarkerProperties.ColumnBasedTableTemplateID
 }

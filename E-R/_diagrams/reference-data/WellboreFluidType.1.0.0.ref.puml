@@ -35,6 +35,9 @@ class "WellLogAcquisition" <<master-data>> {
 LogRuns[].LogPasses[].WellboreFluidTypeID
 LogRuns[].WellboreFluidTypeID
 }
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+PressureTestsAcquisitionRuns[].WellboreFluidTypeID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

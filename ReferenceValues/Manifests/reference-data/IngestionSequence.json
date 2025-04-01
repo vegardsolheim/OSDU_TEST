@@ -2193,13 +2193,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-03-16T10:24:30+00:00"
+    "LastCommitDate": "2025-03-28T20:51:40+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-03-16T10:24:30+00:00"
+    "LastCommitDate": "2025-03-28T20:51:40+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2919,19 +2919,31 @@
     "kind": "reference-data--WellPressureTestGaugeType:1.0.0",
     "Key": "WellPressureTestGaugeType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestGaugeType.1.json",
-    "LastCommitDate": "2024-11-15T07:25:12+00:00"
+    "LastCommitDate": "2025-03-28T17:52:09+00:00"
+  },
+  {
+    "kind": "reference-data--WellPressureTestMeasurementPeriodKind:1.0.0",
+    "Key": "WellPressureTestMeasurementPeriodKind.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestMeasurementPeriodKind.1.json",
+    "LastCommitDate": "2025-03-28T10:09:58+00:00"
   },
   {
     "kind": "reference-data--WellPressureTestProbeType:1.0.0",
     "Key": "WellPressureTestProbeType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestProbeType.1.json",
-    "LastCommitDate": "2024-11-15T08:14:14+00:00"
+    "LastCommitDate": "2025-03-28T16:07:07+00:00"
+  },
+  {
+    "kind": "reference-data--WellPressureTestToolName:1.0.0",
+    "Key": "WellPressureTestToolName.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestToolName.1.json",
+    "LastCommitDate": "2025-03-28T10:30:05+00:00"
   },
   {
     "kind": "reference-data--WellPressureTestValidityStatus:1.0.0",
     "Key": "WellPressureTestValidityStatus.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestValidityStatus.1.json",
-    "LastCommitDate": "2024-11-15T07:57:13+00:00"
+    "LastCommitDate": "2025-03-28T17:10:00+00:00"
   },
   {
     "kind": "reference-data--WellProductType:1.0.0",
@@ -3045,6 +3057,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-03-16T10:24:30+00:00"
+    "LastCommitDate": "2025-03-28T20:51:40+00:00"
   }
 ]
