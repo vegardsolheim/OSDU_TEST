@@ -101,6 +101,7 @@
   "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
   "osdu:wks:master-data--Coring:1.0.0": "osdu:wks:master-data--Coring:1.1.0",
   "osdu:wks:master-data--Coring:1.1.0": "osdu:wks:master-data--Coring:1.1.0",
+  "osdu:wks:master-data--DrillholeCollar:1.0.0": "osdu:wks:master-data--DrillholeCollar:1.0.0",
   "osdu:wks:master-data--EvaluationPlan:1.0.0": "osdu:wks:master-data--EvaluationPlan:1.1.0",
   "osdu:wks:master-data--EvaluationPlan:1.1.0": "osdu:wks:master-data--EvaluationPlan:1.1.0",
   "osdu:wks:master-data--Field:1.0.0": "osdu:wks:master-data--Field:1.1.0",

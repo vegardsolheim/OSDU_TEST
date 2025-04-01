@@ -97,6 +97,7 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [DrillholeCollar.1.0.0](../master-data/DrillholeCollar.1.0.0.md) | allOf | one |  |
 | Included by | [GenericFacility.1.0.0](../master-data/GenericFacility.1.0.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.1.0](../master-data/IsolatedInterval.1.1.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.2.0](../master-data/IsolatedInterval.1.2.0.md) | allOf | one |  |

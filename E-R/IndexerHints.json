@@ -1008,6 +1008,19 @@
     "data.ConventionalCoring.CoreSections[]": "flattened",
     "data.SidewallCoring.SidewallCores[]": "nested"
   },
+  "osdu:wks:master-data--DrillholeCollar:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened"
+  },
   "osdu:wks:master-data--EvaluationPlan:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",

@@ -32,6 +32,7 @@ class "FacilityStateType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacility" <<abstract>> {
+DrillholeCollar  →  FacilityStates[].FacilityStateTypeID
 GenericFacility  →  FacilityStates[].FacilityStateTypeID
 IsolatedInterval  →  FacilityStates[].FacilityStateTypeID
 Rig  →  FacilityStates[].FacilityStateTypeID

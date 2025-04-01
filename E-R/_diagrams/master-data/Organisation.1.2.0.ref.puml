@@ -55,6 +55,10 @@ BusinessDecision  →  DecisionOwners[].OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
+DrillholeCollar  →  CurrentOperatorID
+DrillholeCollar  →  DataSourceOrganisationID
+DrillholeCollar  →  FacilityOperators[].FacilityOperatorOrganisationID
+DrillholeCollar  →  InitialOperatorID
 GenericFacility  →  CurrentOperatorID
 GenericFacility  →  DataSourceOrganisationID
 GenericFacility  →  FacilityOperators[].FacilityOperatorOrganisationID
