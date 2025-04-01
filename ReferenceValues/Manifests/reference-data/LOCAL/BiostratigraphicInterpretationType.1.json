@@ -1,0 +1,32 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--BiostratigraphicInterpretationType:%3C%3CMARCUS%20to%20populate%3E%3E",
+      "kind": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<<MARCUS to populate>>",
+        "Description": "<<MARCUS to populate>>",
+        "Code": "<<MARCUS to populate>>",
+        "Source": "Workbook ReferenceValues/Authoring/BiostratigraphicInterpretationType.1.xlsx; commit SHA acd56188.",
+        "CommitDate": "2025-03-31T08:33:35+00:00"
+      }
+    }
+  ]
+}

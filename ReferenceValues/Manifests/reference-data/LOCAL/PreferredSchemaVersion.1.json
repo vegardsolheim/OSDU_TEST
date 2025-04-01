@@ -4280,6 +4280,36 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--BiostratigraphicInterpretationType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--BiostratigraphicInterpretationType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--BiostratigraphicInterpretationType:1\".",
+        "Code": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--Biozone:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -7437,8 +7467,7 @@
         "PreferredKindVersion": "osdu:wks:reference-data--DurationContext:1.0.1",
         "MaximumKindVersion": "osdu:wks:reference-data--DurationContext:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 8d1c1c7d.",
-        "CommitDate": "2025-03-10T11:19:46+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -12955,8 +12984,7 @@
         "PreferredKindVersion": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "MaximumKindVersion": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 8d1c1c7d.",
-        "CommitDate": "2025-03-10T11:19:46+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -19684,6 +19712,36 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--BiostratigraphicStudy:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "work-product-component--BiostratigraphicStudy major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:work-product-component--BiostratigraphicStudy:1\".",
+        "Code": "osdu:wks:work-product-component--BiostratigraphicStudy:1",
+        "MinimumKindVersion": "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0",
+        "PreferredKindVersion": "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0",
+        "MaximumKindVersion": "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
