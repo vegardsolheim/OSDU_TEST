@@ -29,6 +29,12 @@ package "AzimuthReferenceType Referenced-by View" <<rectangle>>
 class "<size:16>AzimuthReferenceType</size>" as AzimuthReferenceType <<reference-data>>
 left to right direction
 class "AzimuthReferenceType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "DrillholeCollar" <<master-data>> {
+AzimuthReferenceType
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "FaultInterpretation" <<work-product-component>> {
@@ -38,6 +44,7 @@ class "WellboreTrajectory" <<work-product-component>> {
 AzimuthReferenceType
 }
 }
+"MasterData" -->  "AzimuthReferenceType"
 "WorkProductComponent" -->  "AzimuthReferenceType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "AzimuthReferenceType" -right-|>  "AbstractCommonResources"

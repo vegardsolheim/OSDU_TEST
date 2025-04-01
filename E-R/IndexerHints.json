@@ -1019,7 +1019,10 @@
     "data.FacilityNameAliases[]": "object",
     "data.FacilityStates[]": "nested",
     "data.FacilityEvents[]": "nested",
-    "data.FacilitySpecifications[]": "flattened"
+    "data.FacilitySpecifications[]": "flattened",
+    "data.DrillTypeInterval[]": "flattened",
+    "data.DrillTypeInterval[].Remarks[]": "flattened",
+    "data.Remarks[]": "nested"
   },
   "osdu:wks:master-data--EvaluationPlan:1.0.0": {
     "data.NameAliases[]": "nested",

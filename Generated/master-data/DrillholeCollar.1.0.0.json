@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--DrillholeCollar:1.0.0",
   "title": "DrillholeCollar",
-  "description": "This is an example mining drill hole schema",
+  "description": "This is an example drill hole collar schema for the mining industry.",
   "type": "object",
   "properties": {
     "id": {
@@ -101,7 +101,115 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "TotalDepth": {
+              "type": "number",
+              "title": "TotalDepth",
+              "description": "The total depth of the drill hole.",
+              "example": "300 m",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "Azimuth": {
+              "type": "number",
+              "title": "Azimuth",
+              "description": "The azimuth angle direction of the drill hole.",
+              "example": "45 dega",
+              "x-osdu-frame-of-reference": "UOM:plane angle"
+            },
+            "AzimuthReferenceType": {
+              "type": "string",
+              "title": "Azimuth Reference Type",
+              "description": "The North reference of the `Azimuth` property used to define the azimuth angular measurement values. For example, True North, Grid North, Magnetic North.",
+              "example": "namespace:reference-data--AzimuthReferenceType:Grid:",
+              "x-osdu-frame-of-reference": "AzimuthReference",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AzimuthReferenceType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "AzimuthReferenceType"
+                }
+              ]
+            },
+            "Dip": {
+              "type": "number",
+              "title": "Dip",
+              "description": "The angle of the drill hole from horizontal measured in degrees",
+              "example": "57.01 dega",
+              "x-osdu-frame-of-reference": "UOM:plane angle"
+            },
+            "DrillTypeInterval": {
+              "type": "array",
+              "title": "DrillTypeInterval",
+              "description": "The sequenced drilling method used. For example, diamond drilling, reverse circulation, with the specified depth intervals.",
+              "x-osdu-indexing": {
+                "type": "flattened"
+              },
+              "items": {
+                "type": "object",
+                "title": "DrillTypeInterval",
+                "description": "The sequenced drilling method used e.g.,  diamond drilling, reverse circulation, etc, with the specified depth intervals.",
+                "properties": {
+                  "Sequence": {
+                    "type": "number",
+                    "description": "The sequenced order in which this drilling method was used.",
+                    "example": 1
+                  },
+                  "DrillTypeID": {
+                    "type": "string",
+                    "description": "The type of drilling method. For example, Diamond, Reverse Circulation, AirCore, Rotary Air Blast, Sonic, etc.",
+                    "example": "Diamond | Reverse Circulation"
+                  },
+                  "TopDepth": {
+                    "type": "number",
+                    "description": "The depth at which this drill type starts.",
+                    "example": 100,
+                    "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "BaseDepth": {
+                    "type": "number",
+                    "description": "The depth at which this drill type ends.",
+                    "example": 150,
+                    "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "StartDateTime": {
+                    "type": "string",
+                    "title": "Start DateTime",
+                    "description": "The start date and time of this drilling interval",
+                    "format": "date-time",
+                    "x-osdu-frame-of-reference": "DateTime"
+                  },
+                  "EndDateTime": {
+                    "type": "string",
+                    "title": "End DateTime",
+                    "description": "The end date and time of this drilling interval",
+                    "format": "date-time",
+                    "x-osdu-frame-of-reference": "DateTime"
+                  },
+                  "Remarks": {
+                    "type": "array",
+                    "description": "Any additional notes or observations about this specific drill sequence.",
+                    "x-osdu-indexing": {
+                      "type": "flattened"
+                    },
+                    "items": {
+                      "$ref": "../abstract/AbstractRemark.1.0.0.json"
+                    }
+                  }
+                }
+              }
+            },
+            "Remarks": {
+              "type": "array",
+              "title": "Remarks",
+              "description": "Any additional notes or observations about the drill hole or the drilling process.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "$ref": "../abstract/AbstractRemark.1.0.0.json"
+              }
+            }
+          },
           "title": "IndividualProperties"
         },
         {

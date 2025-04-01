@@ -786,6 +786,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.FacilityStates[]|nested|-|
 |&rarr; [osdu:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.FacilityEvents[]|nested|-|
 |&rarr; [osdu:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.DrillTypeInterval[]|flattened|-|
+|&rarr; [osdu:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.DrillTypeInterval[].Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.Remarks[]|nested|-|
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|

@@ -227,7 +227,7 @@ Total number of schemas in this group-type: 71
 * [ConnectedSourceDataJob.1.7.0](master-data/ConnectedSourceDataJob.1.7.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.1.0](master-data/Coring.1.1.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
-* [DrillholeCollar.1.0.0](master-data/DrillholeCollar.1.0.0.md) &mdash; _This is an example mining drill hole schema_
+* [DrillholeCollar.1.0.0](master-data/DrillholeCollar.1.0.0.md) &mdash; _This is an example drill hole collar schema for the mining industry._
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.1.0](master-data/Field.1.1.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
 * [FluidsProgram.1.2.0](master-data/FluidsProgram.1.2.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._

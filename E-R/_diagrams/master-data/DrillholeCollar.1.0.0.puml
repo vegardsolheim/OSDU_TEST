@@ -61,6 +61,8 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 
 class "Reference Data Relationships" <<reference-data>> {
+"data.AzimuthReferenceType" → AzimuthReferenceType
+==
 "data.FacilityEvents[].FacilityEventTypeID" → FacilityEventType
 ==
 "data.FacilitySpecifications[].ParameterTypeID" → ParameterType

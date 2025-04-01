@@ -3594,7 +3594,7 @@
       },
       "data": {
         "Name": "DrillholeCollar",
-        "Description": "This is an example mining drill hole schema",
+        "Description": "This is an example drill hole collar schema for the mining industry.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DrillholeCollar.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--DrillholeCollar:1.0.0",
@@ -3626,7 +3626,7 @@
       },
       "data": {
         "Name": "DrillholeCollar.1",
-        "Description": "This is an example mining drill hole schema",
+        "Description": "This is an example drill hole collar schema for the mining industry.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DrillholeCollar.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--DrillholeCollar:1.0.0",

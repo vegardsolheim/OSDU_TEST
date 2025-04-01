@@ -11799,7 +11799,8 @@
     "dependencies": [
       "AbstractCommonResources.1.0.1",
       "AbstractMaster.1.2.0",
-      "AbstractFacility.1.1.0"
+      "AbstractFacility.1.1.0",
+      "AbstractRemark.1.0.0"
     ],
     "entity_name": "DrillholeCollar",
     "group": "master-data",
@@ -11824,6 +11825,27 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFacility.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AzimuthReferenceType",
+        "targetEntity": "AzimuthReferenceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DrillTypeInterval[].Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

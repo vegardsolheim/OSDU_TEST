@@ -1,11 +1,11 @@
- <a name="TOC"></a>
+<a name="TOC"></a>
 
 ### Table of Contents
 
 [[_TOC_]]
 
 # DrillholeCollar [Status: Pending]
-This is an example mining drill hole schema
+This is an example drill hole collar schema for the mining industry.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--DrillholeCollar:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M25.5, tag v0.28.5
@@ -222,6 +222,27 @@ This is an example mining drill hole schema
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.TotalDepth| |number|optional|TotalDepth|The total depth of the drill hole.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|300 m|
+|data.Azimuth| |number|optional|Azimuth|The azimuth angle direction of the drill hole.|(No pattern)|(No format)|UOM:plane angle|(No indexing hint)|(Not derived)|(No natural key)|45 dega|
+|data.AzimuthReferenceType<br> &rarr; [AzimuthReferenceType](../reference-data/AzimuthReferenceType.1.0.0.md)| |string|optional|Azimuth Reference Type|The North reference of the `Azimuth` property used to define the azimuth angular measurement values. For example, True North, Grid North, Magnetic North.|<code>^[\w\-\.]+:reference-data\-\-AzimuthReferenceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AzimuthReferenceType](../reference-data/AzimuthReferenceType.1.0.0.md)|(No format)|AzimuthReference|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--AzimuthReferenceType:Grid:|
+|data.Dip| |number|optional|Dip|The angle of the drill hole from horizontal measured in degrees|(No pattern)|(No format)|UOM:plane angle|(No indexing hint)|(Not derived)|(No natural key)|57.01 dega|
+|_data.DrillTypeInterval[]_| |_object_|_optional_|_DrillTypeInterval_|_The sequenced drilling method used. For example, diamond drilling, reverse circulation, with the specified depth intervals. Fragment Description: The sequenced drilling method used e.g.,  diamond drilling, reverse circulation, etc, with the specified depth intervals._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DrillTypeInterval[].Sequence| |number|optional|Sequence|The sequenced order in which this drilling method was used.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
+|data.DrillTypeInterval[].DrillTypeID| |string|optional|Drill Type Id|The type of drilling method. For example, Diamond, Reverse Circulation, AirCore, Rotary Air Blast, Sonic, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Diamond &#124; Reverse Circulation|
+|data.DrillTypeInterval[].TopDepth| |number|optional|Top Depth|The depth at which this drill type starts.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|100|
+|data.DrillTypeInterval[].BaseDepth| |number|optional|Base Depth|The depth at which this drill type ends.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|150|
+|data.DrillTypeInterval[].StartDateTime| |string|optional|Start DateTime|The start date and time of this drilling interval|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DrillTypeInterval[].EndDateTime| |string|optional|End DateTime|The end date and time of this drilling interval|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.DrillTypeInterval[].Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_Any additional notes or observations about this specific drill sequence. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DrillTypeInterval[].Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
+|data.DrillTypeInterval[].Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DrillTypeInterval[].Remarks[].RemarkSource|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DrillTypeInterval[].Remarks[].RemarkDate|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_Any additional notes or observations about the drill hole or the drilling process. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
+|data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Remarks[].RemarkSource|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Remarks[].RemarkDate|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
