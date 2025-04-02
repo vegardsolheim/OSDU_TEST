@@ -29,6 +29,13 @@ package "BiostratigraphicInterpretationType Referenced-by View" <<rectangle>>
 class "<size:16>BiostratigraphicInterpretationType</size>" as BiostratigraphicInterpretationType <<reference-data>>
 left to right direction
 class "BiostratigraphicInterpretationType" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "BiostratigraphicStudy" <<work-product-component>> {
+InterpretationTypesIDs[]
+}
+}
+"WorkProductComponent" -->  "BiostratigraphicInterpretationType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "BiostratigraphicInterpretationType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

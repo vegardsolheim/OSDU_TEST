@@ -158,6 +158,15 @@ Classification of an biostratigraphic interpretation, resulting in specific outp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# BiostratigraphicInterpretationType.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | InterpretationTypesIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # BiostratigraphicInterpretationType.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

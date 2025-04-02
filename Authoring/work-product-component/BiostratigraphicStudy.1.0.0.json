@@ -2,7 +2,8 @@
   "x-osdu-review-status": "Pending",
   "x-osdu-supported-file-formats": [
     "CSV ",
-    " SBG"
+    " SBG ",
+    " DEX"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/BiostratigraphicStudy.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
@@ -96,7 +97,7 @@
           "description": "Biostratigraphic Interpretation types. For example, Biostratigraphic Zones, Sequence Stratigraphy, Biostratigraphic Events,  PaleoEnvironment and Biostratigraphic Comments.",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicInterpretationTypes:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicInterpretationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "StratigraphicColumnIDs": {

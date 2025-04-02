@@ -10,7 +10,7 @@ A biostratigraphic study, containing sample fossil counts, interpretations and e
 * Schema status: DEVELOPMENT
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
-* Supported formats: `CSV `, ` SBG`
+* Supported formats: `CSV `, ` SBG `, ` DEX`
 * Link to &rarr; Proposal workbook [BiostratigraphicStudy.1.0.0.xlsx](../../Proposals/work-product-component/BiostratigraphicStudy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BiostratigraphicStudy.1.0.0.json](../../Authoring/work-product-component/BiostratigraphicStudy.1.0.0.json)
 * Link to &rarr; [Generated Schema BiostratigraphicStudy.1.0.0.json](../../Generated/work-product-component/BiostratigraphicStudy.1.0.0.json)
@@ -22,8 +22,8 @@ A biostratigraphic study, containing sample fossil counts, interpretations and e
 
 ## Data Domain for work-product-component--BiostratigraphicStudy
 
-* Governing Domain: &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
-* Consuming Domains: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+* Consuming Domains: &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
@@ -233,7 +233,7 @@ A biostratigraphic study, containing sample fossil counts, interpretations and e
 |data.Remarks[].RemarkSource|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remarks[].RemarkDate|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InterpretationNames[]| |string|optional|Interpretation Names|Identifies the Biostratigraphic interpretations contained in the study. This is free text string|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.InterpretationTypesIDs[]| |string|optional|Interpretation Types|Biostratigraphic Interpretation types. For example, Biostratigraphic Zones, Sequence Stratigraphy, Biostratigraphic Events,  PaleoEnvironment and Biostratigraphic Comments.|<code>^[\w\-\.]+:reference-data\-\-BiostratigraphicInterpretationTypes:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.InterpretationTypesIDs[]<br> &rarr; [BiostratigraphicInterpretationType](../reference-data/BiostratigraphicInterpretationType.1.0.0.md)| |string|optional|Interpretation Types|Biostratigraphic Interpretation types. For example, Biostratigraphic Zones, Sequence Stratigraphy, Biostratigraphic Events,  PaleoEnvironment and Biostratigraphic Comments.|<code>^[\w\-\.]+:reference-data\-\-BiostratigraphicInterpretationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BiostratigraphicInterpretationType](../reference-data/BiostratigraphicInterpretationType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StratigraphicColumnIDs[]<br> &rarr; [StratigraphicColumn](StratigraphicColumn.1.2.0.md)| |string|optional|Stratigraphic Columns|Stratigraphic schemes used in the study. There can be one or many.|<code>^[\w\-\.]+:work-product-component\-\-StratigraphicColumn:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StratigraphicColumn](StratigraphicColumn.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BiostratigraphicAnalysts[]| |string|optional|Biostratigraphic Analysts|Interpreters of the dataset. Can be one or many|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 

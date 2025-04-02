@@ -175,11 +175,11 @@
               "description": "Biostratigraphic Interpretation types. For example, Biostratigraphic Zones, Sequence Stratigraphy, Biostratigraphic Events,  PaleoEnvironment and Biostratigraphic Comments.",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicInterpretationTypes:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicInterpretationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "reference-data",
-                    "EntityType": "BiostratigraphicInterpretationTypes"
+                    "EntityType": "BiostratigraphicInterpretationType"
                   }
                 ]
               }
@@ -231,7 +231,8 @@
   "x-osdu-review-status": "Pending",
   "x-osdu-supported-file-formats": [
     "CSV ",
-    " SBG"
+    " SBG ",
+    " DEX"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

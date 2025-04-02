@@ -46350,7 +46350,7 @@
       {
         "cardinality": "*",
         "name": "InterpretationTypesIDs[]",
-        "targetEntity": "BiostratigraphicInterpretationTypes",
+        "targetEntity": "BiostratigraphicInterpretationType",
         "targetGroup": "reference-data",
         "type": "relation"
       },

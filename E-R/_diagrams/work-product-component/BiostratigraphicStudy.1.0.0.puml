@@ -71,6 +71,11 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 class "StratigraphicColumn" <<work-product-component>>
 "BiostratigraphicStudy" --> "*" "StratigraphicColumn" : "StratigraphicColumnIDs[]"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.InterpretationTypesIDs[]" → BiostratigraphicInterpretationType
+}
+"BiostratigraphicStudy" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>
 "BiostratigraphicStudy" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>
