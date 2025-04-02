@@ -3533,6 +3533,33 @@
   "osdu:wks:reference-data--NMRTestCondition:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--NPTCauseSubType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--NPTCauseType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--NPTEquipmentType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--NPTRootCauseType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--NPTSeverityLevel:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--NPTUnplannedEventType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -4420,6 +4447,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellCondition:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellControlEventClassification:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellFluidDirection:1.0.0": {
@@ -7359,6 +7389,18 @@
     "data.MudLosses[]": "object",
     "data.JobContact[]": "object",
     "data.GasReading[]": "object"
+  },
+  "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.InvestigationStatus[]": "object",
+    "data.NPTActions[]": "object"
   },
   "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": {
     "data.Artefacts[]": "flattened",

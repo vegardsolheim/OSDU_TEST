@@ -353,6 +353,15 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [MudTracerType.1.0.1](../reference-data/MudTracerType.1.0.1.md) | allOf | one |  |
 | Included by | [NMRTestCondition.1.0.0](../reference-data/NMRTestCondition.1.0.0.md) | allOf | one |  |
 | Included by | [NonGasIsotopeComponents.1.0.0](../reference-data/NonGasIsotopeComponents.1.0.0.md) | allOf | one |  |
+| Included by | [NPTCauseSubType.1.0.0](../reference-data/NPTCauseSubType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTCauseType.1.0.0](../reference-data/NPTCauseType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTEquipmentType.1.0.0](../reference-data/NPTEquipmentType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTInvestigationStatusType.1.0.0](../reference-data/NPTInvestigationStatusType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTRiskAssessmentType.1.0.0](../reference-data/NPTRiskAssessmentType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTRootCauseType.1.0.0](../reference-data/NPTRootCauseType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTSafetyClassificationType.1.0.0](../reference-data/NPTSafetyClassificationType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTSeverityLevel.1.0.0](../reference-data/NPTSeverityLevel.1.0.0.md) | allOf | one |  |
+| Included by | [NPTUnplannedEventType.1.0.0](../reference-data/NPTUnplannedEventType.1.0.0.md) | allOf | one |  |
 | Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |  |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |
 | Included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one |  |
@@ -648,6 +657,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellBusinessIntention.1.0.0](../reference-data/WellBusinessIntention.1.0.0.md) | allOf | one |  |
 | Included by | [WellBusinessIntentionOutcome.1.0.0](../reference-data/WellBusinessIntentionOutcome.1.0.0.md) | allOf | one |  |
 | Included by | [WellCondition.1.0.0](../reference-data/WellCondition.1.0.0.md) | allOf | one |  |
+| Included by | [WellControlEventClassification.1.0.0](../reference-data/WellControlEventClassification.1.0.0.md) | allOf | one |  |
 | Included by | [WellFluidDirection.1.0.0](../reference-data/WellFluidDirection.1.0.0.md) | allOf | one |  |
 | Included by | [WellFluidRole.1.0.0](../reference-data/WellFluidRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellFluidType.1.0.0](../reference-data/WellFluidType.1.0.0.md) | allOf | one |  |

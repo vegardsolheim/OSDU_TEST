@@ -46,6 +46,9 @@ WellboreMarkerID
 class "StimulationStage" <<work-product-component>> {
 WellboreMarketSetID
 }
+class "WellOpsNonProductiveTime" <<work-product-component>> {
+WellboreMarkerSetID
+}
 class "WellboreIntervalSet" <<work-product-component>> {
 Intervals[].StartMarkerSetID
 Intervals[].StopMarkerSetID

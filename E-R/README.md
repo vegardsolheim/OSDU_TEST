@@ -297,7 +297,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 533
+Total number of schemas in this group-type: 543
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -545,6 +545,15 @@ Total number of schemas in this group-type: 533
 * [MudTracerType.1.0.1](reference-data/MudTracerType.1.0.1.md) &mdash; _A mud-additive with a unique signature or traceability to help understand mud-movement and/or contamination in subsequent rock, fluid, and subsurface tests._
 * [NMRTestCondition.1.0.0](reference-data/NMRTestCondition.1.0.0.md) &mdash; _The pore space conditions of a rock sample undergoing nuclear magnetic resonance analysis._
 * [NonGasIsotopeComponents.1.0.0](reference-data/NonGasIsotopeComponents.1.0.0.md) &mdash; _Types of non-gas compounds, such as aromatics, saturates, water or bitumen, used in isotope analysis._
+* [NPTCauseSubType.1.0.0](reference-data/NPTCauseSubType.1.0.0.md) &mdash; _Non-Productive Time Cause Sub Type. Sub-types are parented by a Cause type and provide additional detail on assigned causes of NPT._
+* [NPTCauseType.1.0.0](reference-data/NPTCauseType.1.0.0.md) &mdash; _Non-Productive Time Cause Type_
+* [NPTEquipmentType.1.0.0](reference-data/NPTEquipmentType.1.0.0.md) &mdash; _Non-Productive Time Equipment Type - types of Rig/Work Unit, other Surface and Downhole Equipment list whose failure may cause NPT_
+* [NPTInvestigationStatusType.1.0.0](reference-data/NPTInvestigationStatusType.1.0.0.md) &mdash; _Non-Productive Time Investigation Status Type_
+* [NPTRiskAssessmentType.1.0.0](reference-data/NPTRiskAssessmentType.1.0.0.md) &mdash; _Non-Productive Time Risk Assessment Type_
+* [NPTRootCauseType.1.0.0](reference-data/NPTRootCauseType.1.0.0.md) &mdash; _Non-Productive Time Root Cause Type_
+* [NPTSafetyClassificationType.1.0.0](reference-data/NPTSafetyClassificationType.1.0.0.md) &mdash; _Non-Productive Time Safety Classification Type_
+* [NPTSeverityLevel.1.0.0](reference-data/NPTSeverityLevel.1.0.0.md) &mdash; _Non-Productive Time SeverityLevel - gradational scale based on assessed Time and/or Cost impact to the ongoing well activity_
+* [NPTUnplannedEventType.1.0.0](reference-data/NPTUnplannedEventType.1.0.0.md) &mdash; _Non-Productive Time Unplanned Event Type - Equipment Failure causing NPT, non-Equipment Failure NPTs and no operations impact  Equipment Failures (no NPT)._
 * [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
 * [ObligationType.1.0.1](reference-data/ObligationType.1.0.1.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._ **(PPDM governed)**
@@ -788,6 +797,7 @@ Total number of schemas in this group-type: 533
 * [WellBusinessIntention.1.0.0](reference-data/WellBusinessIntention.1.0.0.md) &mdash; _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._ **(PPDM governed)**
 * [WellBusinessIntentionOutcome.1.0.0](reference-data/WellBusinessIntentionOutcome.1.0.0.md) &mdash; _Outcome [Well Business Intention Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention]._ **(PPDM governed)**
 * [WellCondition.1.0.0](reference-data/WellCondition.1.0.0.md) &mdash; _Condition [Well Condition] is the operational state of a well component relative to the Role [Well Role]._ **(PPDM governed)**
+* [WellControlEventClassification.1.0.0](reference-data/WellControlEventClassification.1.0.0.md) &mdash; _Well Control Event Classification levels_
 * [WellFluidDirection.1.0.0](reference-data/WellFluidDirection.1.0.0.md) &mdash; _Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well._ **(PPDM governed)**
 * [WellFluidRole.1.0.0](reference-data/WellFluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid._
 * [WellFluidType.1.0.0](reference-data/WellFluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid._
@@ -850,7 +860,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 79
+Total number of schemas in this group-type: 80
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -932,6 +942,7 @@ Total number of schemas in this group-type: 79
 * [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellMAASP.1.0.0](work-product-component/WellMAASP.1.0.0.md) &mdash; _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
 * [WellOperationsReport.2.1.0](work-product-component/WellOperationsReport.2.1.0.md) &mdash; _A standard report of all drilling, completion or other well work operations conducted on a well during a given reporting period, usually a 24-hour day, not necessarily aligned with the local time zone._
+* [WellOpsNonProductiveTime.1.0.0](work-product-component/WellOpsNonProductiveTime.1.0.0.md) &mdash; _Non Productive Time (NPT) during Well Operations is the time taken to perform all remedial activities that DO NOT continue to progress towards the planned objective(s). NPT will  include all subsequent time taken to reach the same stage in the work programme prior to the NPT event occurring e.g. reach the same depth before stuck pipe event and back-off etc. NPTs caused by an Equipment Failure may be associated to a DowntimeEvent. An NPT start must align to an Operations Report Activity; similarly, an NPT must end at the end of an Operations Report activity._
 * [WellPressureTestRawMeasurement.1.1.0](work-product-component/WellPressureTestRawMeasurement.1.1.0.md) &mdash; _Entity aiming to capture raw measurements from Well Pressure Tests. It aims to capture single test file gathering raw measurements before any kind of processing, composing, interpretation or analysis_
 
 ---

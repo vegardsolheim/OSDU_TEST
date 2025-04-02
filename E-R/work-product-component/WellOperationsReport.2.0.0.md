@@ -603,6 +603,8 @@ A standard report of all drilling, completion or well work events conducted on a
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | WellOperationsReportID | one |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](WellOpsNonProductiveTime.1.0.0.md) | StartOperationsReportID | one |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](WellOpsNonProductiveTime.1.0.0.md) | EndOperationsReportID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

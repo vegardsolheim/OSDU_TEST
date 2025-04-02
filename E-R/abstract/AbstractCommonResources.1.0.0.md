@@ -550,6 +550,15 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [NotionalSeismicLine.1.0.0](../work-product-component/NotionalSeismicLine.1.0.0.md) | allOf | one |  |
 | Included by | [NotionalSeismicLine.1.1.0](../work-product-component/NotionalSeismicLine.1.1.0.md) | allOf | one |  |
 | Included by | [NotionalSeismicLine.1.2.0](../work-product-component/NotionalSeismicLine.1.2.0.md) | allOf | one |  |
+| Included by | [NPTCauseSubType.1.0.0](../reference-data/NPTCauseSubType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTCauseType.1.0.0](../reference-data/NPTCauseType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTEquipmentType.1.0.0](../reference-data/NPTEquipmentType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTInvestigationStatusType.1.0.0](../reference-data/NPTInvestigationStatusType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTRiskAssessmentType.1.0.0](../reference-data/NPTRiskAssessmentType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTRootCauseType.1.0.0](../reference-data/NPTRootCauseType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTSafetyClassificationType.1.0.0](../reference-data/NPTSafetyClassificationType.1.0.0.md) | allOf | one |  |
+| Included by | [NPTSeverityLevel.1.0.0](../reference-data/NPTSeverityLevel.1.0.0.md) | allOf | one |  |
+| Included by | [NPTUnplannedEventType.1.0.0](../reference-data/NPTUnplannedEventType.1.0.0.md) | allOf | one |  |
 | Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |  |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |
 | Included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one |  |
@@ -1074,6 +1083,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellBusinessIntention.1.0.0](../reference-data/WellBusinessIntention.1.0.0.md) | allOf | one |  |
 | Included by | [WellBusinessIntentionOutcome.1.0.0](../reference-data/WellBusinessIntentionOutcome.1.0.0.md) | allOf | one |  |
 | Included by | [WellCondition.1.0.0](../reference-data/WellCondition.1.0.0.md) | allOf | one |  |
+| Included by | [WellControlEventClassification.1.0.0](../reference-data/WellControlEventClassification.1.0.0.md) | allOf | one |  |
 | Included by | [WellFluidDirection.1.0.0](../reference-data/WellFluidDirection.1.0.0.md) | allOf | one |  |
 | Included by | [WellFluidRole.1.0.0](../reference-data/WellFluidRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | allOf | one |  |
@@ -1112,6 +1122,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellMAASP.1.0.0](../work-product-component/WellMAASP.1.0.0.md) | allOf | one |  |
 | Included by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | allOf | one |  |
 | Included by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | allOf | one |  |
+| Included by | [WellOpsNonProductiveTime.1.0.0](../work-product-component/WellOpsNonProductiveTime.1.0.0.md) | allOf | one |  |
 | Included by | [WellPlanningWell.1.1.0](../master-data/WellPlanningWell.1.1.0.md) | allOf | one |  |
 | Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | allOf | one |  |
 | Included by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | allOf | one |  |

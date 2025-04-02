@@ -35,7 +35,15 @@ class "WellBarrierElementTest" <<master-data>> {
 WellOperationsReportID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOpsNonProductiveTime" <<work-product-component>> {
+EndOperationsReportID
+StartOperationsReportID
+}
+}
 "MasterData" -->  "WellOperationsReport"
+"WorkProductComponent" -->  "WellOperationsReport"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellOperationsReport" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>

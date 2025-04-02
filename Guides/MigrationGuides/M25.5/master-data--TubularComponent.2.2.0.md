@@ -34,11 +34,10 @@ Changes between [osdu:wks:master-data--TubularComponent:2.2.0](../../../E-R/mast
 |data.YoungsModulus|number|Youngs Modulus|Youngs Modulus of Elasticity|Changes in: Description|
 |_data.Nozzles[]_|_object_|_Nozzle_|_Description of the Size (ID) of the Nozzle used in the Tubular Component Fragment Description: number and size of nozzles / jets in a Tubular Component_|Changes in: Description|
 |data.Nozzles[].NozzleID|string|Nozzle Identifier|Unique identifier for this instance of Nozzle|Changes in: Example|
-|data.Nozzles[].DiameterInside|number|Diameter Inside|Inside Diameter of the nozzle|Changes in: Required?, Example|
-|data.Nozzles[].Length|number|Length|Total length of the nozzle|Changes in: Required?, Example|
-|data.Nozzles[].NozzleTypeID<br> &rarr; [TubularComponentNozzleType](../../../E-R/reference-data/TubularComponentNozzleType.1.0.0.md)|string|Nozzle Type Identifier|Describes the Nozzle Type (such as extended; normal; blank)|Changes in: Required?, Example|
-|data.Nozzles[].Orientation|number|Orientation|Nozzle Orientation|Changes in: Required?, Example|
-|data.Nozzles[].NozzleCount|integer|Nozzle Count|Number of Nozzles installed in component|Changes in: Required?|
+|data.Nozzles[].DiameterInside|number|Diameter Inside|Inside Diameter of the nozzle|Changes in: Example|
+|data.Nozzles[].Length|number|Length|Total length of the nozzle|Changes in: Example|
+|data.Nozzles[].NozzleTypeID<br> &rarr; [TubularComponentNozzleType](../../../E-R/reference-data/TubularComponentNozzleType.1.0.0.md)|string|Nozzle Type Identifier|Describes the Nozzle Type (such as extended; normal; blank)|Changes in: Example|
+|data.Nozzles[].Orientation|number|Orientation|Nozzle Orientation|Changes in: Example|
 |_data.Sensors[]_|_object_|_Sensor_|_Description of the type of Sensor(s) for the Tubular Components e.g. for MWD/LWD tools Fragment Description: Tubular Sensor Component Schema_|Changes in: Description|
 |data.Sensors[].SensorTypeID<br> &rarr; [TubularComponentSensorType](../../../E-R/reference-data/TubularComponentSensorType.1.0.0.md)|string|Sensor Type ID|Unique identifier for this Instance of Sensor log|Changes in: Example|
 |data.Sensors[].ToolClassIDs[]<br> &rarr; [WellLogToolClass](../../../E-R/reference-data/WellLogToolClass.1.0.0.md)|string|Tool Class Identifiers|An array of well log generic tool types used in this Log Run.|Changes in: Example|

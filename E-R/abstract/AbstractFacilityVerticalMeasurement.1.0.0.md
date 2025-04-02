@@ -169,6 +169,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | SeismicReferenceElevation | one |  |
 | Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellOpsNonProductiveTime.1.0.0](../work-product-component/WellOpsNonProductiveTime.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | VerticalMeasurement | one |  |

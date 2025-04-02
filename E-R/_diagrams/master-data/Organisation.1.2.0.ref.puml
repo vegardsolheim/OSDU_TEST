@@ -254,6 +254,10 @@ Personnel[].OrganizationID
 StewardingCompanyID
 StewardingCompanyTeamID
 }
+class "WellOpsNonProductiveTime" <<work-product-component>> {
+EquipmentManufacturerID
+ResponsibleCompanyID
+}
 class "WellboreTrajectory" <<work-product-component>> {
 CompanyID
 ServiceCompanyID

@@ -24,11 +24,11 @@
         "Name": "Closed",
         "ID": "C",
         "InactiveIndicator": false,
-        "Description": "Closed (Investigation not peformed)",
+        "Description": "Closed (Investigation not performed)",
         "Code": "C",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx; commit SHA aae07c97.",
+        "CommitDate": "2025-04-02T07:47:09+00:00"
       }
     },
     {

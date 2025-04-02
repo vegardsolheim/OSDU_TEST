@@ -84,6 +84,7 @@ WellLicense  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellOpsNonProductiveTime  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementUnitOfMeasureID
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalMeasurementUnitOfMeasureID

@@ -388,6 +388,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].ServiceProviderID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | Personnel[].OrganizationID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | Incident[].OrganisationID | one |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](../work-product-component/WellOpsNonProductiveTime.1.0.0.md) | ResponsibleCompanyID | one |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](../work-product-component/WellOpsNonProductiveTime.1.0.0.md) | EquipmentManufacturerID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

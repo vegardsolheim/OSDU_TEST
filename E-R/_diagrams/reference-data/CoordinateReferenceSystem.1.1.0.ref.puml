@@ -62,6 +62,7 @@ WellLicense  →  VerticalMeasurement.VerticalCRSID
 WellLog  →  SeismicReferenceElevation.VerticalCRSID
 WellLog  →  VerticalMeasurement.VerticalCRSID
 WellLogAcquisition  →  VerticalMeasurement.VerticalCRSID
+WellOpsNonProductiveTime  →  VerticalMeasurement.VerticalCRSID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalCRSID
 WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalCRSID
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalCRSID
