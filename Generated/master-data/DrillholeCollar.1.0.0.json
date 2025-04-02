@@ -185,6 +185,18 @@
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime"
                   },
+                  "RigID": {
+                    "type": "string",
+                    "title": "Rig ID",
+                    "description": "The drilling rig associated with this drill hole collar",
+                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Rig:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "master-data",
+                        "EntityType": "Rig"
+                      }
+                    ]
+                  },
                   "Remarks": {
                     "type": "array",
                     "description": "Any additional notes or observations about this specific drill sequence.",
