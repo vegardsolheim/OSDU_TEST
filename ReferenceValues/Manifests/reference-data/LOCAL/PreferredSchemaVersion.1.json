@@ -4306,7 +4306,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 165cf017.",
+        "CommitDate": "2025-04-01T13:21:44+00:00"
       }
     },
     {
@@ -7467,7 +7468,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--DurationContext:1.0.1",
         "MaximumKindVersion": "osdu:wks:reference-data--DurationContext:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 165cf017.",
+        "CommitDate": "2025-04-01T13:21:44+00:00"
       }
     },
     {
@@ -12984,7 +12986,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "MaximumKindVersion": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 165cf017.",
+        "CommitDate": "2025-04-01T13:21:44+00:00"
       }
     },
     {
@@ -19741,7 +19744,8 @@
         "PreferredKindVersion": "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0",
         "MaximumKindVersion": "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 165cf017.",
+        "CommitDate": "2025-04-01T13:21:44+00:00"
       }
     },
     {

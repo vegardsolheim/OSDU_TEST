@@ -1,13 +1,13 @@
 {
   "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/BiostratigraphicInterpretationType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "BiostratigraphicInterpretationType",
-  "description": "Enter a meaningful description for BiostratigraphicInterpretationType.\n\n<<MARCUS TO FILL IN>>",
+  "description": "Classification of an biostratigraphic interpretation, resulting in specific output types.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

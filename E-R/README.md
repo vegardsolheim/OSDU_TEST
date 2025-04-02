@@ -321,7 +321,7 @@ Total number of schemas in this group-type: 523
 * [BiostratigraphicCountMethods.1.0.0](reference-data/BiostratigraphicCountMethods.1.0.0.md) &mdash; _Methodology used  for counting fossil occurrences._
 * [BiostratigraphicDiscipline.1.0.0](reference-data/BiostratigraphicDiscipline.1.0.0.md) &mdash; _List of biostratigraphic disciplines which are defined by the fossil group analysed, e.g., palynology._
 * [BiostratigraphicEventType.1.0.0](reference-data/BiostratigraphicEventType.1.0.0.md) &mdash; _Definitions of various types of biostratigraphic events, such as the first downhole occurrence of an event taxa._
-* [BiostratigraphicInterpretationType.1.0.0](reference-data/BiostratigraphicInterpretationType.1.0.0.md) &mdash; _Enter a meaningful description for BiostratigraphicInterpretationType.<<MARCUS TO FILL IN>>_
+* [BiostratigraphicInterpretationType.1.0.0](reference-data/BiostratigraphicInterpretationType.1.0.0.md) &mdash; _Classification of an biostratigraphic interpretation, resulting in specific output types._
 * [Biozone.1.0.0](reference-data/Biozone.1.0.0.md) &mdash; _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._
 * [BitDullBearingCode.1.0.0](reference-data/BitDullBearingCode.1.0.0.md) &mdash; _IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types._
 * [BitDullCode.1.0.1](reference-data/BitDullCode.1.0.1.md) &mdash; _IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types._

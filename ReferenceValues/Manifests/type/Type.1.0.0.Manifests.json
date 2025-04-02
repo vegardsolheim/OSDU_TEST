@@ -9524,7 +9524,7 @@
       },
       "data": {
         "Name": "BiostratigraphicInterpretationType",
-        "Description": "Enter a meaningful description for BiostratigraphicInterpretationType.\n\n<<MARCUS TO FILL IN>>",
+        "Description": "Classification of an biostratigraphic interpretation, resulting in specific output types.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BiostratigraphicInterpretationType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
@@ -9537,7 +9537,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -9561,7 +9561,7 @@
       },
       "data": {
         "Name": "BiostratigraphicInterpretationType.1",
-        "Description": "Enter a meaningful description for BiostratigraphicInterpretationType.\n\n<<MARCUS TO FILL IN>>",
+        "Description": "Classification of an biostratigraphic interpretation, resulting in specific output types.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BiostratigraphicInterpretationType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
@@ -9574,7 +9574,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {

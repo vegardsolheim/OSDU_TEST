@@ -1725,7 +1725,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-02-12T11:26:38+00:00"
+    "LastCommitDate": "2025-04-01T13:21:44+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",

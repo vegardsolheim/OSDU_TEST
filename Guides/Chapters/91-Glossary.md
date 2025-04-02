@@ -217,9 +217,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicEventType](../../E-R/reference-data/BiostratigraphicEventType.1.0.0.md)
 <a name="Biostratigraphic-Interpretation-Type"></a>
 * **Biostratigraphic Interpretation Type**<br>
-  (OSDU entity type **BiostratigraphicInterpretationType** in group-type reference-data) Description: _Enter a meaningful description for BiostratigraphicInterpretationType.<br>
-  <br>
-  <<MARCUS TO FILL IN>>_<br>
+  (OSDU entity type **BiostratigraphicInterpretationType** in group-type reference-data) Description: _Classification of an biostratigraphic interpretation, resulting in specific output types._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicInterpretationType](../../E-R/reference-data/BiostratigraphicInterpretationType.1.0.0.md)
 <a name="Biostratigraphic-Study"></a>
 * **Biostratigraphic Study**<br>

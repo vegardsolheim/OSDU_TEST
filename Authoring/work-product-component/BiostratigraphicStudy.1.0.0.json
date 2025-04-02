@@ -93,7 +93,7 @@
         "InterpretationTypesIDs": {
           "type": "array",
           "title": "Interpretation Types",
-          "description": "Biostratigraphic Interpretation types, for example, biozones, sequences, events, paleoenv, biocomments and lithostrat.",
+          "description": "Biostratigraphic Interpretation types. For example, Biostratigraphic Zones, Sequence Stratigraphy, Biostratigraphic Events,  PaleoEnvironment and Biostratigraphic Comments.",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicInterpretationTypes:[\\w\\-\\.\\:\\%]+:[0-9]*$"

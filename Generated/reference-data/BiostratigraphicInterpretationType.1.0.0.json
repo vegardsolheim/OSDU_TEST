@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0",
   "title": "BiostratigraphicInterpretationType",
-  "description": "Enter a meaningful description for BiostratigraphicInterpretationType.\n\n<<MARCUS TO FILL IN>>",
+  "description": "Classification of an biostratigraphic interpretation, resulting in specific output types.",
   "type": "object",
   "properties": {
     "id": {
@@ -120,7 +120,7 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],
