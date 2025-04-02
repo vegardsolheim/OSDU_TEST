@@ -113,34 +113,30 @@
         "features": [
           {
             "type": "AnyCrsFeature",
-            "properties": {},
+            "properties": {
+              "name": "Drill Hole",
+              "description": "Drill hole with top and bottom coordinates"
+            },
             "geometry": {
-              "type": "AnyCrsPoint",
+              "type": "AnyCrsLineString",
               "coordinates": [
-                456789.0,
-                7654321.0,
-                312.5
-              ],
-              "bbox": [
-                456789.0,
-                7654321.0,
-                456789.0,
-                7654321.0
+                [456789.0, 7654321.0, 312.5],
+                [456950.97, 7654321.0, 12.5]
               ]
             },
             "bbox": [
               456789.0,
               7654321.0,
-              456789.0,
+              456950.97,
               7654321.0
             ]
           }
         ],
         "bbox": [
-         456789.0,
-         7654321.0,
-         456789.0,
-         7654321.0
+          456789.0,
+          7654321.0,
+          456950.97,
+          7654321.0
         ]
       },
       "Wgs84Coordinates": {
@@ -150,39 +146,32 @@
             "type": "Feature",
             "properties": {},
             "geometry": {
-              "type": "Point",
+              "type": "LineString",
               "coordinates": [
-                146.9512345,
-                -41.1234567,
-                312.5
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
+                [146.9512345, -41.1234567, 312.5],
+                [146.9525789, -41.1234567, 12.5]
               ]
             },
             "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
+              146.9512345,
+              -41.1234567,
+              146.9525789,
+              -41.1234567
             ]
           }
         ],
         "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
+          146.9512345,
+          -41.1234567,
+          146.9525789,
+          -41.1234567
         ]
       },
       "AppliedOperations": [
         "transformation GDA94 to WGS84 using GDA94_to_WGS84_1; 1 points successfully transformed"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:DrillHoleTrajectory:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:LineString:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
