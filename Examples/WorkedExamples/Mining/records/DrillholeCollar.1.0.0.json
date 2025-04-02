@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--DrillholeCollar:North-Drillhole-1A",
+  "id": "namespace:master-data--DrillholeCollar:North-1A",
   "kind": "mining:wks:master-data--DrillholeCollar:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -277,10 +277,11 @@
         "BaseDepth": 150.0,
         "StartDateTime": "2020-02-13T09:13:15.55Z",
         "EndDateTime": "2020-02-13T09:13:15.55Z",
+        "RigID": "namespace:master-data--Rig:BigRedsRCDrilling:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
-            "Remark": "Minor water flow at 80m",
+            "Remark": "Minor water flows at 80m",
             "RemarkSource": "Rig site geo",
             "RemarkDate": "2020-02-13"
           }
@@ -289,10 +290,11 @@
       {
         "Sequence": 2.0,
         "DrillTypeID": "Diamond",
-        "TopDepth": 150.0,
+        "TopDepth": 150,
         "BaseDepth": 200.0,
         "StartDateTime": "2020-02-13T09:13:15.55Z",
         "EndDateTime": "2020-02-13T09:13:15.55Z",
+        "RigID": "namespace:master-data--Rig:BigBensDiamondDrilling:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
@@ -302,7 +304,7 @@
           },
           {
             "RemarkSequenceNumber": 2,
-            "Remark": "Fault zone encountered at 165m",
+            "Remark": "Fault zone encountered at 172m",
             "RemarkSource": "Rig site geo",
             "RemarkDate": "2020-02-13"
           }
