@@ -25,7 +25,8 @@
         "Description": "Interpretation of intervals defined by the fossils within the samples analysed for that interval. Usually there are biozone schemas for each Biostratigraphic Discipline. There may be an age attribute for some Biozones.",
         "Code": "BiostratigraphicZones",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.",
+        "CommitDate": "2025-04-02T09:48:45+00:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Definitions for depositional packages. Intervals can be grouped into systems tracts and within these can be multiple single surface picks. Globally defined sequences have an age attribute.",
         "Code": "SequenceStratigraphy",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.",
+        "CommitDate": "2025-04-02T09:48:45+00:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Marker/important fossil occurrence, range or change in abundance. Usually events have an age attribute. ",
         "Code": "BiostratigraphicEvents",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.",
+        "CommitDate": "2025-04-02T09:48:45+00:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Interpretation of fossils in respect to paleogeographic location and/or depositional environment",
         "Code": "PaleoEnvironment",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.",
+        "CommitDate": "2025-04-02T09:48:45+00:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "General description of fossil occurrences",
         "Code": "BiostratigraphicComments",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.",
+        "CommitDate": "2025-04-02T09:48:45+00:00"
       }
     }
   ]

@@ -79,7 +79,7 @@ reference-data,UnitOfMeasureConfiguration,P,,C,,,,,,,P,Cu,C,C,C,Cu,C,C,C,C,C,C,C
 reference-data,UnitQuantity,P,,C,,,,,,,P,Cu,C,C,C,Cu,C,C,C,C,C,C,C,Cu,C,C,C,Cu,C,C,C,Ok,,,,,
 work-product-component,Activity,P,,,,,,,,P,,Cu,C,C,C,Cu,C,C,C,C,C,C,C,Cu,C,C,C,Cu,C,C,C,Ok,,,,,
 work-product-component,AquiferInterpretation,,,,,,,,,,,P,,,P,,,,,,,,,,,,,,,,,Ok,,,,,
-work-product-component,BiostratigraphicStudy,,,,,,,,,,,P,C,,P,,,,,,,,,,,,,,,,,--,,New schema April 2025. Reservoir as primary,,,
+work-product-component,BiostratigraphicStudy,,,,,,,,,,,P,P,,C,,,,,,,,,,,,,,,,,Ok,,New schema April 2025.,,,
 work-product-component,CementJob,,,,,,,,,,,,,,,P,,,,,P,,,,,,,,,,,Ok,,Add to Well.WellActivity,,,
 work-product-component,CollaborationProjectCollection,P,,,,,,,,P,,Cu,C,C,C,Cu,C,C,C,C,C,C,C,Cu,C,C,C,Cu,C,C,C,Ok,,,,,
 work-product-component,ColumnBasedTable,,,,,,,,,,,P,,,P,,,,,,,,,,,,,,,,,Ok,,Remove from Generic,,,

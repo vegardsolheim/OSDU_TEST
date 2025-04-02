@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-04-01T13:21:44+00:00 UTC**
+**Youngest commit date for all manifests: 2025-04-02T09:48:45+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ There are some interdependencies between different reference value types, which 
 |BiostratigraphicCountMethods:1.0.0|OPEN|Published|2|`56f7c736`|Committed|&rarr; [BiostratigraphicCountMethods.1.xlsx](../Published/BiostratigraphicCountMethods.1.xlsx)|&rarr; [BiostratigraphicCountMethods.1.json](reference-data/OPEN/BiostratigraphicCountMethods.1.json) [27]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |BiostratigraphicDiscipline:1.0.0|OPEN|Published|4|`56f7c736`|Committed|&rarr; [BiostratigraphicDiscipline.1.xlsx](../Published/BiostratigraphicDiscipline.1.xlsx)|&rarr; [BiostratigraphicDiscipline.1.json](reference-data/OPEN/BiostratigraphicDiscipline.1.json) [28]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |BiostratigraphicEventType:1.0.0|OPEN|Published|8|`56f7c736`|Committed|&rarr; [BiostratigraphicEventType.1.xlsx](../Published/BiostratigraphicEventType.1.xlsx)|&rarr; [BiostratigraphicEventType.1.json](reference-data/OPEN/BiostratigraphicEventType.1.json) [29]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
-|BiostratigraphicInterpretationType:1.0.0|OPEN|Published|1|`No SHA yet`|Committed|&rarr; [BiostratigraphicInterpretationType.1.xlsx](../Published/BiostratigraphicInterpretationType.1.xlsx)|&rarr; [BiostratigraphicInterpretationType.1.json](reference-data/LOCAL/BiostratigraphicInterpretationType.1.json) [30]|<tt>2025&#8209;03&#8209;31T08:33:35</tt>|
+|BiostratigraphicInterpretationType:1.0.0|OPEN|Published|1|`1845eb40`|Committed|&rarr; [BiostratigraphicInterpretationType.1.xlsx](../Published/BiostratigraphicInterpretationType.1.xlsx)|&rarr; [BiostratigraphicInterpretationType.1.json](reference-data/LOCAL/BiostratigraphicInterpretationType.1.json) [30]|<tt>2025&#8209;03&#8209;31T08:33:35</tt>|
 |Biozone:1.0.0|OPEN|Published|61|`56f7c736`|Committed|&rarr; [Biozone.1.xlsx](../Published/Biozone.1.xlsx)|&rarr; [Biozone.1.json](reference-data/OPEN/Biozone.1.json) [34]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |BitDullBearingCode:1.0.0|OPEN|Published|12|`b2c463aa`|Committed|&rarr; [BitDullBearingCode.1.xlsx](../Published/BitDullBearingCode.1.xlsx)|&rarr; [BitDullBearingCode.1.json](reference-data/OPEN/BitDullBearingCode.1.json) [35]|<tt>2024&#8209;10&#8209;25T11:50:52</tt>|
 |BitDullCode:1.0.1|OPEN|Published|33|`b2c463aa`|Committed|&rarr; [BitDullCode.1.xlsx](../Published/BitDullCode.1.xlsx)|&rarr; [BitDullCode.1.json](reference-data/OPEN/BitDullCode.1.json) [36]|<tt>2024&#8209;10&#8209;25T11:50:52</tt>|

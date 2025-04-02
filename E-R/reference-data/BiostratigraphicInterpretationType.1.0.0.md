@@ -146,13 +146,13 @@ Classification of an biostratigraphic interpretation, resulting in specific outp
 * Link to the full reference value manifest for &rarr; [BiostratigraphicInterpretationType](../../ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicInterpretationType.1.json).
 * Link to the reference value workbook for &rarr; [BiostratigraphicInterpretationType.1.xlsx](../../ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BiostratigraphicInterpretationType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|BiostratigraphicComments|BiostratigraphicComments|BiostratigraphicComments|-|General description of fossil occurrences|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet.|
-|BiostratigraphicEvents|BiostratigraphicEvents|BiostratigraphicEvents|-|Marker/important fossil occurrence, range or change in abundance. Usually events have an age attribute.|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet.|
-|BiostratigraphicZones|BiostratigraphicZones|BiostratigraphicZones|-|Interpretation of intervals defined by the fossils within the samples analysed for that interval. Usually there are biozone schemas for each Biostratigraphic Discipline. There may be an age attribute for some Biozones.|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet.|
-|PaleoEnvironment|PaleoEnvironment|PaleoEnvironment|-|Interpretation of fossils in respect to paleogeographic location and/or depositional environment|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet.|
-|SequenceStratigraphy|SequenceStratigraphy|SequenceStratigraphy|-|Definitions for depositional packages. Intervals can be grouped into systems tracts and within these can be multiple single surface picks. Globally defined sequences have an age attribute.|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--BiostratigraphicInterpretationType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BiostratigraphicComments|BiostratigraphicComments|BiostratigraphicComments|-|General description of fossil occurrences|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.|2025-04-02T09:48:45+00:00|
+|BiostratigraphicEvents|BiostratigraphicEvents|BiostratigraphicEvents|-|Marker/important fossil occurrence, range or change in abundance. Usually events have an age attribute.|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.|2025-04-02T09:48:45+00:00|
+|BiostratigraphicZones|BiostratigraphicZones|BiostratigraphicZones|-|Interpretation of intervals defined by the fossils within the samples analysed for that interval. Usually there are biozone schemas for each Biostratigraphic Discipline. There may be an age attribute for some Biozones.|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.|2025-04-02T09:48:45+00:00|
+|PaleoEnvironment|PaleoEnvironment|PaleoEnvironment|-|Interpretation of fossils in respect to paleogeographic location and/or depositional environment|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.|2025-04-02T09:48:45+00:00|
+|SequenceStratigraphy|SequenceStratigraphy|SequenceStratigraphy|-|Definitions for depositional packages. Intervals can be grouped into systems tracts and within these can be multiple single surface picks. Globally defined sequences have an age attribute.|OSDU|Workbook ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx; commit SHA 1845eb40.|2025-04-02T09:48:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

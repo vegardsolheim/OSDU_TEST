@@ -182,8 +182,8 @@
   {
     "kind": "reference-data--BiostratigraphicInterpretationType:1.0.0",
     "Key": "BiostratigraphicInterpretationType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/BiostratigraphicInterpretationType.1.json",
-    "LastCommitDate": "2025-03-31T08:33:35+00:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicInterpretationType.1.json",
+    "LastCommitDate": "2025-04-02T09:48:45+00:00"
   },
   {
     "kind": "reference-data--ChronoStratigraphicScheme:1.0.0",
