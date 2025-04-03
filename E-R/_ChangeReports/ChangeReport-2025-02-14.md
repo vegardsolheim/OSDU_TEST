@@ -259,6 +259,7 @@
 |&rarr; [`osdu:wks:master-data--BHARun:1.0.0`](../master-data/BHARun.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BHARun:1.1.0`](../master-data/BHARun.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BHARun:1.2.0`](../master-data/BHARun.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--BHARun:2.0.0`](../master-data/BHARun.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](../master-data/Basin.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Basin:1.1.0`](../master-data/Basin.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Basin:1.2.0`](../master-data/Basin.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1363,7 +1364,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 48**
+**Number of new Schemas: 49**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1380,6 +1381,7 @@
 |&rarr; [`osdu:wks:AbstractTubularComponentRSS:1.0.0`](../abstract/AbstractTubularComponentRSS.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractTubularComponentStabiliser:1.0.0`](../abstract/AbstractTubularComponentStabiliser.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--BHARun:2.0.0`](../master-data/BHARun.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1`](../master-data/ColumnBasedTableTemplate.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--TubularComponent:2.3.0`](../master-data/TubularComponent.2.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](../master-data/WellPressureTestAcquisitionJob.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

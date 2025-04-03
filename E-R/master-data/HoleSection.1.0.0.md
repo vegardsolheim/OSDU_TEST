@@ -184,6 +184,7 @@ A section of a wellbore of a constant diameter
 | Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [BHARun.1.1.0](BHARun.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | HoleSectionID | one |  |
+| Referred to by | [BHARun.2.0.0](BHARun.2.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.1.0](CasingDesign.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.2.0](CasingDesign.1.2.0.md) | HoleSectionID | one |  |

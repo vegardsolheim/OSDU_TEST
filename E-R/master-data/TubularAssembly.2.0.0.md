@@ -249,6 +249,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | TubularID | one |  |
+| Referred to by | [BHARun.2.0.0](BHARun.2.0.0.md) | TubularID | one |  |
 | Referred to by | [CasingDesign.1.2.0](CasingDesign.1.2.0.md) | TubularID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | WellboreTubularID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | WorkStringID | one |  |

@@ -133,6 +133,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Basin.1.2.0](../master-data/Basin.1.2.0.md) | allOf | one |  |
 | Included by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | allOf | one |  |
 | Included by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | allOf | one |  |
+| Included by | [BHARun.2.0.0](../master-data/BHARun.2.0.0.md) | allOf | one |  |
 | Included by | [BlowoutPreventer.1.0.0](../master-data/BlowoutPreventer.1.0.0.md) | allOf | one |  |
 | Included by | [BlowoutPreventerComponent.1.0.0](../master-data/BlowoutPreventerComponent.1.0.0.md) | allOf | one |  |
 | Included by | [BoundaryFeature.1.1.0](../master-data/BoundaryFeature.1.1.0.md) | allOf | one |  |

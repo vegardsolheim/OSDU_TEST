@@ -15,6 +15,7 @@
 
 ## master-data Group Type
 
+* [Migration from osdu:wks:master-data--BHARun:1.2.0 &rarr; osdu:wks:master-data--BHARun:2.0.0](master-data--BHARun.1.2.0.md)
 * [Migration from osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0 &rarr; osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1](master-data--ColumnBasedTableTemplate.1.0.0.md)
 * [Migration from osdu:wks:master-data--TubularComponent:2.2.0 &rarr; osdu:wks:master-data--TubularComponent:2.3.0](master-data--TubularComponent.2.2.0.md)
 * [Migration from osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0 &rarr; osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data--WellPressureTestAcquisitionJob.1.0.0.md)
