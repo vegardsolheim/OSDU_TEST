@@ -46363,7 +46363,7 @@
       },
       {
         "cardinality": "*",
-        "name": "BiostratigraphicDisciplineID[]",
+        "name": "BiostratigraphicDisciplineIDs[]",
         "targetEntity": "BiostratigraphicDiscipline",
         "targetGroup": "reference-data",
         "type": "relation"

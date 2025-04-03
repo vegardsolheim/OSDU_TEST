@@ -347,7 +347,7 @@
     "BiostratigraphicAnalysts": [
       "Example BiostratigraphicAnalysts"
     ],
-    "BiostratigraphicDisciplineID": [
+    "BiostratigraphicDisciplineIDs": [
       "namespace:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:"
     ],
     "ExtensionProperties": {}

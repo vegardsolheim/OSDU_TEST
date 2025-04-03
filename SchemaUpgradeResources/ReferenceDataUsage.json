@@ -15410,10 +15410,27 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
+      {
+        "Path": "data.BiostratigraphicDisciplineIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
     ]
   },
   "BiostratigraphicEventType": {},
-  "BiostratigraphicInterpretationType": {},
+  "BiostratigraphicInterpretationType": {
+    "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
+      {
+        "Path": "data.InterpretationTypesIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ]
+  },
   "Biozone": {},
   "BitDullBearingCode": {
     "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [

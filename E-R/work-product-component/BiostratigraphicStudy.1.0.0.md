@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# BiostratigraphicStudy [Status: Pending]
+# BiostratigraphicStudy [Status: Accepted]
 A biostratigraphic study, containing sample fossil counts, interpretations and event correlations. This work product component documents fossil data across stratigraphic sections to identify bioevents and establish temporal relationships between rock layers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Supported formats: `CSV `, ` SBG `, ` DEX`
@@ -236,7 +236,7 @@ A biostratigraphic study, containing sample fossil counts, interpretations and e
 |data.InterpretationTypesIDs[]<br> &rarr; [BiostratigraphicInterpretationType](../reference-data/BiostratigraphicInterpretationType.1.0.0.md)| |string|optional|Interpretation Types|Biostratigraphic Interpretation types. For example, Biostratigraphic Zones, Sequence Stratigraphy, Biostratigraphic Events,  PaleoEnvironment and Biostratigraphic Comments.|<code>^[\w\-\.]+:reference-data\-\-BiostratigraphicInterpretationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BiostratigraphicInterpretationType](../reference-data/BiostratigraphicInterpretationType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StratigraphicColumnIDs[]<br> &rarr; [StratigraphicColumn](StratigraphicColumn.1.2.0.md)| |string|optional|Stratigraphic Columns|Stratigraphic schemes used in the study. There can be one or many.|<code>^[\w\-\.]+:work-product-component\-\-StratigraphicColumn:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StratigraphicColumn](StratigraphicColumn.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BiostratigraphicAnalysts[]| |string|optional|Biostratigraphic Analysts|Interpreters of the dataset. Can be one or many|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BiostratigraphicDisciplineID[]<br> &rarr; [BiostratigraphicDiscipline](../reference-data/BiostratigraphicDiscipline.1.0.0.md)| |string|optional|Biostratigraphic Discipline ID|List of biostratigraphic disciplines which are defined by the fossil group analysed. For example, palynology, nannopalaeontology.|<code>^[\w\-\.]+:reference-data\-\-BiostratigraphicDiscipline:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BiostratigraphicDiscipline](../reference-data/BiostratigraphicDiscipline.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BiostratigraphicDisciplineIDs[]<br> &rarr; [BiostratigraphicDiscipline](../reference-data/BiostratigraphicDiscipline.1.0.0.md)| |string|optional|Biostratigraphic Discipline IDs|List of biostratigraphic disciplines defined by the fossil group analysed. For example, palynology, nannopalaeontology, etc. This can one or many disciplines.|<code>^[\w\-\.]+:reference-data\-\-BiostratigraphicDiscipline:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BiostratigraphicDiscipline](../reference-data/BiostratigraphicDiscipline.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

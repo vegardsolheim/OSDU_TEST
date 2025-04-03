@@ -161,7 +161,7 @@ List of biostratigraphic disciplines which are defined by the fossil group analy
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | BiostratigraphicDisciplineID[] | many (as array) |  |
+| Referred to by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | BiostratigraphicDisciplineIDs[] | many (as array) |  |
 | Referred to by | [Biozone.1.0.0](Biozone.1.0.0.md) | BiostratigraphicDisciplineID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

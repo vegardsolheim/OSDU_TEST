@@ -207,10 +207,10 @@
                 "type": "string"
               }
             },
-            "BiostratigraphicDisciplineID": {
+            "BiostratigraphicDisciplineIDs": {
               "type": "array",
-              "title": "Biostratigraphic Discipline ID",
-              "description": "List of biostratigraphic disciplines which are defined by the fossil group analysed. For example, palynology, nannopalaeontology.",
+              "title": "Biostratigraphic Discipline IDs",
+              "description": "List of biostratigraphic disciplines defined by the fossil group analysed. For example, palynology, nannopalaeontology, etc. This can one or many disciplines.",
               "items": {
                 "type": "string",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicDiscipline:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -243,7 +243,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "CSV ",
     " SBG ",

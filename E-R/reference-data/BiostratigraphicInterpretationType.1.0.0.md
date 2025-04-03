@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# BiostratigraphicInterpretationType [Status: Pending]
+# BiostratigraphicInterpretationType [Status: Accepted]
 Classification of an biostratigraphic interpretation, resulting in specific output types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
