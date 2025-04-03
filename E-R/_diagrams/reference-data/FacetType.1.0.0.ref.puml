@@ -36,6 +36,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].FacetIDs
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].FacetIDs[].FacetTypeID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].FacetIDs[].FacetTypeID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].FacetIDs[].FacetTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetTypeID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].FacetIDs[].FacetTypeID
 WellboreMarkerSet  →  MarkerProperties.Columns[].FacetIDs[].FacetTypeID
@@ -48,6 +50,8 @@ ColumnBasedTableTemplate  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTableTemplate  →  KeyColumns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetTypeID
+File.TabularData  →  Columns[].FacetIDs[].FacetTypeID
+File.TabularData  →  KeyColumns[].FacetIDs[].FacetTypeID
 GenericProperty  →  FacetIDs[].FacetTypeID
 GeoLabelType  →  FacetIDs[].FacetTypeID
 }

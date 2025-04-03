@@ -180,12 +180,6 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--BiostratigraphicInterpretationType:1.0.0",
-    "Key": "BiostratigraphicInterpretationType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicInterpretationType.1.json",
-    "LastCommitDate": "2025-04-02T09:48:45+00:00"
-  },
-  {
     "kind": "reference-data--ChronoStratigraphicScheme:1.0.0",
     "Key": "ChronoStratigraphicScheme.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphicScheme.1.json",
@@ -552,7 +546,7 @@
     "LastCommitDate": "2024-03-19T12:14:48+00:00"
   },
   {
-    "kind": "reference-data--ColumnBasedTableType:1.1.0",
+    "kind": "reference-data--ColumnBasedTableType:1.1.1",
     "Key": "ColumnBasedTableType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.json",
     "LastCommitDate": "2024-06-29T15:07:19+00:00"
@@ -1122,7 +1116,7 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--GeoLabelType:1.0.0",
+    "kind": "reference-data--GeoLabelType:1.0.1",
     "Key": "GeoLabelType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
@@ -1725,7 +1719,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-04-01T13:21:44+00:00"
+    "LastCommitDate": "2025-03-25T10:13:28+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -2199,13 +2193,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-03-10T10:36:09+00:00"
+    "LastCommitDate": "2025-03-28T20:51:40+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-03-10T10:36:09+00:00"
+    "LastCommitDate": "2025-03-28T20:51:40+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2925,19 +2919,31 @@
     "kind": "reference-data--WellPressureTestGaugeType:1.0.0",
     "Key": "WellPressureTestGaugeType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestGaugeType.1.json",
-    "LastCommitDate": "2024-11-15T07:25:12+00:00"
+    "LastCommitDate": "2025-03-28T17:52:09+00:00"
+  },
+  {
+    "kind": "reference-data--WellPressureTestMeasurementPeriodKind:1.0.0",
+    "Key": "WellPressureTestMeasurementPeriodKind.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestMeasurementPeriodKind.1.json",
+    "LastCommitDate": "2025-03-28T10:09:58+00:00"
   },
   {
     "kind": "reference-data--WellPressureTestProbeType:1.0.0",
     "Key": "WellPressureTestProbeType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestProbeType.1.json",
-    "LastCommitDate": "2024-11-15T08:14:14+00:00"
+    "LastCommitDate": "2025-03-28T16:07:07+00:00"
+  },
+  {
+    "kind": "reference-data--WellPressureTestToolName:1.0.0",
+    "Key": "WellPressureTestToolName.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestToolName.1.json",
+    "LastCommitDate": "2025-03-28T10:30:05+00:00"
   },
   {
     "kind": "reference-data--WellPressureTestValidityStatus:1.0.0",
     "Key": "WellPressureTestValidityStatus.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestValidityStatus.1.json",
-    "LastCommitDate": "2024-11-15T07:57:13+00:00"
+    "LastCommitDate": "2025-03-28T17:10:00+00:00"
   },
   {
     "kind": "reference-data--WellProductType:1.0.0",
@@ -3051,6 +3057,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-04-01T13:07:46+00:00"
+    "LastCommitDate": "2025-03-28T20:51:40+00:00"
   }
 ]

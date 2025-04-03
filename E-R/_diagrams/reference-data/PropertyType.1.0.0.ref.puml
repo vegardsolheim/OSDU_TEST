@@ -36,6 +36,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].Property
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].PropertyType.PropertyTypeID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].PropertyType.PropertyTypeID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].PropertyType.PropertyTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].PropertyType.PropertyTypeID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].PropertyType.PropertyTypeID
 WellboreMarkerSet  →  MarkerProperties.Columns[].PropertyType.PropertyTypeID
@@ -56,6 +58,8 @@ ColumnBasedTableTemplate  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableTemplate  →  KeyColumns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  KeyColumns[].PropertyType.PropertyTypeID
+File.TabularData  →  Columns[].PropertyType.PropertyTypeID
+File.TabularData  →  KeyColumns[].PropertyType.PropertyTypeID
 GenericProperty  →  PropertyType.PropertyTypeID
 GeoLabelType  →  PropertyType.PropertyTypeID
 MarkerPropertyType  →  PropertyType.PropertyTypeID

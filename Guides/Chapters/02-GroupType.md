@@ -297,7 +297,7 @@ marked relationships (1), (2), (3).
        work-product-components have a searchable property that exposes which column names are populated within the CSV.
        When present, this property uses a respective reference value list which should match the CSV column names.
        For example, [MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md) for the CSV columns
-       in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md)
+       in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.5.1.md)
        in [TrajectoryStationPropertyType](../../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
        for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.4.0.md). The
        work-product-component records hold then a searchable inventory of the available CSV columns.

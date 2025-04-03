@@ -36,6 +36,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitQuan
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitQuantityID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitQuantityID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitQuantityID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].UnitQuantityID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].UnitQuantityID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitQuantityID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitQuantityID
 WellboreMarkerSet  →  MarkerProperties.Columns[].UnitQuantityID
@@ -48,6 +50,8 @@ ColumnBasedTableTemplate  →  Columns[].UnitQuantityID
 ColumnBasedTableTemplate  →  KeyColumns[].UnitQuantityID
 ColumnBasedTableType  →  Columns[].UnitQuantityID
 ColumnBasedTableType  →  KeyColumns[].UnitQuantityID
+File.TabularData  →  Columns[].UnitQuantityID
+File.TabularData  →  KeyColumns[].UnitQuantityID
 GenericProperty  →  UnitQuantityID
 GeoLabelType  →  UnitQuantityID
 MarkerPropertyType  →  UnitQuantityID

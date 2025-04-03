@@ -170,6 +170,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CollectionPurpose.1.0.0](../reference-data/CollectionPurpose.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | allOf | one |  |
+| Included by | [ColumnBasedTableType.1.1.1](../reference-data/ColumnBasedTableType.1.1.1.md) | allOf | one |  |
 | Included by | [ColumnShapeType.1.0.0](../reference-data/ColumnShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [CompoundSpecificIsotopeComponents.1.0.0](../reference-data/CompoundSpecificIsotopeComponents.1.0.0.md) | allOf | one |  |
 | Included by | [CompressibilityMeasurementType.1.0.0](../reference-data/CompressibilityMeasurementType.1.0.0.md) | allOf | one |  |
@@ -286,6 +287,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GCMSCompoundsRatios.1.0.0](../reference-data/GCMSCompoundsRatios.1.0.0.md) | allOf | one |  |
 | Included by | [GCMSMSCompounds.1.0.0](../reference-data/GCMSMSCompounds.1.0.0.md) | allOf | one |  |
 | Included by | [GeoLabelType.1.0.0](../reference-data/GeoLabelType.1.0.0.md) | allOf | one |  |
+| Included by | [GeoLabelType.1.0.1](../reference-data/GeoLabelType.1.0.1.md) | allOf | one |  |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicUnitShapeType.1.0.0](../reference-data/GeologicUnitShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [GeoMagneticModel.1.0.0](../reference-data/GeoMagneticModel.1.0.0.md) | allOf | one |  |
@@ -666,6 +668,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellPressureDetailedTestCategory.1.0.0](../reference-data/WellPressureDetailedTestCategory.1.0.0.md) | allOf | one |  |
 | Included by | [WellPressureTestCategory.1.0.0](../reference-data/WellPressureTestCategory.1.0.0.md) | allOf | one |  |
 | Included by | [WellPressureTestGaugeType.1.0.0](../reference-data/WellPressureTestGaugeType.1.0.0.md) | allOf | one |  |
+| Included by | [WellPressureTestMeasurementPeriodKind.1.0.0](../reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.md) | allOf | one |  |
 | Included by | [WellPressureTestProbeType.1.0.0](../reference-data/WellPressureTestProbeType.1.0.0.md) | allOf | one |  |
 | Included by | [WellPressureTestToolName.1.0.0](../reference-data/WellPressureTestToolName.1.0.0.md) | allOf | one |  |
 | Included by | [WellPressureTestValidityStatus.1.0.0](../reference-data/WellPressureTestValidityStatus.1.0.0.md) | allOf | one |  |

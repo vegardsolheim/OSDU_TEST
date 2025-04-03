@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.Minimum.Net",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.Maximum.Net",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,7 +109,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Minimum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -154,7 +154,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Maximum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -199,7 +199,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Minimum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -244,7 +244,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Maximum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -289,7 +289,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Temperature.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

@@ -44,6 +44,13 @@
     "Columns[].FacetIDs[]": "object",
     "ColumnValues[]": "object"
   },
+  "osdu:wks:AbstractColumnBasedTable:1.2.1": {
+    "KeyColumns[]": "nested",
+    "KeyColumns[].FacetIDs[]": "object",
+    "Columns[]": "nested",
+    "Columns[].FacetIDs[]": "object",
+    "ColumnValues[]": "object"
+  },
   "osdu:wks:AbstractDecisionQualityElement:1.0.0": {
     "Remarks[]": "flattened"
   },
@@ -143,6 +150,9 @@
     "FacetIDs[]": "object"
   },
   "osdu:wks:AbstractReferencePropertyType:1.2.0": {
+    "FacetIDs[]": "object"
+  },
+  "osdu:wks:AbstractReferencePropertyType:1.2.1": {
     "FacetIDs[]": "object"
   },
   "osdu:wks:AbstractReferenceType:1.0.0": {
@@ -251,6 +261,13 @@
     "data.TraceHeaderOverrides[]": "object",
     "data.TraceHeaderOverrides[].OverrideByExpressions[]": "object",
     "data.BinaryHeaderOverrides[]": "object"
+  },
+  "osdu:wks:dataset--File.TabularData:1.0.0": {
+    "data.KeyColumns[]": "object",
+    "data.KeyColumns[].FacetIDs[]": "object",
+    "data.Columns[]": "object",
+    "data.Columns[].FacetIDs[]": "object",
+    "data.ColumnSpecifications[]": "object"
   },
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
@@ -784,6 +801,18 @@
     "data.LifecycleEvents[]": "nested"
   },
   "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.KeyColumns[]": "nested",
+    "data.KeyColumns[].FacetIDs[]": "object",
+    "data.Columns[]": "nested",
+    "data.Columns[].FacetIDs[]": "object"
+  },
+  "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
@@ -2439,6 +2468,25 @@
     "data.PressureTestsAcquisitionRuns[]": "nested",
     "data.PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[]": "nested"
   },
+  "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.PressureTestsAcquisitionRuns[]": "nested",
+    "data.PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[]": "nested"
+  },
   "osdu:wks:master-data--WellSiteStructure:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -2901,6 +2949,13 @@
     "data.Columns[]": "object",
     "data.Columns[].FacetIDs[]": "object"
   },
+  "osdu:wks:reference-data--ColumnBasedTableType:1.1.1": {
+    "data.NameAlias[]": "nested",
+    "data.KeyColumns[]": "object",
+    "data.KeyColumns[].FacetIDs[]": "object",
+    "data.Columns[]": "object",
+    "data.Columns[].FacetIDs[]": "object"
+  },
   "osdu:wks:reference-data--ColumnShapeType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3257,6 +3312,10 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--GeoLabelType:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.FacetIDs[]": "object"
+  },
+  "osdu:wks:reference-data--GeoLabelType:1.0.1": {
     "data.NameAlias[]": "nested",
     "data.FacetIDs[]": "object"
   },
@@ -4400,6 +4459,9 @@
   "osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--WellPressureTestMeasurementPeriodKind:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -4724,6 +4786,21 @@
     "data.ColumnValues[]": "object"
   },
   "osdu:wks:work-product-component--ColumnBasedTable:1.3.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.KeyColumns[]": "object",
+    "data.KeyColumns[].FacetIDs[]": "object",
+    "data.Columns[]": "object",
+    "data.Columns[].FacetIDs[]": "object",
+    "data.ColumnValues[]": "object"
+  },
+  "osdu:wks:work-product-component--ColumnBasedTable:1.4.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
@@ -5792,6 +5869,22 @@
     "data.ProductionValuesObservationDescription.Columns[].FacetIDs[]": "object",
     "data.ProductionValuesObservationDescription.ColumnValues[]": "object"
   },
+  "osdu:wks:work-product-component--ProductionValues:1.1.1": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.ValueContexts[]": "object",
+    "data.ProductionValuesObservationDescription.KeyColumns[]": "nested",
+    "data.ProductionValuesObservationDescription.KeyColumns[].FacetIDs[]": "object",
+    "data.ProductionValuesObservationDescription.Columns[]": "nested",
+    "data.ProductionValuesObservationDescription.Columns[].FacetIDs[]": "object",
+    "data.ProductionValuesObservationDescription.ColumnValues[]": "object"
+  },
   "osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
@@ -5840,6 +5933,21 @@
     "data.Volumes.ColumnValues[]": "object"
   },
   "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Volumes.KeyColumns[]": "nested",
+    "data.Volumes.KeyColumns[].FacetIDs[]": "object",
+    "data.Volumes.Columns[]": "nested",
+    "data.Volumes.Columns[].FacetIDs[]": "object",
+    "data.Volumes.ColumnValues[]": "object"
+  },
+  "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
@@ -7229,6 +7337,25 @@
     "data.Measurements[].PreTests[]": "nested",
     "data.Curves[]": "nested"
   },
+  "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Measurements[]": "nested",
+    "data.Measurements[].PreTests[]": "nested",
+    "data.Measurements[].MeasurementPeriods[]": "nested",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[]": "nested",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].FacetIDs[]": "object",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[]": "nested",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].FacetIDs[]": "object",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.ColumnValues[]": "object",
+    "data.Curves[]": "nested"
+  },
   "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
@@ -7277,6 +7404,22 @@
     "data.IntervalProperties.ColumnValues[]": "object"
   },
   "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Intervals[]": "nested",
+    "data.IntervalProperties.KeyColumns[]": "nested",
+    "data.IntervalProperties.KeyColumns[].FacetIDs[]": "object",
+    "data.IntervalProperties.Columns[]": "nested",
+    "data.IntervalProperties.Columns[].FacetIDs[]": "object",
+    "data.IntervalProperties.ColumnValues[]": "object"
+  },
+  "osdu:wks:work-product-component--WellboreIntervalSet:1.3.1": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
@@ -7360,6 +7503,23 @@
     "data.Markers[]": "nested"
   },
   "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.AvailableMarkerProperties[]": "flattened",
+    "data.Markers[]": "nested",
+    "data.MarkerProperties.KeyColumns[]": "nested",
+    "data.MarkerProperties.KeyColumns[].FacetIDs[]": "object",
+    "data.MarkerProperties.Columns[]": "nested",
+    "data.MarkerProperties.Columns[].FacetIDs[]": "object",
+    "data.MarkerProperties.ColumnValues[]": "object"
+  },
+  "osdu:wks:work-product-component--WellboreMarkerSet:1.5.1": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",

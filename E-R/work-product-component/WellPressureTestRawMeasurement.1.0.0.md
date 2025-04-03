@@ -10,6 +10,8 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 * Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0`](WellPressureTestRawMeasurement.1.1.0.md)
+* **Migration Guide (M25.5)** [`osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0` &rarr; `osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0`](../../Guides/MigrationGuides/M25.5/work-product-component--WellPressureTestRawMeasurement.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellPressureTestRawMeasurement.1.0.0.xlsx](../../Proposals/work-product-component/WellPressureTestRawMeasurement.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestRawMeasurement.1.0.0.json](../../Authoring/work-product-component/WellPressureTestRawMeasurement.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestRawMeasurement.1.0.0.json](../../Generated/work-product-component/WellPressureTestRawMeasurement.1.0.0.json)
@@ -226,7 +228,7 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellPressureTestAcquisitionJobID<br> &rarr; [WellPressureTestAcquisitionJob](../master-data/WellPressureTestAcquisitionJob.1.0.0.md)| |string|required|Well Pressure Test Acquisition Job ID|Identifier of the acquisition job master data.|<code>^[\w\-\.]+:master-data\-\-WellPressureTestAcquisitionJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPressureTestAcquisitionJob](../master-data/WellPressureTestAcquisitionJob.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellPressureTestAcquisitionJobID<br> &rarr; [WellPressureTestAcquisitionJob](../master-data/WellPressureTestAcquisitionJob.1.1.0.md)| |string|required|Well Pressure Test Acquisition Job ID|Identifier of the acquisition job master data.|<code>^[\w\-\.]+:master-data\-\-WellPressureTestAcquisitionJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPressureTestAcquisitionJob](../master-data/WellPressureTestAcquisitionJob.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPressureTestAcquisitionRunIdentifier| |integer|required|Well Pressure Test Acquisition Run Identifier|Identifier of the Run within the acquisition job|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AcquisitionStringToolFace| |number|optional|Acquisition String ToolFace|Angle of rotation of the Acquisition String while running this test|(No pattern)|(No format)|CRS|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PressureTestStartDate| |string|optional|Pressure Test Start Date|The date (and time) at which the test started|(No pattern)|(No format)|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -291,6 +293,7 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

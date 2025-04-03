@@ -11,6 +11,8 @@ The Acquisition String can change between two different runs - and at each stati
 * Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](WellPressureTestAcquisitionJob.1.1.0.md)
+* **Migration Guide (M25.5)** [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0` &rarr; `osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](../../Guides/MigrationGuides/M25.5/master-data--WellPressureTestAcquisitionJob.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellPressureTestAcquisitionJob.1.0.0.xlsx](../../Proposals/master-data/WellPressureTestAcquisitionJob.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestAcquisitionJob.1.0.0.json](../../Authoring/master-data/WellPressureTestAcquisitionJob.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestAcquisitionJob.1.0.0.json](../../Generated/master-data/WellPressureTestAcquisitionJob.1.0.0.json)
@@ -312,7 +314,7 @@ The Acquisition String can change between two different runs - and at each stati
 |data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementDescription|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Description|Text which describes a vertical measurement in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PressureTestsAcquisitionRuns[].RunAssemblyID<br> &rarr; [TubularAssembly](TubularAssembly.2.1.0.md)| |string|optional|Run Assembly ID|Identifier of the tubular assembly this run went through|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.2.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|required|Wellbore Identifier|The identifier of the wellbore where Pressure Test was conducted|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.PrognosedInterpretationSetID<br> &rarr; [WellboreMarkerSet](../work-product-component/WellboreMarkerSet.1.5.0.md)<br> &rarr; [WellboreIntervalSet](../work-product-component/WellboreIntervalSet.1.3.0.md)| |string|optional|Prognosed InterpretationSet Identifier|Identifier of the InterpretationSet (can be MarkerSet or IntervalSet) array, used as a prognosed reference to define the test stations|<code>^[\w\-\.]+:(work-product-component\-\-WellboreMarkerSet&#124;work-product-component\-\-WellboreIntervalSet):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreMarkerSet](../work-product-component/WellboreMarkerSet.1.5.0.md) &rarr; [WellboreIntervalSet](../work-product-component/WellboreIntervalSet.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.PrognosedInterpretationSetID<br> &rarr; [WellboreMarkerSet](../work-product-component/WellboreMarkerSet.1.5.1.md)<br> &rarr; [WellboreIntervalSet](../work-product-component/WellboreIntervalSet.1.3.1.md)| |string|optional|Prognosed InterpretationSet Identifier|Identifier of the InterpretationSet (can be MarkerSet or IntervalSet) array, used as a prognosed reference to define the test stations|<code>^[\w\-\.]+:(work-product-component\-\-WellboreMarkerSet&#124;work-product-component\-\-WellboreIntervalSet):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreMarkerSet](../work-product-component/WellboreMarkerSet.1.5.1.md) &rarr; [WellboreIntervalSet](../work-product-component/WellboreIntervalSet.1.3.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReferencePressureProcessedLogID<br> &rarr; [WellLog](../work-product-component/WellLog.1.5.0.md)| |string|optional|Reference Pressure Processed Log ID|Identifier of the WellLog capturing the final processed measures along the wellbore|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](../work-product-component/WellLog.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -332,6 +334,7 @@ The Acquisition String can change between two different runs - and at each stati
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | WellPressureTestAcquisitionJobID | one |  |
+| Referred to by | [WellPressureTestRawMeasurement.1.1.0](../work-product-component/WellPressureTestRawMeasurement.1.1.0.md) | WellPressureTestAcquisitionJobID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -345,6 +348,7 @@ The Acquisition String can change between two different runs - and at each stati
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

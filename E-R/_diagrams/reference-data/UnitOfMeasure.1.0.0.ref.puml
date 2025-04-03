@@ -43,6 +43,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitOfMe
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].UnitOfMeasureID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitOfMeasureID
 WellboreMarkerSet  →  MarkerProperties.Columns[].UnitOfMeasureID
@@ -120,6 +122,8 @@ ColumnBasedTableTemplate  →  Columns[].UnitOfMeasureID
 ColumnBasedTableTemplate  →  KeyColumns[].UnitOfMeasureID
 ColumnBasedTableType  →  Columns[].UnitOfMeasureID
 ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
+File.TabularData  →  Columns[].UnitOfMeasureID
+File.TabularData  →  KeyColumns[].UnitOfMeasureID
 GeoLabelType  →  UnitOfMeasureID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {

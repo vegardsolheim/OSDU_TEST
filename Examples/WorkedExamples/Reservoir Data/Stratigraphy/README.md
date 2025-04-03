@@ -187,7 +187,7 @@ Wellbore markers typically identify interfaces between stratigraphic units, i.e.
 associated with [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md),
 [FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.3.0.md) or
 [GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.2.0.md). Since
-[WellboreMarkerSet](../../../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md) this relationship can be
+[WellboreMarkerSet](../../../../E-R/work-product-component/WellboreMarkerSet.1.5.1.md) this relationship can be
 established.
 
 The relationship to a [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.2.0.md) or

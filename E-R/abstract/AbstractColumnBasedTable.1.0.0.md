@@ -9,7 +9,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractColumnBasedTable:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M11, tag v0.14.0
-* **Superseded by** &rarr; [`osdu:wks:AbstractColumnBasedTable:1.1.0`](AbstractColumnBasedTable.1.1.0.md); **latest version**  &rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.0`](AbstractColumnBasedTable.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:AbstractColumnBasedTable:1.1.0`](AbstractColumnBasedTable.1.1.0.md); **latest version**  &rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.1`](AbstractColumnBasedTable.1.2.1.md)
 * **Migration Guide (M19)** [`osdu:wks:AbstractColumnBasedTable:1.0.0` &rarr; `osdu:wks:AbstractColumnBasedTable:1.0.1`](../../Guides/MigrationGuides/M19/abstract--AbstractColumnBasedTable.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractColumnBasedTable.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnBasedTable.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractColumnBasedTable.1.0.0.json](../../Authoring/abstract/AbstractColumnBasedTable.1.0.0.json)
@@ -82,7 +82,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 |ColumnValues[].NumberColumn[]| |number|optional|Number Column|A column of only number values|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[0.1, 2.3, 4.5, 6.7, 8.9]|
 |ColumnValues[].StringColumn[]| |string|optional|String Column|A column of only string values|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["foo", "bar", "foo again", "bar again", "foo bar"]|
 |ColumnValues[].UndefinedValueRows[]| |integer|optional|Undefined value rows|The row indexes for which the values are flagged as undefined.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[3, 4]|
-|ColumnBasedTableType<br> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.0.md)| |string|optional|The type of the column based table|Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.|<code>^[\w\-\.]+:reference-data\-\-ColumnBasedTableType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ColumnBasedTableType:Facies:|
+|ColumnBasedTableType<br> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.1.md)| |string|optional|The type of the column based table|Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.|<code>^[\w\-\.]+:reference-data\-\-ColumnBasedTableType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.1.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ColumnBasedTableType:Facies:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
