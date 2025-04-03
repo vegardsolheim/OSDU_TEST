@@ -46360,6 +46360,13 @@
         "targetEntity": "StratigraphicColumn",
         "targetGroup": "work-product-component",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "BiostratigraphicDisciplineID[]",
+        "targetEntity": "BiostratigraphicDiscipline",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },

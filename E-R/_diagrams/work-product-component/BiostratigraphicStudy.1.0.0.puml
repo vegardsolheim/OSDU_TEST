@@ -73,6 +73,7 @@ class "StratigraphicColumn" <<work-product-component>>
 "BiostratigraphicStudy" --> "*" "StratigraphicColumn" : "StratigraphicColumnIDs[]"
 
 class "Reference Data Relationships" <<reference-data>> {
+"data.BiostratigraphicDisciplineID[]" → BiostratigraphicDiscipline
 "data.InterpretationTypesIDs[]" → BiostratigraphicInterpretationType
 }
 "BiostratigraphicStudy" .up.> "Reference Data Relationships"

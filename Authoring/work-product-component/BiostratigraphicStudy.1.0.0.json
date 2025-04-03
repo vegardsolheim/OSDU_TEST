@@ -116,6 +116,15 @@
           "items": {
             "type": "string"
           }
+        },
+        "BiostratigraphicDisciplineID": {
+          "type": "array",
+          "title": "Biostratigraphic Discipline ID",
+          "description": "List of biostratigraphic disciplines which are defined by the fossil group analysed. For example, palynology, nannopalaeontology.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicDiscipline:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
         }
       }
     }
