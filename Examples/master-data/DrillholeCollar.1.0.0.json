@@ -37,7 +37,9 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "FacilitySpecifications[0].FacilitySpecificationQuantity",
-        "TotalDepth"
+        "TotalDepth",
+        "DrillTypeIntervals[].TopDepth",
+        "DrillTypeIntervals[].BaseDepth"
       ]
     },
     {
@@ -266,8 +268,25 @@
     "Azimuth": 45.0,
     "AzimuthReferenceType": "namespace:reference-data--AzimuthReferenceType:Grid:",
     "Dip": 57.01,
+    "TargetCommodityIDs": "Copper",
     "DrillTypeIntervals": [
-      {}
+      {
+        "Sequence": 1.0,
+        "DrillTypeID": "Diamond | Reverse Circulation",
+        "TopDepth": 100.0,
+        "BaseDepth": 150.0,
+        "StartDateTime": "2020-02-13T09:13:15.55Z",
+        "EndDateTime": "2020-02-13T09:13:15.55Z",
+        "RigID": "namespace:master-data--Rig:SomeUniqueRigID:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ]
+      }
     ],
     "Remarks": [
       {

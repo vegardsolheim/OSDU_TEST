@@ -31,6 +31,9 @@ left to right direction
 class "CalculationMethodType" <<reference-data>>
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "DrillholeDeviationSurvey" <<work-product-component>> {
+CalculationMethodTypeID
+}
 class "WellboreTrajectory" <<work-product-component>> {
 CalculationMethodType
 }

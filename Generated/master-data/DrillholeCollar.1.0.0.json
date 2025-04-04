@@ -137,6 +137,12 @@
               "example": "57.01 dega",
               "x-osdu-frame-of-reference": "UOM:plane angle"
             },
+            "TargetCommodityIDs": {
+              "type": "string",
+              "title": "Target Commodity IDs",
+              "description": "The target commodity for this drill hole. This can be on or many different commodities. Examples include; Gold, Copper, etc",
+              "example": "Copper"
+            },
             "DrillTypeIntervals": {
               "type": "array",
               "title": "DrillTypeIntervals",
@@ -145,7 +151,69 @@
                 "type": "flattened"
               },
               "items": {
-                "type": "object"
+                "type": "object",
+                "title": "DrillTypeIntervals",
+                "description": "The sequenced drilling type and method used e.g.,  diamond drilling, reverse circulation, etc, with the specified depth intervals.",
+                "properties": {
+                  "Sequence": {
+                    "type": "number",
+                    "description": "The sequenced order in which this drilling method was used.",
+                    "example": 1
+                  },
+                  "DrillTypeID": {
+                    "type": "string",
+                    "description": "The type of drilling method. For example, Diamond, Reverse Circulation, AirCore, Rotary Air Blast, Sonic, etc.",
+                    "example": "Diamond | Reverse Circulation"
+                  },
+                  "TopDepth": {
+                    "type": "number",
+                    "description": "The depth at which this drill type starts.",
+                    "example": 100,
+                    "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "BaseDepth": {
+                    "type": "number",
+                    "description": "The depth at which this drill type ends.",
+                    "example": 150,
+                    "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "StartDateTime": {
+                    "type": "string",
+                    "title": "Start DateTime",
+                    "description": "The start date and time of this drilling interval",
+                    "format": "date-time",
+                    "x-osdu-frame-of-reference": "DateTime"
+                  },
+                  "EndDateTime": {
+                    "type": "string",
+                    "title": "End DateTime",
+                    "description": "The end date and time of this drilling interval",
+                    "format": "date-time",
+                    "x-osdu-frame-of-reference": "DateTime"
+                  },
+                  "RigID": {
+                    "type": "string",
+                    "title": "Rig ID",
+                    "description": "The drilling rig associated with this drill hole collar",
+                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Rig:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "master-data",
+                        "EntityType": "Rig"
+                      }
+                    ]
+                  },
+                  "Remarks": {
+                    "type": "array",
+                    "description": "Any additional notes or observations about this specific drill sequence.",
+                    "x-osdu-indexing": {
+                      "type": "flattened"
+                    },
+                    "items": {
+                      "$ref": "../abstract/AbstractRemark.1.0.0.json"
+                    }
+                  }
+                }
               }
             },
             "Remarks": {

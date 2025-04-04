@@ -227,6 +227,7 @@ Definition of a drilling rig.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalReferenceEntityID | one |  |
+| Referred to by | [DrillholeCollar.1.0.0](DrillholeCollar.1.0.0.md) | DrillTypeIntervals[].RigID | one |  |
 | Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | RigID | one |  |
 | Referred to by | [RigUtilization.1.1.0](RigUtilization.1.1.0.md) | RigID | one |  |
 | Referred to by | [Well.1.1.0](Well.1.1.0.md) | VerticalMeasurements[].RigID | one |  |

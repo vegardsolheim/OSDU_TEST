@@ -831,7 +831,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 79
+Total number of schemas in this group-type: 80
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -844,6 +844,7 @@ Total number of schemas in this group-type: 79
 * [DataQualitySummary.1.0.0](work-product-component/DataQualitySummary.1.0.0.md) &mdash; _This is used to store the latest summary of data quality evaluation results for each RuleSet and is associated by reference to a work product component or master data object. Only 1 DataQualitySummary per WPC/Master Object_
 * [Document.1.3.0](work-product-component/Document.1.3.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [DowntimeEvent.1.0.0](work-product-component/DowntimeEvent.1.0.0.md) &mdash; _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._
+* [DrillholeDeviationSurvey.1.0.0](work-product-component/DrillholeDeviationSurvey.1.0.0.md) &mdash; _A placeholder schema for a proposed Drillhole DeviationSurvey for the mining industry_
 * [EarthModelInterpretation.1.2.0](work-product-component/EarthModelInterpretation.1.2.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.3.0](work-product-component/FaultInterpretation.1.3.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
 * [FaultSystem.1.4.1](work-product-component/FaultSystem.1.4.1.md) &mdash; _~~DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~~~_

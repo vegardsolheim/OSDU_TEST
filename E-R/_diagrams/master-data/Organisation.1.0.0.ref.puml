@@ -210,6 +210,9 @@ CementStages[].CementingFluid[].FluidSupplier
 CementStages[].PlugManufacturer
 ContractorID
 }
+class "DrillholeDeviationSurvey" <<work-product-component>> {
+ServiceCompanyID
+}
 class "FlowTest" <<work-product-component>> {
 TestedByID
 }

@@ -224,6 +224,9 @@ Configurations[].PreferredUnitIDs[]
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "DrillholeDeviationSurvey" <<work-product-component>> {
+AvailableTrajectoryStationProperties[].StationPropertyUnitID
+}
 class "FaultSystem" <<work-product-component>> {
 Faults[].FaultHeaveNumberUOM
 Faults[].FaultNetSlipNumberUOM

@@ -1021,6 +1021,7 @@
     "data.FacilityEvents[]": "nested",
     "data.FacilitySpecifications[]": "flattened",
     "data.DrillTypeIntervals[]": "flattened",
+    "data.DrillTypeIntervals[].Remarks[]": "flattened",
     "data.Remarks[]": "nested"
   },
   "osdu:wks:master-data--EvaluationPlan:1.0.0": {
@@ -4935,6 +4936,20 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened"
+  },
+  "osdu:wks:work-product-component--DrillholeDeviationSurvey:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.AvailableTrajectoryStationProperties[]": "flattened",
+    "data.AppliedOperations[]": "flattened",
+    "data.AppliedOperations[].Remarks[]": "object",
+    "data.AcquisitionRemark[]": "flattened"
   },
   "osdu:wks:work-product-component--EarthModelInterpretation:1.0.0": {
     "data.Artefacts[]": "flattened",
