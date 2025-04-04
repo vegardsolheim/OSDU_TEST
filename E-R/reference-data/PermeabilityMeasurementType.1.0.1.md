@@ -167,6 +167,7 @@ The method used in routine core analysis to measure the ability of gas or fluid 
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

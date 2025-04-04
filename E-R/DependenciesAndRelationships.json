@@ -11702,9 +11702,7 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ],
-    "superseded_by": "master-data--Coring.1.1.0",
-    "superseded_by_latest": "master-data--Coring.1.1.0"
+    ]
   },
   "master-data--Coring.1.1.0": {
     "dependencies": [
@@ -11788,6 +11786,105 @@
       },
       {
         "cardinality": "1",
+        "name": "SidewallCoring.CoreTypeID",
+        "targetEntity": "SidewallCoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "master-data--Coring.1.1.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractProjectActivity.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "Coring",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--Coring:1.1.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "PreferredDepthShiftsID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "PreservationTypeID",
+        "targetEntity": "CorePreservationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "ConventionalCoring.CoreTypeID",
+        "targetEntity": "ConventionalCoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
         "name": "SidewallCoring.CoreTypeID",
         "targetEntity": "SidewallCoreType",
         "targetGroup": "reference-data",
@@ -59042,9 +59139,7 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ],
-    "superseded_by": "work-product-component--RockImage.1.1.0",
-    "superseded_by_latest": "work-product-component--RockImage.1.3.0"
+    ]
   },
   "work-product-component--RockImage.1.1.0": {
     "dependencies": [
@@ -59132,9 +59227,7 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ],
-    "superseded_by": "work-product-component--RockImage.1.2.0",
-    "superseded_by_latest": "work-product-component--RockImage.1.3.0"
+    ]
   },
   "work-product-component--RockImage.1.2.0": {
     "dependencies": [
@@ -59222,9 +59315,7 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ],
-    "superseded_by": "work-product-component--RockImage.1.3.0",
-    "superseded_by_latest": "work-product-component--RockImage.1.3.0"
+    ]
   },
   "work-product-component--RockImage.1.3.0": {
     "dependencies": [
@@ -59315,6 +59406,113 @@
       },
       {
         "cardinality": "1",
+        "name": "LightingConditionID",
+        "targetEntity": "ImageLightingCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "work-product-component--RockImage.1.3.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "RockImage",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--RockImage:1.3.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
+        "name": "RockSampleIDs[]",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "CoringID",
+        "targetEntity": "Coring",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RockImageTypeID",
+        "targetEntity": "RockImageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "DepthShiftID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
         "name": "LightingConditionID",
         "targetEntity": "ImageLightingCondition",
         "targetGroup": "reference-data",
@@ -59470,9 +59668,7 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ],
-    "superseded_by": "work-product-component--RockSampleAnalysis.1.1.0",
-    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.0"
+    ]
   },
   "work-product-component--RockSampleAnalysis.1.1.0": {
     "dependencies": [
@@ -59650,9 +59846,7 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ],
-    "superseded_by": "work-product-component--RockSampleAnalysis.1.2.0",
-    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.0"
+    ]
   },
   "work-product-component--RockSampleAnalysis.1.2.0": {
     "dependencies": [
@@ -59830,9 +60024,7 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ],
-    "superseded_by": "work-product-component--RockSampleAnalysis.1.3.0",
-    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.0"
+    ]
   },
   "work-product-component--RockSampleAnalysis.1.3.0": {
     "dependencies": [
@@ -60005,6 +60197,206 @@
       },
       {
         "cardinality": "*",
+        "name": "AnalysisTypeIDs[]",
+        "targetEntity": "RockSampleAnalysisType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "work-product-component--RockSampleAnalysis.1.3.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractWPCActivity.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "RockSampleAnalysis",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      },
+      {
+        "kind": "osdu:wks:AbstractWPCActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWPCActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "CoringID",
+        "targetEntity": "Coring",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RockSampleID",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "DepthShiftsID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].Conditions.PressureMeasurementTypeID",
+        "targetEntity": "PressureMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[].ParameterTypeID",
+        "targetEntity": "ParameterType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID",
+        "targetEntity": "PermeabilityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID",
+        "targetEntity": "PorosityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.GrainDensityMeasurementTypeID",
+        "targetEntity": "GrainDensityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.SaturationMethodTypeID",
+        "targetEntity": "SaturationMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "GrainSizeAnalysis.GrainSizeMethodTypeID",
+        "targetEntity": "GrainSizeAnalysisMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "GrainSizeAnalysis.GrainSizeClassificationSchemeID",
+        "targetEntity": "GrainSizeClassificationScheme",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "GrainSizeAnalysis.MeanGrainSizeClassificationID",
+        "targetEntity": "GrainSizeClassification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "AnalysisOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "SampleOrientationID",
+        "targetEntity": "SampleOrientationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
         "name": "AnalysisTypeIDs[]",
         "targetEntity": "RockSampleAnalysisType",
         "targetGroup": "reference-data",

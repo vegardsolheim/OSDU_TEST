@@ -443,6 +443,7 @@ Used to describe the unit of measures.
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID | one | Deprecated |
 | Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | TraceDomainUOM | one |  |
 | Referred to by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | TraceDomainUOM | one |  |
 | Referred to by | [SeismicHistogram.1.0.0](../content/SeismicHistogram.1.0.0.md) | AmplitudeUnitOfMeasureID | one |  |

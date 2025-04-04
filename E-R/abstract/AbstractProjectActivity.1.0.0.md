@@ -82,6 +82,7 @@ The activity abstraction for projects and surveys (master-data).
 |-----|-----|-----|-----|-----|
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | allOf | one |  |
 | Included by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | allOf | one |  |
+| Included by | [Coring.1.1.1](../master-data/Coring.1.1.1.md) | allOf | one | Deprecated |
 | Included by | [Seismic2DInterpretationSet.1.1.0](../master-data/Seismic2DInterpretationSet.1.1.0.md) | allOf | one |  |
 | Included by | [Seismic3DInterpretationSet.1.1.0](../master-data/Seismic3DInterpretationSet.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | allOf | one |  |

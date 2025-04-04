@@ -321,12 +321,14 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | CoringID | one |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | CoringID | one |  |
 | Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | CoringID | one |  |
+| Referred to by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | CoringID | one | Deprecated |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | CoringID | one |  |
 | Referred to by | [RockSample.1.1.0](RockSample.1.1.0.md) | CoringID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | CoringID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | CoringID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | CoringID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | CoringID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | CoringID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
