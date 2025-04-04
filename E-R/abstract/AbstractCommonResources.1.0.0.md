@@ -236,6 +236,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CorePreservationType.1.0.1](../reference-data/CorePreservationType.1.0.1.md) | allOf | one |  |
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | allOf | one |  |
 | Included by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | allOf | one |  |
+| Included by | [Coring.1.2.0](../master-data/Coring.1.2.0.md) | allOf | one |  |
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |  |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [CurveSampleType.1.0.0](../reference-data/CurveSampleType.1.0.0.md) | allOf | one |  |
@@ -734,6 +735,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | allOf | one |  |
 | Included by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | allOf | one |  |
 | Included by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | allOf | one |  |
+| Included by | [RockImage.1.4.0](../work-product-component/RockImage.1.4.0.md) | allOf | one |  |
 | Included by | [RockImageType.1.0.0](../reference-data/RockImageType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |  |
 | Included by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | allOf | one |  |
@@ -741,6 +743,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | allOf | one |  |
+| Included by | [RockSampleAnalysis.1.4.0](../work-product-component/RockSampleAnalysis.1.4.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
 | Included by | [RockVolumeFeature.1.0.0](../master-data/RockVolumeFeature.1.0.0.md) | allOf | one |  |

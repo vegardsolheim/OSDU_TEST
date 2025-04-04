@@ -180,6 +180,7 @@ The technique to preserve or stabilize the core sample on removal from the core 
 |-----|-----|-----|-----|-----|
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreservationTypeID | one |  |
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | PreservationTypeID | one |  |
+| Referred to by | [Coring.1.2.0](../master-data/Coring.1.2.0.md) | PreservationTypeID | one | Deprecated |
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | PreservationTypeID | one |  |
 | Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | PreservationTypeID | one |  |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.PreservationTypeID | one |  |

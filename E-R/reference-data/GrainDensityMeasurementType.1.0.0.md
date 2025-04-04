@@ -165,6 +165,7 @@ The kind of grain density measurement, which is applied in, e.g. routine core an
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RoutineCoreAnalysis.GrainDensityMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RoutineCoreAnalysis.GrainDensityMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RoutineCoreAnalysis.GrainDensityMeasurementTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.4.0](../work-product-component/RockSampleAnalysis.1.4.0.md) | RoutineCoreAnalysis.GrainDensityMeasurementTypeID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

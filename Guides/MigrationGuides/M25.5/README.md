@@ -46,6 +46,8 @@
 * [Migration from osdu:wks:work-product-component--ColumnBasedTable:1.3.0 &rarr; osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component--ColumnBasedTable.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--ProductionValues:1.1.0 &rarr; osdu:wks:work-product-component--ProductionValues:1.1.1](work-product-component--ProductionValues.1.1.0.md)
 * [Migration from osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0 &rarr; osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1](work-product-component--ReservoirEstimatedVolumes.1.1.0.md)
+* [Migration from osdu:wks:work-product-component--RockImage:1.3.0 &rarr; osdu:wks:work-product-component--RockImage:1.4.0](work-product-component--RockImage.1.3.0.md)
+* [Migration from osdu:wks:work-product-component--RockSampleAnalysis:1.3.0 &rarr; osdu:wks:work-product-component--RockSampleAnalysis:1.4.0](work-product-component--RockSampleAnalysis.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0 &rarr; osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0](work-product-component--WellPressureTestRawMeasurement.1.0.0.md)
 * [Migration from osdu:wks:work-product-component--WellboreIntervalSet:1.3.0 &rarr; osdu:wks:work-product-component--WellboreIntervalSet:1.3.1](work-product-component--WellboreIntervalSet.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--WellboreMarkerSet:1.5.0 &rarr; osdu:wks:work-product-component--WellboreMarkerSet:1.5.1](work-product-component--WellboreMarkerSet.1.5.0.md)

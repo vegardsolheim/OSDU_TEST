@@ -170,6 +170,7 @@ An interval of rock core extracted from the bottom of a wellbore.
 |-----|-----|-----|-----|-----|
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | ConventionalCoring.CoreTypeID | one |  |
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | ConventionalCoring.CoreTypeID | one |  |
+| Referred to by | [Coring.1.2.0](../master-data/Coring.1.2.0.md) | ConventionalCoring.CoreTypeID | one | Deprecated |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleTypeID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleTypeID | one |  |
 
