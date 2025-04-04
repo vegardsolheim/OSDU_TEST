@@ -1020,8 +1020,7 @@
     "data.FacilityStates[]": "nested",
     "data.FacilityEvents[]": "nested",
     "data.FacilitySpecifications[]": "flattened",
-    "data.DrillTypeInterval[]": "flattened",
-    "data.DrillTypeInterval[].Remarks[]": "flattened",
+    "data.DrillTypeIntervals[]": "flattened",
     "data.Remarks[]": "nested"
   },
   "osdu:wks:master-data--EvaluationPlan:1.0.0": {

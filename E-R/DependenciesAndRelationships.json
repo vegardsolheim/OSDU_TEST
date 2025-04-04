@@ -11836,20 +11836,6 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "DrillTypeInterval[].RigID",
-        "targetEntity": "Rig",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "DrillTypeInterval[].Remarks[]",
-        "targetEntity": "AbstractRemark.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
         "cardinality": "*",
         "name": "Remarks[]",
         "targetEntity": "AbstractRemark.1.0.0",
