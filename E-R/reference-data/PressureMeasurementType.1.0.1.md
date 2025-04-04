@@ -166,7 +166,6 @@ The actual or theoretical pressure conditions applied to a rock or fluid sample 
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RoutineCoreAnalysis.RCAMeasurements[].Conditions.PressureMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RoutineCoreAnalysis.RCAMeasurements[].Conditions.PressureMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RoutineCoreAnalysis.RCAMeasurements[].Conditions.PressureMeasurementTypeID | one |  |
-| Referred to by | [RockSampleAnalysis.1.4.0](../work-product-component/RockSampleAnalysis.1.4.0.md) | RoutineCoreAnalysis.RCAMeasurements[].Conditions.PressureMeasurementTypeID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

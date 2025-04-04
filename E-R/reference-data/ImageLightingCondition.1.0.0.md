@@ -167,7 +167,6 @@ The type of lighting conditions captured in the image.
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | LightingConditionID | one |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | LightingConditionID | one |  |
 | Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | LightingConditionID | one |  |
-| Referred to by | [RockImage.1.4.0](../work-product-component/RockImage.1.4.0.md) | LightingConditionID | one | Deprecated |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | LightingConditionID | one |  |
 | Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | LightingConditionID | one | Deprecated |
 

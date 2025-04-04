@@ -166,7 +166,6 @@ A reference value type for Sidewall Cores.
 |-----|-----|-----|-----|-----|
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | SidewallCoring.CoreTypeID | one |  |
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | SidewallCoring.CoreTypeID | one |  |
-| Referred to by | [Coring.1.2.0](../master-data/Coring.1.2.0.md) | SidewallCoring.CoreTypeID | one | Deprecated |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleTypeID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleTypeID | one |  |
 

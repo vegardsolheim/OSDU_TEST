@@ -180,7 +180,6 @@ The type of image taken of a rock sample. For example a photograph or CT image
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | RockImageTypeID | one |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | RockImageTypeID | one |  |
 | Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | RockImageTypeID | one |  |
-| Referred to by | [RockImage.1.4.0](../work-product-component/RockImage.1.4.0.md) | RockImageTypeID | one | Deprecated |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | ImageTypeID | one |  |
 | Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageTypeID | one |  |
 
