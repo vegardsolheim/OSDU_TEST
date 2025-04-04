@@ -243,7 +243,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "x-osdu-supported-file-formats": [
     "CSV ",
     " SBG ",

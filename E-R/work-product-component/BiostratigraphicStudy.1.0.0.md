@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# BiostratigraphicStudy [Status: Accepted]
+# BiostratigraphicStudy [Status: Pending]
 A biostratigraphic study, containing sample fossil counts, interpretations and event correlations. This work product component documents fossil data across stratigraphic sections to identify bioevents and establish temporal relationships between rock layers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0`
-* Schema status: PUBLISHED
+* Schema status: DEVELOPMENT
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Supported formats: `CSV `, ` SBG `, ` DEX`
