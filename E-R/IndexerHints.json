@@ -2484,6 +2484,25 @@
     "data.PressureTestsAcquisitionRuns[]": "nested",
     "data.PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[]": "nested"
   },
+  "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.PressureTestsAcquisitionRuns[]": "nested",
+    "data.PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[]": "nested"
+  },
   "osdu:wks:master-data--WellSiteStructure:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -4451,6 +4470,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellPressureTestMeasurementPeriodKind:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0": {
@@ -7315,6 +7337,25 @@
     "data.LineageAssertions[]": "flattened",
     "data.Measurements[]": "nested",
     "data.Measurements[].PreTests[]": "nested",
+    "data.Curves[]": "nested"
+  },
+  "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Measurements[]": "nested",
+    "data.Measurements[].PreTests[]": "nested",
+    "data.Measurements[].MeasurementPeriods[]": "nested",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[]": "nested",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].FacetIDs[]": "object",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[]": "nested",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].FacetIDs[]": "object",
+    "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.ColumnValues[]": "object",
     "data.Curves[]": "nested"
   },
   "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": {

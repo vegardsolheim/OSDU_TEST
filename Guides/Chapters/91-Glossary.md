@@ -3711,7 +3711,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Pressure Test Acquisition Job**<br>
   (OSDU entity type **WellPressureTestAcquisitionJob** in group-type master-data) Description: _A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).<br>
   The Acquisition String can change between two different runs - and at each station, only a subset of the "in place" string can be activated - which subset can evolve from 1 measurement to the other._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--WellPressureTestAcquisitionJob](../../E-R/master-data/WellPressureTestAcquisitionJob.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--WellPressureTestAcquisitionJob](../../E-R/master-data/WellPressureTestAcquisitionJob.1.1.0.md)
 <a name="Well-Pressure-Test-Category"></a>
 * **Well Pressure Test Category**<br>
   (OSDU entity type **WellPressureTestCategory** in group-type reference-data) Description: _Main Type of Well Pressure Test - as agreed per OSDU work group April 2024_<br>
@@ -3720,6 +3720,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Pressure Test Gauge Type**<br>
   (OSDU entity type **WellPressureTestGaugeType** in group-type reference-data) Description: _Describes the specific type of gauge installed in an acquisition string and usable to run WellPressureTests_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestGaugeType](../../E-R/reference-data/WellPressureTestGaugeType.1.0.0.md)
+<a name="Well-Pressure-Test-Measurement-Period-Kind"></a>
+* **Well Pressure Test Measurement Period Kind**<br>
+  (OSDU entity type **WellPressureTestMeasurementPeriodKind** in group-type reference-data) Description: _In Well Pressure Test - records can be splitted in small individual, discrete events or periods. This captures the type of period/events_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestMeasurementPeriodKind](../../E-R/reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.md)
 <a name="Well-Pressure-Test-Probe-Type"></a>
 * **Well Pressure Test Probe Type**<br>
   (OSDU entity type **WellPressureTestProbeType** in group-type reference-data) Description: _Type of the probe installed or active in the acquisition tool string_<br>
@@ -3727,7 +3731,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well-Pressure-Test-Raw-Measurement"></a>
 * **Well Pressure Test Raw Measurement**<br>
   (OSDU entity type **WellPressureTestRawMeasurement** in group-type work-product-component) Description: _Entity aiming to capture raw measurements from Well Pressure Tests. It aims to capture single test file gathering raw measurements before any kind of processing, composing, interpretation or analysis_<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellPressureTestRawMeasurement](../../E-R/work-product-component/WellPressureTestRawMeasurement.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellPressureTestRawMeasurement](../../E-R/work-product-component/WellPressureTestRawMeasurement.1.1.0.md)
 <a name="Well-Pressure-Test-Tool-Name"></a>
 * **Well Pressure Test Tool Name**<br>
   (OSDU entity type **WellPressureTestToolName** in group-type reference-data) Description: _Long Name of the Tool used for a Well Pressure Test_<br>

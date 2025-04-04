@@ -269,6 +269,7 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.1.0](WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

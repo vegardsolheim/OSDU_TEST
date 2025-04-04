@@ -16,6 +16,7 @@
 ## master-data Group Type
 
 * [Migration from osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0 &rarr; osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1](master-data--ColumnBasedTableTemplate.1.0.0.md)
+* [Migration from osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0 &rarr; osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data--WellPressureTestAcquisitionJob.1.0.0.md)
 
 ---
 
@@ -32,6 +33,9 @@
 * [Migration from osdu:wks:reference-data--ReportingPeriod:1.0.0 &rarr; osdu:wks:reference-data--ReportingPeriod:1.0.1](reference-data--ReportingPeriod.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
+* [Content change in osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0](reference-data--WellPressureTestGaugeType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--WellPressureTestProbeType:1.0.0](reference-data--WellPressureTestProbeType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0](reference-data--WellPressureTestValidityStatus.1.0.0.md)
 
 ---
 
@@ -42,6 +46,7 @@
 * [Migration from osdu:wks:work-product-component--ColumnBasedTable:1.3.0 &rarr; osdu:wks:work-product-component--ColumnBasedTable:1.4.0](work-product-component--ColumnBasedTable.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--ProductionValues:1.1.0 &rarr; osdu:wks:work-product-component--ProductionValues:1.1.1](work-product-component--ProductionValues.1.1.0.md)
 * [Migration from osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0 &rarr; osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1](work-product-component--ReservoirEstimatedVolumes.1.1.0.md)
+* [Migration from osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0 &rarr; osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0](work-product-component--WellPressureTestRawMeasurement.1.0.0.md)
 * [Migration from osdu:wks:work-product-component--WellboreIntervalSet:1.3.0 &rarr; osdu:wks:work-product-component--WellboreIntervalSet:1.3.1](work-product-component--WellboreIntervalSet.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--WellboreMarkerSet:1.5.0 &rarr; osdu:wks:work-product-component--WellboreMarkerSet:1.5.1](work-product-component--WellboreMarkerSet.1.5.0.md)
 

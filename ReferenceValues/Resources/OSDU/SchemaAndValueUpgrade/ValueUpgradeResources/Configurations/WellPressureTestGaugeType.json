@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--WellPressureTestGaugeType:DD%20Pressure:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestGaugeType:DDPressure:"
+  },
+  "{{NAMESPACE}}:reference-data--WellPressureTestGaugeType:DD%20Volume:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestGaugeType:DDVolume:"
+  }
+}

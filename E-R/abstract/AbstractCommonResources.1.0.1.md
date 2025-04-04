@@ -136,6 +136,9 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WaterSaturationCompositionComponent.1.0.0](../reference-data/WaterSaturationCompositionComponent.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreIntervalSet.1.3.1](../work-product-component/WellboreIntervalSet.1.3.1.md) | allOf | one |  |
 | Included by | [WellboreMarkerSet.1.5.1](../work-product-component/WellboreMarkerSet.1.5.1.md) | allOf | one |  |
+| Included by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | allOf | one |  |
+| Included by | [WellPressureTestMeasurementPeriodKind.1.0.0](../reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.md) | allOf | one |  |
+| Included by | [WellPressureTestRawMeasurement.1.1.0](../work-product-component/WellPressureTestRawMeasurement.1.1.0.md) | allOf | one |  |
 | Included by | [WettabilityIndexType.1.0.0](../reference-data/WettabilityIndexType.1.0.0.md) | allOf | one |  |
 | Included by | [WettabilityPhaseType.1.0.0](../reference-data/WettabilityPhaseType.1.0.0.md) | allOf | one |  |
 | Included by | [WOGnCycleNotation.1.0.0](../reference-data/WOGnCycleNotation.1.0.0.md) | allOf | one |  |
