@@ -160,7 +160,7 @@ The definition of north in a spatial reference survey. A reference table identif
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [DrillholeCollar.1.0.0](../master-data/DrillholeCollar.1.0.0.md) | AzimuthReferenceType | one |  |
-| Referred to by | [DrillholeDeviationSurvey.1.0.0](../work-product-component/DrillholeDeviationSurvey.1.0.0.md) | AzimuthReferenceTypeID | one |  |
+| Referred to by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | AzimuthReferenceTypeID | one |  |
 | Referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | RepresentativeDipDirection.NorthKind | one |  |
 | Referred to by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | RepresentativeDipDirection.NorthKind | one |  |
 | Referred to by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | RepresentativeDipDirection.NorthKind | one |  |

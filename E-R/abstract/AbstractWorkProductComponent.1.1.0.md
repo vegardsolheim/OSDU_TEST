@@ -132,7 +132,8 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | allOf | one |  |
 | Included by | [Document.1.3.0](../work-product-component/Document.1.3.0.md) | allOf | one |  |
 | Included by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | allOf | one |  |
-| Included by | [DrillholeDeviationSurvey.1.0.0](../work-product-component/DrillholeDeviationSurvey.1.0.0.md) | allOf | one |  |
+| Included by | [DrillholeLithology.1.0.0](../work-product-component/DrillholeLithology.1.0.0.md) | allOf | one |  |
+| Included by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.1.0](../work-product-component/EarthModelInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.2.0](../work-product-component/EarthModelInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | allOf | one |  |

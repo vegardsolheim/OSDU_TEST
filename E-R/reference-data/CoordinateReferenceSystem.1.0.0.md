@@ -405,8 +405,8 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | TargetCRS.TargetCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | SourceCRS.SourceCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | TargetCRS.TargetCRSID | one |  |
-| Referred to by | [DrillholeDeviationSurvey.1.0.0](../work-product-component/DrillholeDeviationSurvey.1.0.0.md) | ProjectedCRSID | one |  |
-| Referred to by | [DrillholeDeviationSurvey.1.0.0](../work-product-component/DrillholeDeviationSurvey.1.0.0.md) | GeographicCRSID | one |  |
+| Referred to by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | ProjectedCRSID | one |  |
+| Referred to by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | GeographicCRSID | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | HorizontalCRSID | one |  |

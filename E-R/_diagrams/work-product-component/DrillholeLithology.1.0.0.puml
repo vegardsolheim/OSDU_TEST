@@ -24,35 +24,32 @@ skinparam class {
     BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
-package "DrillholeDeviationSurvey Outgoing Relationships View" <<rectangle>>
+package "DrillholeLithology Outgoing Relationships View" <<rectangle>>
 {
-class "<size:36>DrillholeDeviationSurvey</size>" as DrillholeDeviationSurvey <<work-product-component>>
+class "<size:36>DrillholeLithology</size>" as DrillholeLithology <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "LineageAssertions[]" <<nested array>>
-"DrillholeDeviationSurvey" *-- "*" "LineageAssertions[]"
+"DrillholeLithology" *-- "*" "LineageAssertions[]"
 "LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
 class "AnyDataset" <<dataset>>
 abstract "Artefacts[]" <<nested array>>
-"DrillholeDeviationSurvey" *-- "*" "Artefacts[]"
+"DrillholeLithology" *-- "*" "Artefacts[]"
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
-"DrillholeDeviationSurvey" --> "*" "AnyDataset" : "Datasets[]"
+"DrillholeLithology" --> "*" "AnyDataset" : "Datasets[]"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
-"DrillholeDeviationSurvey" *-- "*" "GeoContexts[]"
+"DrillholeLithology" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
-class "DrillholeCollar" <<master-data>>
-"DrillholeDeviationSurvey" --> "1" "DrillholeCollar" : "DrillholeCollarID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
 abstract "NameAliases[]" <<nested array>>
-"DrillholeDeviationSurvey" *-- "*" "NameAliases[]"
+"DrillholeLithology" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
-"DrillholeDeviationSurvey" --> "1" "Organisation" : "ServiceCompanyID"
 abstract "TechnicalAssurances[]" <<nested array>>
-"DrillholeDeviationSurvey" *-- "*" "TechnicalAssurances[]"
+"DrillholeLithology" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "Reviewers[]"
 "Reviewers[]" --> "1" "Organisation" : "OrganisationID"
@@ -67,23 +64,11 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
-
-class "Reference Data Relationships" <<reference-data>> {
-"data.AvailableTrajectoryStationProperties[].StationPropertyUnitID" → UnitOfMeasure
-"data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID" → TrajectoryStationPropertyType
-==
-"data.AzimuthReferenceTypeID" → AzimuthReferenceType
-"data.CalculationMethodTypeID" → CalculationMethodType
-"data.GeographicCRSID" → CoordinateReferenceSystem
-"data.ProjectedCRSID" → CoordinateReferenceSystem
-"data.SurveyToolTypeID" → SurveyToolType
-}
-"DrillholeDeviationSurvey" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>
-"DrillholeDeviationSurvey" -right-|>  "AbstractCommonResources"
+"DrillholeLithology" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>
-"DrillholeDeviationSurvey" -right-|>  "AbstractWPCGroupType"
+"DrillholeLithology" -right-|>  "AbstractWPCGroupType"
 abstract "AbstractWorkProductComponent" <<Abstraction>>
-"DrillholeDeviationSurvey" -right-|>  "AbstractWorkProductComponent"
+"DrillholeLithology" -right-|>  "AbstractWorkProductComponent"
 }
 @enduml

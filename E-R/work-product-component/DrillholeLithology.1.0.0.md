@@ -4,25 +4,25 @@
 
 [[_TOC_]]
 
-# DrillholeDeviationSurvey [Status: Pending]
-A placeholder schema for a proposed Drillhole DeviationSurvey for the mining industry
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DrillholeDeviationSurvey:1.0.0`
+# DrillholeLithology [Status: Pending]
+A Proposed Schema for drillhole lithology. Enter a meaningful description for DrillholeLithology.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DrillholeLithology:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M25.5, tag v0.28.5
-* Governance Authorities: Mining
-* Link to &rarr; Proposal workbook [DrillholeDeviationSurvey.1.0.0.xlsx](../../Proposals/work-product-component/DrillholeDeviationSurvey.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema DrillholeDeviationSurvey.1.0.0.json](../../Authoring/work-product-component/DrillholeDeviationSurvey.1.0.0.json)
-* Link to &rarr; [Generated Schema DrillholeDeviationSurvey.1.0.0.json](../../Generated/work-product-component/DrillholeDeviationSurvey.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource DrillholeDeviationSurvey.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DrillholeDeviationSurvey.1.0.0.json)
-* Link to &rarr; [Example Record DrillholeDeviationSurvey.1.0.0.json](../../Examples/work-product-component/DrillholeDeviationSurvey.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Governance Authorities: OSDU
+* Link to &rarr; Proposal workbook [DrillholeLithology.1.0.0.xlsx](../../Proposals/work-product-component/DrillholeLithology.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema DrillholeLithology.1.0.0.json](../../Authoring/work-product-component/DrillholeLithology.1.0.0.json)
+* Link to &rarr; [Generated Schema DrillholeLithology.1.0.0.json](../../Generated/work-product-component/DrillholeLithology.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DrillholeLithology.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DrillholeLithology.1.0.0.json)
+* Link to &rarr; [Example Record DrillholeLithology.1.0.0.json](../../Examples/work-product-component/DrillholeLithology.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams DrillholeDeviationSurvey
+# E-R Diagrams DrillholeLithology
 
 
-## Outgoing Relationships for DrillholeDeviationSurvey
+## Outgoing Relationships for DrillholeLithology
 
 <details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
 
@@ -35,15 +35,15 @@ A placeholder schema for a proposed Drillhole DeviationSurvey for the mining ind
 
 </details>
 
-![DrillholeDeviationSurvey](../_diagrams/work-product-component/DrillholeDeviationSurvey.1.0.0.png)
+![DrillholeLithology](../_diagrams/work-product-component/DrillholeLithology.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## DrillholeDeviationSurvey Referenced by other Entities
+## DrillholeLithology Referenced by other Entities
 
-![DrillholeDeviationSurvey](../_diagrams/work-product-component/DrillholeDeviationSurvey.1.0.0.ref.png)
+![DrillholeLithology](../_diagrams/work-product-component/DrillholeLithology.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -57,14 +57,14 @@ A placeholder schema for a proposed Drillhole DeviationSurvey for the mining ind
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# DrillholeDeviationSurvey Properties
+# DrillholeLithology Properties
 
-## 1. Table of DrillholeDeviationSurvey System Properties (Version 1.0.0)
+## 1. Table of DrillholeLithology System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-DrillholeDeviationSurvey:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--DrillholeDeviationSurvey:532d50a9-96dc-5d5c-8d15-fd1fa68aff31|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--DrillholeDeviationSurvey:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-DrillholeLithology:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--DrillholeLithology:23a74ea8-fe75-5cdb-95b3-db0f03f6e993|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--DrillholeLithology:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,7 +86,7 @@ A placeholder schema for a proposed Drillhole DeviationSurvey for the mining ind
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of DrillholeDeviationSurvey Data Properties, Section AbstractCommonResources
+## 2. Table of DrillholeLithology Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -95,7 +95,7 @@ A placeholder schema for a proposed Drillhole DeviationSurvey for the mining ind
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of DrillholeDeviationSurvey Data Properties, Section AbstractWPCGroupType
+## 3. Table of DrillholeLithology Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -149,7 +149,7 @@ A placeholder schema for a proposed Drillhole DeviationSurvey for the mining ind
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of DrillholeDeviationSurvey Data Properties, Section AbstractWorkProductComponent
+## 4. Table of DrillholeLithology Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -207,48 +207,16 @@ A placeholder schema for a proposed Drillhole DeviationSurvey for the mining ind
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of DrillholeDeviationSurvey Data Properties, Section IndividualProperties
+## 5. Table of DrillholeLithology Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DrillholeCollarID<br> &rarr; [DrillholeCollar](../master-data/DrillholeCollar.1.0.0.md)| |string|required|DrillholeCollarID|The drillhole collar related to this deviation survey|<code>^[\w\-\.]+:master-data\-\-DrillholeCollar:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DrillholeCollar](../master-data/DrillholeCollar.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ServiceCompanyID<br> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)| |string|optional|Service Company|Name of the Survey Company.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.AcquisitionDate| |string|optional|Effective Date|The date that the survey data was acquired on the field.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SurveyVersion| |string|optional|Survey Version|The version of the wellbore survey deliverable received from the service provider - as given by this provider|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SurveyReferenceIdentifier| |string|optional|Survey Reference Identifier|Unique or Distinctive Survey Reference Number, Job Number, File Number, Identifier, Label, Name, etc. as indicated on a directional survey report, file, etc.  Use this attribute to allow correlation of the data in this Directional Survey back to the original source document, file, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.AzimuthReferenceTypeID<br> &rarr; [AzimuthReferenceType](../reference-data/AzimuthReferenceType.1.0.0.md)| |string|optional|Azimuth Reference TypeID|The North reference of the trajectory used to define the azimuth angular measurement values. For example, True North, Grid North, Magnetic North.|<code>^[\w\-\.]+:reference-data\-\-AzimuthReferenceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AzimuthReferenceType](../reference-data/AzimuthReferenceType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CalculationMethodTypeID<br> &rarr; [CalculationMethodType](../reference-data/CalculationMethodType.1.0.0.md)| |string|optional|Calculation Method TypeID|Calculation Method used to calculate the Wellpath Trajectory from the directional survey data including TVD, X OFFSET, Y OFFSET and DOG LEG SEVERITY. Examples include Minimum Curvature, Radius of Curvature, Balanced Tangential, etc.|<code>^[\w\-\.]+:reference-data\-\-CalculationMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CalculationMethodType](../reference-data/CalculationMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TopDepthMeasuredDepth| |number|optional|Survey Top Measured Depth|Measured depth in the wellbore where the directional survey starts. This should equal the minimum station measured depth for this directional survey, regardless of whether the surveyed station represents an actual surveyed MD or not.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|0 m|
-|data.BaseDepthMeasuredDepth| |number|optional|Survey Base Measured Depth|Measured depth within the wellbore of the LAST surveyed station with recorded data.  If a stored survey has been extrapolated to a deeper depth than the last surveyed station then that is the extrapolated measured depth and not the survey base depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2790 m|
-|data.ExtrapolatedMeasuredDepth| |number|optional|Extrapolated Measured Depth|The measured depth to which the survey segment was extrapolated.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ProjectedCRSID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Projected Coordinate Reference System ID|Coordinate Reference System defining the Projection of the station EASTING and NORTHING values. If  type is "Grid North" and EASTING and NORTHING attributes are stored, clearly identifying their projection is required.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:|
-|data.GeographicCRSID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Geographic Coordinate Reference System|Coordinate Reference System defining the Geodetic Datum of the station LATITUDE and LONGITUDE values. If LATITUDE and LONGITUDE attributes are stored, clearly identifying their Datum is required.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:|
-|data.IsDefinitive| |boolean|optional|Definitive|True indicates that this trajectory is definitive for this wellbore as provided by the survey contractor. False or not given indicates otherwise. There can only be one trajectory per wellbore with definitive=true and it must define the geometry of the whole wellbore (surface to TD). The definitive trajectory may represent a composite of survey data from one or more other trajectories.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SurveyToolTypeID<br> &rarr; [SurveyToolType](../reference-data/SurveyToolType.1.0.0.md)| |string|optional|Type of the Survey Tool|The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions.|<code>^[\w\-\.]+:reference-data\-\-SurveyToolType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SurveyToolType](../reference-data/SurveyToolType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.AvailableTrajectoryStationProperties[]_| |_object_|_optional_|_Curve_|_The array of TrajectoryStationProperty definitions describing the available properties for this instance of WellboreTrajectory. Fragment Description: A set of properties describing a trajectory station property which is available for this instance of a drillhole collar._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID<br> &rarr; [TrajectoryStationPropertyType](../reference-data/TrajectoryStationPropertyType.1.0.0.md)| |string|optional|Trajectory Station Property Type ID|The reference to a trajectory station property type - or if interpreted as channels, the curve or channel name type, identifying e.g. MD, Inclination, Azimuth. This is a relationship to a reference-data--TrajectoryStationPropertyType record id.|<code>^[\w\-\.]+:reference-data\-\-TrajectoryStationPropertyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TrajectoryStationPropertyType](../reference-data/TrajectoryStationPropertyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|partition-id:reference-data--TrajectoryStationPropertyType:AzimuthTN:|
-|data.AvailableTrajectoryStationProperties[].StationPropertyUnitID<br> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Station Property Unit ID|Unit of Measure for the station properties of type TrajectoryStationPropertyType.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|partition-id:reference-data--UnitOfMeasure:dega:|
-|data.AvailableTrajectoryStationProperties[].Name| |string|optional|Name|The name of the curve (e.g. column in a CSV document) as originally found. If absent The name of the TrajectoryStationPropertyType is intended to be used.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AzimuthTN|
-|_data.AppliedOperations[]_| |_object_|_optional_|_AppliedOperations_|_A detailed list of operations applied to a particular deviation survey Fragment Description: An audit operations applied to the station coordinates from the original state to the current state. The list may contain operations applied prior to ingestion as well as the operations applied to produce the Wgs84Coordinates. The text elements refer to ESRI style CRS and Transformation names, which may have to be translated to EPSG standard names._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.AppliedOperations[].ProcessingOperations[]| |string|optional|Processing Operations|The audit trail of operations applied to the station coordinates from the original state to the current state. The list may contain operations applied prior to ingestion as well as the operations applied to produce the Wgs84Coordinates. The text elements refer to ESRI style CRS and Transformation names, which may have to be translated to EPSG standard names.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["SSP QA/QC"]|
-|data.AppliedOperations[].DateTime| |string|optional|Applied Operations Date Time|Date/time when the directional Survey QA/QC was performed.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.AppliedOperations[].User| |string|optional|Applied Operations User|Name of Borehole Survey specialist who performed the QA/QC work|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Joe Bloggs|
-|_data.AppliedOperations[].Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_Any comments captured by the Borehole Survey specialist when performing the QA/QC work. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.AppliedOperations[].Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
-|data.AppliedOperations[].Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.AppliedOperations[].Remarks[].RemarkSource|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.AppliedOperations[].Remarks[].RemarkDate|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.AcquisitionRemark[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_Remarks related to acquisition context which is not the same as Description which is a summary of the work-product-component. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.AcquisitionRemark[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
-|data.AcquisitionRemark[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.AcquisitionRemark[].RemarkSource|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.AcquisitionRemark[].RemarkDate|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of DrillholeDeviationSurvey Data Properties, Section ExtensionProperties
+## 6. Table of DrillholeLithology Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -257,7 +225,7 @@ A placeholder schema for a proposed Drillhole DeviationSurvey for the mining ind
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# DrillholeDeviationSurvey.1.0.0 Usage (Untyped References)
+# DrillholeLithology.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

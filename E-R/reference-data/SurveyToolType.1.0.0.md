@@ -256,7 +256,7 @@ Standardized Type of survey tool used. The content is generally derived from the
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DrillholeDeviationSurvey.1.0.0](../work-product-component/DrillholeDeviationSurvey.1.0.0.md) | SurveyToolTypeID | one |  |
+| Referred to by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | SurveyToolTypeID | one |  |
 | Referred to by | [SurveyProgram.1.0.0](../master-data/SurveyProgram.1.0.0.md) | SurveySections[].SurveyToolTypeID | one |  |
 | Referred to by | [SurveyProgram.1.1.0](../master-data/SurveyProgram.1.1.0.md) | SurveySections[].SurveyToolTypeID | one |  |
 | Referred to by | [SurveyProgram.1.2.0](../master-data/SurveyProgram.1.2.0.md) | SurveySections[].SurveyToolTypeID | one |  |

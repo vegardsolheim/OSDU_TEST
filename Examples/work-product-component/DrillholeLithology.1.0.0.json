@@ -1,6 +1,6 @@
 {
-  "id": "namespace:work-product-component--DrillholeDeviationSurvey:532d50a9-96dc-5d5c-8d15-fd1fa68aff31",
-  "kind": "osdu:wks:work-product-component--DrillholeDeviationSurvey:1.0.0",
+  "id": "namespace:work-product-component--DrillholeLithology:23a74ea8-fe75-5cdb-95b3-db0f03f6e993",
+  "kind": "osdu:wks:work-product-component--DrillholeLithology:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -29,19 +29,7 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "TopDepthMeasuredDepth",
-        "BaseDepthMeasuredDepth",
-        "ExtrapolatedMeasuredDepth"
-      ]
-    }
-  ],
+  "meta": [],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -329,52 +317,6 @@
       {
         "ID": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
-      }
-    ],
-    "DrillholeCollarID": "namespace:master-data--DrillholeCollar:SomeUniqueDrillholeCollarID:",
-    "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "AcquisitionDate": "Example Effective Date",
-    "SurveyVersion": "Example Survey Version",
-    "SurveyReferenceIdentifier": "Example Survey Reference Identifier",
-    "AzimuthReferenceTypeID": "namespace:reference-data--AzimuthReferenceType:TrueNorth:",
-    "CalculationMethodTypeID": "namespace:reference-data--CalculationMethodType:Acceleration:",
-    "TopDepthMeasuredDepth": 0.0,
-    "BaseDepthMeasuredDepth": 2790.0,
-    "ExtrapolatedMeasuredDepth": 12345.6,
-    "ProjectedCRSID": "namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:",
-    "GeographicCRSID": "namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:",
-    "IsDefinitive": true,
-    "SurveyToolTypeID": "namespace:reference-data--SurveyToolType:MWD%2BSRGM_A001Mc:",
-    "AvailableTrajectoryStationProperties": [
-      {
-        "TrajectoryStationPropertyTypeID": "partition-id:reference-data--TrajectoryStationPropertyType:AzimuthTN:",
-        "StationPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:dega:",
-        "Name": "AzimuthTN"
-      }
-    ],
-    "AppliedOperations": [
-      {
-        "ProcessingOperations": [
-          "SSP QA/QC"
-        ],
-        "DateTime": "2020-02-13T09:13:15.55Z",
-        "User": "Joe Bloggs",
-        "Remarks": [
-          {
-            "RemarkSequenceNumber": 1,
-            "Remark": "Example Remark",
-            "RemarkSource": "Example Remark Source",
-            "RemarkDate": "2020-02-13"
-          }
-        ]
-      }
-    ],
-    "AcquisitionRemark": [
-      {
-        "RemarkSequenceNumber": 1,
-        "Remark": "Example Remark",
-        "RemarkSource": "Example Remark Source",
-        "RemarkDate": "2020-02-13"
       }
     ],
     "ExtensionProperties": {}

@@ -207,7 +207,7 @@ The trajectory station property catalog for e.g. WellboreTrajectory AvailableTra
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [DrillholeDeviationSurvey.1.0.0](../work-product-component/DrillholeDeviationSurvey.1.0.0.md) | AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID | one |  |
+| Referred to by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID | one |  |
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID | one |  |

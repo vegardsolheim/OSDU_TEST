@@ -68,8 +68,8 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 | Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [DrillholeCollar.1.0.0](../master-data/DrillholeCollar.1.0.0.md) | DrillTypeIntervals[].Remarks[] | many (as array) |  |
 | Included by | [DrillholeCollar.1.0.0](../master-data/DrillholeCollar.1.0.0.md) | Remarks[] | many (as array) |  |
-| Included by | [DrillholeDeviationSurvey.1.0.0](../work-product-component/DrillholeDeviationSurvey.1.0.0.md) | AppliedOperations[].Remarks[] | many (as array) |  |
-| Included by | [DrillholeDeviationSurvey.1.0.0](../work-product-component/DrillholeDeviationSurvey.1.0.0.md) | AcquisitionRemark[] | many (as array) |  |
+| Included by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | AppliedOperations[].Remarks[] | many (as array) |  |
+| Included by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | AcquisitionRemark[] | many (as array) |  |
 | Included by | [GenericSite.1.0.0](../master-data/GenericSite.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | Remarks[] | many (as array) |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | EquipmentDetails[].Remarks[] | many (as array) |  |
