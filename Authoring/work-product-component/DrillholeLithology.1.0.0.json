@@ -36,7 +36,14 @@
     },
     {
       "type": "object",
-      "properties": {}
+      "properties": {
+        "DrillholeCollarID": {
+          "type": "string",
+          "title": "Drillhole Collar ID",
+          "description": "reference to a drillhole collar",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-DrillholeCollar:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
     }
   ]
 }

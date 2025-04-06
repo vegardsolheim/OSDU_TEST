@@ -40,6 +40,8 @@ class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "DrillholeLithology" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "DrillholeCollar" <<master-data>>
+"DrillholeLithology" --> "1" "DrillholeCollar" : "DrillholeCollarID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
 class "GeoPoliticalEntity" <<master-data>>

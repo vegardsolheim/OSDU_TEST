@@ -49834,6 +49834,13 @@
         "targetEntity": "AbstractWorkProductComponent.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DrillholeCollarID",
+        "targetEntity": "DrillholeCollar",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },

@@ -212,6 +212,7 @@ A Proposed Schema for drillhole lithology. Enter a meaningful description for Dr
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DrillholeCollarID<br> &rarr; [DrillholeCollar](../master-data/DrillholeCollar.1.0.0.md)| |string|optional|Drillhole Collar ID|reference to a drillhole collar|<code>^[\w\-\.]+:master-data\-\-DrillholeCollar:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DrillholeCollar](../master-data/DrillholeCollar.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

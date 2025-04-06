@@ -262,6 +262,7 @@ This is an example drill hole collar schema for the mining industry.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [DrillholeLithology.1.0.0](../work-product-component/DrillholeLithology.1.0.0.md) | DrillholeCollarID | one |  |
 | Referred to by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | DrillholeCollarID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

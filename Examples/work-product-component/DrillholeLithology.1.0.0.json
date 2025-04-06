@@ -319,6 +319,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "DrillholeCollarID": "namespace:master-data--DrillholeCollar:SomeUniqueDrillholeCollarID:",
     "ExtensionProperties": {}
   }
 }
