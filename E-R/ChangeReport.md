@@ -2408,7 +2408,7 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
       2. Patched [work-product-component--WellboreIntervalSet:1.5.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreMarkerSet.1.5.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
 3. **Well**
    1. **Well Equipment**<br>
-      1. Aknowledging decommissioning of Well Delivery DDMS - Integration of WITSML 2.1 Tubular schema - and split in "modular definition" through abstract: [master-data--TubularComponent 2.3.0](../Guides/MigrationGuides/M25.5/master-data--TubularComponent.2.3.0.md) with new abstracts:
+      1. Aknowledging decommissioning of Well Delivery DDMS - Integration of WITSML 2.1 Tubular schema - and split in "modular definition" through abstract: [master-data--TubularComponent 2.3.0](./Guides/MigrationGuides/M25.5/master-data--TubularComponent.2.3.0.md) with new abstracts:
          - [AbstractTubularComponentBend.1.0.0](./abstract/AbstractTubularComponentBend.1.0.0.md)
       2. [TO BE SWITCHED](../Guides/MigrationGuides/M25.3/reference-data--TubularComponentType.1.1.0.md) with deprecations and new codes
       3. [TO BE SWITCHED]and upgrade resources in [reference-data--ReferenceValueUpgradeLookUp](../Guides/MigrationGuides/M25.3/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md).
