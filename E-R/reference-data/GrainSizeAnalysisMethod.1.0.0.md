@@ -162,6 +162,7 @@ A reference-value record describing a GrainSizeAnalysis method.
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | GrainSizeAnalysis.GrainSizeMethodTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | GrainSizeAnalysis.GrainSizeMethodTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | GrainSizeAnalysis.GrainSizeMethodTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | GrainSizeAnalysis.GrainSizeMethodTypeID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

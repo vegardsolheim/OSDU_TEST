@@ -4,6 +4,10 @@
 
 # Rock Image, Kentish Knock South 1
 
+## Deprecated Model
+
+Please note that this RockImage schema has been deprecated, replaced by the generic [SampleImage](../../../E-R/work-product-component/SampleImage.1.0.0.md) schema. Currently, there is no WorkedExample available, but one is expected to be delivered in upcoming releases.
+
 ## File and Document
 
 The examples are built based on the [Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf)

@@ -4,6 +4,10 @@
 
 # Rock Sample Analysis, Kentish Knock South 1
 
+## Deprecated Model
+
+Please note that this RockSampleAnalysis model and associated schemas have been deprecated, replaced by the generic [SampleAnalysis](../../../E-R/work-product-component/SamplesAnalysis.1.0.0.md) schema. Currently, there is no WorkedExample available, but one is expected to be delivered in upcoming releases.
+
 ## File and Document
 
 The examples are built based on the [Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf)
