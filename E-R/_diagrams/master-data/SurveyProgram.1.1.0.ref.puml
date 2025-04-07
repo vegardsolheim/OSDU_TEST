@@ -31,6 +31,9 @@ left to right direction
 class "SurveyProgram" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "DrillholePlanningDrillholeCollar" <<master-data>> {
+SurveyProgramIDs[]
+}
 class "WellPlanningWellbore" <<master-data>> {
 SurveyProgramIDs[]
 }

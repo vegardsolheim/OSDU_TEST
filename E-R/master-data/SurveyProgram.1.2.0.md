@@ -284,6 +284,7 @@ The plan for obtaining directional survey data by survey sections, acquired duri
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [DrillholePlanningDrillholeCollar.1.0.0](DrillholePlanningDrillholeCollar.1.0.0.md) | SurveyProgramIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | SurveyProgramIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | SurveyProgramIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | SurveyProgramIDs[] | many (as array) |  |

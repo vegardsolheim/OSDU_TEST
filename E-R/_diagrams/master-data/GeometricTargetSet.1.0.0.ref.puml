@@ -31,6 +31,9 @@ left to right direction
 class "GeometricTargetSet" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "DrillholePlanningDrillholeCollar" <<master-data>> {
+TargetID
+}
 class "WellPlanningWellbore" <<master-data>> {
 TargetID
 }

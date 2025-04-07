@@ -83,6 +83,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [DrainageCondition.1.0.0](../reference-data/DrainageCondition.1.0.0.md) | allOf | one |  |
 | Included by | [DrillholeCollar.1.0.0](../master-data/DrillholeCollar.1.0.0.md) | allOf | one |  |
 | Included by | [DrillholeLithology.1.0.0](../work-product-component/DrillholeLithology.1.0.0.md) | allOf | one |  |
+| Included by | [DrillholePlanningDrillholeCollar.1.0.0](../master-data/DrillholePlanningDrillholeCollar.1.0.0.md) | allOf | one |  |
 | Included by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.1](../reference-data/DurationContext.1.0.1.md) | allOf | one |  |
 | Included by | [ElementalAnalysisMethod.1.0.0](../reference-data/ElementalAnalysisMethod.1.0.0.md) | allOf | one |  |

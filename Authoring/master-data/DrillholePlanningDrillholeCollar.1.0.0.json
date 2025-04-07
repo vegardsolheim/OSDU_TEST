@@ -1,0 +1,65 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/DrillholePlanningDrillholeCollar.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DrillholePlanningDrillholeCollar",
+  "description": "A planning or planned drillhole, location, targets, etc",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "DrillholeCollarID": {
+          "type": "string",
+          "title": "Drillhole Collar ID",
+          "description": "Identifier of the parent drillhole collar.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-DrillholeCollar:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SurveyProgramIDs": {
+          "type": "array",
+          "title": "Survey Program IDs",
+          "description": "A reference to the objects that holds the information about the definitive version of the different survey programs associated with the wellbore",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SurveyProgram:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "TargetID": {
+          "type": "string",
+          "title": "Target ID",
+          "description": "The drill targets associated with this definitive Drilling Program",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeometricTargetSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ],
+  "x-osdu-side-car-type-to": [
+    {
+      "GroupType": "master-data",
+      "EntityType": "DrillholeCollar",
+      "SideCarToPropertyName": "DrillholeCollarID"
+    }
+  ]
+}

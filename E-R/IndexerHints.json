@@ -1024,6 +1024,14 @@
     "data.DrillTypeIntervals[].Remarks[]": "flattened",
     "data.Remarks[]": "nested"
   },
+  "osdu:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+  },
   "osdu:wks:master-data--EvaluationPlan:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",

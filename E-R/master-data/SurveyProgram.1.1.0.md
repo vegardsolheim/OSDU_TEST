@@ -241,6 +241,7 @@ Describes the non-contextual content of an OSDU Survey Program object.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [DrillholePlanningDrillholeCollar.1.0.0](DrillholePlanningDrillholeCollar.1.0.0.md) | SurveyProgramIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | SurveyProgramIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | SurveyProgramIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | SurveyProgramIDs[] | many (as array) |  |

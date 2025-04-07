@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--DrillholeCollar:North-1A",
-  "kind": "mining:wks:master-data--DrillholeCollar:1.0.0",
+  "kind": "osdu:wks:master-data--DrillholeCollar:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -258,7 +258,7 @@
     "Azimuth": 45.0,
     "AzimuthReferenceType": "namespace:reference-data--AzimuthReferenceType:Grid:",
     "Dip": 57.01,
-    "DrillTypeInterval": [
+    "DrillTypeIntervals": [
       {
         "Sequence": 1.0,
         "DrillTypeID": "Reverse Circulation",
@@ -280,20 +280,20 @@
         "Sequence": 2.0,
         "DrillTypeID": "Diamond",
         "TopDepth": 150,
-        "BaseDepth": 200.0,
+        "BaseDepth": 300.0,
         "StartDateTime": "2020-02-13T09:13:15.55Z",
         "EndDateTime": "2020-02-13T09:13:15.55Z",
         "RigID": "namespace:master-data--Rig:BigBensDiamondDrilling:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
-            "Remark": "Switched to diamond drilling at 150m due to lithology",
+            "Remark": "Switched to diamond drilling at 150m due to change in lithology",
             "RemarkSource": "Rig site geo",
             "RemarkDate": "2020-02-13"
           },
           {
             "RemarkSequenceNumber": 2,
-            "Remark": "Fault zone encountered at 172m",
+            "Remark": "Fault zone encountered at 202m",
             "RemarkSource": "Rig site geo",
             "RemarkDate": "2020-02-13"
           }
