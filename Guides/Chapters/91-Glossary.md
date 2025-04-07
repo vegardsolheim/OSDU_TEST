@@ -890,6 +890,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Drainage Condition**<br>
   (OSDU entity type **DrainageCondition** in group-type reference-data) Description: _Identifies whether a physical rock sample has been drained of fluid as a part of rock analysis such as triaxial testing._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DrainageCondition](../../E-R/reference-data/DrainageCondition.1.0.0.md)
+<a name="Drillhole-Collar"></a>
+* **Drillhole Collar**<br>
+  (OSDU entity type **DrillholeCollar** in group-type master-data) Description: _This is an example drill hole collar schema for the mining industry._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--DrillholeCollar](../../E-R/master-data/DrillholeCollar.1.0.0.md)
+<a name="Drillhole-Lithology"></a>
+* **Drillhole Lithology**<br>
+  (OSDU entity type **DrillholeLithology** in group-type work-product-component) Description: _A Proposed Schema for drillhole lithology. Enter a meaningful description for DrillholeLithology._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--DrillholeLithology](../../E-R/work-product-component/DrillholeLithology.1.0.0.md)
+<a name="Drillhole-Planning-Drillhole-Collar"></a>
+* **Drillhole Planning Drillhole Collar**<br>
+  (OSDU entity type **DrillholePlanningDrillholeCollar** in group-type master-data) Description: _A planning or planned drillhole, location, targets, etc_<br>
+    &rarr; _OSDU types/schemas:_ [master-data--DrillholePlanningDrillholeCollar](../../E-R/master-data/DrillholePlanningDrillholeCollar.1.0.0.md)
+<a name="Drillhole-Survey"></a>
+* **Drillhole Survey**<br>
+  (OSDU entity type **DrillholeSurvey** in group-type work-product-component) Description: _A placeholder schema for a proposed Drillhole Survey for the mining industry_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--DrillholeSurvey](../../E-R/work-product-component/DrillholeSurvey.1.0.0.md)
 <a name="Drilling-Activity-Class-Type"></a>
 * **Drilling Activity Class Type**<br>
   (OSDU entity type **DrillingActivityClassType** in group-type reference-data) Description: _The type of drilling activity classes_<br>
