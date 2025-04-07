@@ -38,8 +38,8 @@
       "propertyNames": [
         "FacilitySpecifications[0].FacilitySpecificationQuantity",
         "TotalDepth",
-        "DrillTypeInterval[].TopDepth",
-        "DrillTypeInterval[].BaseDepth"
+        "DrillTypeIntervals[].TopDepth",
+        "DrillTypeIntervals[].BaseDepth"
       ]
     },
     {
@@ -170,7 +170,7 @@
       "AppliedOperations": [
         "transformation GDA94 to WGS84 using GDA94_to_WGS84_1; 1 points successfully transformed"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:DrillHoleTrajectory:",
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:LineString:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
