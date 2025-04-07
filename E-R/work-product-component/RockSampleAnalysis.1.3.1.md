@@ -11,6 +11,7 @@ DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysi
 * Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
+* **Migration Guide (M25.5)** [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.0` &rarr; `osdu:wks:work-product-component--RockSampleAnalysis:1.3.1`](../../Guides/MigrationGuides/M25.5/work-product-component--RockSampleAnalysis.1.3.0.md)
 * Link to &rarr; Proposal workbook [RockSampleAnalysis.1.3.1.xlsx](../../Proposals/work-product-component/RockSampleAnalysis.1.3.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockSampleAnalysis.1.3.1.json](../../Authoring/work-product-component/RockSampleAnalysis.1.3.1.json)
 * Link to &rarr; [Generated Schema RockSampleAnalysis.1.3.1.json](../../Generated/work-product-component/RockSampleAnalysis.1.3.1.json)

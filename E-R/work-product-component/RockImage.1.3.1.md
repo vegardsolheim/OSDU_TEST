@@ -12,6 +12,7 @@ DEPRECATED: Please use osdu:wks:work-product-component--SampleImage:1.0.0 or the
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
+* **Migration Guide (M25.5)** [`osdu:wks:work-product-component--RockImage:1.3.0` &rarr; `osdu:wks:work-product-component--RockImage:1.3.1`](../../Guides/MigrationGuides/M25.5/work-product-component--RockImage.1.3.0.md)
 * Link to &rarr; Proposal workbook [RockImage.1.3.1.xlsx](../../Proposals/work-product-component/RockImage.1.3.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImage.1.3.1.json](../../Authoring/work-product-component/RockImage.1.3.1.json)
 * Link to &rarr; [Generated Schema RockImage.1.3.1.json](../../Generated/work-product-component/RockImage.1.3.1.json)
