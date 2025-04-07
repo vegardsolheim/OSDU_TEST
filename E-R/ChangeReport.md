@@ -2423,7 +2423,7 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
       1. **BREAKING CHANGE** [master-data--BHARun.2.0.0](../Guides/MigrationGuides/M25.3/master-data--BHARun.1.2.0.md)
          - Adoption of Shell's requirements for characterizing booleans (IsLeftInHole & IsNuclearSource) as well as Performance Measurements (Trip Time In, Trip Time Out ,Predicted Performance & Actual Performance (string))
          - Schema nesting optimization for better understandability.
-      2. **New Entity** [WellOpsNonProductiveTime](./work-product-component/WellOpsNonProductiveTime.1.0.0.md) - to capture details about Non Productive Time in Well Operations - and its 20 related new reference data:
+      2. **New Entity** [WellOpsNonProductiveTime](./work-product-component/WellOpsNonProductiveTime.1.0.0.md) - to capture details about Non Productive Time in Well Operations - and its 10 related new reference data:
          - [reference-data--NPTCauseType.1.0.0](./reference-data/NPTCauseType.1.0.0.md)
          - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
          - [reference-data--NPTEquipmentType.1.0.0](./reference-data/NPTEquipmentType.1.0.0.md)
