@@ -2432,7 +2432,7 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
          - [reference-data--NPTRootCauseType.1.0.0](./reference-data/NPTRootCauseType.1.0.0.md)
          - [reference-data--NPTSafetyClassificationType.1.0.0](./reference-data/NPTSafetyClassificationType.1.0.0.md)
          - [reference-data--NPTSeverityLevel.1.0.0](./reference-data/NPTSeverityLevel.1.0.0.md)
-         - [reference-data--NPTUnplannedEventType.1.0.0](./reference-data/NPTUnplannedEvenType.1.0.0.md)
+         - [reference-data--NPTUnplannedEventType.1.0.0](./reference-data/NPTUnplannedEventType.1.0.0.md)
          - [reference-data--WellControlEventClassification.1.0.0](./reference-data/WellControlEventClassification.1.0.0.md)
 4. **dataset Group-type**
    1. A new file type [dataset--File.TabularData:1.0.0](./dataset/File.TabularData.1.0.0.md) has been added, which is intended to capture tabular data content with parsing instructions. The schema includes many concepts already known via ColumnBasedTable and ties it to column format specifications. In addition, further guidancefor handling tabular data content is provided in the [Worked Examples section under Reservoir Data](../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md).
