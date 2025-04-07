@@ -2406,8 +2406,14 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
    2. **Geology/Petrophysics** 
       1. Patched [work-product-component--WellboreIntervalSet:1.3.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreIntervalSet.1.3.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
       2. Patched [work-product-component--WellboreIntervalSet:1.5.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreMarkerSet.1.5.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
-3. **dataset Group-type**
+3. **Well**
+   1. **Well Equipment**<br>
+      1. Aknowledging decommissioning of Well Delivery DDMS - Integration of WITSML 2.1 Tubular schema - and split in "modular definition" through abstract: [master-data--TubularComponent 2.3.0](../Guides/MigrationGuides/M25.5/master-data--TubularComponent.2.3.0.md) with new abstracts:
+         - [AbstractTubularComponentBend.1.0.0](../abstract/AbstractTubularComponentBend.1.0.0.md)
+      2. [TO BE SWITCHED](../Guides/MigrationGuides/M25.3/reference-data--TubularComponentType.1.1.0.md) with deprecations and new codes
+      3. [TO BE SWITCHED]and upgrade resources in [reference-data--ReferenceValueUpgradeLookUp](../Guides/MigrationGuides/M25.3/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md).
+4. **dataset Group-type**
    1. A new file type [dataset--File.TabularData:1.0.0](./dataset/File.TabularData.1.0.0.md) has been added, which is intended to capture tabular data content with parsing instructions. The schema includes many concepts already known via ColumnBasedTable and ties it to column format specifications. In addition, further guidancefor handling tabular data content is provided in the [Worked Examples section under Reservoir Data](../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md).
-4. **Schema Fragments**
+5. **Schema Fragments**
    1. [AbstractReferencePropertyType](../Guides/MigrationGuides/M25.5/abstract--AbstractReferencePropertyType.1.2.0.md) got patched with a regular expression for the `ValueType` property. Schema validation will now check whether the values are one of the strings mentioned in the description (_either "number" (floating point number), "integer",  "string", or "boolean"_)
    2. [AbstractColumnBasedTable](../Guides/MigrationGuides/M25.5/abstract--AbstractColumnBasedTable.1.2.0.md) got patched by including AbstractReferencePropertyType:1.2.1.
