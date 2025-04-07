@@ -122,6 +122,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Coring:1.0.0](master-data/Coring.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Coring:1.1.0](master-data/Coring.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--Coring:1.1.1](master-data/Coring.1.1.1.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.1.0](master-data/EvaluationPlan.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md) |  data.SpatialLocation | data.FieldName | |
@@ -1061,10 +1062,12 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--RockImage:1.1.0](work-product-component/RockImage.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockImage:1.2.0](work-product-component/RockImage.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.1](work-product-component/RockImage.1.3.1.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.1.0](work-product-component/RockSampleAnalysis.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.2.0](work-product-component/RockSampleAnalysis.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.3.1](work-product-component/RockSampleAnalysis.1.3.1.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SampleImage:1.0.0](work-product-component/SampleImage.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SampleImage:1.1.0](work-product-component/SampleImage.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0](work-product-component/SamplesAnalysesReport.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|

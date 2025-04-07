@@ -332,6 +332,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [CementJob.1.3.0](CementJob.1.3.0.md) | LogEvaluation[].LogID | one |  |
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | PreferredDepthShiftsID | one |  |
+| Referred to by | [Coring.1.1.1](../master-data/Coring.1.1.1.md) | PreferredDepthShiftsID | one | Deprecated |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | ReferenceLogID | one |  |
 | Referred to by | [PerforationJob.1.1.0](../master-data/PerforationJob.1.1.0.md) | ReferenceLogID | one |  |
 | Referred to by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | ReferenceLogID | one |  |
@@ -339,10 +340,12 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [RockImage.1.1.0](RockImage.1.1.0.md) | DepthShiftID | one |  |
 | Referred to by | [RockImage.1.2.0](RockImage.1.2.0.md) | DepthShiftID | one |  |
 | Referred to by | [RockImage.1.3.0](RockImage.1.3.0.md) | DepthShiftID | one |  |
+| Referred to by | [RockImage.1.3.1](RockImage.1.3.1.md) | DepthShiftID | one | Deprecated |
 | Referred to by | [RockSampleAnalysis.1.0.0](RockSampleAnalysis.1.0.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](RockSampleAnalysis.1.1.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](RockSampleAnalysis.1.2.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](RockSampleAnalysis.1.3.0.md) | DepthShiftsID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.1](RockSampleAnalysis.1.3.1.md) | DepthShiftsID | one | Deprecated |
 | Referred to by | [SampleImage.1.0.0](SampleImage.1.0.0.md) | DepthShiftID | one |  |
 | Referred to by | [SampleImage.1.1.0](SampleImage.1.1.0.md) | DepthShiftID | one |  |
 | Referred to by | [StimulationJob.1.0.0](StimulationJob.1.0.0.md) | WellLog[] | many (as array) |  |

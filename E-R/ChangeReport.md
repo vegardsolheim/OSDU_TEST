@@ -2391,7 +2391,12 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
    2. [`osdu:wks:reference-data--ReportingPeriod:1.0.1`](../Guides/MigrationGuides/M25.5/reference-data--ReportingPeriod.1.0.0.md)
       3. Patched [work-product-component--ProductionValues:1.1.1](../Guides/MigrationGuides/M25.5/work-product-component--ProductionValues.1.1.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
 2. **Subsurface**
-   1. **Reservoir**
+   1. **Geology Petrophysics**
+      1. Deprecates Type Specific Sample Schemas with new patch versions:
+         1. master-data--Coring:1.1.1 (use **master-data--Sample:2.1.0** instead), 
+         2. work-product-component--RockImage:1.3.1 (use **work-product-component--SampleImage:1.0.0** instead)  
+         3. work-product-component--RockSampleAnalysis:1.3.1 (use **work-product-component--SampleAnalysis:1.0.0** instead)
+   2. **Reservoir**
       1. Revised [work-product-component--ColumnBasedTable:1.4.0](../Guides/MigrationGuides/M25.5/work-product-component--ColumnBasedTable.1.3.0.md) 
          with additional relationships to the subject (work-product-component or master-data) the table offers context to. 
       2. Patched [work-product-componentReservoirEstimatedVolumes:1.1.1](../Guides/MigrationGuides/M25.5/work-product-component--ReservoirEstimatedVolumes.1.1.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
