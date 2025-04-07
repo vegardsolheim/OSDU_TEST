@@ -2428,10 +2428,10 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
          - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
          - [reference-data--NPTEquipmentType.1.0.0](./reference-data/NPTEquipmentType.1.0.0.md)
          - [reference-data--NPTInvestigationStatusType.1.0.0](./reference-data/NPTInvestigationStatusType.1.0.0.md)
-         - [reference-data--NPTRiskAssessment.1.0.0](./reference-data/NPTRiskAssessment.1.0.0.md)
+         - [reference-data--NPTRiskAssessmentType.1.0.0](./reference-data/NPTRiskAssessmentType.1.0.0.md)
          - [reference-data--NPTRootCauseType.1.0.0](./reference-data/NPTRootCauseType.1.0.0.md)
          - [reference-data--NPTSafetyClassificationType.1.0.0](./reference-data/NPTSafetyClassificationType.1.0.0.md)
-         - [reference-data--NPTSeverityLevel.1.0.0](./reference-data/NPTSeverityLevelType.1.0.0.md)
+         - [reference-data--NPTSeverityLevel.1.0.0](./reference-data/NPTSeverityLevel.1.0.0.md)
          - [reference-data--NPTUnplannedEventType.1.0.0](./reference-data/NPTUnplannedEvenType.1.0.0.md)
          - [reference-data--WellControlEventClassification.1.0.0](./reference-data/WellControlEventClassification.1.0.0.md)
 4. **dataset Group-type**
