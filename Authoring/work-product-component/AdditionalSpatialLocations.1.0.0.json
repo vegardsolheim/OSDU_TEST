@@ -1,0 +1,89 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/AdditionalSpatialLocations.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AdditionalSpatialLocations",
+  "description": "Enter a meaningful description for AdditionalSpatialLocations.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "AugmentedRecordID": {
+          "type": "string",
+          "title": "Augmented Record ID",
+          "description": "The relationship to the master-data or work-.product-component record, which is extended by the additional location data.",
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-[\\w\\-\\.]+|reference-data\\-\\-[\\w\\-\\.]+|work-product-component\\-\\-[\\w\\-\\.]+|work-product\\-\\-[\\w\\-\\.]+|dataset\\-\\-[\\w\\-\\.]+):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "AdditionalSpatialLocations": {
+          "type": "array",
+          "title": "Additional Spatial Locations",
+          "description": "List of spatial locations for the entity, for example in alternative coordinate reference systems, or at different levels of granularity to support different visualization use cases.\nFor performance reasons, this array is not indexed. The indexed spatial location should be entered in the singular Spatial Location object.",
+          "items": {
+            "allOf": [
+              {
+                "type": "object",
+                "title": "Spatial Location",
+                "properties": {
+                  "SpatialLocationID": {
+                    "type": "string",
+                    "title": "Spatial Location ID",
+                    "description": "The ID for a distinct spatial location within the entity's SpatialLocations array so that it may be referenced if necessary."
+                  },
+                  "SpatialLocationTypeID": {
+                    "type": "string",
+                    "title": "Spatial Location Type ID",
+                    "description": "Type reference of a spatial location in order to distinguish it from other spatial location entries in the list; for example, Projected Surface Hole",
+                    "example": "namespace:reference-data--SpatialLocationType:ProjectedSurfaceHole:",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SpatialLocationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  }
+                }
+              },
+              {
+                "$ref": "../abstract/AbstractAdditionalSpatialLocation.1.0.0.json"
+              }
+            ],
+            "title": "Spatial Location"
+          }
+        }
+      },
+      "required": [
+        "AugmentedRecordID"
+      ]
+    }
+  ],
+  "x-osdu-side-car-type-to": [
+    {
+      "GroupType": "Entity-derived group-type",
+      "SideCarToPropertyName": "AugmentedRecordID"
+    }
+  ]
+}

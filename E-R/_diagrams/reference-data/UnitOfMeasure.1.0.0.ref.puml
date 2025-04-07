@@ -34,6 +34,9 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractActivityParameter" <<abstract>> {
 ActivityTemplate  →  Parameters[].DefaultValue.DataQuantityParameterUOMID
 }
+abstract "AbstractAdditionalSpatialLocation" <<abstract>> {
+AdditionalSpatialLocations  →  AdditionalSpatialLocations[].Coordinates.VerticalUnitID
+}
 abstract "AbstractBinGrid" <<abstract>> {
 GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID

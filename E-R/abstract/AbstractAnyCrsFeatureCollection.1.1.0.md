@@ -226,6 +226,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [AbstractAdditionalSpatialLocation.1.0.0](AbstractAdditionalSpatialLocation.1.0.0.md) | Coordinates | one |  |
 | Included by | [AbstractSpatialLocation.1.1.0](AbstractSpatialLocation.1.1.0.md) | AsIngestedCoordinates | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

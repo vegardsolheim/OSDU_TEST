@@ -10,6 +10,7 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 * Schema status: PUBLISHED
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--Coring:1.1.0`](Coring.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Coring:1.1.1`](Coring.1.1.1.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--Coring:1.0.0` &rarr; `osdu:wks:master-data--Coring:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Coring.1.0.0.md)
 * Link to &rarr; Proposal workbook [Coring.1.0.0.xlsx](../../Proposals/master-data/Coring.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Coring.1.0.0.json](../../Authoring/master-data/Coring.1.0.0.json)
@@ -310,6 +311,7 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AdditionalSpatialLocations.1.0.0](../work-product-component/AdditionalSpatialLocations.1.0.0.md) | AugmentedRecordID | one | Untyped relationship |
 | Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |

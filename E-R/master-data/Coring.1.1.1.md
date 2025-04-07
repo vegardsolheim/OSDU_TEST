@@ -11,6 +11,7 @@ DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version 
 * Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
+* **Migration Guide (M25.5)** [`osdu:wks:master-data--Coring:1.1.0` &rarr; `osdu:wks:master-data--Coring:1.1.1`](../../Guides/MigrationGuides/M25.5/master-data--Coring.1.1.0.md)
 * Link to &rarr; Proposal workbook [Coring.1.1.1.xlsx](../../Proposals/master-data/Coring.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Coring.1.1.1.json](../../Authoring/master-data/Coring.1.1.1.json)
 * Link to &rarr; [Generated Schema Coring.1.1.1.json](../../Generated/master-data/Coring.1.1.1.json)
@@ -341,6 +342,7 @@ DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version 
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AdditionalSpatialLocations.1.0.0](../work-product-component/AdditionalSpatialLocations.1.0.0.md) | AugmentedRecordID | one | Untyped relationship |
 | Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |

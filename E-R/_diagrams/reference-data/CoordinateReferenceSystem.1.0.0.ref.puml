@@ -31,6 +31,10 @@ left to right direction
 class "CoordinateReferenceSystem" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractAdditionalSpatialLocation" <<abstract>> {
+AdditionalSpatialLocations  →  AdditionalSpatialLocations[].Coordinates.CoordinateReferenceSystemID
+AdditionalSpatialLocations  →  AdditionalSpatialLocations[].Coordinates.VerticalCoordinateReferenceSystemID
+}
 abstract "AbstractBinGrid" <<abstract>> {
 GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID

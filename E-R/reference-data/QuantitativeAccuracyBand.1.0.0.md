@@ -186,6 +186,7 @@ A number to express the proximity of a measurement to the true value.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractAdditionalSpatialLocation.1.0.0](../abstract/AbstractAdditionalSpatialLocation.1.0.0.md) | QuantitativeAccuracyBandID | one |  |
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | QuantitativeAccuracyBandID | one |  |
 | Referred to by | [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md) | QuantitativeAccuracyBandID | one |  |
 
@@ -198,6 +199,7 @@ A number to express the proximity of a measurement to the true value.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AdditionalSpatialLocations.1.0.0](../work-product-component/AdditionalSpatialLocations.1.0.0.md) | AugmentedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

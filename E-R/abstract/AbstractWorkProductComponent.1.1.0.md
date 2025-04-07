@@ -112,6 +112,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [Activity.1.2.0](../work-product-component/Activity.1.2.0.md) | allOf | one |  |
 | Included by | [Activity.1.3.0](../work-product-component/Activity.1.3.0.md) | allOf | one |  |
 | Included by | [Activity.1.4.0](../work-product-component/Activity.1.4.0.md) | allOf | one |  |
+| Included by | [AdditionalSpatialLocations.1.0.0](../work-product-component/AdditionalSpatialLocations.1.0.0.md) | allOf | one |  |
 | Included by | [AquiferInterpretation.1.1.0](../work-product-component/AquiferInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [AquiferInterpretation.1.2.0](../work-product-component/AquiferInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | allOf | one |  |

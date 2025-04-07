@@ -551,6 +551,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SoilGasApplication.1.0.0](../reference-data/SoilGasApplication.1.0.0.md) | allOf | one |  |
 | Included by | [SoilGasSamplingMethod.1.0.0](../reference-data/SoilGasSamplingMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |  |
+| Included by | [SpatialLocationType.1.0.0](../reference-data/SpatialLocationType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |  |
 | Included by | [StimAdditiveType.1.0.0](../reference-data/StimAdditiveType.1.0.0.md) | allOf | one |  |

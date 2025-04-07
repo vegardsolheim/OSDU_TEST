@@ -11,6 +11,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockImage:1.2.0`](RockImage.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockImage:1.3.1`](RockImage.1.3.1.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--RockImage:1.1.0` &rarr; `osdu:wks:work-product-component--RockImage:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--RockImage.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--RockImage:1.0.0` &rarr; `osdu:wks:work-product-component--RockImage:1.1.0`](../../Guides/MigrationGuides/M17/RockImage.1.0.0.md)
 * Link to &rarr; Proposal workbook [RockImage.1.1.0.xlsx](../../Proposals/work-product-component/RockImage.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -254,6 +255,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AdditionalSpatialLocations.1.0.0](AdditionalSpatialLocations.1.0.0.md) | AugmentedRecordID | one | Untyped relationship |
 | Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |

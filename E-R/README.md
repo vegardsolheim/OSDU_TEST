@@ -37,10 +37,11 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 85
+Total number of schemas in this group-type: 86
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
+* [AbstractAdditionalSpatialLocation.1.0.0](abstract/AbstractAdditionalSpatialLocation.1.0.0.md) &mdash; _A geographic object which can be described by a set of points._
 * [AbstractAliasNames.1.0.0](abstract/AbstractAliasNames.1.0.0.md) &mdash; _A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._
 * [AbstractAnyCrsFeatureCollection.1.1.0](abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.1.0](abstract/AbstractBinGrid.1.1.0.md) &mdash; _The shared properties for a bin grid._
@@ -206,7 +207,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 72
+Total number of schemas in this group-type: 70
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -226,8 +227,6 @@ Total number of schemas in this group-type: 72
 * [ColumnBasedTableTemplate.1.0.1](master-data/ColumnBasedTableTemplate.1.0.1.md) &mdash; _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._
 * [ConnectedSourceDataJob.1.7.0](master-data/ConnectedSourceDataJob.1.7.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
-* [Coring.1.0.0](master-data/Coring.1.0.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
-* [Coring.1.1.0](master-data/Coring.1.1.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
 * [Coring.1.1.1](master-data/Coring.1.1.1.md) &mdash; _~~DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version instead. Look for the tab sample acquisition. The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.~~_
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.1.0](master-data/Field.1.1.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
@@ -289,7 +288,7 @@ Total number of schemas in this group-type: 72
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 523
+Total number of schemas in this group-type: 524
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -696,6 +695,7 @@ Total number of schemas in this group-type: 523
 * [SoilGasApplication.1.0.0](reference-data/SoilGasApplication.1.0.0.md) &mdash; _The soil gas application or situational setting that the data is being used for or acquired within. Examples include carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc_
 * [SoilGasSamplingMethod.1.0.0](reference-data/SoilGasSamplingMethod.1.0.0.md) &mdash; _Methodology detailing how the soil gas sample was acquired_
 * [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md) &mdash; _Used to describe the type of spatial geometries._
+* [SpatialLocationType.1.0.0](reference-data/SpatialLocationType.1.0.0.md) &mdash; _A descriptive term applied to a Spatial Location to differentiate it from other spatial locations within the record such as the coordinate system used, original vs. transformed, measurement context, etc._
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md) &mdash; _Used to describe the type of spatial parameters._
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md) &mdash; _The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data._
 * [StimAdditiveType.1.0.0](reference-data/StimAdditiveType.1.0.0.md) &mdash; _The types of fluid additives that may be added to a Stimulation Fluid._
@@ -832,11 +832,12 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 87
+Total number of schemas in this group-type: 80
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
 * [Activity.1.4.0](work-product-component/Activity.1.4.0.md) &mdash; _Instance of a given activity_
+* [AdditionalSpatialLocations.1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md) &mdash; _Enter a meaningful description for AdditionalSpatialLocations._
 * [AquiferInterpretation.1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [CementJob.1.3.0](work-product-component/CementJob.1.3.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [CollaborationProjectCollection.1.0.0](work-product-component/CollaborationProjectCollection.1.0.0.md) &mdash; _A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement"._
@@ -879,15 +880,7 @@ Total number of schemas in this group-type: 87
 * [ReservoirModelScenario.1.0.0](work-product-component/ReservoirModelScenario.1.0.0.md) &mdash; _Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context_
 * [RockFluidOrganizationInterpretation.1.2.0](work-product-component/RockFluidOrganizationInterpretation.1.2.0.md) &mdash; _A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related._
 * [RockFluidUnitInterpretation.1.3.0](work-product-component/RockFluidUnitInterpretation.1.3.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
-* [RockImage.1.0.0](work-product-component/RockImage.1.0.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
-* [RockImage.1.1.0](work-product-component/RockImage.1.1.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
-* [RockImage.1.2.0](work-product-component/RockImage.1.2.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
-* [RockImage.1.3.0](work-product-component/RockImage.1.3.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockImage.1.3.1](work-product-component/RockImage.1.3.1.md) &mdash; _~~DEPRECATED: Please use osdu:wks:work-product-component--SampleImage:1.0.0 or the latest version of SampleImage instead. An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.~~_
-* [RockSampleAnalysis.1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
-* [RockSampleAnalysis.1.1.0](work-product-component/RockSampleAnalysis.1.1.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
-* [RockSampleAnalysis.1.2.0](work-product-component/RockSampleAnalysis.1.2.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
-* [RockSampleAnalysis.1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [RockSampleAnalysis.1.3.1](work-product-component/RockSampleAnalysis.1.3.1.md) &mdash; _~~DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.~~_
 * [SampleImage.1.1.0](work-product-component/SampleImage.1.1.0.md) &mdash; _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_
 * [SamplesAnalysesReport.1.0.0](work-product-component/SamplesAnalysesReport.1.0.0.md) &mdash; _Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component._

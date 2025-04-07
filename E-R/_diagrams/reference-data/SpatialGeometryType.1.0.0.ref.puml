@@ -26,11 +26,14 @@ skinparam class {
 }
 package "SpatialGeometryType Referenced-by View" <<rectangle>>
 {
-class "<size:16>SpatialGeometryType</size>" as SpatialGeometryType <<reference-data>>
+class "<size:24>SpatialGeometryType</size>" as SpatialGeometryType <<reference-data>>
 left to right direction
 class "SpatialGeometryType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractAdditionalSpatialLocation" <<abstract>> {
+AdditionalSpatialLocations  →  AdditionalSpatialLocations[].SpatialGeometryTypeID
+}
 abstract "AbstractBinGrid" <<abstract>> {
 GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.SpatialGeometryTypeID
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.SpatialGeometryTypeID

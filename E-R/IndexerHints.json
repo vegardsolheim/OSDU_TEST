@@ -4141,6 +4141,9 @@
   "osdu:wks:reference-data--SpatialGeometryType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SpatialLocationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SpatialParameterType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -4616,6 +4619,17 @@
     "data.Parameters[].Keys[]": "object",
     "data.SoftwareSpecifications[]": "flattened",
     "data.ActivityStates[]": "flattened"
+  },
+  "osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.AdditionalSpatialLocations[]": "object"
   },
   "osdu:wks:work-product-component--AquiferInterpretation:1.0.0": {
     "data.Artefacts[]": "flattened",

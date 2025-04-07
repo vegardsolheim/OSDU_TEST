@@ -67,6 +67,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [AdditionalSpatialLocations.1.0.0](../work-product-component/AdditionalSpatialLocations.1.0.0.md) | allOf | one |  |
 | Included by | [AromaticGCMSCompounds.1.0.0](../reference-data/AromaticGCMSCompounds.1.0.0.md) | allOf | one |  |
 | Included by | [BulkPyrolysisMethod.1.0.0](../reference-data/BulkPyrolysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | allOf | one |  |
@@ -126,6 +127,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SaturationPressureType.1.0.0](../reference-data/SaturationPressureType.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationProcessMethod.1.0.0](../reference-data/SaturationProcessMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.4.0](../master-data/SeismicProcessingProject.1.4.0.md) | allOf | one |  |
+| Included by | [SpatialLocationType.1.0.0](../reference-data/SpatialLocationType.1.0.0.md) | allOf | one |  |
 | Included by | [TensileStrengthMethod.1.0.0](../reference-data/TensileStrengthMethod.1.0.0.md) | allOf | one |  |
 | Included by | [UniaxialCycleType.1.0.0](../reference-data/UniaxialCycleType.1.0.0.md) | allOf | one |  |
 | Included by | [UniaxialTestControlType.1.0.0](../reference-data/UniaxialTestControlType.1.0.0.md) | allOf | one |  |

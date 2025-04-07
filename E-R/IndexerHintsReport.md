@@ -2664,6 +2664,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SoilGasApplication:1.0.0](reference-data/SoilGasApplication.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0](reference-data/SoilGasSamplingMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SpatialGeometryType:1.0.0](reference-data/SpatialGeometryType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SpatialLocationType:1.0.0](reference-data/SpatialLocationType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SpatialParameterType:1.0.0](reference-data/SpatialParameterType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data/StandardsOrganisation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StimAdditiveType:1.0.0](reference-data/StimAdditiveType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2879,6 +2880,15 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--Activity:1.4.0](work-product-component/Activity.1.4.0.md)|data.Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--Activity:1.4.0](work-product-component/Activity.1.4.0.md)|data.SoftwareSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--Activity:1.4.0](work-product-component/Activity.1.4.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](work-product-component/AdditionalSpatialLocations.1.0.0.md)|data.AdditionalSpatialLocations[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

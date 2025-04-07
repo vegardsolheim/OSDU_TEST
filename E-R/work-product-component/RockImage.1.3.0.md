@@ -11,6 +11,8 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockImage:1.3.1`](RockImage.1.3.1.md)
+* **Migration Guide (M25.5)** [`osdu:wks:work-product-component--RockImage:1.3.0` &rarr; `osdu:wks:work-product-component--RockImage:1.3.1`](../../Guides/MigrationGuides/M25.5/work-product-component--RockImage.1.3.0.md)
 * **Migration Guide (M21)** [`osdu:wks:work-product-component--RockImage:1.2.0` &rarr; `osdu:wks:work-product-component--RockImage:1.3.0`](../../Guides/MigrationGuides/M21/work-product-component--RockImage.1.2.0.md)
 * Link to &rarr; Proposal workbook [RockImage.1.3.0.xlsx](../../Proposals/work-product-component/RockImage.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImage.1.3.0.json](../../Authoring/work-product-component/RockImage.1.3.0.json)
@@ -275,6 +277,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AdditionalSpatialLocations.1.0.0](AdditionalSpatialLocations.1.0.0.md) | AugmentedRecordID | one | Untyped relationship |
 | Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |

@@ -11,6 +11,7 @@ DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysi
 * Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
+* **Migration Guide (M25.5)** [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.0` &rarr; `osdu:wks:work-product-component--RockSampleAnalysis:1.3.1`](../../Guides/MigrationGuides/M25.5/work-product-component--RockSampleAnalysis.1.3.0.md)
 * Link to &rarr; Proposal workbook [RockSampleAnalysis.1.3.1.xlsx](../../Proposals/work-product-component/RockSampleAnalysis.1.3.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockSampleAnalysis.1.3.1.json](../../Authoring/work-product-component/RockSampleAnalysis.1.3.1.json)
 * Link to &rarr; [Generated Schema RockSampleAnalysis.1.3.1.json](../../Generated/work-product-component/RockSampleAnalysis.1.3.1.json)
@@ -359,6 +360,7 @@ DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysi
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AdditionalSpatialLocations.1.0.0](AdditionalSpatialLocations.1.0.0.md) | AugmentedRecordID | one | Untyped relationship |
 | Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |

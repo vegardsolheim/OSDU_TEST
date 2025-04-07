@@ -542,6 +542,7 @@
     "SoilGasApplication.1",
     "SoilGasSamplingMethod.1",
     "SpatialGeometryType.1",
+    "SpatialLocationType.1",
     "SpatialParameterType.1",
     "StimAdditiveType.1",
     "StimFETestAnalysisMethod.1",

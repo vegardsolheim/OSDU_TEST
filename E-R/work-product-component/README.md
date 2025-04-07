@@ -12,6 +12,7 @@ Entities belonging to the work-product-component group-type are usually associat
 |&rarr; [osdu:wks:work-product-component--Activity:1.2.0](Activity.1.2.0.md)|Instance of a given activity||
 |&rarr; [osdu:wks:work-product-component--Activity:1.3.0](Activity.1.3.0.md)|Instance of a given activity||
 |&rarr; [osdu:wks:work-product-component--Activity:1.4.0](Activity.1.4.0.md)|Instance of a given activity||
+|&rarr; [osdu:wks:work-product-component--AdditionalSpatialLocations:1.0.0](AdditionalSpatialLocations.1.0.0.md)|Enter a meaningful description for AdditionalSpatialLocations.||
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](AquiferInterpretation.1.0.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.1.0](AquiferInterpretation.1.1.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.2.0](AquiferInterpretation.1.2.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
