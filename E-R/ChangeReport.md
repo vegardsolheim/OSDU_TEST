@@ -2418,7 +2418,7 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
          - [AbstractTubularComponentMWDTool.1.0.0](./abstract/AbstractTubularComponentMWDTool.1.0.0.md) & [reference-data--RotarySteerableDeflectionMethod.1.0.0](./reference-data/RotarySteerableDeflectionMethod.1.0.0.md)
          - [AbstractTubularComponentPressureLoss.1.0.0](./abstract/AbstractTubularComponentPressureLoss.1.0.0.md)
          - [AbstractTubularComponentRSS.1.0.0](./abstract/AbstractTubularComponentRSS.1.0.0.md)
-         - [AbstractTubularComponentStabiliser.1.0.0](./abstract/AbstractTubularComponentStabiliser.1.0.0.md) & [reference-data--StabliserType.1.0.0](./reference-data/StabiliserType.1.0.0.md) & [reference-data--StabliserBladeDesignType.1.0.0](./reference-data/StabiliserBladeDesignType.1.0.0.md) & [reference-data--StabliserOperatingDesign.1.0.0](./reference-data/StabiliserOperatingDesign.1.0.0.md)
+         - [AbstractTubularComponentStabiliser.1.0.0](./abstract/AbstractTubularComponentStabiliser.1.0.0.md) & [reference-data--StabiliserType.1.0.0](./reference-data/StabiliserType.1.0.0.md) & [reference-data--StabiliserBladeDesignType.1.0.0](./reference-data/StabiliserBladeDesignType.1.0.0.md) & [reference-data--StabiliserOperatingDesign.1.0.0](./reference-data/StabiliserOperatingDesign.1.0.0.md)
    2. **Well Activity**
       1. **BREAKING CHANGE** [master-data--BHARun.2.0.0](../Guides/MigrationGuides/M25.3/master-data--BHARun.1.2.0.md)
          - Adoption of Shell's requirements for characterizing booleans (IsLeftInHole & IsNuclearSource) as well as Performance Measurements (Trip Time In, Trip Time Out ,Predicted Performance & Actual Performance (string))
