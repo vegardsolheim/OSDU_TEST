@@ -2411,14 +2411,14 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
       1. Aknowledging decommissioning of Well Delivery DDMS - Integration of WITSML 2.1 Tubular schema - and split in "modular definition" through abstract: [master-data--TubularComponent 2.3.0](../Guides/MigrationGuides/M25.5/master-data--TubularComponent.2.2.0.md) with 10 new abstracts - as well as 10 associated reference data:
          - [AbstractTubularComponentBend.1.0.0](./abstract/AbstractTubularComponentBend.1.0.0.md)
          - [AbstractTubularComponentBitRecord.1.0.0](./abstract/AbstractTubularComponentBitRecord.1.0.0.md) & [reference-data--BitFormationType.1.0.0](./reference-data/BitFormationType.1.0.0.md)
-         - [AbstractTubularComponentConnection.1.0.0](./abstract/AbstractTubularComponentConnection.1.0.0.md)
-         - [AbstractTubularComponentHoleOpener.1.0.0](./abstract/AbstractTubularComponentHoleOpener.1.0.0.md)
-         - [AbstractTubularComponentJar.1.0.0](./abstract/AbstractTubularComponentJar.1.0.0.md)
-         - [AbstractTubularComponentMotor.1.0.0](./abstract/AbstractTubularComponentMotor.1.0.0.md)
-         - [AbstractTubularComponentMWDTool.1.0.0](./abstract/AbstractTubularComponentMWDTool.1.0.0.md)
+         - [AbstractTubularComponentConnection.1.0.0](./abstract/AbstractTubularComponentConnection.1.0.0.md) & [reference-data--TubularComponentCXNPosition.1.0.0](./reference-data/TubularComponentCXNPosition.1.0.0.md)
+         - [AbstractTubularComponentHoleOpener.1.0.0](./abstract/AbstractTubularComponentHoleOpener.1.0.0.md) & [reference-data--HoleOpenerType.1.0.0](./reference-data/HoleOpenerType.1.0.0.md)
+         - [AbstractTubularComponentJar.1.0.0](./abstract/AbstractTubularComponentJar.1.0.0.md) & [reference-data--JarType.1.0.0](./reference-data/JarType.1.0.0.md) & [reference-data--JarActionType.1.0.0](./reference-data/JarActionType.1.0.0.md)
+         - [AbstractTubularComponentMotor.1.0.0](./abstract/AbstractTubularComponentMotor.1.0.0.md) & [reference-data--MudMotorBearingType.1.0.0](./reference-data/MudMotorBearingType.1.0.0.md)
+         - [AbstractTubularComponentMWDTool.1.0.0](./abstract/AbstractTubularComponentMWDTool.1.0.0.md) & [reference-data--RotarySteerableDeflectionMode.1.0.0](./reference-data/RotarySteerableDeflectionMode.1.0.0.md)
          - [AbstractTubularComponentPressureLoss.1.0.0](./abstract/AbstractTubularPressureLoss.1.0.0.md)
          - [AbstractTubularComponentRSS.1.0.0](./abstract/AbstractTubularComponentRSS.1.0.0.md)
-         - [AbstractTubularComponentStabiliser.1.0.0](./abstract/AbstractTubularComponentStabiliser.1.0.0.md)
+         - [AbstractTubularComponentStabiliser.1.0.0](./abstract/AbstractTubularComponentStabiliser.1.0.0.md) & [reference-data--StabliserType.1.0.0](./reference-data/StabliserType.1.0.0.md) & [reference-data--StabliserBladeDesignType.1.0.0](./reference-data/StabliserBladeDesignType.1.0.0.md) & [reference-data--StabliserOperatingDesignType.1.0.0](./reference-data/StabliserOperatingDesignType.1.0.0.md)
 
       2. [TO BE SWITCHED](../Guides/MigrationGuides/M25.3/reference-data--TubularComponentType.1.1.0.md) with deprecations and new codes
       3. [TO BE SWITCHED]and upgrade resources in [reference-data--ReferenceValueUpgradeLookUp](../Guides/MigrationGuides/M25.3/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md).
