@@ -2419,9 +2419,37 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
          - [AbstractTubularComponentPressureLoss.1.0.0](./abstract/AbstractTubularPressureLoss.1.0.0.md)
          - [AbstractTubularComponentRSS.1.0.0](./abstract/AbstractTubularComponentRSS.1.0.0.md)
          - [AbstractTubularComponentStabiliser.1.0.0](./abstract/AbstractTubularComponentStabiliser.1.0.0.md) & [reference-data--StabliserType.1.0.0](./reference-data/StabliserType.1.0.0.md) & [reference-data--StabliserBladeDesignType.1.0.0](./reference-data/StabliserBladeDesignType.1.0.0.md) & [reference-data--StabliserOperatingDesignType.1.0.0](./reference-data/StabliserOperatingDesignType.1.0.0.md)
+      2. **BREAKING CHANGES** [master-data--BHARun.2.0.0](../Guides/MigrationGuides/M25.3/master-data--BHARun.1.2.0.md)
+         - Adoption of Shell's requirements
+         - Schema nesting optimization for better understandability.
+   2. **Well Activity**
+      3. **New Entity** [WellOpsNonProductiveTime](./work-product-component/WellOpsNonProductiveTime.1.0.0.md) - to capture details about Non Productive Time in Well Operations - and its 20 related new reference data:
+         - [reference-data--NPTCauseType.1.0.0](./reference-data/NPTCauseType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
 
-      2. [TO BE SWITCHED](../Guides/MigrationGuides/M25.3/reference-data--TubularComponentType.1.1.0.md) with deprecations and new codes
-      3. [TO BE SWITCHED]and upgrade resources in [reference-data--ReferenceValueUpgradeLookUp](../Guides/MigrationGuides/M25.3/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md).
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
 4. **dataset Group-type**
    1. A new file type [dataset--File.TabularData:1.0.0](./dataset/File.TabularData.1.0.0.md) has been added, which is intended to capture tabular data content with parsing instructions. The schema includes many concepts already known via ColumnBasedTable and ties it to column format specifications. In addition, further guidancefor handling tabular data content is provided in the [Worked Examples section under Reservoir Data](../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md).
 5. **Schema Fragments**
