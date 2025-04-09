@@ -27,8 +27,8 @@
         "Description": "Acid/Stim Unit",
         "Code": "ACID",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -57,8 +57,8 @@
         "Description": "Anti Collision System",
         "Code": "ACS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -87,8 +87,8 @@
         "Description": "Air Winch/Supply",
         "Code": "AIRS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -117,8 +117,8 @@
         "Description": "Anchor Winch",
         "Code": "ANWNC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -147,8 +147,8 @@
         "Description": "Annular Safety Valve",
         "Code": "ASV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -177,8 +177,8 @@
         "Description": "Ballasting System",
         "Code": "BAS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -207,8 +207,8 @@
         "Description": "Blowout Preventer Surface Controls Equipment",
         "Code": "BCE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -237,8 +237,8 @@
         "Description": "Bell Nipple/Flowline",
         "Code": "BELL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -267,8 +267,8 @@
         "Description": "Bits",
         "Code": "BIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -297,8 +297,8 @@
         "Description": "Blowout Preventer Ram-type, Bonnets/Doors",
         "Code": "BONN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -327,8 +327,8 @@
         "Description": "Blowout Preventer Surface",
         "Code": "BOP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -357,8 +357,8 @@
         "Description": "Blowout Preventer Recertification",
         "Code": "BOPCT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -387,8 +387,8 @@
         "Description": "Blowout Preventer Subsurface",
         "Code": "BOPSS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         "Description": "Bridge Plug Casing/Tubing",
         "Code": "BPL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -447,8 +447,8 @@
         "Description": "Bulk Transfer System",
         "Code": "BTS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -477,8 +477,8 @@
         "Description": "Blowout Preventer Running/Test Tool",
         "Code": "BTT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -507,8 +507,8 @@
         "Description": "Blowout Preventer/Wellhead Interface",
         "Code": "BWH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -537,8 +537,8 @@
         "Description": "DrillCollar Slips/Elevator/Clamp",
         "Code": "CDSE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -567,8 +567,8 @@
         "Description": "Cementation",
         "Code": "CEEX",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -597,8 +597,8 @@
         "Description": "Cement Unit",
         "Code": "CEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -627,8 +627,8 @@
         "Description": "Cement Head",
         "Code": "CEMHD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -657,8 +657,8 @@
         "Description": "Cement Stage Tool",
         "Code": "CEMST",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -687,8 +687,8 @@
         "Description": "Cement Plugs",
         "Code": "CEP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -717,8 +717,8 @@
         "Description": "Cementation Equipment",
         "Code": "CEQ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -747,8 +747,8 @@
         "Description": "Cement Stinger",
         "Code": "CESTNG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -777,8 +777,8 @@
         "Description": "Chicksan Line/Equipment",
         "Code": "CHK",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -807,8 +807,8 @@
         "Description": "Choke/Kill Manifold",
         "Code": "CHOKE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -837,8 +837,8 @@
         "Description": "Circ Head/Device",
         "Code": "CIRHD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -867,8 +867,8 @@
         "Description": "Choke & Kill Mini-Connectors",
         "Code": "CONCK",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -897,8 +897,8 @@
         "Description": "Conductor",
         "Code": "COND",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -927,8 +927,8 @@
         "Description": "Conductor Driving Equipment",
         "Code": "CONDDRV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -957,8 +957,8 @@
         "Description": "Blowout Preventer/Lower Marine Riser Package Connector",
         "Code": "CONRP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -987,8 +987,8 @@
         "Description": "Coring Equipment",
         "Code": "CORE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1017,8 +1017,8 @@
         "Description": "Coring Bits",
         "Code": "COREBITS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1047,8 +1047,8 @@
         "Description": "Completion Accessory ",
         "Code": "CPACC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1077,8 +1077,8 @@
         "Description": "Completion Downhole Gauges",
         "Code": "CPDHG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1107,8 +1107,8 @@
         "Description": "Completion Gaslift Mandrel/Sliding Side Door/Nipples",
         "Code": "CPIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1137,8 +1137,8 @@
         "Description": "Completion Packers",
         "Code": "CPPCKR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1167,8 +1167,8 @@
         "Description": "Completion SSSV Tbg retrievable",
         "Code": "CPSSSVT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA aae07c97.",
-        "CommitDate": "2025-04-02T07:47:09+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1197,8 +1197,8 @@
         "Description": "Completion SSSV Wireline retrievable",
         "Code": "CPSSSVW",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1227,8 +1227,8 @@
         "Description": "Production Test String",
         "Code": "CPTS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1257,8 +1257,8 @@
         "Description": "Cranes",
         "Code": "CRANE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1287,8 +1287,8 @@
         "Description": "Cuttings Re-injection/Auger Cutting System",
         "Code": "CRI",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1317,8 +1317,8 @@
         "Description": "Cuttings Re-injection Pump",
         "Code": "CRIP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1347,8 +1347,8 @@
         "Description": "Crown Block",
         "Code": "CRWN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1377,8 +1377,8 @@
         "Description": "Casing Accessory",
         "Code": "CSACC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1407,8 +1407,8 @@
         "Description": "Casing Scraper",
         "Code": "CSCRP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1437,8 +1437,8 @@
         "Description": "Casing Cutter",
         "Code": "CSCTR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1467,8 +1467,8 @@
         "Description": "Casing Fishing Equipment",
         "Code": "CSFSH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1497,8 +1497,8 @@
         "Description": "Casing Handling Equipment",
         "Code": "CSHNDL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1527,8 +1527,8 @@
         "Description": "Casing",
         "Code": "CSNG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1557,8 +1557,8 @@
         "Description": "Casing Pups",
         "Code": "CSNGP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1587,8 +1587,8 @@
         "Description": "Casing Power Tong/Assy",
         "Code": "CSPWR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1617,8 +1617,8 @@
         "Description": "Coil Tubing Downhole Equipment",
         "Code": "CTDHL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1647,8 +1647,8 @@
         "Description": "Coil Milling Tools",
         "Code": "CTML",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1677,8 +1677,8 @@
         "Description": "Blowout Preventer Subsea Controls Electric",
         "Code": "CTRLE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1707,8 +1707,8 @@
         "Description": "Blowout Preventer Subsea Controls Hydraulic",
         "Code": "CTRLH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1737,8 +1737,8 @@
         "Description": "Blowout Preventer Secondary Controls",
         "Code": "CTRLS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1767,8 +1767,8 @@
         "Description": "Coil Tubing Surface Equipment",
         "Code": "CTSUR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1797,8 +1797,8 @@
         "Description": "Drill Collar",
         "Code": "DC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1827,8 +1827,8 @@
         "Description": "Deadline Anchor",
         "Code": "DEAD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1857,8 +1857,8 @@
         "Description": "Directional Drilling Eqt exc MWD",
         "Code": "DIR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1887,8 +1887,8 @@
         "Description": "Directional Drill Surface Equip",
         "Code": "DIRSF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1917,8 +1917,8 @@
         "Description": "Diverter (incl. Slipjoint)",
         "Code": "DIV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1947,8 +1947,8 @@
         "Description": "Diverter/Slipjoint controls",
         "Code": "DIVCC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -1977,8 +1977,8 @@
         "Description": "Drill Line/Cutter/Guide/Clamp",
         "Code": "DL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2007,8 +2007,8 @@
         "Description": "Drill Console/Instrumentation",
         "Code": "DLCI",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2037,8 +2037,8 @@
         "Description": "Drill Pipe",
         "Code": "DP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2067,8 +2067,8 @@
         "Description": "Dynamic Positioning Equipment",
         "Code": "DPE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2097,8 +2097,8 @@
         "Description": "Drill Pipe Slips/Elevator",
         "Code": "DPSE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2127,8 +2127,8 @@
         "Description": "Drillstring Accessory",
         "Code": "DSAC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2157,8 +2157,8 @@
         "Description": "Diving Equipment",
         "Code": "DVE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2187,8 +2187,8 @@
         "Description": "Diving / Remote Operated Vehicle",
         "Code": "DVEROV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2217,8 +2217,8 @@
         "Description": "Draw Works",
         "Code": "DWRK",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2247,8 +2247,8 @@
         "Description": "Elmago/Aux/Water Brake",
         "Code": "ELBR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2277,8 +2277,8 @@
         "Description": "Elect Wireline Cable",
         "Code": "ELCAB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2307,8 +2307,8 @@
         "Description": "Elect W/line Cased Hole Tool",
         "Code": "ELCSH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2337,8 +2337,8 @@
         "Description": "Elect W/line DP Conv.Logging",
         "Code": "ELDPL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2367,8 +2367,8 @@
         "Description": "Elect W/line Form Sample Test Tl",
         "Code": "ELFST",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2397,8 +2397,8 @@
         "Description": "Elect W/line Open Hole Tool",
         "Code": "ELOHT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2427,8 +2427,8 @@
         "Description": "Elect W/L Pipe recv/Plug set",
         "Code": "ELPPS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2457,8 +2457,8 @@
         "Description": "Elect W/line Perforating Equip",
         "Code": "ELPRF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2487,8 +2487,8 @@
         "Description": "Elect W/L Seismic Logging",
         "Code": "ELSLG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2517,8 +2517,8 @@
         "Description": "Elect W/L Surface Equipment",
         "Code": "ELSRF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2547,8 +2547,8 @@
         "Description": "Electric Submersible Pump",
         "Code": "ESP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2577,8 +2577,8 @@
         "Description": "Expandable Pipe/Expandable Sand Screen",
         "Code": "EXPS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2607,8 +2607,8 @@
         "Description": "Frac Blender",
         "Code": "FBLDR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2637,8 +2637,8 @@
         "Description": "Fishing Tool",
         "Code": "FISH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2667,8 +2667,8 @@
         "Description": "Frac - Other Equipment",
         "Code": "FOTHR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2697,8 +2697,8 @@
         "Description": "Frac Pump",
         "Code": "FPMP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2727,8 +2727,8 @@
         "Description": "Blowout Preventer Fail Safe Valves",
         "Code": "FSV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2757,8 +2757,8 @@
         "Description": "Frac T-Belt",
         "Code": "FTBLT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2787,8 +2787,8 @@
         "Description": "Wellhead Gate Valves",
         "Code": "GATEVLV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2817,8 +2817,8 @@
         "Description": "General Rig Elec System",
         "Code": "GEL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2847,8 +2847,8 @@
         "Description": "General Handling Tool",
         "Code": "GHT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2877,8 +2877,8 @@
         "Description": "General Rig Surface Equipment",
         "Code": "GRE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2907,8 +2907,8 @@
         "Description": "Guidewire/Tautwire",
         "Code": "GTW",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2937,8 +2937,8 @@
         "Description": "Gyro Tool/Cased Hole",
         "Code": "GYRTL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2967,8 +2967,8 @@
         "Description": "Heave Compensator",
         "Code": "HEC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -2997,8 +2997,8 @@
         "Description": "Hole Opener/Bull Nose",
         "Code": "HOBN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3027,8 +3027,8 @@
         "Description": "Hoses",
         "Code": "HOSE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3057,8 +3057,8 @@
         "Description": "High Pressure Pipework",
         "Code": "HPP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3087,8 +3087,8 @@
         "Description": "High Pressure Temporary Pipework",
         "Code": "HPTP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3117,8 +3117,8 @@
         "Description": "Hydraulic Workover Unit",
         "Code": "HWU",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3147,8 +3147,8 @@
         "Description": "Hydrates",
         "Code": "HYDR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3177,8 +3177,8 @@
         "Description": "Internal Blowout Preventer (Top Drive IBOP)",
         "Code": "IBOP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3207,8 +3207,8 @@
         "Description": "Isolation Plug",
         "Code": "ISOP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3237,8 +3237,8 @@
         "Description": "IWell System",
         "Code": "IWELL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3267,8 +3267,8 @@
         "Description": "Jar",
         "Code": "JAR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3297,8 +3297,8 @@
         "Description": "Jacking System",
         "Code": "JAS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3327,8 +3327,8 @@
         "Description": "Junk Down Hole Origin",
         "Code": "JDO",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3357,8 +3357,8 @@
         "Description": "Junk Surface Origin",
         "Code": "JSO",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3387,8 +3387,8 @@
         "Description": "Kelly",
         "Code": "KEL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3417,8 +3417,8 @@
         "Description": "Lead Impression Tool",
         "Code": "LIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3447,8 +3447,8 @@
         "Description": "Liner Accessory",
         "Code": "LNACC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3477,8 +3477,8 @@
         "Description": "Liner Cement  / Circ head",
         "Code": "LNCMCH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3507,8 +3507,8 @@
         "Description": "Liner",
         "Code": "LNER",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3537,8 +3537,8 @@
         "Description": "Liner Hanger Packer",
         "Code": "LNHGR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3567,8 +3567,8 @@
         "Description": "Liner Handling Equipment",
         "Code": "LNHNDL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3597,8 +3597,8 @@
         "Description": "Liner Tie back System",
         "Code": "LNTB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3627,8 +3627,8 @@
         "Description": "Liner Top / Pol. Bore",
         "Code": "LNTOP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3657,8 +3657,8 @@
         "Description": "Logging While Drilling Tools",
         "Code": "LWDT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3687,8 +3687,8 @@
         "Description": "Marine Riser Flex joint/Ball sys",
         "Code": "MAFX",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3717,8 +3717,8 @@
         "Description": "Manifold (Prod/Test)",
         "Code": "MAN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3747,8 +3747,8 @@
         "Description": "Marine Riser Recertification",
         "Code": "MARCT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3777,8 +3777,8 @@
         "Description": "Marine Riser / Gas Handler",
         "Code": "MARGH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3807,8 +3807,8 @@
         "Description": "Riser Aux. Line Goosenecks",
         "Code": "MARGN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3837,8 +3837,8 @@
         "Description": "Riser/Principal Tube/Coupling",
         "Code": "MARR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3867,8 +3867,8 @@
         "Description": "Riser Handling & Running tools",
         "Code": "MARRT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3897,8 +3897,8 @@
         "Description": "Marine Riser/Choke/Kill/Boost Ln",
         "Code": "MARS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3927,8 +3927,8 @@
         "Description": "Mast above Drillfloor",
         "Code": "MAST",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3957,8 +3957,8 @@
         "Description": "Milling Tools/Assy",
         "Code": "MILL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -3987,8 +3987,8 @@
         "Description": "Mud Line Suspension",
         "Code": "MLS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4017,8 +4017,8 @@
         "Description": "Multilateral Equipment",
         "Code": "MLTLT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4047,8 +4047,8 @@
         "Description": "Monkey Board",
         "Code": "MONK",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4077,8 +4077,8 @@
         "Description": "MPD Equipment",
         "Code": "MPD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4107,8 +4107,8 @@
         "Description": "Mud Pits",
         "Code": "MPT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4137,8 +4137,8 @@
         "Description": "Mooring System",
         "Code": "MRS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4167,8 +4167,8 @@
         "Description": "Marine Riser Tensioning Equipment",
         "Code": "MRT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4197,8 +4197,8 @@
         "Description": "Mud Surface Lines",
         "Code": "MSF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4227,8 +4227,8 @@
         "Description": "Mud/Brine Treatment Equipment",
         "Code": "MTE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4257,8 +4257,8 @@
         "Description": "Mud/Brine Chemicals",
         "Code": "MUC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4287,8 +4287,8 @@
         "Description": "Mud Logging Equipment",
         "Code": "MULOG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4317,8 +4317,8 @@
         "Description": "Mud Motor",
         "Code": "MUMT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4347,8 +4347,8 @@
         "Description": "Mud Pump",
         "Code": "MUP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4377,8 +4377,8 @@
         "Description": "MWD Tools",
         "Code": "MWD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4407,8 +4407,8 @@
         "Description": "NOT SPECIFIED",
         "Code": "NSP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4437,8 +4437,8 @@
         "Description": "Packer Inflatable",
         "Code": "PCKI",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4467,8 +4467,8 @@
         "Description": "Packer Temporary",
         "Code": "PCKT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4497,8 +4497,8 @@
         "Description": "Packer Tie-Back",
         "Code": "PCTB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4527,8 +4527,8 @@
         "Description": "Pumpdown Equipment",
         "Code": "PDWN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4557,8 +4557,8 @@
         "Description": "Pressure Gauge/Instrument",
         "Code": "PRESS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4587,8 +4587,8 @@
         "Description": "Pipe Rack System",
         "Code": "PRS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4617,8 +4617,8 @@
         "Description": "Prod Test Surface Equipment",
         "Code": "PTE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4647,8 +4647,8 @@
         "Description": "Production Test Packer",
         "Code": "PTP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4677,8 +4677,8 @@
         "Description": "Blowout Preventer Rams/Annulars",
         "Code": "RAM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4707,8 +4707,8 @@
         "Description": "Racking System",
         "Code": "RAS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4737,8 +4737,8 @@
         "Description": "Rod Handling Equipment",
         "Code": "RDHNDL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4767,8 +4767,8 @@
         "Description": "Rig Engine",
         "Code": "RENG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4797,8 +4797,8 @@
         "Description": "Rig Generator",
         "Code": "RGEN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4827,8 +4827,8 @@
         "Description": "Rods",
         "Code": "ROD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4857,8 +4857,8 @@
         "Description": "Rod Accessory",
         "Code": "RODA",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4887,8 +4887,8 @@
         "Description": "Rotary Hose/Gooseneck",
         "Code": "ROTH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4917,8 +4917,8 @@
         "Description": "Rotary Table",
         "Code": "ROTT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4947,8 +4947,8 @@
         "Description": "Remote Operated Vehicle",
         "Code": "ROV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -4977,8 +4977,8 @@
         "Description": "Rig Power Tongs",
         "Code": "RPT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5007,8 +5007,8 @@
         "Description": "Rotary Steerable Tool",
         "Code": "RSST",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5037,8 +5037,8 @@
         "Description": "Sand Control Equipment",
         "Code": "SCE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5067,8 +5067,8 @@
         "Description": "Scraper",
         "Code": "SCRP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5097,8 +5097,8 @@
         "Description": "Surface Lines",
         "Code": "SFL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5127,8 +5127,8 @@
         "Description": "Skidding System",
         "Code": "SKS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5157,8 +5157,8 @@
         "Description": "Non-Electr.W/line Cable/Ass.Eq",
         "Code": "SLCAB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5187,8 +5187,8 @@
         "Description": "Snubbing Equipment",
         "Code": "SNUB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5217,8 +5217,8 @@
         "Description": "Specialist Equipment",
         "Code": "SPEQ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5247,8 +5247,8 @@
         "Description": "Service Rig Pump",
         "Code": "SRP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5277,8 +5277,8 @@
         "Description": "Mast Sub-Structure",
         "Code": "SSTR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5307,8 +5307,8 @@
         "Description": "Stabiliser",
         "Code": "STAB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5337,8 +5337,8 @@
         "Description": "Stimulation Surface Equipment",
         "Code": "STE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5367,8 +5367,8 @@
         "Description": "Standpipe Manifold",
         "Code": "STMAN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5397,8 +5397,8 @@
         "Description": "Subsea TV",
         "Code": "STV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5427,8 +5427,8 @@
         "Description": "Sub/X-Over",
         "Code": "SUXO",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5457,8 +5457,8 @@
         "Description": "Swivel",
         "Code": "SWIV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5487,8 +5487,8 @@
         "Description": "Tubing Accessory",
         "Code": "TBACC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5517,8 +5517,8 @@
         "Description": "Tubing Conveyed Perforating Guns",
         "Code": "TBCPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5547,8 +5547,8 @@
         "Description": "Tubing Cutter",
         "Code": "TBCTR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5577,8 +5577,8 @@
         "Description": "Tubing Fishing Eqp.",
         "Code": "TBFSH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5607,8 +5607,8 @@
         "Description": "Tubing",
         "Code": "TBG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5637,8 +5637,8 @@
         "Description": "Tubing Pups",
         "Code": "TBGP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5667,8 +5667,8 @@
         "Description": "Tubing Hanger",
         "Code": "TBHAN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5697,8 +5697,8 @@
         "Description": "Tubing Handling Equipment",
         "Code": "TBHNDL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5727,8 +5727,8 @@
         "Description": "Tubing Power Tong/Assy",
         "Code": "TBPWR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5757,8 +5757,8 @@
         "Description": "Top Drive/Power Swivel",
         "Code": "TDRV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5787,8 +5787,8 @@
         "Description": "THROT/Alignment System",
         "Code": "THROT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5817,8 +5817,8 @@
         "Description": "Turbine",
         "Code": "TMM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5847,8 +5847,8 @@
         "Description": "Toe-Port",
         "Code": "TOEP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5877,8 +5877,8 @@
         "Description": "Travelling Block",
         "Code": "TRBL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5907,8 +5907,8 @@
         "Description": "Under-Balanced Drilling BOP",
         "Code": "UBDBOP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5937,8 +5937,8 @@
         "Description": "Under-Balanced Drilling Downhole Equipment",
         "Code": "UBDDHL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5967,8 +5967,8 @@
         "Description": "Under-Balanced Drilling Nitrogen Generation Unit",
         "Code": "UBDRNIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -5997,8 +5997,8 @@
         "Description": "Under-Balanced Drilling Surface Equipment",
         "Code": "UBDSUR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6027,8 +6027,8 @@
         "Description": "Underreamer",
         "Code": "URMR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6057,8 +6057,8 @@
         "Description": "Vac Truck",
         "Code": "VACT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6087,8 +6087,8 @@
         "Description": "Wearbushing",
         "Code": "WBS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6117,8 +6117,8 @@
         "Description": "Wellhead Surface",
         "Code": "WHD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6147,8 +6147,8 @@
         "Description": "Frac Wellhead",
         "Code": "WHDF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6177,8 +6177,8 @@
         "Description": "Wellhead Subsurface",
         "Code": "WHDSS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6207,8 +6207,8 @@
         "Description": "Whipstock Packer",
         "Code": "WHIP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6237,8 +6237,8 @@
         "Description": "Wellhead/Xmas Tree Interface",
         "Code": "WHX",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6267,8 +6267,8 @@
         "Description": "Mechanical Wireline Unit",
         "Code": "WLMES",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6297,8 +6297,8 @@
         "Description": "Mechanical Wireline Tool",
         "Code": "WLMET",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6327,8 +6327,8 @@
         "Description": "WL Mis-Run/Mis-Fire",
         "Code": "WLMR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6357,8 +6357,8 @@
         "Description": "Mech Wireline Pressure Control Equipment",
         "Code": "WLS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6387,8 +6387,8 @@
         "Description": "Wireline Surface Equipment",
         "Code": "WLSF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6417,8 +6417,8 @@
         "Description": "Mechanical Wireline Survey Tool",
         "Code": "WLSVT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6447,8 +6447,8 @@
         "Description": "Well Intervention Vessel Engine/Control System",
         "Code": "WVSLE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6477,8 +6477,8 @@
         "Description": "Well Intervention Vessel General Equipment/Network",
         "Code": "WVSLG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6507,8 +6507,8 @@
         "Description": "Xmas Tree Surface",
         "Code": "XMT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -6537,8 +6537,8 @@
         "Description": "Xmas Tree Subsurface",
         "Code": "XMTSS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     }
   ]

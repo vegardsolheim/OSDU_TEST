@@ -26,8 +26,8 @@
         "Description": "Risk was anticipated prior to well activity",
         "Code": "RR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTRiskAssessmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTRiskAssessmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "Risk was not anticipated prior to well activity",
         "Code": "UA",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTRiskAssessmentType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTRiskAssessmentType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     }
   ]

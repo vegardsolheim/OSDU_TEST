@@ -27,8 +27,8 @@
         "Description": "NPT caused from borehole problems. Operator responsible for borehole NPT.",
         "Code": "Borehole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -57,8 +57,8 @@
         "Description": "Cementing equipment or operations related",
         "Code": "CementingOperations",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -87,8 +87,8 @@
         "Description": "Completion equipment or operations related",
         "Code": "CompletionsEquipment",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -117,8 +117,8 @@
         "Description": "Drilling equipment or operations related",
         "Code": "DrillingEquipment",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -147,8 +147,8 @@
         "Description": "Adverse weather/health & safety",
         "Code": "Environmental",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -177,8 +177,8 @@
         "Description": "Borehole evaluation/measurement ",
         "Code": "Evaluation",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -207,8 +207,8 @@
         "Description": "Production equipment or operations related",
         "Code": "ProductionOperations",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -237,8 +237,8 @@
         "Description": "Surface Equipment",
         "Code": "SurfaceEquipment",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -267,8 +267,8 @@
         "Description": "Tubular - Casing & Tubing",
         "Code": "Tubulars",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -297,8 +297,8 @@
         "Description": "Waiting on Logistics, People, Decisions or Other Operations",
         "Code": "Waiting",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     }
   ]

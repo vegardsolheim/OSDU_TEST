@@ -27,8 +27,8 @@
         "Description": "Non-Productive Time caused by an Equipment Failure",
         "Code": "EN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTUnplannedEventType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTUnplannedEventType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -57,8 +57,8 @@
         "Description": "Non-Productive Time not caused by an Equipment Failure",
         "Code": "N",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTUnplannedEventType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTUnplannedEventType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -87,8 +87,8 @@
         "Description": "Equipment Failure only (not NPT)",
         "Code": "E",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTUnplannedEventType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTUnplannedEventType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     }
   ]

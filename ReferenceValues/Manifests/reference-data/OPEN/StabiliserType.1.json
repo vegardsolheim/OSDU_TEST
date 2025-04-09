@@ -32,8 +32,8 @@
         "Description": "In a welded blade stabiliser, three or more hard - faced blades are welded on the to the stabiliser body.",
         "Code": "WeldedBladeStabilizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StabiliserType.1.xlsx; commit SHA e9e6182a.",
-        "CommitDate": "2025-04-01T11:02:35+00:00"
+        "Source": "Workbook Published/StabiliserType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -68,8 +68,8 @@
         "Description": "In an integral blade stabiliser, the blades are cut out of a single piece of metal and an integral part of the body.",
         "Code": "IntegralBladeStabilizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StabiliserType.1.xlsx; commit SHA 320bdf5f.",
-        "CommitDate": "2025-04-01T11:20:06+00:00"
+        "Source": "Workbook Published/StabiliserType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -103,8 +103,8 @@
         "Description": "A replaceable sleeve stabiliser has a threaded mandrel and a bladed sleeve screwed on the body.",
         "Code": "ReplaceableSleeveStabilizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StabiliserType.1.xlsx; commit SHA e9e6182a.",
-        "CommitDate": "2025-04-01T11:02:35+00:00"
+        "Source": "Workbook Published/StabiliserType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     }
   ]

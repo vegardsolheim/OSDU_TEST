@@ -27,8 +27,8 @@
         "Description": "Process Safety Incident occurred",
         "Code": "PSI",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTSafetyClassificationType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTSafetyClassificationType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -57,8 +57,8 @@
         "Description": "High Potential for Process Safety incident",
         "Code": "HP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTSafetyClassificationType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook Published/NPTSafetyClassificationType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -84,11 +84,11 @@
         "Name": "HIPO + PSI",
         "ID": "HPPSI",
         "InactiveIndicator": false,
-        "Description": "HIPO + PSI",
+        "Description": "High Potential for Process Safety incident and Process Safety Incident occurred",
         "Code": "HPPSI",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/NPTSafetyClassificationType.1.xlsx; commit SHA f9ca09c4.",
-        "CommitDate": "2025-04-01T16:01:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/NPTSafetyClassificationType.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     }
   ]

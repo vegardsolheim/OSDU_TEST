@@ -32,8 +32,8 @@
         "Description": "The stabilisers are integral with the drill sting and and rotate with the drill string.",
         "Code": "Rotating",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StabiliserOperatingDesign.1.xlsx; commit SHA e9e6182a.",
-        "CommitDate": "2025-04-01T11:02:35+00:00"
+        "Source": "Workbook Published/StabiliserOperatingDesign.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -67,8 +67,8 @@
         "Description": "The non-rotating stabilisers have a non-rotating rubber sleeve on the mandrel allowing the sleeve to slide up or down but does not rotate with the mandrel.",
         "Code": "NonRotating",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StabiliserOperatingDesign.1.xlsx; commit SHA 320bdf5f.",
-        "CommitDate": "2025-04-01T11:20:06+00:00"
+        "Source": "Workbook Published/StabiliserOperatingDesign.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     },
     {
@@ -103,8 +103,8 @@
         "Description": "Also known as Variable Gauge Stabilisers - they are designed to be able to change the gauge of the stabiliser after running in hole.",
         "Code": "AdjustableGaugeStabiliser",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StabiliserOperatingDesign.1.xlsx; commit SHA 320bdf5f.",
-        "CommitDate": "2025-04-01T11:20:06+00:00"
+        "Source": "Workbook Published/StabiliserOperatingDesign.1.xlsx; commit SHA fe755adf.",
+        "CommitDate": "2025-04-09T10:58:49+00:00"
       }
     }
   ]
