@@ -11,7 +11,7 @@ Classification based on operating design of the stabiliser
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [StabiliserOperatingDesign.1.xlsx](../../ReferenceValues/Authoring/StabiliserOperatingDesign.1.xlsx)
+* Reference value workbook [StabiliserOperatingDesign.1.xlsx](../../ReferenceValues/Published/StabiliserOperatingDesign.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-StabiliserOperatingDesign.1.0.0.xlsx](../../Proposals/reference-data/schema-StabiliserOperatingDesign.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StabiliserOperatingDesign.1.0.0.json](../../Authoring/reference-data/StabiliserOperatingDesign.1.0.0.json)
 * Link to &rarr; [Generated Schema StabiliserOperatingDesign.1.0.0.json](../../Generated/reference-data/StabiliserOperatingDesign.1.0.0.json)
@@ -140,17 +140,17 @@ Classification based on operating design of the stabiliser
 
 # Reference Values for StabiliserOperatingDesign
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [StabiliserOperatingDesign](../../ReferenceValues/Manifests/reference-data/OPEN/StabiliserOperatingDesign.1.json).
-* Link to the reference value workbook for &rarr; [StabiliserOperatingDesign.1.xlsx](../../ReferenceValues/Authoring/StabiliserOperatingDesign.1.xlsx).
+* Link to the reference value workbook for &rarr; [StabiliserOperatingDesign.1.xlsx](../../ReferenceValues/Published/StabiliserOperatingDesign.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--StabiliserOperatingDesign:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AdjustableGaugeStabiliser|AdjustableGaugeStabiliser|Adjustable Gauge Stabiliser|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AGS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Also known as Variable Gauge Stabilisers - they are designed to be able to change the gauge of the stabiliser after running in hole.|AdjustableGaugeStabiliser|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserOperatingDesign.1.xlsx; commit SHA 320bdf5f.|2025-04-01T11:20:06+00:00|
-|NonRotating|NonRotating|NonRotating|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|The non-rotating stabilisers have a non-rotating rubber sleeve on the mandrel allowing the sleeve to slide up or down but does not rotate with the mandrel.|NonRotating|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserOperatingDesign.1.xlsx; commit SHA 320bdf5f.|2025-04-01T11:20:06+00:00|
-|Rotating|Rotating|Rotating|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|The stabilisers are integral with the drill sting and and rotate with the drill string.|Rotating|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserOperatingDesign.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
+|AdjustableGaugeStabiliser|AdjustableGaugeStabiliser|Adjustable Gauge Stabiliser|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AGS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Also known as Variable Gauge Stabilisers - they are designed to be able to change the gauge of the stabiliser after running in hole.|AdjustableGaugeStabiliser|False|OSDU|Workbook Published/StabiliserOperatingDesign.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|NonRotating|NonRotating|NonRotating|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|The non-rotating stabilisers have a non-rotating rubber sleeve on the mandrel allowing the sleeve to slide up or down but does not rotate with the mandrel.|NonRotating|False|OSDU|Workbook Published/StabiliserOperatingDesign.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Rotating|Rotating|Rotating|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|The stabilisers are integral with the drill sting and and rotate with the drill string.|Rotating|False|OSDU|Workbook Published/StabiliserOperatingDesign.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

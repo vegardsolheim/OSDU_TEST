@@ -11,7 +11,7 @@ Specifies the position of a connection on a tubular component.
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: WITSML
 * Reference value type, governance model: OPEN
-* Reference value workbook [TubularComponentCXNPosition.1.xlsx](../../ReferenceValues/Authoring/TubularComponentCXNPosition.1.xlsx)
+* Reference value workbook [TubularComponentCXNPosition.1.xlsx](../../ReferenceValues/Published/TubularComponentCXNPosition.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-TubularComponentCXNPosition.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularComponentCXNPosition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponentCXNPosition.1.0.0.json](../../Authoring/reference-data/TubularComponentCXNPosition.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentCXNPosition.1.0.0.json](../../Generated/reference-data/TubularComponentCXNPosition.1.0.0.json)
@@ -140,18 +140,18 @@ Specifies the position of a connection on a tubular component.
 
 # Reference Values for TubularComponentCXNPosition
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [TubularComponentCXNPosition](../../ReferenceValues/Manifests/reference-data/OPEN/TubularComponentCXNPosition.1.json).
-* Link to the reference value workbook for &rarr; [TubularComponentCXNPosition.1.xlsx](../../ReferenceValues/Authoring/TubularComponentCXNPosition.1.xlsx).
+* Link to the reference value workbook for &rarr; [TubularComponentCXNPosition.1.xlsx](../../ReferenceValues/Published/TubularComponentCXNPosition.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularComponentCXNPosition:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Both|Both|Both|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Same Connection type is positioned at both top and bottom of the tubular component|Both|False|Energistics|Tubular.TubularComponentConnection.ConnectionPosition|WITSML V2.1|Workbook ReferenceValues/Authoring/TubularComponentCXNPosition.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|Bottom|Bottom|Bottom|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Connection is position at bottom of the tubular component|Bottom|False|Energistics|Tubular.TubularComponentConnection.ConnectionPosition|WITSML V2.1|Workbook ReferenceValues/Authoring/TubularComponentCXNPosition.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|Top|Top|Top|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Connection is position at top of the tubular component|Top|False|Energistics|Tubular.TubularComponentConnection.ConnectionPosition|WITSML V2.1|Workbook ReferenceValues/Authoring/TubularComponentCXNPosition.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|Unknown|Unknown|Unknown|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Connection position is not known/not recorded|Unknown|False|Energistics|Tubular.TubularComponentConnection.ConnectionPosition|WITSML V2.1|Workbook ReferenceValues/Authoring/TubularComponentCXNPosition.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
+|Both|Both|Both|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Same Connection type is positioned at both top and bottom of the tubular component|Both|False|Energistics|Tubular.TubularComponentConnection.ConnectionPosition|WITSML V2.1|Workbook Published/TubularComponentCXNPosition.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Bottom|Bottom|Bottom|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Connection is position at bottom of the tubular component|Bottom|False|Energistics|Tubular.TubularComponentConnection.ConnectionPosition|WITSML V2.1|Workbook Published/TubularComponentCXNPosition.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Top|Top|Top|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Connection is position at top of the tubular component|Top|False|Energistics|Tubular.TubularComponentConnection.ConnectionPosition|WITSML V2.1|Workbook Published/TubularComponentCXNPosition.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Unknown|Unknown|Unknown|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Connection position is not known/not recorded|Unknown|False|Energistics|Tubular.TubularComponentConnection.ConnectionPosition|WITSML V2.1|Workbook Published/TubularComponentCXNPosition.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

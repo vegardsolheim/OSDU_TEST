@@ -11,7 +11,7 @@ Classification based on Blade Types
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [StabiliserBladeDesignType.1.xlsx](../../ReferenceValues/Authoring/StabiliserBladeDesignType.1.xlsx)
+* Reference value workbook [StabiliserBladeDesignType.1.xlsx](../../ReferenceValues/Published/StabiliserBladeDesignType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-StabiliserBladeDesignType.1.0.0.xlsx](../../Proposals/reference-data/schema-StabiliserBladeDesignType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StabiliserBladeDesignType.1.0.0.json](../../Authoring/reference-data/StabiliserBladeDesignType.1.0.0.json)
 * Link to &rarr; [Generated Schema StabiliserBladeDesignType.1.0.0.json](../../Generated/reference-data/StabiliserBladeDesignType.1.0.0.json)
@@ -140,17 +140,17 @@ Classification based on Blade Types
 
 # Reference Values for StabiliserBladeDesignType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [StabiliserBladeDesignType](../../ReferenceValues/Manifests/reference-data/OPEN/StabiliserBladeDesignType.1.json).
-* Link to the reference value workbook for &rarr; [StabiliserBladeDesignType.1.xlsx](../../ReferenceValues/Authoring/StabiliserBladeDesignType.1.xlsx).
+* Link to the reference value workbook for &rarr; [StabiliserBladeDesignType.1.xlsx](../../ReferenceValues/Published/StabiliserBladeDesignType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--StabiliserBladeDesignType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Melon|Melon|Melon Blade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Design is tapered at both the front and rear of the stabiliser blade|Melon|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserBladeDesignType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|SpiralBlade|SpiralBlade|Spiral Blade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|The spiral blade stabilisers have their blades at an angle rather than being coaxial with the body of the stabiliser.|SpiralBlade|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserBladeDesignType.1.xlsx; commit SHA 88ff7bf2.|2025-04-01T11:29:31+00:00|
-|StraightBlade|StraightBlade|Straight Blade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|The stabilisers have straight vertical blades attached to the mandrel|StraightBlade|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserBladeDesignType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
+|Melon|Melon|Melon Blade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Design is tapered at both the front and rear of the stabiliser blade|Melon|False|OSDU|Workbook Published/StabiliserBladeDesignType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|SpiralBlade|SpiralBlade|Spiral Blade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|The spiral blade stabilisers have their blades at an angle rather than being coaxial with the body of the stabiliser.|SpiralBlade|False|OSDU|Workbook Published/StabiliserBladeDesignType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|StraightBlade|StraightBlade|Straight Blade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|The stabilisers have straight vertical blades attached to the mandrel|StraightBlade|False|OSDU|Workbook Published/StabiliserBladeDesignType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

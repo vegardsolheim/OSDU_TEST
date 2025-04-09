@@ -11,7 +11,7 @@ Non-Productive Time Cause Sub Type. Sub-types are parented by a Cause type and p
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [NPTCauseSubType.1.xlsx](../../ReferenceValues/Authoring/NPTCauseSubType.1.xlsx)
+* Reference value workbook [NPTCauseSubType.1.xlsx](../../ReferenceValues/Published/NPTCauseSubType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NPTCauseSubType.1.0.0.xlsx](../../Proposals/reference-data/schema-NPTCauseSubType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NPTCauseSubType.1.0.0.json](../../Authoring/reference-data/NPTCauseSubType.1.0.0.json)
 * Link to &rarr; [Generated Schema NPTCauseSubType.1.0.0.json](../../Generated/reference-data/NPTCauseSubType.1.0.0.json)
@@ -140,78 +140,78 @@ Non-Productive Time Cause Sub Type. Sub-types are parented by a Cause type and p
 
 # Reference Values for NPTCauseSubType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 64 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [NPTCauseSubType](../../ReferenceValues/Manifests/reference-data/OPEN/NPTCauseSubType.1.json).
-* Link to the reference value workbook for &rarr; [NPTCauseSubType.1.xlsx](../../ReferenceValues/Authoring/NPTCauseSubType.1.xlsx).
+* Link to the reference value workbook for &rarr; [NPTCauseSubType.1.xlsx](../../ReferenceValues/Published/NPTCauseSubType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--NPTCauseSubType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BHCL|BHCL|Borehole Casing/Liner (Operator)|-|Borehole Casing/Liner. Operator responsible.|BHCL|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BHDD|BHDD|Borehole Directional Drilling (Operator)|-|Borehole Directional Drilling. Operator responsible.|BHDD|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BHLCO|BHLCO|Borehole Lower Completion (Operator)|-|Borehole Lower Completion. Operator responsible.|BHLCO|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BHLC|BHLC|Borehole Lost Circulation (Operator)|-|Borehole Lost Circulation. Operator responsible.|BHLC|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BHLG|BHLG|Borehole E/Line CT (Operator)|-|Borehole Electric Line &amp; Coiled Tubing. Operator responsible.|BHLG|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BHMB|BHMB|Borehole Mechanical Borehole Issues (Operator)|-|Borehole Mechanical Borehole Issues. Operator responsible.|BHMB|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BHSP|BHSP|Borehole Stuck Pipe (Operator)|-|Borehole Stuck Pipe. Operator responsible.|BHSP|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BHST|BHST|Borehole Sidetrack due to Fish (Operator)|-|Borehole Sidetrack due to Fish. Operator responsible.|BHST|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BOP|BOP|BOP &amp; Pressure Control Equipment|-|Blowout Preventer &amp; Pressure Control Equipment|BOP|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CLUP|CLUP|Clean-up for Completion|-|Clean-up for Completion|CLUP|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CMTEQP|CMTEQP|Cement Equipment|-|Cement Equipment|CMTEQP|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CMTFS|CMTFS|Cement Flash Set|-|Cement Flash Set|CMTFS|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CMTNP|CMTNP|Cement No Plug|-|Cement No Plug|CMTNP|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CMTSQZ|CMTSQZ|Cement Squeeze|-|Cement Squeeze|CMTSQZ|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CMTTBP|CMTTBP|Cement Tie Back Packer|-|Cement Tie Back Packer|CMTTBP|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|COMP|COMP|Install Completion|-|Install Completion|COMP|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSG|CSG|Casing/Liner/Hanger|-|Casing/Liner/Hanger|CSG|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CV19|CV19|COVID-19|-|COVID-19|CV19|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DB|DB|Drill Bits|-|Drill Bits|DB|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DSS|DSS|Directional (MWD Measurement While Drilling/Gyro)|-|Directional (MWD Measurement While Drilling/Gyro)|DSS|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DST|DST|Directional (Motors/Tools)|-|Directional (Motors/Tools)|DST|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DS|DS|Drillstring / DP, HWDP, DC, Jars|-|Drillstring / DP, HWDP, DC, Jars|DS|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|EVWL|EVWL|Coiled Tubing / Wireline (Evaluation)|-|Coiled Tubing / Wireline (Evaluation)|EVWL|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|LWD|LWD|Logging While Drilling Evaluation (LWD)|-|Logging While Drilling Evaluation (LWD)|LWD|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|MPD|MPD|MPD Equipment/Operations|-|Managed Pressure Drilling Equipment/Operations|MPD|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|MUD|MUD|Mud Related Trouble (Misc)|-|Mud Related Trouble (Misc)|MUD|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|OTHR|OTHR|No Applicable Code|-|No Applicable Code|OTHR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|PERF|PERF|Perforation|-|Perforation|PERF|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|PSFR|PSFR|Production string Formation Related|-|Production string Formation Related|PSFR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|PSGR|PSGR|Production string Geophones Related|-|Production string Geophones Related|PSGR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|PSIR|PSIR|Production string Injection Related|-|Production string Injection Related|PSIR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|PSMR|PSMR|Production string Mechanical Related|-|Production string Mechanical Related|PSMR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|PSWR|PSWR|Production string Well-intervention Related|-|Production string Well-intervention Related|PSWR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|RENT|RENT|Surface Rental Equipment (3rd party)|-|Surface Rental Equipment (3rd party)|RENT|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|RISR|RISR|Riser (Subsea Operations)|-|Riser (Subsea Operations)|RISR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ROV|ROV|ROV Operations|-|Remote Operated Vehicle Operations|ROV|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|SAND|SAND|Sand Control|-|Sand Control|SAND|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|SRWD|SRWD|Steerable Ream While Drilling|-|Steerable Ream While Drilling|SRWD|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|STIM|STIM|Stimulation|-|Stimulation|STIM|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|UR|UR|Under-Reamers|-|Under-Reamers|UR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WC|WC|Well Control|-|Well Control|WC|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOA|WOA|Wait On Incident/Accident|-|Wait On Incident/Accident|WOA|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOCY|WOCY|Wait On Community / Noise Restriction|-|Wait On Community / Noise Restriction|WOCY|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOC|WOC|Wait On Cranes|-|Wait On Cranes|WOC|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOD|WOD|Wait On Decision|-|Wait On Decision|WOD|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOE|WOE|Wait On Equipment/Materials|-|Wait On Equipment/Materials|WOE|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOFM|WOFM|Wait On Force Majeure|-|Wait On Force Majeure|WOFM|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOF|WOF|Wait On Fluid Supply|-|Wait On Fluid Supply|WOF|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOH|WOH|Wait On Helicopter|-|Wait On Helicopter|WOH|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOLG|WOLG|Wait On Transport Logistics -Boat / Helicopter / Truck|-|Wait On Transport Logistics -Boat / Helicopter / Truck|WOLG|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOL|WOL|Wait On Daylight|-|Wait On Daylight|WOL|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOO|WOO|Wait On Other|-|Wait On Other|WOO|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOPF|WOPF|Wait On Platform/Plant/Location Issues|-|Wait On Platform/Plant/Location Issues|WOPF|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOPM|WOPM|Wait On Permit|-|Wait On Permit|WOPM|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOPO|WOPO|Wait On Production Operations|-|Wait On Production Operations|WOPO|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOP|WOP|Wait On Personnel|-|Wait On Personnel|WOP|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOR|WOR|Religious Break|-|Religious Break|WOR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOT|WOT|Wait On Truck|-|Wait On Truck|WOT|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WOW|WOW|Wait On Weather|-|Wait On Weather|WOW|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WSF|WSF|Wellhead (Surface)|-|Wellhead (Surface)|WSF|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WSR|WSR|Completions and Well Interventions Remedial Work|-|Completions and Well Interventions Remedial Work|WSR|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WSS|WSS|Wellhead (Subsea)|-|Wellhead (Subsea)|WSS|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WTEST|WTEST|Well Testing|-|Well Testing|WTEST|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|WU|WU|Rig/Work Unit Misc|-|Rig/Work Unit Misc|WU|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseSubType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
+|BHCL|BHCL|Borehole Casing/Liner (Operator)|-|Borehole Casing/Liner. Operator responsible.|BHCL|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BHDD|BHDD|Borehole Directional Drilling (Operator)|-|Borehole Directional Drilling. Operator responsible.|BHDD|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BHLCO|BHLCO|Borehole Lower Completion (Operator)|-|Borehole Lower Completion. Operator responsible.|BHLCO|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BHLC|BHLC|Borehole Lost Circulation (Operator)|-|Borehole Lost Circulation. Operator responsible.|BHLC|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BHLG|BHLG|Borehole E/Line CT (Operator)|-|Borehole Electric Line &amp; Coiled Tubing. Operator responsible.|BHLG|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BHMB|BHMB|Borehole Mechanical Borehole Issues (Operator)|-|Borehole Mechanical Borehole Issues. Operator responsible.|BHMB|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BHSP|BHSP|Borehole Stuck Pipe (Operator)|-|Borehole Stuck Pipe. Operator responsible.|BHSP|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BHST|BHST|Borehole Sidetrack due to Fish (Operator)|-|Borehole Sidetrack due to Fish. Operator responsible.|BHST|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BOP|BOP|BOP &amp; Pressure Control Equipment|-|Blowout Preventer &amp; Pressure Control Equipment|BOP|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CLUP|CLUP|Clean-up for Completion|-|Clean-up for Completion|CLUP|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CMTEQP|CMTEQP|Cement Equipment|-|Cement Equipment|CMTEQP|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CMTFS|CMTFS|Cement Flash Set|-|Cement Flash Set|CMTFS|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CMTNP|CMTNP|Cement No Plug|-|Cement No Plug|CMTNP|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CMTSQZ|CMTSQZ|Cement Squeeze|-|Cement Squeeze|CMTSQZ|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CMTTBP|CMTTBP|Cement Tie Back Packer|-|Cement Tie Back Packer|CMTTBP|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|COMP|COMP|Install Completion|-|Install Completion|COMP|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSG|CSG|Casing/Liner/Hanger|-|Casing/Liner/Hanger|CSG|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CV19|CV19|COVID-19|-|COVID-19|CV19|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DB|DB|Drill Bits|-|Drill Bits|DB|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DSS|DSS|Directional (MWD Measurement While Drilling/Gyro)|-|Directional (MWD Measurement While Drilling/Gyro)|DSS|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DST|DST|Directional (Motors/Tools)|-|Directional (Motors/Tools)|DST|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DS|DS|Drillstring / DP, HWDP, DC, Jars|-|Drillstring / DP, HWDP, DC, Jars|DS|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|EVWL|EVWL|Coiled Tubing / Wireline (Evaluation)|-|Coiled Tubing / Wireline (Evaluation)|EVWL|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|LWD|LWD|Logging While Drilling Evaluation (LWD)|-|Logging While Drilling Evaluation (LWD)|LWD|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|MPD|MPD|MPD Equipment/Operations|-|Managed Pressure Drilling Equipment/Operations|MPD|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|MUD|MUD|Mud Related Trouble (Misc)|-|Mud Related Trouble (Misc)|MUD|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|OTHR|OTHR|No Applicable Code|-|No Applicable Code|OTHR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PERF|PERF|Perforation|-|Perforation|PERF|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PSFR|PSFR|Production string Formation Related|-|Production string Formation Related|PSFR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PSGR|PSGR|Production string Geophones Related|-|Production string Geophones Related|PSGR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PSIR|PSIR|Production string Injection Related|-|Production string Injection Related|PSIR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PSMR|PSMR|Production string Mechanical Related|-|Production string Mechanical Related|PSMR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PSWR|PSWR|Production string Well-intervention Related|-|Production string Well-intervention Related|PSWR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|RENT|RENT|Surface Rental Equipment (3rd party)|-|Surface Rental Equipment (3rd party)|RENT|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|RISR|RISR|Riser (Subsea Operations)|-|Riser (Subsea Operations)|RISR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ROV|ROV|ROV Operations|-|Remote Operated Vehicle Operations|ROV|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|SAND|SAND|Sand Control|-|Sand Control|SAND|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|SRWD|SRWD|Steerable Ream While Drilling|-|Steerable Ream While Drilling|SRWD|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|STIM|STIM|Stimulation|-|Stimulation|STIM|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|UR|UR|Under-Reamers|-|Under-Reamers|UR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WC|WC|Well Control|-|Well Control|WC|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOA|WOA|Wait On Incident/Accident|-|Wait On Incident/Accident|WOA|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOCY|WOCY|Wait On Community / Noise Restriction|-|Wait On Community / Noise Restriction|WOCY|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOC|WOC|Wait On Cranes|-|Wait On Cranes|WOC|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOD|WOD|Wait On Decision|-|Wait On Decision|WOD|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOE|WOE|Wait On Equipment/Materials|-|Wait On Equipment/Materials|WOE|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOFM|WOFM|Wait On Force Majeure|-|Wait On Force Majeure|WOFM|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOF|WOF|Wait On Fluid Supply|-|Wait On Fluid Supply|WOF|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOH|WOH|Wait On Helicopter|-|Wait On Helicopter|WOH|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOLG|WOLG|Wait On Transport Logistics -Boat / Helicopter / Truck|-|Wait On Transport Logistics -Boat / Helicopter / Truck|WOLG|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOL|WOL|Wait On Daylight|-|Wait On Daylight|WOL|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOO|WOO|Wait On Other|-|Wait On Other|WOO|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOPF|WOPF|Wait On Platform/Plant/Location Issues|-|Wait On Platform/Plant/Location Issues|WOPF|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOPM|WOPM|Wait On Permit|-|Wait On Permit|WOPM|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOPO|WOPO|Wait On Production Operations|-|Wait On Production Operations|WOPO|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOP|WOP|Wait On Personnel|-|Wait On Personnel|WOP|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOR|WOR|Religious Break|-|Religious Break|WOR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOT|WOT|Wait On Truck|-|Wait On Truck|WOT|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WOW|WOW|Wait On Weather|-|Wait On Weather|WOW|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WSF|WSF|Wellhead (Surface)|-|Wellhead (Surface)|WSF|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WSR|WSR|Completions and Well Interventions Remedial Work|-|Completions and Well Interventions Remedial Work|WSR|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WSS|WSS|Wellhead (Subsea)|-|Wellhead (Subsea)|WSS|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WTEST|WTEST|Well Testing|-|Well Testing|WTEST|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WU|WU|Rig/Work Unit Misc|-|Rig/Work Unit Misc|WU|False|OSDU|Workbook Published/NPTCauseSubType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -11,7 +11,7 @@ Jar Type
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: WITSML
 * Reference value type, governance model: OPEN
-* Reference value workbook [JarType.1.xlsx](../../ReferenceValues/Authoring/JarType.1.xlsx)
+* Reference value workbook [JarType.1.xlsx](../../ReferenceValues/Published/JarType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-JarType.1.0.0.xlsx](../../Proposals/reference-data/schema-JarType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema JarType.1.0.0.json](../../Authoring/reference-data/JarType.1.0.0.json)
 * Link to &rarr; [Generated Schema JarType.1.0.0.json](../../Generated/reference-data/JarType.1.0.0.json)
@@ -140,17 +140,17 @@ Jar Type
 
 # Reference Values for JarType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [JarType](../../ReferenceValues/Manifests/reference-data/OPEN/JarType.1.json).
-* Link to the reference value workbook for &rarr; [JarType.1.xlsx](../../ReferenceValues/Authoring/JarType.1.xlsx).
+* Link to the reference value workbook for &rarr; [JarType.1.xlsx](../../ReferenceValues/Published/JarType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--JarType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Hydraulic|Hydraulic|Hydraulic|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Hydraulically activated jar (Pressure force)|Hydraulic|False|Energistics|Tubular.Jar.JarType|v2.1|Workbook ReferenceValues/Authoring/JarType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|HydroMechanical|HydroMechanical|Hydro Mechanical|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Hydro-mechanically activated jar|HydroMechanical|False|Energistics|Tubular.Jar.JarType|v2.1|Workbook ReferenceValues/Authoring/JarType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|Mechanical|Mechanical|Mechanical|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Mechanically activated jar (Axial force)|Mechanical|False|Energistics|Tubular.Jar.JarType|v2.1|Workbook ReferenceValues/Authoring/JarType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
+|Hydraulic|Hydraulic|Hydraulic|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Hydraulically activated jar (Pressure force)|Hydraulic|False|Energistics|Tubular.Jar.JarType|v2.1|Workbook Published/JarType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|HydroMechanical|HydroMechanical|Hydro Mechanical|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Hydro-mechanically activated jar|HydroMechanical|False|Energistics|Tubular.Jar.JarType|v2.1|Workbook Published/JarType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Mechanical|Mechanical|Mechanical|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Mechanically activated jar (Axial force)|Mechanical|False|Energistics|Tubular.Jar.JarType|v2.1|Workbook Published/JarType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

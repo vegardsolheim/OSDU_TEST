@@ -18,7 +18,6 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 * Link to &rarr; [Generated Schema RockSampleAnalysis.1.3.0.json](../../Generated/work-product-component/RockSampleAnalysis.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockSampleAnalysis.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/RockSampleAnalysis.1.3.0.json)
 * Link to &rarr; [Example Record RockSampleAnalysis.1.3.0.json](../../Examples/work-product-component/RockSampleAnalysis.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

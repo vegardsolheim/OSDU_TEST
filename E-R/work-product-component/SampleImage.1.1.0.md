@@ -17,6 +17,7 @@ An image captured of rock or fluid samples or specimens, such as core, sidewall 
 * Link to &rarr; [Generated Schema SampleImage.1.1.0.json](../../Generated/work-product-component/SampleImage.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource SampleImage.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SampleImage.1.1.0.json)
 * Link to &rarr; [Example Record SampleImage.1.1.0.json](../../Examples/work-product-component/SampleImage.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Rock Image, Kentish Knock South 1](../../Examples/WorkedExamples/RockImage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -11,7 +11,7 @@ Non-Productive Time Investigation Status Type
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [NPTInvestigationStatusType.1.xlsx](../../ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx)
+* Reference value workbook [NPTInvestigationStatusType.1.xlsx](../../ReferenceValues/Published/NPTInvestigationStatusType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NPTInvestigationStatusType.1.0.0.xlsx](../../Proposals/reference-data/schema-NPTInvestigationStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NPTInvestigationStatusType.1.0.0.json](../../Authoring/reference-data/NPTInvestigationStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema NPTInvestigationStatusType.1.0.0.json](../../Generated/reference-data/NPTInvestigationStatusType.1.0.0.json)
@@ -140,19 +140,19 @@ Non-Productive Time Investigation Status Type
 
 # Reference Values for NPTInvestigationStatusType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [NPTInvestigationStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/NPTInvestigationStatusType.1.json).
-* Link to the reference value workbook for &rarr; [NPTInvestigationStatusType.1.xlsx](../../ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx).
+* Link to the reference value workbook for &rarr; [NPTInvestigationStatusType.1.xlsx](../../ReferenceValues/Published/NPTInvestigationStatusType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--NPTInvestigationStatusType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|C|C|Closed|-|Closed (Investigation not performed)|C|False|OSDU|Workbook ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx; commit SHA aae07c97.|2025-04-02T07:47:09+00:00|
-|IC|IC|Investigation Closed|-|Investigation Closed|IC|False|OSDU|Workbook ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|IW|IW|Investigation Waived|-|Investigation Waived|IW|False|OSDU|Workbook ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|O|O|Open|-|Open (awaiting Investigation)|O|False|OSDU|Workbook ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|UI|UI|Under Investigation|-|Under Investigation|UI|False|OSDU|Workbook ReferenceValues/Authoring/NPTInvestigationStatusType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
+|C|C|Closed|-|Closed (Investigation not performed)|C|False|OSDU|Workbook Published/NPTInvestigationStatusType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|IC|IC|Investigation Closed|-|Investigation Closed|IC|False|OSDU|Workbook Published/NPTInvestigationStatusType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|IW|IW|Investigation Waived|-|Investigation Waived|IW|False|OSDU|Workbook Published/NPTInvestigationStatusType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|O|O|Open|-|Open (awaiting Investigation)|O|False|OSDU|Workbook Published/NPTInvestigationStatusType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|UI|UI|Under Investigation|-|Under Investigation|UI|False|OSDU|Workbook Published/NPTInvestigationStatusType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

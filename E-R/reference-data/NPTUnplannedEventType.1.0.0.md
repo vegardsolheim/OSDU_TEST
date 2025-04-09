@@ -11,7 +11,7 @@ Non-Productive Time Unplanned Event Type - Equipment Failure causing NPT, non-Eq
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [NPTUnplannedEventType.1.xlsx](../../ReferenceValues/Authoring/NPTUnplannedEventType.1.xlsx)
+* Reference value workbook [NPTUnplannedEventType.1.xlsx](../../ReferenceValues/Published/NPTUnplannedEventType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NPTUnplannedEventType.1.0.0.xlsx](../../Proposals/reference-data/schema-NPTUnplannedEventType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NPTUnplannedEventType.1.0.0.json](../../Authoring/reference-data/NPTUnplannedEventType.1.0.0.json)
 * Link to &rarr; [Generated Schema NPTUnplannedEventType.1.0.0.json](../../Generated/reference-data/NPTUnplannedEventType.1.0.0.json)
@@ -140,17 +140,17 @@ Non-Productive Time Unplanned Event Type - Equipment Failure causing NPT, non-Eq
 
 # Reference Values for NPTUnplannedEventType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [NPTUnplannedEventType](../../ReferenceValues/Manifests/reference-data/OPEN/NPTUnplannedEventType.1.json).
-* Link to the reference value workbook for &rarr; [NPTUnplannedEventType.1.xlsx](../../ReferenceValues/Authoring/NPTUnplannedEventType.1.xlsx).
+* Link to the reference value workbook for &rarr; [NPTUnplannedEventType.1.xlsx](../../ReferenceValues/Published/NPTUnplannedEventType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--NPTUnplannedEventType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|EN|EN|NPT with Equipment Failure|-|Non-Productive Time caused by an Equipment Failure|EN|False|OSDU|Workbook ReferenceValues/Authoring/NPTUnplannedEventType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|E|E|Equipment Failure only|-|Equipment Failure only (not NPT)|E|False|OSDU|Workbook ReferenceValues/Authoring/NPTUnplannedEventType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|N|N|NPT without Equipment Failure|-|Non-Productive Time not caused by an Equipment Failure|N|False|OSDU|Workbook ReferenceValues/Authoring/NPTUnplannedEventType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
+|EN|EN|NPT with Equipment Failure|-|Non-Productive Time caused by an Equipment Failure|EN|False|OSDU|Workbook Published/NPTUnplannedEventType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|E|E|Equipment Failure only|-|Equipment Failure only (not NPT)|E|False|OSDU|Workbook Published/NPTUnplannedEventType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|N|N|NPT without Equipment Failure|-|Non-Productive Time not caused by an Equipment Failure|N|False|OSDU|Workbook Published/NPTUnplannedEventType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

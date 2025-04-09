@@ -11,7 +11,7 @@ Classification based on stabiliser type
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [StabiliserType.1.xlsx](../../ReferenceValues/Authoring/StabiliserType.1.xlsx)
+* Reference value workbook [StabiliserType.1.xlsx](../../ReferenceValues/Published/StabiliserType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-StabiliserType.1.0.0.xlsx](../../Proposals/reference-data/schema-StabiliserType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StabiliserType.1.0.0.json](../../Authoring/reference-data/StabiliserType.1.0.0.json)
 * Link to &rarr; [Generated Schema StabiliserType.1.0.0.json](../../Generated/reference-data/StabiliserType.1.0.0.json)
@@ -140,17 +140,17 @@ Classification based on stabiliser type
 
 # Reference Values for StabiliserType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [StabiliserType](../../ReferenceValues/Manifests/reference-data/OPEN/StabiliserType.1.json).
-* Link to the reference value workbook for &rarr; [StabiliserType.1.xlsx](../../ReferenceValues/Authoring/StabiliserType.1.xlsx).
+* Link to the reference value workbook for &rarr; [StabiliserType.1.xlsx](../../ReferenceValues/Published/StabiliserType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--StabiliserType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|IntegralBladeStabilizer|IntegralBladeStabilizer|IntegralBlade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"IBS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|In an integral blade stabiliser, the blades are cut out of a single piece of metal and an integral part of the body.|IntegralBladeStabilizer|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserType.1.xlsx; commit SHA 320bdf5f.|2025-04-01T11:20:06+00:00|
-|ReplaceableSleeveStabilizer|ReplaceableSleeveStabilizer|ReplaceableSleeve|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|A replaceable sleeve stabiliser has a threaded mandrel and a bladed sleeve screwed on the body.|ReplaceableSleeveStabilizer|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|WeldedBladeStabilizer|WeldedBladeStabilizer|WeldedBlade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|In a welded blade stabiliser, three or more hard - faced blades are welded on the to the stabiliser body.|WeldedBladeStabilizer|False|OSDU|Workbook ReferenceValues/Authoring/StabiliserType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
+|IntegralBladeStabilizer|IntegralBladeStabilizer|IntegralBlade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"IBS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|In an integral blade stabiliser, the blades are cut out of a single piece of metal and an integral part of the body.|IntegralBladeStabilizer|False|OSDU|Workbook Published/StabiliserType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ReplaceableSleeveStabilizer|ReplaceableSleeveStabilizer|ReplaceableSleeve|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|A replaceable sleeve stabiliser has a threaded mandrel and a bladed sleeve screwed on the body.|ReplaceableSleeveStabilizer|False|OSDU|Workbook Published/StabiliserType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|WeldedBladeStabilizer|WeldedBladeStabilizer|WeldedBlade|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|In a welded blade stabiliser, three or more hard - faced blades are welded on the to the stabiliser body.|WeldedBladeStabilizer|False|OSDU|Workbook Published/StabiliserType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

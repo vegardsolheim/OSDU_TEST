@@ -11,7 +11,7 @@ Non-Productive Time Equipment Type - types of Rig/Work Unit, other Surface and D
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [NPTEquipmentType.1.xlsx](../../ReferenceValues/Authoring/NPTEquipmentType.1.xlsx)
+* Reference value workbook [NPTEquipmentType.1.xlsx](../../ReferenceValues/Published/NPTEquipmentType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NPTEquipmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-NPTEquipmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NPTEquipmentType.1.0.0.json](../../Authoring/reference-data/NPTEquipmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema NPTEquipmentType.1.0.0.json](../../Generated/reference-data/NPTEquipmentType.1.0.0.json)
@@ -140,114 +140,114 @@ Non-Productive Time Equipment Type - types of Rig/Work Unit, other Surface and D
 
 # Reference Values for NPTEquipmentType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 218 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [NPTEquipmentType](../../ReferenceValues/Manifests/reference-data/OPEN/NPTEquipmentType.1.json).
-* Link to the reference value workbook for &rarr; [NPTEquipmentType.1.xlsx](../../ReferenceValues/Authoring/NPTEquipmentType.1.xlsx).
+* Link to the reference value workbook for &rarr; [NPTEquipmentType.1.xlsx](../../ReferenceValues/Published/NPTEquipmentType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--NPTEquipmentType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ACID|ACID|Acid/Stim Unit|-|Acid/Stim Unit|ACID|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ACS|ACS|Anti Collision System|-|Anti Collision System|ACS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|AIRS|AIRS|Air Winch/Supply|-|Air Winch/Supply|AIRS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ANWNC|ANWNC|Anchor Winch|-|Anchor Winch|ANWNC|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ASV|ASV|Annular Safety Valve|-|Annular Safety Valve|ASV|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BAS|BAS|Ballasting System|-|Ballasting System|BAS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BCE|BCE|BOP Surface Controls Equipment|-|Blowout Preventer Surface Controls Equipment|BCE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BELL|BELL|Bell Nipple/Flowline|-|Bell Nipple/Flowline|BELL|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BIT|BIT|Bits|-|Bits|BIT|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BONN|BONN|BOP Ram-type, Bonnets/Doors|-|Blowout Preventer Ram-type, Bonnets/Doors|BONN|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BOPCT|BOPCT|BOP Recertification|-|Blowout Preventer Recertification|BOPCT|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BOPSS|BOPSS|BOP Subsurface|-|Blowout Preventer Subsurface|BOPSS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BOP|BOP|BOP Surface|-|Blowout Preventer Surface|BOP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BPL|BPL|Bridge Plug Casing/Tubing|-|Bridge Plug Casing/Tubing|BPL|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BTS|BTS|Bulk Transfer System|-|Bulk Transfer System|BTS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BTT|BTT|BOP Running/Test Tool|-|Blowout Preventer Running/Test Tool|BTT|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|BWH|BWH|BOP/Wellhead Interface|-|Blowout Preventer/Wellhead Interface|BWH|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CDSE|CDSE|DrillCollar Slips/Elevator/Clamp|-|DrillCollar Slips/Elevator/Clamp|CDSE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CEEX|CEEX|Cementation|-|Cementation|CEEX|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CEMHD|CEMHD|Cement Head|-|Cement Head|CEMHD|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CEMST|CEMST|Cement Stage Tool|-|Cement Stage Tool|CEMST|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CEM|CEM|Cement Unit|-|Cement Unit|CEM|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CEP|CEP|Cement Plugs|-|Cement Plugs|CEP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CEQ|CEQ|Cementation Equipment|-|Cementation Equipment|CEQ|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CESTNG|CESTNG|Cement Stinger|-|Cement Stinger|CESTNG|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CHK|CHK|Chicksan|-|Chicksan Line/Equipment|CHK|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CHOKE|CHOKE|Choke/Kill Manifold|-|Choke/Kill Manifold|CHOKE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CIRHD|CIRHD|Circ Head/Device|-|Circ Head/Device|CIRHD|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CONCK|CONCK|C &amp; K Mini-connectors|-|Choke &amp; Kill Mini-Connectors|CONCK|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CONDDRV|CONDDRV|Conductor Driving Equipment|-|Conductor Driving Equipment|CONDDRV|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|COND|COND|Conductor|-|Conductor|COND|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CONRP|CONRP|BOP/LMRP Connector|-|Blowout Preventer/Lower Marine Riser Package Connector|CONRP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|COREBITS|COREBITS|Coring Bits|-|Coring Bits|COREBITS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CORE|CORE|Coring Equipment|-|Coring Equipment|CORE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CPACC|CPACC|Completion Accessory|-|Completion Accessory|CPACC|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CPDHG|CPDHG|Completion Down hole gauges|-|Completion Downhole Gauges|CPDHG|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CPIT|CPIT|Completion GLM/SSD/Nipples|-|Completion Gaslift Mandrel/Sliding Side Door/Nipples|CPIT|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CPPCKR|CPPCKR|Completion Packers|-|Completion Packers|CPPCKR|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CPSSSVT|CPSSSVT|Completion SSSV Tbg retrv|-|Completion SSSV Tbg retrievable|CPSSSVT|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA aae07c97.|2025-04-02T07:47:09+00:00|
-|CPSSSVW|CPSSSVW|Completion SSSV W/L retrv|-|Completion SSSV Wireline retrievable|CPSSSVW|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CPTS|CPTS|Production Test String|-|Production Test String|CPTS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CRANE|CRANE|Cranes|-|Cranes|CRANE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CRIP|CRIP|CRI Pump|-|Cuttings Re-injection Pump|CRIP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CRI|CRI|CRI/Auger Cutting System|-|Cuttings Re-injection/Auger Cutting System|CRI|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CRWN|CRWN|Crown Block|-|Crown Block|CRWN|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSACC|CSACC|Casing Accessory|-|Casing Accessory|CSACC|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSCRP|CSCRP|Casing Scraper|-|Casing Scraper|CSCRP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSCTR|CSCTR|Casing Cutter|-|Casing Cutter|CSCTR|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSFSH|CSFSH|Casing Fishing Eqp|-|Casing Fishing Equipment|CSFSH|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSHNDL|CSHNDL|Casing Handling Equipment|-|Casing Handling Equipment|CSHNDL|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSNGP|CSNGP|Casing Pups|-|Casing Pups|CSNGP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSNG|CSNG|Casing|-|Casing|CSNG|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CSPWR|CSPWR|Casing Power Tong/Assy|-|Casing Power Tong/Assy|CSPWR|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CTDHL|CTDHL|Coil Tubing Downhole Equipment|-|Coil Tubing Downhole Equipment|CTDHL|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CTML|CTML|Coil Milling Tools|-|Coil Milling Tools|CTML|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CTRLE|CTRLE|BOP Subsea Controls Electric|-|Blowout Preventer Subsea Controls Electric|CTRLE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CTRLH|CTRLH|BOP Subsea Controls Hydraulic|-|Blowout Preventer Subsea Controls Hydraulic|CTRLH|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CTRLS|CTRLS|BOP Secondary Controls|-|Blowout Preventer Secondary Controls|CTRLS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CTSUR|CTSUR|Coil Tubing Surface Equipment|-|Coil Tubing Surface Equipment|CTSUR|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DC|DC|Drill Collar|-|Drill Collar|DC|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DEAD|DEAD|Deadline Anchor|-|Deadline Anchor|DEAD|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DIRSF|DIRSF|Directional Drill Surface Equip|-|Directional Drill Surface Equip|DIRSF|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DIR|DIR|Directional Drilling Eqt exc MWD|-|Directional Drilling Eqt exc MWD|DIR|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DIVCC|DIVCC|Diverter/Slipjoint controls|-|Diverter/Slipjoint controls|DIVCC|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DIV|DIV|Diverter (incl. Slipjoint)|-|Diverter (incl. Slipjoint)|DIV|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DLCI|DLCI|Drill Console/Instrumentation|-|Drill Console/Instrumentation|DLCI|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DL|DL|Drill Line/Cutter/Guide/Clamp|-|Drill Line/Cutter/Guide/Clamp|DL|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DPE|DPE|Dynamic Positioning Equipment|-|Dynamic Positioning Equipment|DPE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DPSE|DPSE|Drill Pipe Slips/Elevator|-|Drill Pipe Slips/Elevator|DPSE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DP|DP|Drill Pipe|-|Drill Pipe|DP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DSAC|DSAC|Drillstring Accessory|-|Drillstring Accessory|DSAC|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DVEROV|DVEROV|Diving / ROV|-|Diving / Remote Operated Vehicle|DVEROV|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DVE|DVE|Diving Equipment|-|Diving Equipment|DVE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DWRK|DWRK|Draw Works|-|Draw Works|DWRK|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELBR|ELBR|Elmago/Aux/Water Brake|-|Elmago/Aux/Water Brake|ELBR|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELCAB|ELCAB|Elect Wireline Cable|-|Elect Wireline Cable|ELCAB|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELCSH|ELCSH|Elect W/line Cased Hole Tool|-|Elect W/line Cased Hole Tool|ELCSH|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELDPL|ELDPL|Elect W/line DP Conv.Logging|-|Elect W/line DP Conv.Logging|ELDPL|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELFST|ELFST|Elect W/line Form Sample Test Tl|-|Elect W/line Form Sample Test Tl|ELFST|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELOHT|ELOHT|Elect W/line Open Hole Tool|-|Elect W/line Open Hole Tool|ELOHT|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELPPS|ELPPS|Elect W/L Pipe recv/Plug set|-|Elect W/L Pipe recv/Plug set|ELPPS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELPRF|ELPRF|Elect W/line Perforating Equip|-|Elect W/line Perforating Equip|ELPRF|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELSLG|ELSLG|Elect W/L Seismic Logging|-|Elect W/L Seismic Logging|ELSLG|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ELSRF|ELSRF|Elect W/L Surface Equipment|-|Elect W/L Surface Equipment|ELSRF|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ESP|ESP|ESP|-|Electric Submersible Pump|ESP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|EXPS|EXPS|Expandable Pipe/ESS|-|Expandable Pipe/Expandable Sand Screen|EXPS|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|FBLDR|FBLDR|Frac Blender|-|Frac Blender|FBLDR|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|FISH|FISH|Fishing Tool|-|Fishing Tool|FISH|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|FOTHR|FOTHR|Frac - Other Equipment|-|Frac - Other Equipment|FOTHR|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|FPMP|FPMP|Frac Pump|-|Frac Pump|FPMP|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|FSV|FSV|BOP Fail Safe Valves|-|Blowout Preventer Fail Safe Valves|FSV|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|FTBLT|FTBLT|Frac T-Belt|-|Frac T-Belt|FTBLT|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|GATEVLV|GATEVLV|Wellhead Gate Valves|-|Wellhead Gate Valves|GATEVLV|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|GEL|GEL|General Rig Elec System|-|General Rig Elec System|GEL|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|GHT|GHT|General Handling Tool|-|General Handling Tool|GHT|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|GRE|GRE|General Rig Surface Equipment|-|General Rig Surface Equipment|GRE|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|GTW|GTW|Guidewire/Tautwire|-|Guidewire/Tautwire|GTW|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|GYRTL|GYRTL|Gyro Tool/Cased Hole|-|Gyro Tool/Cased Hole|GYRTL|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|HEC|HEC|Heave Compensator|-|Heave Compensator|HEC|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|HOBN|HOBN|Hole Opener/Bull Nose|-|Hole Opener/Bull Nose|HOBN|False|OSDU|Workbook ReferenceValues/Authoring/NPTEquipmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
+|ACID|ACID|Acid/Stim Unit|-|Acid/Stim Unit|ACID|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ACS|ACS|Anti Collision System|-|Anti Collision System|ACS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|AIRS|AIRS|Air Winch/Supply|-|Air Winch/Supply|AIRS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ANWNC|ANWNC|Anchor Winch|-|Anchor Winch|ANWNC|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ASV|ASV|Annular Safety Valve|-|Annular Safety Valve|ASV|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BAS|BAS|Ballasting System|-|Ballasting System|BAS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BCE|BCE|BOP Surface Controls Equipment|-|Blowout Preventer Surface Controls Equipment|BCE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BELL|BELL|Bell Nipple/Flowline|-|Bell Nipple/Flowline|BELL|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BIT|BIT|Bits|-|Bits|BIT|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BONN|BONN|BOP Ram-type, Bonnets/Doors|-|Blowout Preventer Ram-type, Bonnets/Doors|BONN|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BOPCT|BOPCT|BOP Recertification|-|Blowout Preventer Recertification|BOPCT|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BOPSS|BOPSS|BOP Subsurface|-|Blowout Preventer Subsurface|BOPSS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BOP|BOP|BOP Surface|-|Blowout Preventer Surface|BOP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BPL|BPL|Bridge Plug Casing/Tubing|-|Bridge Plug Casing/Tubing|BPL|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BTS|BTS|Bulk Transfer System|-|Bulk Transfer System|BTS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BTT|BTT|BOP Running/Test Tool|-|Blowout Preventer Running/Test Tool|BTT|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|BWH|BWH|BOP/Wellhead Interface|-|Blowout Preventer/Wellhead Interface|BWH|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CDSE|CDSE|DrillCollar Slips/Elevator/Clamp|-|DrillCollar Slips/Elevator/Clamp|CDSE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CEEX|CEEX|Cementation|-|Cementation|CEEX|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CEMHD|CEMHD|Cement Head|-|Cement Head|CEMHD|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CEMST|CEMST|Cement Stage Tool|-|Cement Stage Tool|CEMST|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CEM|CEM|Cement Unit|-|Cement Unit|CEM|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CEP|CEP|Cement Plugs|-|Cement Plugs|CEP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CEQ|CEQ|Cementation Equipment|-|Cementation Equipment|CEQ|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CESTNG|CESTNG|Cement Stinger|-|Cement Stinger|CESTNG|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CHK|CHK|Chicksan|-|Chicksan Line/Equipment|CHK|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CHOKE|CHOKE|Choke/Kill Manifold|-|Choke/Kill Manifold|CHOKE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CIRHD|CIRHD|Circ Head/Device|-|Circ Head/Device|CIRHD|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CONCK|CONCK|C &amp; K Mini-connectors|-|Choke &amp; Kill Mini-Connectors|CONCK|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CONDDRV|CONDDRV|Conductor Driving Equipment|-|Conductor Driving Equipment|CONDDRV|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|COND|COND|Conductor|-|Conductor|COND|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CONRP|CONRP|BOP/LMRP Connector|-|Blowout Preventer/Lower Marine Riser Package Connector|CONRP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|COREBITS|COREBITS|Coring Bits|-|Coring Bits|COREBITS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CORE|CORE|Coring Equipment|-|Coring Equipment|CORE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CPACC|CPACC|Completion Accessory|-|Completion Accessory|CPACC|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CPDHG|CPDHG|Completion Down hole gauges|-|Completion Downhole Gauges|CPDHG|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CPIT|CPIT|Completion GLM/SSD/Nipples|-|Completion Gaslift Mandrel/Sliding Side Door/Nipples|CPIT|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CPPCKR|CPPCKR|Completion Packers|-|Completion Packers|CPPCKR|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CPSSSVT|CPSSSVT|Completion SSSV Tbg retrv|-|Completion SSSV Tbg retrievable|CPSSSVT|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CPSSSVW|CPSSSVW|Completion SSSV W/L retrv|-|Completion SSSV Wireline retrievable|CPSSSVW|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CPTS|CPTS|Production Test String|-|Production Test String|CPTS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CRANE|CRANE|Cranes|-|Cranes|CRANE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CRIP|CRIP|CRI Pump|-|Cuttings Re-injection Pump|CRIP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CRI|CRI|CRI/Auger Cutting System|-|Cuttings Re-injection/Auger Cutting System|CRI|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CRWN|CRWN|Crown Block|-|Crown Block|CRWN|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSACC|CSACC|Casing Accessory|-|Casing Accessory|CSACC|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSCRP|CSCRP|Casing Scraper|-|Casing Scraper|CSCRP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSCTR|CSCTR|Casing Cutter|-|Casing Cutter|CSCTR|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSFSH|CSFSH|Casing Fishing Eqp|-|Casing Fishing Equipment|CSFSH|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSHNDL|CSHNDL|Casing Handling Equipment|-|Casing Handling Equipment|CSHNDL|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSNGP|CSNGP|Casing Pups|-|Casing Pups|CSNGP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSNG|CSNG|Casing|-|Casing|CSNG|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CSPWR|CSPWR|Casing Power Tong/Assy|-|Casing Power Tong/Assy|CSPWR|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CTDHL|CTDHL|Coil Tubing Downhole Equipment|-|Coil Tubing Downhole Equipment|CTDHL|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CTML|CTML|Coil Milling Tools|-|Coil Milling Tools|CTML|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CTRLE|CTRLE|BOP Subsea Controls Electric|-|Blowout Preventer Subsea Controls Electric|CTRLE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CTRLH|CTRLH|BOP Subsea Controls Hydraulic|-|Blowout Preventer Subsea Controls Hydraulic|CTRLH|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CTRLS|CTRLS|BOP Secondary Controls|-|Blowout Preventer Secondary Controls|CTRLS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CTSUR|CTSUR|Coil Tubing Surface Equipment|-|Coil Tubing Surface Equipment|CTSUR|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DC|DC|Drill Collar|-|Drill Collar|DC|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DEAD|DEAD|Deadline Anchor|-|Deadline Anchor|DEAD|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DIRSF|DIRSF|Directional Drill Surface Equip|-|Directional Drill Surface Equip|DIRSF|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DIR|DIR|Directional Drilling Eqt exc MWD|-|Directional Drilling Eqt exc MWD|DIR|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DIVCC|DIVCC|Diverter/Slipjoint controls|-|Diverter/Slipjoint controls|DIVCC|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DIV|DIV|Diverter (incl. Slipjoint)|-|Diverter (incl. Slipjoint)|DIV|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DLCI|DLCI|Drill Console/Instrumentation|-|Drill Console/Instrumentation|DLCI|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DL|DL|Drill Line/Cutter/Guide/Clamp|-|Drill Line/Cutter/Guide/Clamp|DL|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DPE|DPE|Dynamic Positioning Equipment|-|Dynamic Positioning Equipment|DPE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DPSE|DPSE|Drill Pipe Slips/Elevator|-|Drill Pipe Slips/Elevator|DPSE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DP|DP|Drill Pipe|-|Drill Pipe|DP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DSAC|DSAC|Drillstring Accessory|-|Drillstring Accessory|DSAC|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DVEROV|DVEROV|Diving / ROV|-|Diving / Remote Operated Vehicle|DVEROV|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DVE|DVE|Diving Equipment|-|Diving Equipment|DVE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DWRK|DWRK|Draw Works|-|Draw Works|DWRK|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELBR|ELBR|Elmago/Aux/Water Brake|-|Elmago/Aux/Water Brake|ELBR|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELCAB|ELCAB|Elect Wireline Cable|-|Elect Wireline Cable|ELCAB|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELCSH|ELCSH|Elect W/line Cased Hole Tool|-|Elect W/line Cased Hole Tool|ELCSH|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELDPL|ELDPL|Elect W/line DP Conv.Logging|-|Elect W/line DP Conv.Logging|ELDPL|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELFST|ELFST|Elect W/line Form Sample Test Tl|-|Elect W/line Form Sample Test Tl|ELFST|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELOHT|ELOHT|Elect W/line Open Hole Tool|-|Elect W/line Open Hole Tool|ELOHT|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELPPS|ELPPS|Elect W/L Pipe recv/Plug set|-|Elect W/L Pipe recv/Plug set|ELPPS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELPRF|ELPRF|Elect W/line Perforating Equip|-|Elect W/line Perforating Equip|ELPRF|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELSLG|ELSLG|Elect W/L Seismic Logging|-|Elect W/L Seismic Logging|ELSLG|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ELSRF|ELSRF|Elect W/L Surface Equipment|-|Elect W/L Surface Equipment|ELSRF|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ESP|ESP|ESP|-|Electric Submersible Pump|ESP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|EXPS|EXPS|Expandable Pipe/ESS|-|Expandable Pipe/Expandable Sand Screen|EXPS|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|FBLDR|FBLDR|Frac Blender|-|Frac Blender|FBLDR|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|FISH|FISH|Fishing Tool|-|Fishing Tool|FISH|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|FOTHR|FOTHR|Frac - Other Equipment|-|Frac - Other Equipment|FOTHR|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|FPMP|FPMP|Frac Pump|-|Frac Pump|FPMP|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|FSV|FSV|BOP Fail Safe Valves|-|Blowout Preventer Fail Safe Valves|FSV|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|FTBLT|FTBLT|Frac T-Belt|-|Frac T-Belt|FTBLT|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|GATEVLV|GATEVLV|Wellhead Gate Valves|-|Wellhead Gate Valves|GATEVLV|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|GEL|GEL|General Rig Elec System|-|General Rig Elec System|GEL|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|GHT|GHT|General Handling Tool|-|General Handling Tool|GHT|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|GRE|GRE|General Rig Surface Equipment|-|General Rig Surface Equipment|GRE|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|GTW|GTW|Guidewire/Tautwire|-|Guidewire/Tautwire|GTW|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|GYRTL|GYRTL|Gyro Tool/Cased Hole|-|Gyro Tool/Cased Hole|GYRTL|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|HEC|HEC|Heave Compensator|-|Heave Compensator|HEC|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|HOBN|HOBN|Hole Opener/Bull Nose|-|Hole Opener/Bull Nose|HOBN|False|OSDU|Workbook Published/NPTEquipmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

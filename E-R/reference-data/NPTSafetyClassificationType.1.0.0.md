@@ -11,7 +11,7 @@ Non-Productive Time Safety Classification Type
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [NPTSafetyClassificationType.1.xlsx](../../ReferenceValues/Authoring/NPTSafetyClassificationType.1.xlsx)
+* Reference value workbook [NPTSafetyClassificationType.1.xlsx](../../ReferenceValues/Published/NPTSafetyClassificationType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NPTSafetyClassificationType.1.0.0.xlsx](../../Proposals/reference-data/schema-NPTSafetyClassificationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NPTSafetyClassificationType.1.0.0.json](../../Authoring/reference-data/NPTSafetyClassificationType.1.0.0.json)
 * Link to &rarr; [Generated Schema NPTSafetyClassificationType.1.0.0.json](../../Generated/reference-data/NPTSafetyClassificationType.1.0.0.json)
@@ -140,17 +140,17 @@ Non-Productive Time Safety Classification Type
 
 # Reference Values for NPTSafetyClassificationType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [NPTSafetyClassificationType](../../ReferenceValues/Manifests/reference-data/OPEN/NPTSafetyClassificationType.1.json).
-* Link to the reference value workbook for &rarr; [NPTSafetyClassificationType.1.xlsx](../../ReferenceValues/Authoring/NPTSafetyClassificationType.1.xlsx).
+* Link to the reference value workbook for &rarr; [NPTSafetyClassificationType.1.xlsx](../../ReferenceValues/Published/NPTSafetyClassificationType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--NPTSafetyClassificationType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|HPPSI|HPPSI|HIPO + PSI|-|HIPO + PSI|HPPSI|False|OSDU|Workbook ReferenceValues/Authoring/NPTSafetyClassificationType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|HP|HP|High Potential|-|High Potential for Process Safety incident|HP|False|OSDU|Workbook ReferenceValues/Authoring/NPTSafetyClassificationType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|PSI|PSI|Process Safety Incident|-|Process Safety Incident occurred|PSI|False|OSDU|Workbook ReferenceValues/Authoring/NPTSafetyClassificationType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
+|HPPSI|HPPSI|HIPO + PSI|-|High Potential for Process Safety incident and Process Safety Incident occurred|HPPSI|False|OSDU|Workbook ReferenceValues/Published/NPTSafetyClassificationType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|HP|HP|High Potential|-|High Potential for Process Safety incident|HP|False|OSDU|Workbook Published/NPTSafetyClassificationType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PSI|PSI|Process Safety Incident|-|Process Safety Incident occurred|PSI|False|OSDU|Workbook Published/NPTSafetyClassificationType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

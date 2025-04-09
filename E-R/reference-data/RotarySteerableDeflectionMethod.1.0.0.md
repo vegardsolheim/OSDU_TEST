@@ -11,7 +11,7 @@ Method used by the RSS to direct the deviation of the trajectory: point the bit 
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: WITSML
 * Reference value type, governance model: OPEN
-* Reference value workbook [RotarySteerableDeflectionMethod.1.xlsx](../../ReferenceValues/Authoring/RotarySteerableDeflectionMethod.1.xlsx)
+* Reference value workbook [RotarySteerableDeflectionMethod.1.xlsx](../../ReferenceValues/Published/RotarySteerableDeflectionMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-RotarySteerableDeflectionMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-RotarySteerableDeflectionMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RotarySteerableDeflectionMethod.1.0.0.json](../../Authoring/reference-data/RotarySteerableDeflectionMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema RotarySteerableDeflectionMethod.1.0.0.json](../../Generated/reference-data/RotarySteerableDeflectionMethod.1.0.0.json)
@@ -140,17 +140,17 @@ Method used by the RSS to direct the deviation of the trajectory: point the bit 
 
 # Reference Values for RotarySteerableDeflectionMethod
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [RotarySteerableDeflectionMethod](../../ReferenceValues/Manifests/reference-data/OPEN/RotarySteerableDeflectionMethod.1.json).
-* Link to the reference value workbook for &rarr; [RotarySteerableDeflectionMethod.1.xlsx](../../ReferenceValues/Authoring/RotarySteerableDeflectionMethod.1.xlsx).
+* Link to the reference value workbook for &rarr; [RotarySteerableDeflectionMethod.1.xlsx](../../ReferenceValues/Published/RotarySteerableDeflectionMethod.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RotarySteerableDeflectionMethod:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Hybrid|Hybrid|Hybrid|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Rotary steerable system that changes the trajectory of a wellbore using both point-the-bit and push-the-bit methods.|Hybrid|False|Energistics|Tubular.RotarySteerableTool.RotarySteerableDeflectionMethod|WITSML v2.1|Workbook ReferenceValues/Authoring/RotarySteerableDeflectionMethod.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|PointBit|PointBit|Point Bit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Rotary steerable system that changes the trajectory of a wellbore by tilting the bit to point it in the desired direction.|PointBit|False|Energistics|Tubular.RotarySteerableTool.RotarySteerableDeflectionMethod|WITSML v2.1|Workbook ReferenceValues/Authoring/RotarySteerableDeflectionMethod.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|PushBit|PushBit|Push Bit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Rotary steerable system that changes the trajectory of a wellbore by inducing a side force to push the bit in the desired direction.|PushBit|False|Energistics|Tubular.RotarySteerableTool.RotarySteerableDeflectionMethod|WITSML v2.1|Workbook ReferenceValues/Authoring/RotarySteerableDeflectionMethod.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
+|Hybrid|Hybrid|Hybrid|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Rotary steerable system that changes the trajectory of a wellbore using both point-the-bit and push-the-bit methods.|Hybrid|False|Energistics|Tubular.RotarySteerableTool.RotarySteerableDeflectionMethod|WITSML v2.1|Workbook Published/RotarySteerableDeflectionMethod.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PointBit|PointBit|Point Bit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Rotary steerable system that changes the trajectory of a wellbore by tilting the bit to point it in the desired direction.|PointBit|False|Energistics|Tubular.RotarySteerableTool.RotarySteerableDeflectionMethod|WITSML v2.1|Workbook Published/RotarySteerableDeflectionMethod.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PushBit|PushBit|Push Bit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Rotary steerable system that changes the trajectory of a wellbore by inducing a side force to push the bit in the desired direction.|PushBit|False|Energistics|Tubular.RotarySteerableTool.RotarySteerableDeflectionMethod|WITSML v2.1|Workbook Published/RotarySteerableDeflectionMethod.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -18,6 +18,7 @@ DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version 
 * Link to &rarr; [Community Schema Registration Resource Coring.1.1.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Coring.1.1.1.json)
 * Link to &rarr; [Example Record Coring.1.1.1.ConventionalCoring.json](../../Examples/master-data/Coring.1.1.1.ConventionalCoring.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to &rarr; [Example Record Coring.1.1.1.SidewallCoring.json](../../Examples/master-data/Coring.1.1.1.SidewallCoring.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

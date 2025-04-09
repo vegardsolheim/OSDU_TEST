@@ -11,7 +11,7 @@ Non-Productive Time Risk Assessment Type
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [NPTRiskAssessmentType.1.xlsx](../../ReferenceValues/Authoring/NPTRiskAssessmentType.1.xlsx)
+* Reference value workbook [NPTRiskAssessmentType.1.xlsx](../../ReferenceValues/Published/NPTRiskAssessmentType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NPTRiskAssessmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-NPTRiskAssessmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NPTRiskAssessmentType.1.0.0.json](../../Authoring/reference-data/NPTRiskAssessmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema NPTRiskAssessmentType.1.0.0.json](../../Generated/reference-data/NPTRiskAssessmentType.1.0.0.json)
@@ -140,16 +140,16 @@ Non-Productive Time Risk Assessment Type
 
 # Reference Values for NPTRiskAssessmentType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [NPTRiskAssessmentType](../../ReferenceValues/Manifests/reference-data/OPEN/NPTRiskAssessmentType.1.json).
-* Link to the reference value workbook for &rarr; [NPTRiskAssessmentType.1.xlsx](../../ReferenceValues/Authoring/NPTRiskAssessmentType.1.xlsx).
+* Link to the reference value workbook for &rarr; [NPTRiskAssessmentType.1.xlsx](../../ReferenceValues/Published/NPTRiskAssessmentType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--NPTRiskAssessmentType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|RR|RR|Realized Risk|-|Risk was anticipated prior to well activity|RR|OSDU|Workbook ReferenceValues/Authoring/NPTRiskAssessmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|UA|UA|Unanticipated|-|Risk was not anticipated prior to well activity|UA|OSDU|Workbook ReferenceValues/Authoring/NPTRiskAssessmentType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
+|RR|RR|Realized Risk|-|Risk was anticipated prior to well activity|RR|OSDU|Workbook Published/NPTRiskAssessmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|UA|UA|Unanticipated|-|Risk was not anticipated prior to well activity|UA|OSDU|Workbook Published/NPTRiskAssessmentType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

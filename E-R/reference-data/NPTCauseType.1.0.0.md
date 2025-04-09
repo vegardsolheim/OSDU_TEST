@@ -11,7 +11,7 @@ Non-Productive Time Cause Type
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [NPTCauseType.1.xlsx](../../ReferenceValues/Authoring/NPTCauseType.1.xlsx)
+* Reference value workbook [NPTCauseType.1.xlsx](../../ReferenceValues/Published/NPTCauseType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-NPTCauseType.1.0.0.xlsx](../../Proposals/reference-data/schema-NPTCauseType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NPTCauseType.1.0.0.json](../../Authoring/reference-data/NPTCauseType.1.0.0.json)
 * Link to &rarr; [Generated Schema NPTCauseType.1.0.0.json](../../Generated/reference-data/NPTCauseType.1.0.0.json)
@@ -140,24 +140,24 @@ Non-Productive Time Cause Type
 
 # Reference Values for NPTCauseType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [NPTCauseType](../../ReferenceValues/Manifests/reference-data/OPEN/NPTCauseType.1.json).
-* Link to the reference value workbook for &rarr; [NPTCauseType.1.xlsx](../../ReferenceValues/Authoring/NPTCauseType.1.xlsx).
+* Link to the reference value workbook for &rarr; [NPTCauseType.1.xlsx](../../ReferenceValues/Published/NPTCauseType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--NPTCauseType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Borehole|Borehole|Borehole|-|NPT caused from borehole problems. Operator responsible for borehole NPT.|Borehole|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CementingOperations|CementingOperations|Cementing|-|Cementing equipment or operations related|CementingOperations|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|CompletionsEquipment|CompletionsEquipment|Completions|-|Completion equipment or operations related|CompletionsEquipment|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|DrillingEquipment|DrillingEquipment|Drilling|-|Drilling equipment or operations related|DrillingEquipment|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|Environmental|Environmental|Environmental|-|Adverse weather/health &amp; safety|Environmental|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|Evaluation|Evaluation|Evaluation|-|Borehole evaluation/measurement|Evaluation|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|ProductionOperations|ProductionOperations|Production Operations|-|Production equipment or operations related|ProductionOperations|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|SurfaceEquipment|SurfaceEquipment|Surface Equipment|-|Surface Equipment|SurfaceEquipment|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|Tubulars|Tubulars|Tubulars|-|Tubular - Casing &amp; Tubing|Tubulars|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
-|Waiting|Waiting|Waiting|-|Waiting on Logistics, People, Decisions or Other Operations|Waiting|False|OSDU|Workbook ReferenceValues/Authoring/NPTCauseType.1.xlsx; commit SHA f9ca09c4.|2025-04-01T16:01:34+00:00|
+|Borehole|Borehole|Borehole|-|NPT caused from borehole problems. Operator responsible for borehole NPT.|Borehole|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CementingOperations|CementingOperations|Cementing|-|Cementing equipment or operations related|CementingOperations|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|CompletionsEquipment|CompletionsEquipment|Completions|-|Completion equipment or operations related|CompletionsEquipment|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|DrillingEquipment|DrillingEquipment|Drilling|-|Drilling equipment or operations related|DrillingEquipment|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Environmental|Environmental|Environmental|-|Adverse weather/health &amp; safety|Environmental|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Evaluation|Evaluation|Evaluation|-|Borehole evaluation/measurement|Evaluation|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ProductionOperations|ProductionOperations|Production Operations|-|Production equipment or operations related|ProductionOperations|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|SurfaceEquipment|SurfaceEquipment|Surface Equipment|-|Surface Equipment|SurfaceEquipment|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Tubulars|Tubulars|Tubulars|-|Tubular - Casing &amp; Tubing|Tubulars|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Waiting|Waiting|Waiting|-|Waiting on Logistics, People, Decisions or Other Operations|Waiting|False|OSDU|Workbook Published/NPTCauseType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

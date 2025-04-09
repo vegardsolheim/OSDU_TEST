@@ -11,7 +11,7 @@ Jar Action Type
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: WITSML
 * Reference value type, governance model: OPEN
-* Reference value workbook [JarActionType.1.xlsx](../../ReferenceValues/Authoring/JarActionType.1.xlsx)
+* Reference value workbook [JarActionType.1.xlsx](../../ReferenceValues/Published/JarActionType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-JarActionType.1.0.0.xlsx](../../Proposals/reference-data/schema-JarActionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema JarActionType.1.0.0.json](../../Authoring/reference-data/JarActionType.1.0.0.json)
 * Link to &rarr; [Generated Schema JarActionType.1.0.0.json](../../Generated/reference-data/JarActionType.1.0.0.json)
@@ -140,18 +140,18 @@ Jar Action Type
 
 # Reference Values for JarActionType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [JarActionType](../../ReferenceValues/Manifests/reference-data/OPEN/JarActionType.1.json).
-* Link to the reference value workbook for &rarr; [JarActionType.1.xlsx](../../ReferenceValues/Authoring/JarActionType.1.xlsx).
+* Link to the reference value workbook for &rarr; [JarActionType.1.xlsx](../../ReferenceValues/Published/JarActionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--JarActionType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Both|Both|Both|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Jar pushes up then down on the drillstring|Both|False|Energistics|Tubular.Jar.JarAction|v2.1|Workbook ReferenceValues/Authoring/JarActionType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|Down|Down|Down|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Jar pushes down on the drillstring|Down|False|Energistics|Tubular.Jar.JarAction|v2.1|Workbook ReferenceValues/Authoring/JarActionType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|Up|Up|Up|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Jar pulls up on the drillstring|Up|False|Energistics|Tubular.Jar.JarAction|v2.1|Workbook ReferenceValues/Authoring/JarActionType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
-|Vibrating|Vibrating|Vibrating|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Jar vibrates the drillstring|Vibrating|False|Energistics|Tubular.Jar.JarAction|v2.1|Workbook ReferenceValues/Authoring/JarActionType.1.xlsx; commit SHA e9e6182a.|2025-04-01T11:02:35+00:00|
+|Both|Both|Both|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Jar pushes up then down on the drillstring|Both|False|Energistics|Tubular.Jar.JarAction|v2.1|Workbook Published/JarActionType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Down|Down|Down|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Jar pushes down on the drillstring|Down|False|Energistics|Tubular.Jar.JarAction|v2.1|Workbook Published/JarActionType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Up|Up|Up|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Jar pulls up on the drillstring|Up|False|Energistics|Tubular.Jar.JarAction|v2.1|Workbook Published/JarActionType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|Vibrating|Vibrating|Vibrating|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:OSDU:"<br>&nbsp;&nbsp;}<br>]|Jar vibrates the drillstring|Vibrating|False|Energistics|Tubular.Jar.JarAction|v2.1|Workbook Published/JarActionType.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

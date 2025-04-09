@@ -19,7 +19,6 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * Link to &rarr; [Generated Schema RockImage.1.3.0.json](../../Generated/work-product-component/RockImage.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockImage.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/RockImage.1.3.0.json)
 * Link to &rarr; [Example Record RockImage.1.3.0.json](../../Examples/work-product-component/RockImage.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Rock Image, Kentish Knock South 1](../../Examples/WorkedExamples/RockImage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
