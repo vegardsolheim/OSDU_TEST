@@ -12,11 +12,13 @@ DEPRECATED: Please use osdu:wks:work-product-component--SampleImage:1.0.0 or the
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
+* **Migration Guide (M25.5)** [`osdu:wks:work-product-component--RockImage:1.3.0` &rarr; `osdu:wks:work-product-component--RockImage:1.3.1`](../../Guides/MigrationGuides/M25.5/work-product-component--RockImage.1.3.0.md)
 * Link to &rarr; Proposal workbook [RockImage.1.3.1.xlsx](../../Proposals/work-product-component/RockImage.1.3.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImage.1.3.1.json](../../Authoring/work-product-component/RockImage.1.3.1.json)
 * Link to &rarr; [Generated Schema RockImage.1.3.1.json](../../Generated/work-product-component/RockImage.1.3.1.json)
 * Link to &rarr; [Community Schema Registration Resource RockImage.1.3.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/RockImage.1.3.1.json)
 * Link to &rarr; [Example Record RockImage.1.3.1.json](../../Examples/work-product-component/RockImage.1.3.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Rock Image, Kentish Knock South 1](../../Examples/WorkedExamples/RockImage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

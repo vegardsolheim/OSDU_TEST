@@ -6,7 +6,7 @@
 
 ## Deprecated Model
 
-Please note that this RockImage schema has been deprecated, replaced by the generic [SampleImage](../../../E-R/work-product-component/SampleImage.1.0.0.md) schema. Currently, there is no WorkedExample available, but one is expected to be delivered in upcoming releases.
+Please note that this RockImage schema has been deprecated, replaced by the generic [SampleImage](../../../E-R/work-product-component/SampleImage.1.1.0.md) schema. Currently, there is no WorkedExample available, but one is expected to be delivered in upcoming releases.
 
 ## File and Document
 
@@ -183,7 +183,7 @@ Guide.
 
 ## RockImage Schema
 The schema documentation for RockImage can be found
-[here](../../../E-R/work-product-component/RockImage.1.3.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The rock image record
+[here](../../../E-R/work-product-component/RockImage.1.3.1.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The rock image record
 **_refers_** to a wellbore, a rock sample (preferred relationship) or coring event (optional relationship).
 
 #### Below is a schema fragment of the RockImage .data block with example values

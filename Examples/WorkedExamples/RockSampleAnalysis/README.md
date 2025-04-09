@@ -179,7 +179,7 @@ Guide.
 
 ## Cores (Coring)
 
-Please refer to the Core schema [documentation master-data--Coring](../../../E-R/master-data/Coring.1.1.0.md).
+Please refer to the Core schema [documentation master-data--Coring](../../../E-R/master-data/Coring.1.1.1.md).
 **_Important:_** A Coring record is **_either_** a conventional core **_or_** a sidewall core. This is easily identified
 by the root property name `ConventionalCoring` versus `SidewallCoring`.
 
@@ -1271,7 +1271,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
 ## Rock Sample Analyses
 
 The schema documentation for RockSampleAnalysis can be found
-[here](../../../E-R/work-product-component/RockSampleAnalysis.1.3.0.md). A rock sample analysis record captures an
+[here](../../../E-R/work-product-component/RockSampleAnalysis.1.3.1.md). A rock sample analysis record captures an
 experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The analysis record
 **_refers_** to a sample (but it is an optional relationship).
 

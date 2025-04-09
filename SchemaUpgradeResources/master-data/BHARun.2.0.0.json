@@ -1,0 +1,27 @@
+{
+  "SourceKind": "osdu:wks:master-data--BHARun:1.2.0",
+  "TargetKind": "osdu:wks:master-data--BHARun:2.0.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "data": {
+          "*": "&1.ExtensionProperties.&",
+          "Name": "&1.Name",
+          "TubularID": "&1.TubularID"
+        },
+        "*": "&",
+        "#osdu:wks:master-data--BHARun:2\\.0\\.0": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:master-data--BHARun:2.0.0"
+  }
+}

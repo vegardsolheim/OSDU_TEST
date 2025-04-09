@@ -11,12 +11,14 @@ DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version 
 * Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
+* **Migration Guide (M25.5)** [`osdu:wks:master-data--Coring:1.1.0` &rarr; `osdu:wks:master-data--Coring:1.1.1`](../../Guides/MigrationGuides/M25.5/master-data--Coring.1.1.0.md)
 * Link to &rarr; Proposal workbook [Coring.1.1.1.xlsx](../../Proposals/master-data/Coring.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Coring.1.1.1.json](../../Authoring/master-data/Coring.1.1.1.json)
 * Link to &rarr; [Generated Schema Coring.1.1.1.json](../../Generated/master-data/Coring.1.1.1.json)
 * Link to &rarr; [Community Schema Registration Resource Coring.1.1.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Coring.1.1.1.json)
 * Link to &rarr; [Example Record Coring.1.1.1.ConventionalCoring.json](../../Examples/master-data/Coring.1.1.1.ConventionalCoring.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to &rarr; [Example Record Coring.1.1.1.SidewallCoring.json](../../Examples/master-data/Coring.1.1.1.SidewallCoring.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

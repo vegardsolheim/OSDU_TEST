@@ -165,6 +165,7 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | DrillingParams[].MudClass | one |  |
 | Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | DrillingParams[].MudClass | one |  |
 | Referred to by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | DrillingParams[].MudClass | one |  |
+| Referred to by | [BHARun.2.0.0](../master-data/BHARun.2.0.0.md) | DrillingParams[].MudClass | one |  |
 | Referred to by | [FluidsReport.1.0.0](../master-data/FluidsReport.1.0.0.md) | Fluid[].MudClass | one |  |
 | Referred to by | [FluidsReport.1.1.0](../master-data/FluidsReport.1.1.0.md) | Fluid[].MudClass | one |  |
 | Referred to by | [FluidsReport.1.2.0](../master-data/FluidsReport.1.2.0.md) | Fluid[].MudClass | one |  |

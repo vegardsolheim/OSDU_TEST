@@ -181,6 +181,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TripReasonID | one |  |
 | Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | TripReasonID | one |  |
 | Referred to by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | TripReasonID | one |  |
+| Referred to by | [BHARun.2.0.0](../master-data/BHARun.2.0.0.md) | TripReasonID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

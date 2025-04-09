@@ -2401,13 +2401,41 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
          with additional relationships to the subject (work-product-component or master-data) the table offers context to. 
       2. Patched [work-product-componentReservoirEstimatedVolumes:1.1.1](../Guides/MigrationGuides/M25.5/work-product-component--ReservoirEstimatedVolumes.1.1.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
       3. Updated Well Pressure Tests Capability to support Build Ups Pressure Tests
-         1. [master-data--WellPressureTestAcquisitionJob:1.1.0](./master-data/WellPressureTestAcquisitionJob.1.1.0.md) & [work-product-component--WellPressureTestRawMeasurement:1.1.0](./work-product-component/WellPressureTestRawMeasurement.1.1.0.md) - with upgrade of Pre-Test concept to MeasurementPeriod (associated WellPressureTestMeasurementPeriodKind reference data object & list)
+         1. [master-data--WellPressureTestAcquisitionJob:1.1.0](../Guides/MigrationGuides/M25.5/master-data--WellPressureTestAcquisitionJob.1.0.0.md) & [work-product-component--WellPressureTestRawMeasurement:1.1.0](../Guides/MigrationGuides/M25.5/work-product-component--WellPressureTestRawMeasurement.1.0.0.md) - with upgrade of Pre-Test concept to MeasurementPeriod (associated WellPressureTestMeasurementPeriodKind reference data object & list)
          2. Updated and curated reference values lists for WellPressureTestValidityStatus, WellPressureTestToolName, WellPressureTestprobeType & WellPressureTestGaugeType
    2. **Geology/Petrophysics** 
       1. Patched [work-product-component--WellboreIntervalSet:1.3.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreIntervalSet.1.3.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
       2. Patched [work-product-component--WellboreIntervalSet:1.5.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreMarkerSet.1.5.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
-3. **dataset Group-type**
-   1. A new file type [dataset--File.TabularData:1.0.0](./dataset/File.TabularData.1.0.0.md) has been added, which is intended to capture tabular data content with parsing instructions. The schema includes many concepts already known via ColumnBasedTable and ties it to column format specifications. In addition, further guidancefor handling tabular data content is provided in the [Worked Examples section under Reservoir Data](../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md).
-4. **Schema Fragments**
+3. **Well**
+   1. **Well Equipment**<br>
+      1. Acknowledging decommissioning of Well Delivery DDMS - Integration of WITSML 2.1 Tubular schema - and split in "modular definition" through abstract: [master-data--TubularComponent 2.3.0](../Guides/MigrationGuides/M25.5/master-data--TubularComponent.2.2.0.md) with 10 new abstracts - as well as 10 associated reference data:
+         - [AbstractTubularComponentBend.1.0.0](./abstract/AbstractTubularComponentBend.1.0.0.md)
+         - [AbstractTubularComponentBitRecord.1.0.0](./abstract/AbstractTubularComponentBitRecord.1.0.0.md) & [reference-data--BitFormationType.1.0.0](./reference-data/BitFormationType.1.0.0.md)
+         - [AbstractTubularComponentConnection.1.0.0](./abstract/AbstractTubularComponentConnection.1.0.0.md) & [reference-data--TubularComponentCXNPosition.1.0.0](./reference-data/TubularComponentCXNPosition.1.0.0.md)
+         - [AbstractTubularComponentHoleOpener.1.0.0](./abstract/AbstractTubularComponentHoleOpener.1.0.0.md) & [reference-data--HoleOpenerType.1.0.0](./reference-data/HoleOpenerType.1.0.0.md)
+         - [AbstractTubularComponentJar.1.0.0](./abstract/AbstractTubularComponentJar.1.0.0.md) & [reference-data--JarType.1.0.0](./reference-data/JarType.1.0.0.md) & [reference-data--JarActionType.1.0.0](./reference-data/JarActionType.1.0.0.md)
+         - [AbstractTubularComponentMotor.1.0.0](./abstract/AbstractTubularComponentMotor.1.0.0.md) & [reference-data--MudMotorBearingType.1.0.0](./reference-data/MudMotorBearingType.1.0.0.md)
+         - [AbstractTubularComponentMWDTool.1.0.0](./abstract/AbstractTubularComponentMWDTool.1.0.0.md) & [reference-data--RotarySteerableDeflectionMethod.1.0.0](./reference-data/RotarySteerableDeflectionMethod.1.0.0.md)
+         - [AbstractTubularComponentPressureLoss.1.0.0](./abstract/AbstractTubularComponentPressureLoss.1.0.0.md)
+         - [AbstractTubularComponentRSS.1.0.0](./abstract/AbstractTubularComponentRSS.1.0.0.md)
+         - [AbstractTubularComponentStabiliser.1.0.0](./abstract/AbstractTubularComponentStabiliser.1.0.0.md) & [reference-data--StabiliserType.1.0.0](./reference-data/StabiliserType.1.0.0.md) & [reference-data--StabiliserBladeDesignType.1.0.0](./reference-data/StabiliserBladeDesignType.1.0.0.md) & [reference-data--StabiliserOperatingDesign.1.0.0](./reference-data/StabiliserOperatingDesign.1.0.0.md)
+   2. **Well Activity**
+      1. **BREAKING CHANGE** [master-data--BHARun.2.0.0](../Guides/MigrationGuides/M25.5/master-data--BHARun.1.2.0.md)
+         - Adoption of Shell's requirements for characterizing booleans (IsLeftInHole & IsNuclearSource) as well as Performance Measurements (Trip Time In, Trip Time Out, Predicted Performance & Actual Performance (string))
+         - Schema nesting optimization for better understandability.
+      2. **New Entity** [WellOpsNonProductiveTime](./work-product-component/WellOpsNonProductiveTime.1.0.0.md) - to capture details about Non-Productive Time in Well Operations - and its 10 related new reference data:
+         - [reference-data--NPTCauseType.1.0.0](./reference-data/NPTCauseType.1.0.0.md)
+         - [reference-data--NPTCauseSubType.1.0.0](./reference-data/NPTCauseSubType.1.0.0.md)
+         - [reference-data--NPTEquipmentType.1.0.0](./reference-data/NPTEquipmentType.1.0.0.md)
+         - [reference-data--NPTInvestigationStatusType.1.0.0](./reference-data/NPTInvestigationStatusType.1.0.0.md)
+         - [reference-data--NPTRiskAssessmentType.1.0.0](./reference-data/NPTRiskAssessmentType.1.0.0.md)
+         - [reference-data--NPTRootCauseType.1.0.0](./reference-data/NPTRootCauseType.1.0.0.md)
+         - [reference-data--NPTSafetyClassificationType.1.0.0](./reference-data/NPTSafetyClassificationType.1.0.0.md)
+         - [reference-data--NPTSeverityLevel.1.0.0](./reference-data/NPTSeverityLevel.1.0.0.md)
+         - [reference-data--NPTUnplannedEventType.1.0.0](./reference-data/NPTUnplannedEventType.1.0.0.md)
+         - [reference-data--WellControlEventClassification.1.0.0](./reference-data/WellControlEventClassification.1.0.0.md)
+4. **dataset Group-type**
+   1. A new file type [dataset--File.TabularData:1.0.0](./dataset/File.TabularData.1.0.0.md) has been added, which is intended to capture tabular data content with parsing instructions. The schema includes many concepts already known via ColumnBasedTable and ties it to column format specifications. In addition, further guidance for handling tabular data content is provided in the [Worked Examples section under Reservoir Data](../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md).
+5. **Schema Fragments**
    1. [AbstractReferencePropertyType](../Guides/MigrationGuides/M25.5/abstract--AbstractReferencePropertyType.1.2.0.md) got patched with a regular expression for the `ValueType` property. Schema validation will now check whether the values are one of the strings mentioned in the description (_either "number" (floating point number), "integer",  "string", or "boolean"_)
    2. [AbstractColumnBasedTable](../Guides/MigrationGuides/M25.5/abstract--AbstractColumnBasedTable.1.2.0.md) got patched by including AbstractReferencePropertyType:1.2.1.

@@ -32,6 +32,7 @@ class "WellboreTrajectory" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BHARun  →  VerticalMeasurement.WellboreTVDTrajectoryID
 BlowoutPreventer  →  VerticalMeasurement.WellboreTVDTrajectoryID
 CementJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
 Coring  →  VerticalMeasurement.WellboreTVDTrajectoryID
@@ -56,6 +57,7 @@ WellLicense  →  VerticalMeasurement.WellboreTVDTrajectoryID
 WellLog  →  SeismicReferenceElevation.WellboreTVDTrajectoryID
 WellLog  →  VerticalMeasurement.WellboreTVDTrajectoryID
 WellLogAcquisition  →  VerticalMeasurement.WellboreTVDTrajectoryID
+WellOpsNonProductiveTime  →  VerticalMeasurement.WellboreTVDTrajectoryID
 WellPlanningWellbore  →  VerticalMeasurement.WellboreTVDTrajectoryID
 WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.WellboreTVDTrajectoryID
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.WellboreTVDTrajectoryID
