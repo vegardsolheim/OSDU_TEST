@@ -73404,6 +73404,27 @@
       },
       {
         "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellActivityID",
+        "targetEntity": "WellActivity",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "VerticalMeasurement",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",

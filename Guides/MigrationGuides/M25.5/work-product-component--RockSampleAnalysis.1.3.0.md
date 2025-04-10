@@ -13,7 +13,7 @@ Changes between [osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](../.
 
 * Changed Description
   * Old Description: _The meta-data about a rock sample analysis related to core or outcrop rock samples._
-  * New Description: **_DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples._**
+  * New Description: **_DEPRECATED: Please replace with osdu:wks:work-product-component--SamplesAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples._**
 
 **_No Schema Changes._**
 

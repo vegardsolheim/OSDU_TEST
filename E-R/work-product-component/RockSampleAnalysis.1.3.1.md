@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # RockSampleAnalysis [Status: Accepted]
-DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.
+DEPRECATED: Please replace with osdu:wks:work-product-component--SamplesAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockSampleAnalysis:1.3.1`
 * Schema status: PUBLISHED
@@ -18,15 +18,6 @@ DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysi
 * Link to &rarr; [Community Schema Registration Resource RockSampleAnalysis.1.3.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/RockSampleAnalysis.1.3.1.json)
 * Link to &rarr; [Example Record RockSampleAnalysis.1.3.1.json](../../Examples/work-product-component/RockSampleAnalysis.1.3.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## Data Domain for work-product-component--RockSampleAnalysis
-
-* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

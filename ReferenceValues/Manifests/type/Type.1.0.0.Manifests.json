@@ -50514,7 +50514,7 @@
       },
       "data": {
         "Name": "RockSampleAnalysis",
-        "Description": "DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.",
+        "Description": "DEPRECATED: Please replace with osdu:wks:work-product-component--SamplesAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.3.1.json",
         "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1",
@@ -50546,7 +50546,7 @@
       },
       "data": {
         "Name": "RockSampleAnalysis.1",
-        "Description": "DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.",
+        "Description": "DEPRECATED: Please replace with osdu:wks:work-product-component--SamplesAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.3.1.json",
         "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1",

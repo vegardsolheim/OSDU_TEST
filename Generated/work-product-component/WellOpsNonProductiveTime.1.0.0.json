@@ -102,6 +102,54 @@
         {
           "type": "object",
           "properties": {
+            "WellboreID": {
+              "type": "string",
+              "title": "Wellbore ID",
+              "description": "Parent Wellbore Identifier",
+              "example": "namespace:master-data--Wellbore:11000091175501:",
+              "x-osdu-attribution-authority": "OSDU",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-existing-standard": "Y",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Wellbore"
+                }
+              ]
+            },
+            "WellActivityID": {
+              "type": "string",
+              "title": "Well Activity ID",
+              "description": "Identifier of the Well Activity in which the NPT occurred",
+              "example": "namespace:master-data--WellActivity:110000911755DRO:",
+              "x-osdu-attribution-authority": "OSDU",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-existing-standard": "Y",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellActivity:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "WellActivity"
+                }
+              ]
+            },
+            "RigID": {
+              "type": "string",
+              "title": "Rig ID",
+              "description": "Identifier of the Rig/Work Unit performing the activity at the time of the NPT",
+              "example": "namespace:master-data--Rig:Sedco711:",
+              "x-osdu-attribution-authority": "OSDU",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-existing-standard": "Y",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Rig:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Rig"
+                }
+              ]
+            },
             "Name": {
               "type": "string",
               "title": "Name",
@@ -865,6 +913,10 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform"
             }
           },
+          "required": [
+            "WellboreID",
+            "WellActivityID"
+          ],
           "title": "IndividualProperties"
         },
         {

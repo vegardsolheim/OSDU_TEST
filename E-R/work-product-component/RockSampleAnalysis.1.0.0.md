@@ -21,15 +21,6 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## Data Domain for work-product-component--RockSampleAnalysis
-
-* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
 # E-R Diagrams RockSampleAnalysis
 
 

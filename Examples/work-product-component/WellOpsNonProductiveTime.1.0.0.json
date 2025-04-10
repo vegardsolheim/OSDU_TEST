@@ -374,6 +374,9 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "WellboreID": "namespace:master-data--Wellbore:11000091175501:",
+    "WellActivityID": "namespace:master-data--WellActivity:110000911755DRO:",
+    "RigID": "namespace:master-data--Rig:Sedco711:",
     "VerticalMeasurement": {
       "VerticalReferenceEntityID": "namespace:master-data--Well:110000911755:",
       "VerticalReferenceID": "5iePi"
