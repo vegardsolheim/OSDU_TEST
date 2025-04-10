@@ -1206,6 +1206,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:File.TabularData",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.TabularData",
+        "Description": "A dataset record representing tabular data. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Each data row contains all columns. Column metadata are",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.TabularData.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.TabularData:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:File.TabularData.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.TabularData.1",
+        "Description": "A dataset record representing tabular data. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Each data row contains all columns. Column metadata are",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.TabularData.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.TabularData:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:File.WITSML",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2732,10 +2796,10 @@
       },
       "data": {
         "Name": "BHARun",
-        "Description": "A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole.",
+        "Description": "Planned and/or actual bottom hole assembly run including running parameters. This represents the period beginning when the BHA enters the hole until it leaves the hole.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BHARun.1.2.0.json",
-        "SchemaKind": "osdu:wks:master-data--BHARun:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BHARun.2.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--BHARun:2.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2771,6 +2835,41 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BHARun.1.2.0.json",
         "SchemaKind": "osdu:wks:master-data--BHARun:1.2.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BHARun.2",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BHARun.2",
+        "Description": "Planned and/or actual bottom hole assembly run including running parameters. This represents the period beginning when the BHA enters the hole until it leaves the hole.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BHARun.2.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--BHARun:2.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3328,8 +3427,8 @@
         "Name": "ColumnBasedTableTemplate",
         "Description": "An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.1.json",
+        "SchemaKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3360,8 +3459,8 @@
         "Name": "ColumnBasedTableTemplate.1",
         "Description": "An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.1.json",
+        "SchemaKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3530,10 +3629,10 @@
       },
       "data": {
         "Name": "Coring",
-        "Description": "The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.",
+        "Description": "DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version instead. Look for the tab sample acquisition. The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Coring.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--Coring:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Coring.1.1.1.json",
+        "SchemaKind": "osdu:wks:master-data--Coring:1.1.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3562,10 +3661,10 @@
       },
       "data": {
         "Name": "Coring.1",
-        "Description": "The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.",
+        "Description": "DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version instead. Look for the tab sample acquisition. The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Coring.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--Coring:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Coring.1.1.1.json",
+        "SchemaKind": "osdu:wks:master-data--Coring:1.1.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6178,8 +6277,8 @@
         "Name": "TubularComponent",
         "Description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/TubularComponent.2.2.0.json",
-        "SchemaKind": "osdu:wks:master-data--TubularComponent:2.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/TubularComponent.2.3.0.json",
+        "SchemaKind": "osdu:wks:master-data--TubularComponent:2.3.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6210,8 +6309,8 @@
         "Name": "TubularComponent.2",
         "Description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/TubularComponent.2.2.0.json",
-        "SchemaKind": "osdu:wks:master-data--TubularComponent:2.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/TubularComponent.2.3.0.json",
+        "SchemaKind": "osdu:wks:master-data--TubularComponent:2.3.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6970,8 +7069,8 @@
         "Name": "WellPressureTestAcquisitionJob",
         "Description": "A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).\nThe Acquisition String can change between two different runs - and at each station, only a subset of the \"in place\" string can be activated - which subset can evolve from 1 measurement to the other.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPressureTestAcquisitionJob.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPressureTestAcquisitionJob.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -7005,8 +7104,8 @@
         "Name": "WellPressureTestAcquisitionJob.1",
         "Description": "A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).\nThe Acquisition String can change between two different runs - and at each station, only a subset of the \"in place\" string can be activated - which subset can evolve from 1 measurement to the other.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPressureTestAcquisitionJob.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPressureTestAcquisitionJob.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -10003,6 +10102,80 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitFormationType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitFormationType",
+        "Description": "Bit Formation Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitFormationType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitFormationType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitFormationType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitFormationType.1",
+        "Description": "Bit Formation Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitFormationType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitFormationType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -13438,8 +13611,8 @@
         "Name": "ColumnBasedTableType",
         "Description": "ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnBasedTableType.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnBasedTableType.1.1.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -13475,8 +13648,8 @@
         "Name": "ColumnBasedTableType.1",
         "Description": "ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnBasedTableType.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnBasedTableType.1.1.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -17064,14 +17237,14 @@
       },
       "data": {
         "Name": "DurationContext",
-        "Description": "The explicit duration of activity within a nominal reporting period.",
+        "Description": "The explicit duration within a nominal reporting period.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DurationContext.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DurationContext:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DurationContext.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--DurationContext:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -17101,14 +17274,14 @@
       },
       "data": {
         "Name": "DurationContext.1",
-        "Description": "The explicit duration of activity within a nominal reporting period.",
+        "Description": "The explicit duration within a nominal reporting period.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DurationContext.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DurationContext:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DurationContext.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--DurationContext:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -20920,8 +21093,8 @@
         "Name": "GeoLabelType",
         "Description": "A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeoLabelType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeoLabelType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -20957,8 +21130,8 @@
         "Name": "GeoLabelType.1",
         "Description": "A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeoLabelType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeoLabelType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -21923,6 +22096,80 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/HeaderKeyName.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:HoleOpenerType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HoleOpenerType",
+        "Description": "HoleOpenerType to be properly defined",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/HoleOpenerType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--HoleOpenerType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:HoleOpenerType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HoleOpenerType.1",
+        "Description": "HoleOpenerType to be properly defined",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/HoleOpenerType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--HoleOpenerType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -23187,6 +23434,154 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:JarActionType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JarActionType",
+        "Description": "Jar Action Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/JarActionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--JarActionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:JarActionType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JarActionType.1",
+        "Description": "Jar Action Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/JarActionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--JarActionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:JarType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JarType",
+        "Description": "Jar Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/JarType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--JarType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:JarType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JarType.1",
+        "Description": "Jar Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/JarType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--JarType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -24750,6 +25145,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:MudMotorBearingType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MudMotorBearingType",
+        "Description": "Specifies the bearing type of a mud motor.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudMotorBearingType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--MudMotorBearingType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:MudMotorBearingType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MudMotorBearingType.1",
+        "Description": "Specifies the bearing type of a mud motor.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudMotorBearingType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--MudMotorBearingType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:MudTracerType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -24885,6 +25354,672 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NMRTestCondition.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--NMRTestCondition:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTCauseSubType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTCauseSubType",
+        "Description": "Non-Productive Time Cause Sub Type. Sub-types are parented by a Cause type and provide additional detail on assigned causes of NPT.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTCauseSubType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTCauseSubType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTCauseSubType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTCauseSubType.1",
+        "Description": "Non-Productive Time Cause Sub Type. Sub-types are parented by a Cause type and provide additional detail on assigned causes of NPT.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTCauseSubType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTCauseSubType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTCauseType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTCauseType",
+        "Description": "Non-Productive Time Cause Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTCauseType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTCauseType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTCauseType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTCauseType.1",
+        "Description": "Non-Productive Time Cause Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTCauseType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTCauseType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTEquipmentType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTEquipmentType",
+        "Description": "Non-Productive Time Equipment Type - types of Rig/Work Unit, other Surface and Downhole Equipment list whose failure may cause NPT",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTEquipmentType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTEquipmentType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTEquipmentType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTEquipmentType.1",
+        "Description": "Non-Productive Time Equipment Type - types of Rig/Work Unit, other Surface and Downhole Equipment list whose failure may cause NPT",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTEquipmentType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTEquipmentType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTInvestigationStatusType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTInvestigationStatusType",
+        "Description": "Non-Productive Time Investigation Status Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTInvestigationStatusType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTInvestigationStatusType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTInvestigationStatusType.1",
+        "Description": "Non-Productive Time Investigation Status Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTInvestigationStatusType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTRiskAssessmentType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTRiskAssessmentType",
+        "Description": "Non-Productive Time Risk Assessment Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTRiskAssessmentType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTRiskAssessmentType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTRiskAssessmentType.1",
+        "Description": "Non-Productive Time Risk Assessment Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTRiskAssessmentType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTRootCauseType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTRootCauseType",
+        "Description": "Non-Productive Time Root Cause Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTRootCauseType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTRootCauseType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTRootCauseType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTRootCauseType.1",
+        "Description": "Non-Productive Time Root Cause Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTRootCauseType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTRootCauseType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTSafetyClassificationType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTSafetyClassificationType",
+        "Description": "Non-Productive Time Safety Classification Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTSafetyClassificationType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTSafetyClassificationType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTSafetyClassificationType.1",
+        "Description": "Non-Productive Time Safety Classification Type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTSafetyClassificationType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTSeverityLevel",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTSeverityLevel",
+        "Description": "Non-Productive Time SeverityLevel - gradational scale based on assessed Time and/or Cost impact to the ongoing well activity",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTSeverityLevel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTSeverityLevel:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTSeverityLevel.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTSeverityLevel.1",
+        "Description": "Non-Productive Time SeverityLevel - gradational scale based on assessed Time and/or Cost impact to the ongoing well activity",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTSeverityLevel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTSeverityLevel:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTUnplannedEventType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTUnplannedEventType",
+        "Description": "Non-Productive Time Unplanned Event Type - Equipment Failure causing NPT, non-Equipment Failure NPTs and no operations impact  Equipment Failures (no NPT).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTUnplannedEventType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTUnplannedEventType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NPTUnplannedEventType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPTUnplannedEventType.1",
+        "Description": "Non-Productive Time Unplanned Event Type - Equipment Failure causing NPT, non-Equipment Failure NPTs and no operations impact  Equipment Failures (no NPT).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/NPTUnplannedEventType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--NPTUnplannedEventType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -30167,14 +31302,14 @@
       },
       "data": {
         "Name": "ReportingPeriod",
-        "Description": "The time period covered by a production value record. Examples include Day, Month, Year.",
+        "Description": "A time interval associated with a numeric value for production reporting purposes.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReportingPeriod.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReportingPeriod.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "Energistics"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -30204,14 +31339,14 @@
       },
       "data": {
         "Name": "ReportingPeriod.1",
-        "Description": "The time period covered by a production value record. Examples include Day, Month, Year.",
+        "Description": "A time interval associated with a numeric value for production reporting purposes.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReportingPeriod.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReportingPeriod.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "Energistics"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -32062,6 +33197,80 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RotarySteerableDeflectionMethod",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RotarySteerableDeflectionMethod",
+        "Description": "Method used by the RSS to direct the deviation of the trajectory: point the bit or push the bit",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RotarySteerableDeflectionMethod.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RotarySteerableDeflectionMethod.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RotarySteerableDeflectionMethod.1",
+        "Description": "Method used by the RSS to direct the deviation of the trajectory: point the bit or push the bit",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RotarySteerableDeflectionMethod.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -37251,6 +38460,228 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:StabiliserBladeDesignType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StabiliserBladeDesignType",
+        "Description": "Classification based on Blade Types",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StabiliserBladeDesignType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StabiliserBladeDesignType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StabiliserBladeDesignType.1",
+        "Description": "Classification based on Blade Types",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StabiliserBladeDesignType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StabiliserOperatingDesign",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StabiliserOperatingDesign",
+        "Description": "Classification based on operating design of the stabiliser",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StabiliserOperatingDesign.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StabiliserOperatingDesign.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StabiliserOperatingDesign.1",
+        "Description": "Classification based on operating design of the stabiliser",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StabiliserOperatingDesign.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StabiliserType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StabiliserType",
+        "Description": "Classification based on stabiliser type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StabiliserType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StabiliserType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StabiliserType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StabiliserType.1",
+        "Description": "Classification based on stabiliser type",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StabiliserType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StabiliserType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:StandardsOrganisation",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -39394,6 +40825,80 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TubularComponentCXNPosition",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TubularComponentCXNPosition",
+        "Description": "Specifies the position of a connection on a tubular component.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentCXNPosition.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TubularComponentCXNPosition.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TubularComponentCXNPosition.1",
+        "Description": "Specifies the position of a connection on a tubular component.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentCXNPosition.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -42359,6 +43864,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellControlEventClassification",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellControlEventClassification",
+        "Description": "Well Control Event Classification levels",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellControlEventClassification.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellControlEventClassification:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellControlEventClassification.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellControlEventClassification.1",
+        "Description": "Well Control Event Classification levels",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellControlEventClassification.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellControlEventClassification:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellFluidDirection",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -44431,6 +46010,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellPressureTestMeasurementPeriodKind",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellPressureTestMeasurementPeriodKind",
+        "Description": "In Well Pressure Test - records can be splitted in small individual, discrete events or periods. This captures the type of period/events",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellPressureTestMeasurementPeriodKind:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellPressureTestMeasurementPeriodKind.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellPressureTestMeasurementPeriodKind.1",
+        "Description": "In Well Pressure Test - records can be splitted in small individual, discrete events or periods. This captures the type of period/events",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellPressureTestMeasurementPeriodKind:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellPressureTestProbeType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -46333,8 +47986,8 @@
         "Name": "ColumnBasedTable",
         "Description": "A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.4.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.4.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -46365,8 +48018,8 @@
         "Name": "ColumnBasedTable.1",
         "Description": "A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.4.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.4.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48477,8 +50130,8 @@
         "Name": "ProductionValues",
         "Description": "The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.1.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.1.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.1.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48509,8 +50162,8 @@
         "Name": "ProductionValues.1",
         "Description": "The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.1.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.1.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.1.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48605,8 +50258,8 @@
         "Name": "ReservoirEstimatedVolumes",
         "Description": "Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.1.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.1.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48637,8 +50290,8 @@
         "Name": "ReservoirEstimatedVolumes.1",
         "Description": "Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.1.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.1.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48861,10 +50514,10 @@
       },
       "data": {
         "Name": "RockImage",
-        "Description": "An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
+        "Description": "DEPRECATED: Please use osdu:wks:work-product-component--SampleImage:1.0.0 or the latest version of SampleImage instead. An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--RockImage:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockImage:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48893,10 +50546,10 @@
       },
       "data": {
         "Name": "RockImage.1",
-        "Description": "An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
+        "Description": "DEPRECATED: Please use osdu:wks:work-product-component--SampleImage:1.0.0 or the latest version of SampleImage instead. An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--RockImage:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockImage:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48925,10 +50578,10 @@
       },
       "data": {
         "Name": "RockSampleAnalysis",
-        "Description": "The meta-data about a rock sample analysis related to core or outcrop rock samples.",
+        "Description": "DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48957,10 +50610,10 @@
       },
       "data": {
         "Name": "RockSampleAnalysis.1",
-        "Description": "The meta-data about a rock sample analysis related to core or outcrop rock samples.",
+        "Description": "DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -51081,6 +52734,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellOpsNonProductiveTime",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellOpsNonProductiveTime",
+        "Description": "Non Productive Time (NPT) during Well Operations is the time taken to perform all remedial activities that DO NOT continue to progress towards the planned objective(s). NPT will  include all subsequent time taken to reach the same stage in the work programme prior to the NPT event occurring e.g. reach the same depth before stuck pipe event and back-off etc. NPTs caused by an Equipment Failure may be associated to a DowntimeEvent. An NPT start must align to an Operations Report Activity; similarly, an NPT must end at the end of an Operations Report activity.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellOpsNonProductiveTime.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellOpsNonProductiveTime.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellOpsNonProductiveTime.1",
+        "Description": "Non Productive Time (NPT) during Well Operations is the time taken to perform all remedial activities that DO NOT continue to progress towards the planned objective(s). NPT will  include all subsequent time taken to reach the same stage in the work programme prior to the NPT event occurring e.g. reach the same depth before stuck pipe event and back-off etc. NPTs caused by an Equipment Failure may be associated to a DowntimeEvent. An NPT start must align to an Operations Report Activity; similarly, an NPT must end at the end of an Operations Report activity.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellOpsNonProductiveTime.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellPressureTestRawMeasurement",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -51103,8 +52820,8 @@
         "Name": "WellPressureTestRawMeasurement",
         "Description": "Entity aiming to capture raw measurements from Well Pressure Tests. It aims to capture single test file gathering raw measurements before any kind of processing, composing, interpretation or analysis",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellPressureTestRawMeasurement.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellPressureTestRawMeasurement.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -51135,8 +52852,8 @@
         "Name": "WellPressureTestRawMeasurement.1",
         "Description": "Entity aiming to capture raw measurements from Well Pressure Tests. It aims to capture single test file gathering raw measurements before any kind of processing, composing, interpretation or analysis",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellPressureTestRawMeasurement.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellPressureTestRawMeasurement.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -51167,8 +52884,8 @@
         "Name": "WellboreIntervalSet",
         "Description": "Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -51199,8 +52916,8 @@
         "Name": "WellboreIntervalSet.1",
         "Description": "Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -51231,8 +52948,8 @@
         "Name": "WellboreMarkerSet",
         "Description": "Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.5.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.5.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -51263,8 +52980,8 @@
         "Name": "WellboreMarkerSet.1",
         "Description": "Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.5.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.5.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

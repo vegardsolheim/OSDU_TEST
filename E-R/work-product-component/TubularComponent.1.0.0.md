@@ -11,7 +11,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularComponent:1.1.0`](TubularComponent.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--TubularComponent:2.2.0`](../master-data/TubularComponent.2.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularComponent:1.1.0`](TubularComponent.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--TubularComponent:2.3.0`](../master-data/TubularComponent.2.3.0.md)
 * **Migration Guide (M12)** [`osdu:wks:work-product-component--TubularComponent:1.0.0` &rarr; `osdu:wks:work-product-component--TubularComponent:1.1.0`](../../Guides/MigrationGuides/M12/TubularComponent.1.0.0.md)
 * Link to &rarr; [Authoring Schema TubularComponent.1.0.0.json](../../Authoring/work-product-component/TubularComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.1.0.0.json](../../Generated/work-product-component/TubularComponent.1.0.0.json)
@@ -266,6 +266,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

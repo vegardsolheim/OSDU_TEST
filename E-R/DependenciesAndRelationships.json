@@ -408,7 +408,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractColumnBasedTable.1.1.0",
-    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.2.0"
+    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.2.1"
   },
   "abstract--AbstractColumnBasedTable.1.1.0": {
     "dependencies": [
@@ -442,7 +442,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractColumnBasedTable.1.2.0",
-    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.2.0"
+    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.2.1"
   },
   "abstract--AbstractColumnBasedTable.1.2.0": {
     "dependencies": [
@@ -464,6 +464,47 @@
         "cardinality": "*",
         "name": "Columns[]",
         "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableType",
+        "targetEntity": "ColumnBasedTableType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableTemplateID",
+        "targetEntity": "ColumnBasedTableTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "abstract--AbstractColumnBasedTable.1.2.1",
+    "superseded_by_latest": "abstract--AbstractColumnBasedTable.1.2.1"
+  },
+  "abstract--AbstractColumnBasedTable.1.2.1": {
+    "dependencies": [
+      "AbstractReferencePropertyType.1.2.1"
+    ],
+    "entity_name": "AbstractColumnBasedTable",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractColumnBasedTable:1.2.1",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -2654,7 +2695,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractReferencePropertyType.1.1.0",
-    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.0"
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.1"
   },
   "abstract--AbstractReferencePropertyType.1.1.0": {
     "dependencies": [
@@ -2689,7 +2730,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractReferencePropertyType.1.2.0",
-    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.0"
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.1"
   },
   "abstract--AbstractReferencePropertyType.1.2.0": {
     "dependencies": [
@@ -2700,6 +2741,48 @@
     "group": "abstract",
     "inherited_from": [],
     "kind": "osdu:wks:AbstractReferencePropertyType:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "UnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UnitQuantityID",
+        "targetEntity": "UnitQuantity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacetIDs[]",
+        "targetEntity": "AbstractFacet.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "abstract--AbstractReferencePropertyType.1.2.1",
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.1"
+  },
+  "abstract--AbstractReferencePropertyType.1.2.1": {
+    "dependencies": [
+      "AbstractPropertyType.1.0.0",
+      "AbstractFacet.1.0.0"
+    ],
+    "entity_name": "AbstractReferencePropertyType",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferencePropertyType:1.2.1",
     "relations": [
       {
         "cardinality": "1",
@@ -3479,6 +3562,317 @@
         "name": "WorkflowIDs[]",
         "targetEntity": "ActivityTemplate",
         "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractTubularComponentBend.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractTubularComponentBend",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentBend:1.0.0",
+    "relations": []
+  },
+  "abstract--AbstractTubularComponentBitRecord.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractTubularComponentBitRecord",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentBitRecord:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "TypeBitID",
+        "targetEntity": "BitType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionInnerID",
+        "targetEntity": "BitDullInnerOuter",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionOuterID",
+        "targetEntity": "BitDullInnerOuter",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionDullID",
+        "targetEntity": "BitDullCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionLocationID",
+        "targetEntity": "BitDullLocationCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionBearingID",
+        "targetEntity": "BitDullBearingCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionGaugeID",
+        "targetEntity": "BitDullGaugeCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionOtherID",
+        "targetEntity": "BitDullCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionReasonID",
+        "targetEntity": "BitReasonPulledCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionInnerID",
+        "targetEntity": "BitDullInnerOuter",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionOuterID",
+        "targetEntity": "BitDullInnerOuter",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionDullID",
+        "targetEntity": "BitDullCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionLocationID",
+        "targetEntity": "BitDullLocationCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionBearingID",
+        "targetEntity": "BitDullBearingCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionGaugeID",
+        "targetEntity": "BitDullGaugeCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionOtherID",
+        "targetEntity": "BitDullCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionReasonID",
+        "targetEntity": "BitReasonPulledCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HardAbrasiveFormationID",
+        "targetEntity": "BitFormationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractTubularComponentConnection.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractTubularComponentConnection",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentConnection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ThreadTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PositionID",
+        "targetEntity": "TubularComponentCXNPosition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractTubularComponentHoleOpener.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractTubularComponentHoleOpener",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentHoleOpener:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "HoleOpenerTypeID",
+        "targetEntity": "HoleOpenerType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractTubularComponentJar.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractTubularComponentJar",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentJar:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "JarTypeID",
+        "targetEntity": "JarType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "JarActionTypeID",
+        "targetEntity": "JarActionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractTubularComponentMWDTool.1.0.0": {
+    "dependencies": [
+      "AbstractTubularComponentPressureLoss.1.0.0"
+    ],
+    "entity_name": "AbstractTubularComponentMWDTool",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentMWDTool:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "PressureLossCurve[]",
+        "targetEntity": "AbstractTubularComponentPressureLoss.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "abstract--AbstractTubularComponentMotor.1.0.0": {
+    "dependencies": [
+      "AbstractTubularComponentPressureLoss.1.0.0"
+    ],
+    "entity_name": "AbstractTubularComponentMotor",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentMotor:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "BearingTypeID",
+        "targetEntity": "MudMotorBearingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureLossCurve[]",
+        "targetEntity": "AbstractTubularComponentPressureLoss.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "abstract--AbstractTubularComponentPressureLoss.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractTubularComponentPressureLoss",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentPressureLoss:1.0.0",
+    "relations": []
+  },
+  "abstract--AbstractTubularComponentRSS.1.0.0": {
+    "dependencies": [
+      "AbstractTubularComponentPressureLoss.1.0.0"
+    ],
+    "entity_name": "AbstractTubularComponentRSS",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentRSS:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "DeflectionMethodID",
+        "targetEntity": "RotarySteerableDeflectionMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureLossCurve[]",
+        "targetEntity": "AbstractTubularComponentPressureLoss.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "abstract--AbstractTubularComponentStabiliser.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractTubularComponentStabiliser",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentStabiliser:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "StabiliserTypeID",
+        "targetEntity": "StabiliserType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StabiliserBladeDesignTypeID",
+        "targetEntity": "StabiliserBladeDesignType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StabiliserOperatingDesignID",
+        "targetEntity": "StabiliserOperatingDesign",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
@@ -5851,6 +6245,78 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "dataset--File.TabularData.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1",
+      "AbstractReferencePropertyType.1.2.1"
+    ],
+    "entity_name": "File.TabularData",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.TabularData:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableTemplateID",
+        "targetEntity": "ColumnBasedTableTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableTypeID",
+        "targetEntity": "ColumnBasedTableType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -8930,7 +9396,7 @@
       }
     ],
     "superseded_by": "master-data--BHARun.1.1.0",
-    "superseded_by_latest": "master-data--BHARun.1.2.0"
+    "superseded_by_latest": "master-data--BHARun.2.0.0"
   },
   "master-data--BHARun.1.1.0": {
     "dependencies": [
@@ -9251,7 +9717,7 @@
       }
     ],
     "superseded_by": "master-data--BHARun.1.2.0",
-    "superseded_by_latest": "master-data--BHARun.1.2.0"
+    "superseded_by_latest": "master-data--BHARun.2.0.0"
   },
   "master-data--BHARun.1.2.0": {
     "dependencies": [
@@ -9566,6 +10032,398 @@
       {
         "cardinality": "1",
         "name": "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DrillingParams[].MudClass",
+        "targetEntity": "MudClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--BHARun.2.0.0",
+    "superseded_by_latest": "master-data--BHARun.2.0.0"
+  },
+  "master-data--BHARun.2.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "BHARun",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      }
+    ],
+    "kind": "osdu:wks:master-data--BHARun:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HoleSectionID",
+        "targetEntity": "HoleSection",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusBhaID",
+        "targetEntity": "BhaStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TripReasonID",
+        "targetEntity": "ReasonTripType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.RecommendedParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.RecommendedParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MaximumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MaximumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MinimumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MinimumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.RecommendedParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.RecommendedParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MaximumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MaximumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MinimumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MinimumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.RecommendedParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.RecommendedParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MaximumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MaximumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MinimumParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MinimumParameter[].PointsSources[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[].ValueUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[].PointsSources[].ValueUnitID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -10584,6 +11442,49 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "master-data--ColumnBasedTableTemplate.1.0.1",
+    "superseded_by_latest": "master-data--ColumnBasedTableTemplate.1.0.1"
+  },
+  "master-data--ColumnBasedTableTemplate.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractMaster.1.2.0",
+      "AbstractReferencePropertyType.1.2.1"
+    ],
+    "entity_name": "ColumnBasedTableTemplate",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "master-data--ConnectedSourceDataJob.1.0.0": {
@@ -11549,7 +12450,7 @@
       }
     ],
     "superseded_by": "master-data--Coring.1.1.0",
-    "superseded_by_latest": "master-data--Coring.1.1.0"
+    "superseded_by_latest": "master-data--Coring.1.1.1"
   },
   "master-data--Coring.1.1.0": {
     "dependencies": [
@@ -11633,6 +12534,107 @@
       },
       {
         "cardinality": "1",
+        "name": "SidewallCoring.CoreTypeID",
+        "targetEntity": "SidewallCoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--Coring.1.1.1",
+    "superseded_by_latest": "master-data--Coring.1.1.1"
+  },
+  "master-data--Coring.1.1.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractProjectActivity.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "Coring",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--Coring:1.1.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "PreferredDepthShiftsID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "PreservationTypeID",
+        "targetEntity": "CorePreservationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "ConventionalCoring.CoreTypeID",
+        "targetEntity": "ConventionalCoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
         "name": "SidewallCoring.CoreTypeID",
         "targetEntity": "SidewallCoreType",
         "targetGroup": "reference-data",
@@ -20808,7 +21810,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.1.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "master-data--TubularComponent.2.1.0": {
     "dependencies": [
@@ -20913,7 +21915,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.2.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "master-data--TubularComponent.2.2.0": {
     "dependencies": [
@@ -21043,6 +22045,147 @@
         "targetEntity": "WellLogToolCode",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--TubularComponent.2.3.0",
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+  },
+  "master-data--TubularComponent.2.3.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractMaster.1.2.0",
+      "AbstractTubularComponentConnection.1.0.0"
+    ],
+    "entity_name": "TubularComponent",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--TubularComponent:2.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupplierID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "TubularSectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTypeID",
+        "targetEntity": "TubularComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentMaterialTypeID",
+        "targetEntity": "TubularMaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTubingGradeID",
+        "targetEntity": "TubularComponentGrade",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentBoxPinConfigID",
+        "targetEntity": "TubularComponentPinBoxType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTopConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentBottomConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Nozzles[].NozzleTypeID",
+        "targetEntity": "TubularComponentNozzleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Sensors[].SensorTypeID",
+        "targetEntity": "TubularComponentSensorType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Sensors[].ToolClassIDs[]",
+        "targetEntity": "WellLogToolClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Sensors[].ToolCodeIDs[]",
+        "targetEntity": "WellLogToolCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Connections[]",
+        "targetEntity": "AbstractTubularComponentConnection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -23650,6 +24793,165 @@
         "name": "PressureTestsAcquisitionRuns[].RunAssemblyID",
         "targetEntity": "TubularAssembly",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrognosedInterpretationSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrognosedInterpretationSetID",
+        "targetEntity": "WellboreIntervalSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePressureProcessedLogID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--WellPressureTestAcquisitionJob.1.1.0",
+    "superseded_by_latest": "master-data--WellPressureTestAcquisitionJob.1.1.0"
+  },
+  "master-data--WellPressureTestAcquisitionJob.1.1.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "WellPressureTestAcquisitionJob",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+        "targetEntity": "WellPressureTestProbeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[]",
+        "targetEntity": "WellPressureTestGaugeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].ConveyanceMethodIDs[]",
+        "targetEntity": "ConveyanceMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestCategoryID[]",
+        "targetEntity": "WellPressureTestCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[]",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[]",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].CompletionID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].ToolNameID",
+        "targetEntity": "WellPressureTestToolName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].DepthReferenceSystem",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].RunAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].WellboreFluidTypeID",
+        "targetEntity": "WellboreFluidType",
+        "targetGroup": "reference-data",
         "type": "relation"
       },
       {
@@ -27197,6 +28499,37 @@
       }
     ]
   },
+  "reference-data--BitFormationType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BitFormationType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BitFormationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--BitReasonPulled.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -28810,7 +30143,7 @@
       }
     ],
     "superseded_by": "reference-data--ColumnBasedTableType.1.1.0",
-    "superseded_by_latest": "reference-data--ColumnBasedTableType.1.1.0"
+    "superseded_by_latest": "reference-data--ColumnBasedTableType.1.1.1"
   },
   "reference-data--ColumnBasedTableType.1.1.0": {
     "dependencies": [
@@ -28853,6 +30186,54 @@
         "cardinality": "*",
         "name": "Columns[]",
         "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--ColumnBasedTableType.1.1.1",
+    "superseded_by_latest": "reference-data--ColumnBasedTableType.1.1.1"
+  },
+  "reference-data--ColumnBasedTableType.1.1.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0",
+      "AbstractReferencePropertyType.1.2.1"
+    ],
+    "entity_name": "ColumnBasedTableType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -30888,6 +32269,39 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "reference-data--DurationContext.1.0.1",
+    "superseded_by_latest": "reference-data--DurationContext.1.0.1"
+  },
+  "reference-data--DurationContext.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DurationContext",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DurationContext:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "reference-data--EdsExternalProcessType.1.0.0": {
@@ -32837,6 +34251,47 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "reference-data--GeoLabelType.1.0.1",
+    "superseded_by_latest": "reference-data--GeoLabelType.1.0.1"
+  },
+  "reference-data--GeoLabelType.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0",
+      "AbstractReferencePropertyType.1.2.1"
+    ],
+    "entity_name": "GeoLabelType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "reference-data--GeoMagneticModel.1.0.0": {
@@ -33265,6 +34720,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--HoleOpenerType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "HoleOpenerType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--HoleOpenerType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -33830,6 +35316,68 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--JarActionType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "JarActionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--JarActionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--JarType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "JarType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--JarType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -34672,6 +36220,37 @@
       }
     ]
   },
+  "reference-data--MudMotorBearingType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "MudMotorBearingType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--MudMotorBearingType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--MudTracerType.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -34755,6 +36334,285 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTCauseSubType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTCauseSubType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTCauseSubType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTCauseType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTCauseType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTCauseType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTEquipmentType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTEquipmentType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTEquipmentType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTInvestigationStatusType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTInvestigationStatusType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTRiskAssessmentType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTRiskAssessmentType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTRootCauseType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTRootCauseType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTRootCauseType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTSafetyClassificationType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTSafetyClassificationType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTSeverityLevel.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTSeverityLevel",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTSeverityLevel:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--NPTUnplannedEventType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "NPTUnplannedEventType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--NPTUnplannedEventType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -37615,6 +39473,39 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "reference-data--ReportingPeriod.1.0.1",
+    "superseded_by_latest": "reference-data--ReportingPeriod.1.0.1"
+  },
+  "reference-data--ReportingPeriod.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ReportingPeriod",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "reference-data--RepresentationRole.1.0.0": {
@@ -38666,6 +40557,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--RotarySteerableDeflectionMethod.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RotarySteerableDeflectionMethod",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -41400,6 +43322,99 @@
       }
     ]
   },
+  "reference-data--StabiliserBladeDesignType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StabiliserBladeDesignType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--StabiliserOperatingDesign.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StabiliserOperatingDesign",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--StabiliserType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StabiliserType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StabiliserType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--StandardsOrganisation.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -42410,6 +44425,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--TubularComponentCXNPosition.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularComponentCXNPosition",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -43981,6 +46027,37 @@
       }
     ]
   },
+  "reference-data--WellControlEventClassification.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellControlEventClassification",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellControlEventClassification:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--WellFluidDirection.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -44858,6 +46935,37 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellPressureTestMeasurementPeriodKind.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellPressureTestMeasurementPeriodKind",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellPressureTestMeasurementPeriodKind:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -48082,7 +50190,7 @@
       }
     ],
     "superseded_by": "work-product-component--ColumnBasedTable.1.1.0",
-    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.3.0"
+    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.4.0"
   },
   "work-product-component--ColumnBasedTable.1.1.0": {
     "dependencies": [
@@ -48145,7 +50253,7 @@
       }
     ],
     "superseded_by": "work-product-component--ColumnBasedTable.1.2.0",
-    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.3.0"
+    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.4.0"
   },
   "work-product-component--ColumnBasedTable.1.2.0": {
     "dependencies": [
@@ -48208,7 +50316,7 @@
       }
     ],
     "superseded_by": "work-product-component--ColumnBasedTable.1.3.0",
-    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.3.0"
+    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.4.0"
   },
   "work-product-component--ColumnBasedTable.1.3.0": {
     "dependencies": [
@@ -48259,6 +50367,90 @@
         "cardinality": "*",
         "name": "Columns[]",
         "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableType",
+        "targetEntity": "ColumnBasedTableType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableTemplateID",
+        "targetEntity": "ColumnBasedTableTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--ColumnBasedTable.1.4.0",
+    "superseded_by_latest": "work-product-component--ColumnBasedTable.1.4.0"
+  },
+  "work-product-component--ColumnBasedTable.1.4.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractReferencePropertyType.1.2.1"
+    ],
+    "entity_name": "ColumnBasedTable",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ColumnBasedTable:1.4.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "MasterDataID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WorkProductComponentID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -56835,7 +59027,7 @@
       }
     ],
     "superseded_by": "work-product-component--ProductionValues.1.1.0",
-    "superseded_by_latest": "work-product-component--ProductionValues.1.1.0"
+    "superseded_by_latest": "work-product-component--ProductionValues.1.1.1"
   },
   "work-product-component--ProductionValues.1.1.0": {
     "dependencies": [
@@ -57007,6 +59199,183 @@
         "cardinality": "1",
         "name": "ProductionValuesObservationDescription",
         "targetEntity": "AbstractColumnBasedTable.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "work-product-component--ProductionValues.1.1.1",
+    "superseded_by_latest": "work-product-component--ProductionValues.1.1.1"
+  },
+  "work-product-component--ProductionValues.1.1.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractDowntimeContext.1.0.0",
+      "AbstractPTCondition.1.1.0",
+      "AbstractColumnBasedTable.1.2.1"
+    ],
+    "entity_name": "ProductionValues",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ProductionValues:1.1.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "WellboreOpening",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "NominalPeriodIDs[]",
+        "targetEntity": "ReportingPeriod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "QuantityMethodIDs[]",
+        "targetEntity": "QuantityMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DurationContextIDs[]",
+        "targetEntity": "DurationContext",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PropertyIDs[]",
+        "targetEntity": "ProductionPropertyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ProductIDs[]",
+        "targetEntity": "ProductKind",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VolumeFlowMeasurementTypeIDs[]",
+        "targetEntity": "VolumeFlowMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DispositionIDs[]",
+        "targetEntity": "DispositionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ValueContexts[]",
+        "targetEntity": "AbstractDowntimeContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirModelScenarioID",
+        "targetEntity": "ReservoirModelScenario",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AmendReasonID",
+        "targetEntity": "AmendReason",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "MeasurementConditions",
+        "targetEntity": "AbstractPTCondition.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProductionValuesObservationDescription",
+        "targetEntity": "AbstractColumnBasedTable.1.2.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -57449,7 +59818,7 @@
       }
     ],
     "superseded_by": "work-product-component--ReservoirEstimatedVolumes.1.1.0",
-    "superseded_by_latest": "work-product-component--ReservoirEstimatedVolumes.1.1.0"
+    "superseded_by_latest": "work-product-component--ReservoirEstimatedVolumes.1.1.1"
   },
   "work-product-component--ReservoirEstimatedVolumes.1.1.0": {
     "dependencies": [
@@ -57528,6 +59897,90 @@
         "cardinality": "1",
         "name": "Volumes",
         "targetEntity": "AbstractColumnBasedTable.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "work-product-component--ReservoirEstimatedVolumes.1.1.1",
+    "superseded_by_latest": "work-product-component--ReservoirEstimatedVolumes.1.1.1"
+  },
+  "work-product-component--ReservoirEstimatedVolumes.1.1.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractColumnBasedTable.1.2.1"
+    ],
+    "entity_name": "ReservoirEstimatedVolumes",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EstimatedVolumeTypeID",
+        "targetEntity": "ReservoirEstimatedVolumeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentObjectID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "HydrocarbonTypeIDs[]",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Volumes",
+        "targetEntity": "AbstractColumnBasedTable.1.2.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -58199,7 +60652,7 @@
       }
     ],
     "superseded_by": "work-product-component--RockImage.1.1.0",
-    "superseded_by_latest": "work-product-component--RockImage.1.3.0"
+    "superseded_by_latest": "work-product-component--RockImage.1.3.1"
   },
   "work-product-component--RockImage.1.1.0": {
     "dependencies": [
@@ -58289,7 +60742,7 @@
       }
     ],
     "superseded_by": "work-product-component--RockImage.1.2.0",
-    "superseded_by_latest": "work-product-component--RockImage.1.3.0"
+    "superseded_by_latest": "work-product-component--RockImage.1.3.1"
   },
   "work-product-component--RockImage.1.2.0": {
     "dependencies": [
@@ -58379,7 +60832,7 @@
       }
     ],
     "superseded_by": "work-product-component--RockImage.1.3.0",
-    "superseded_by_latest": "work-product-component--RockImage.1.3.0"
+    "superseded_by_latest": "work-product-component--RockImage.1.3.1"
   },
   "work-product-component--RockImage.1.3.0": {
     "dependencies": [
@@ -58470,6 +60923,115 @@
       },
       {
         "cardinality": "1",
+        "name": "LightingConditionID",
+        "targetEntity": "ImageLightingCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--RockImage.1.3.1",
+    "superseded_by_latest": "work-product-component--RockImage.1.3.1"
+  },
+  "work-product-component--RockImage.1.3.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "RockImage",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--RockImage:1.3.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
+        "name": "RockSampleIDs[]",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "CoringID",
+        "targetEntity": "Coring",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RockImageTypeID",
+        "targetEntity": "RockImageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "DepthShiftID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
         "name": "LightingConditionID",
         "targetEntity": "ImageLightingCondition",
         "targetGroup": "reference-data",
@@ -58627,7 +61189,7 @@
       }
     ],
     "superseded_by": "work-product-component--RockSampleAnalysis.1.1.0",
-    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.0"
+    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.1"
   },
   "work-product-component--RockSampleAnalysis.1.1.0": {
     "dependencies": [
@@ -58807,7 +61369,7 @@
       }
     ],
     "superseded_by": "work-product-component--RockSampleAnalysis.1.2.0",
-    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.0"
+    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.1"
   },
   "work-product-component--RockSampleAnalysis.1.2.0": {
     "dependencies": [
@@ -58987,7 +61549,7 @@
       }
     ],
     "superseded_by": "work-product-component--RockSampleAnalysis.1.3.0",
-    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.0"
+    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.1"
   },
   "work-product-component--RockSampleAnalysis.1.3.0": {
     "dependencies": [
@@ -59160,6 +61722,208 @@
       },
       {
         "cardinality": "*",
+        "name": "AnalysisTypeIDs[]",
+        "targetEntity": "RockSampleAnalysisType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--RockSampleAnalysis.1.3.1",
+    "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.1"
+  },
+  "work-product-component--RockSampleAnalysis.1.3.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractWPCActivity.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "RockSampleAnalysis",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      },
+      {
+        "kind": "osdu:wks:AbstractWPCActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractWPCActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "CoringID",
+        "targetEntity": "Coring",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RockSampleID",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "DepthShiftsID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].Conditions.PressureMeasurementTypeID",
+        "targetEntity": "PressureMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[].ParameterTypeID",
+        "targetEntity": "ParameterType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID",
+        "targetEntity": "PermeabilityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID",
+        "targetEntity": "PorosityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.GrainDensityMeasurementTypeID",
+        "targetEntity": "GrainDensityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "RoutineCoreAnalysis.SaturationMethodTypeID",
+        "targetEntity": "SaturationMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "GrainSizeAnalysis.GrainSizeMethodTypeID",
+        "targetEntity": "GrainSizeAnalysisMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "GrainSizeAnalysis.GrainSizeClassificationSchemeID",
+        "targetEntity": "GrainSizeClassificationScheme",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "GrainSizeAnalysis.MeanGrainSizeClassificationID",
+        "targetEntity": "GrainSizeClassification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "AnalysisOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "SampleOrientationID",
+        "targetEntity": "SampleOrientationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
         "name": "AnalysisTypeIDs[]",
         "targetEntity": "RockSampleAnalysisType",
         "targetGroup": "reference-data",
@@ -66444,7 +69208,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.1.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "work-product-component--TubularComponent.1.1.0": {
     "dependencies": [
@@ -66562,7 +69326,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.2.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "work-product-component--TubularComponent.1.2.0": {
     "dependencies": [
@@ -66680,7 +69444,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.3.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "work-product-component--TubularComponent.1.3.0": {
     "dependencies": [
@@ -66805,7 +69569,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.0.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.2.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
   },
   "work-product-component--TubularExternalComponent.1.0.0": {
     "dependencies": [
@@ -70643,6 +73407,193 @@
       }
     ]
   },
+  "work-product-component--WellOpsNonProductiveTime.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.1.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "WellOpsNonProductiveTime",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.1.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "UnplannedEventTypeID",
+        "targetEntity": "NPTUnplannedEventType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NPTCauseTypeID",
+        "targetEntity": "NPTCauseType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NPTCauseSubTypeID",
+        "targetEntity": "NPTCauseSubType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StartOperationsReportID",
+        "targetEntity": "WellOperationsReport",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EndOperationsReportID",
+        "targetEntity": "WellOperationsReport",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentNPTEventID",
+        "targetEntity": "WellOpsNonProductiveTime",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreMarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeverityLevelID",
+        "targetEntity": "NPTSeverityLevel",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SafetyClassificationID",
+        "targetEntity": "NPTSafetyClassificationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellControlEventClassificationID",
+        "targetEntity": "WellControlEventClassification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CostGroupID",
+        "targetEntity": "CostCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RootCauseFailureTeamID",
+        "targetEntity": "NPTRootCauseFailureTeam",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResponsibleCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DowntimeEventID",
+        "targetEntity": "DowntimeEvent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EquipmentFailureTypeID",
+        "targetEntity": "NPTEquipmentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EquipmentManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InvestigationStatus[].InvestigationStatusTypeID",
+        "targetEntity": "NPTInvestigationStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskAssessmentTypeID",
+        "targetEntity": "NPTRiskAssessmentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskID",
+        "targetEntity": "Risk",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RootCauseTypeID",
+        "targetEntity": "NPTRootCauseType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "work-product-component--WellPressureTestRawMeasurement.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -70722,6 +73673,126 @@
         "targetEntity": "WellPressureTestValidityStatus",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Curves[].TimeUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Curves[].CurveUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Curves[].CurveSampleTypeID",
+        "targetEntity": "CurveSampleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--WellPressureTestRawMeasurement.1.1.0",
+    "superseded_by_latest": "work-product-component--WellPressureTestRawMeasurement.1.1.0"
+  },
+  "work-product-component--WellPressureTestRawMeasurement.1.1.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractColumnBasedTable.1.2.1"
+    ],
+    "entity_name": "WellPressureTestRawMeasurement",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellPressureTestAcquisitionJobID",
+        "targetEntity": "WellPressureTestAcquisitionJob",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Measurements[].ActiveProbeTypeID",
+        "targetEntity": "WellPressureTestProbeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Measurements[].ActiveGaugeID",
+        "targetEntity": "WellPressureTestGaugeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Measurements[].DetailedTestTypeID",
+        "targetEntity": "WellPressureDetailedTestCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Measurements[].DepthReference",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Measurements[].TestReliabilityID",
+        "targetEntity": "WellPressureTestValidityStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Measurements[].MeasurementPeriods[].MeasurementPeriodKind",
+        "targetEntity": "WellPressureTestMeasurementPeriodKind",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements",
+        "targetEntity": "AbstractColumnBasedTable.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
@@ -70899,7 +73970,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreIntervalSet.1.1.0",
-    "superseded_by_latest": "work-product-component--WellboreIntervalSet.1.3.0"
+    "superseded_by_latest": "work-product-component--WellboreIntervalSet.1.3.1"
   },
   "work-product-component--WellboreIntervalSet.1.1.0": {
     "dependencies": [
@@ -71054,7 +74125,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreIntervalSet.1.2.0",
-    "superseded_by_latest": "work-product-component--WellboreIntervalSet.1.3.0"
+    "superseded_by_latest": "work-product-component--WellboreIntervalSet.1.3.1"
   },
   "work-product-component--WellboreIntervalSet.1.2.0": {
     "dependencies": [
@@ -71209,7 +74280,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreIntervalSet.1.3.0",
-    "superseded_by_latest": "work-product-component--WellboreIntervalSet.1.3.0"
+    "superseded_by_latest": "work-product-component--WellboreIntervalSet.1.3.1"
   },
   "work-product-component--WellboreIntervalSet.1.3.0": {
     "dependencies": [
@@ -71370,6 +74441,169 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "work-product-component--WellboreIntervalSet.1.3.1",
+    "superseded_by_latest": "work-product-component--WellboreIntervalSet.1.3.1"
+  },
+  "work-product-component--WellboreIntervalSet.1.3.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractColumnBasedTable.1.2.1",
+      "AbstractTimeSeriesLink.1.0.0"
+    ],
+    "entity_name": "WellboreIntervalSet",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnID",
+        "targetEntity": "StratigraphicColumn",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnRankInterpretationID",
+        "targetEntity": "StratigraphicColumnRankInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Intervals[].GeologicUnitInterpretationIDs[]",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Intervals[].GeologicUnitInterpretationIDs[]",
+        "targetEntity": "GeobodyInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Intervals[].GeologicUnitInterpretationIDs[]",
+        "targetEntity": "RockFluidUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Intervals[].StartMarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Intervals[].StartBoundaryInterpretationID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Intervals[].StartBoundaryInterpretationID",
+        "targetEntity": "GeobodyBoundaryInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Intervals[].StartBoundaryInterpretationID",
+        "targetEntity": "FaultInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Intervals[].StopMarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Intervals[].StopBoundaryInterpretationID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Intervals[].StopBoundaryInterpretationID",
+        "targetEntity": "GeobodyBoundaryInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Intervals[].StopBoundaryInterpretationID",
+        "targetEntity": "FaultInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "IntervalProperties",
+        "targetEntity": "AbstractColumnBasedTable.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TimeSeries",
+        "targetEntity": "AbstractTimeSeriesLink.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "work-product-component--WellboreMarkerSet.1.0.0": {
@@ -71440,7 +74674,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreMarkerSet.1.1.0",
-    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.0"
+    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.1"
   },
   "work-product-component--WellboreMarkerSet.1.1.0": {
     "dependencies": [
@@ -71524,7 +74758,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreMarkerSet.1.2.0",
-    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.0"
+    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.1"
   },
   "work-product-component--WellboreMarkerSet.1.2.0": {
     "dependencies": [
@@ -71643,7 +74877,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreMarkerSet.1.2.1",
-    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.0"
+    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.1"
   },
   "work-product-component--WellboreMarkerSet.1.2.1": {
     "dependencies": [
@@ -71762,7 +74996,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreMarkerSet.1.3.0",
-    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.0"
+    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.1"
   },
   "work-product-component--WellboreMarkerSet.1.3.0": {
     "dependencies": [
@@ -71881,7 +75115,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreMarkerSet.1.4.0",
-    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.0"
+    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.1"
   },
   "work-product-component--WellboreMarkerSet.1.4.0": {
     "dependencies": [
@@ -72000,7 +75234,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellboreMarkerSet.1.5.0",
-    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.0"
+    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.1"
   },
   "work-product-component--WellboreMarkerSet.1.5.0": {
     "dependencies": [
@@ -72123,6 +75357,141 @@
         "cardinality": "1",
         "name": "MarkerProperties",
         "targetEntity": "AbstractColumnBasedTable.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TimeSeries",
+        "targetEntity": "AbstractTimeSeriesLink.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "work-product-component--WellboreMarkerSet.1.5.1",
+    "superseded_by_latest": "work-product-component--WellboreMarkerSet.1.5.1"
+  },
+  "work-product-component--WellboreMarkerSet.1.5.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractColumnBasedTable.1.2.1",
+      "AbstractTimeSeriesLink.1.0.0"
+    ],
+    "entity_name": "WellboreMarkerSet",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AvailableMarkerProperties[].MarkerPropertyTypeID",
+        "targetEntity": "MarkerPropertyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AvailableMarkerProperties[].MarkerPropertyUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Markers[].InterpretationID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Markers[].InterpretationID",
+        "targetEntity": "FaultInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Markers[].InterpretationID",
+        "targetEntity": "GeobodyBoundaryInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Markers[].MarkerTypeID",
+        "targetEntity": "MarkerType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Markers[].FeatureTypeID",
+        "targetEntity": "FeatureType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnID",
+        "targetEntity": "StratigraphicColumn",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnRankInterpretationID",
+        "targetEntity": "StratigraphicColumnRankInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "MarkerProperties",
+        "targetEntity": "AbstractColumnBasedTable.1.2.1",
         "targetGroup": "abstract",
         "type": "composition"
       },

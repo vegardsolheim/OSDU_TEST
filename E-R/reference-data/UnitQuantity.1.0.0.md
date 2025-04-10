@@ -19,6 +19,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 * Link to &rarr; [Example Record UnitQuantity.1.0.0.json](../../Examples/reference-data/UnitQuantity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)
 * Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -277,6 +278,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 | Referred to by | [AbstractReferencePropertyType.1.0.0](../abstract/AbstractReferencePropertyType.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [AbstractReferencePropertyType.1.1.0](../abstract/AbstractReferencePropertyType.1.1.0.md) | UnitQuantityID | one |  |
 | Referred to by | [AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md) | UnitQuantityID | one |  |
+| Referred to by | [AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md) | UnitQuantityID | one |  |
 | Referred to by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].UnitQuantityID | one |  |
 | Referred to by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].UnitQuantityID | one |  |
 | Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | UnitQuantityID | one |  |

@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 787-speculative-dicom-dataset-schema</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 804-tubularcomponent-schema-extensions</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-02-14T04:26:48+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|023759fbd5de75413c14d03c99105e57a644400c|_To be updated manually when publishing to the community repository._|
@@ -28,6 +28,7 @@
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.0.0`](../abstract/AbstractColumnBasedTable.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.1.0`](../abstract/AbstractColumnBasedTable.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.0`](../abstract/AbstractColumnBasedTable.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.1`](../abstract/AbstractColumnBasedTable.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractColumnLayerGridPatch:1.0.0`](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractCommonResources:1.0.0`](../abstract/AbstractCommonResources.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractCommonResources:1.0.1`](../abstract/AbstractCommonResources.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -102,6 +103,7 @@
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../abstract/AbstractReferencePropertyType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.1.0`](../abstract/AbstractReferencePropertyType.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.0`](../abstract/AbstractReferencePropertyType.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.1`](../abstract/AbstractReferencePropertyType.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractReferenceType:1.0.0`](../abstract/AbstractReferenceType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractReferenceValueUpgrade:1.0.0`](../abstract/AbstractReferenceValueUpgrade.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractReferenceValueUpgrade:2.0.0`](../abstract/AbstractReferenceValueUpgrade.2.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -120,6 +122,16 @@
 |&rarr; [`osdu:wks:AbstractTechnicalAssurance:1.2.0`](../abstract/AbstractTechnicalAssurance.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTimeSeriesLink:1.0.0`](../abstract/AbstractTimeSeriesLink.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTrigger:1.0.0`](../abstract/AbstractTrigger.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:AbstractTubularComponentBend:1.0.0`](../abstract/AbstractTubularComponentBend.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentBitRecord:1.0.0`](../abstract/AbstractTubularComponentBitRecord.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentConnection:1.0.0`](../abstract/AbstractTubularComponentConnection.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentHoleOpener:1.0.0`](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentJar:1.0.0`](../abstract/AbstractTubularComponentJar.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentMWDTool:1.0.0`](../abstract/AbstractTubularComponentMWDTool.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentMotor:1.0.0`](../abstract/AbstractTubularComponentMotor.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentPressureLoss:1.0.0`](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentRSS:1.0.0`](../abstract/AbstractTubularComponentRSS.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentStabiliser:1.0.0`](../abstract/AbstractTubularComponentStabiliser.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0`](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractUnstructuredGridPatch:1.0.0`](../abstract/AbstractUnstructuredGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractVectorHeaderMapping:1.0.0`](../abstract/AbstractVectorHeaderMapping.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -189,6 +201,7 @@
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.1.0`](../dataset/File.SeismicHistogram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.0.0`](../dataset/File.SeismicLineGeometry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.1.0`](../dataset/File.SeismicLineGeometry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](../dataset/File.WITSML.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.1.0`](../dataset/File.WITSML.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0`](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -201,7 +214,6 @@
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0`](../dataset/FileCollection.Esri.Shape.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Generic:1.0.0`](../dataset/FileCollection.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Generic:1.1.0`](../dataset/FileCollection.Generic.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0`](../dataset/FileCollection.NEMA.DICOM.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGA:1.0.0`](../dataset/FileCollection.SEGA.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGA:1.1.0`](../dataset/FileCollection.SEGA.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGB:1.0.0`](../dataset/FileCollection.SEGB.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -247,6 +259,7 @@
 |&rarr; [`osdu:wks:master-data--BHARun:1.0.0`](../master-data/BHARun.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BHARun:1.1.0`](../master-data/BHARun.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BHARun:1.2.0`](../master-data/BHARun.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--BHARun:2.0.0`](../master-data/BHARun.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](../master-data/Basin.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Basin:1.1.0`](../master-data/Basin.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Basin:1.2.0`](../master-data/Basin.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -261,6 +274,7 @@
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.2.0`](../master-data/CasingDesign.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--CollaborationProject:1.0.0`](../master-data/CollaborationProject.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0`](../master-data/ColumnBasedTableTemplate.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1`](../master-data/ColumnBasedTableTemplate.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](../master-data/ConnectedSourceDataJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](../master-data/ConnectedSourceDataJob.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](../master-data/ConnectedSourceDataJob.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -276,6 +290,7 @@
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0`](../master-data/ConnectedSourceRegistryEntry.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Coring:1.0.0`](../master-data/Coring.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Coring:1.1.0`](../master-data/Coring.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--Coring:1.1.1`](../master-data/Coring.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](../master-data/EvaluationPlan.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--EvaluationPlan:1.1.0`](../master-data/EvaluationPlan.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -384,6 +399,7 @@
 |&rarr; [`osdu:wks:master-data--TubularComponent:2.0.0`](../master-data/TubularComponent.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--TubularComponent:2.1.0`](../master-data/TubularComponent.2.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--TubularComponent:2.2.0`](../master-data/TubularComponent.2.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--TubularComponent:2.3.0`](../master-data/TubularComponent.2.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--TubularExternalComponent:2.0.0`](../master-data/TubularExternalComponent.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--TubularUmbilical:2.0.0`](../master-data/TubularUmbilical.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--UserProfile:1.0.0`](../master-data/UserProfile.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -410,6 +426,7 @@
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.2.0`](../master-data/WellPlanningWellbore.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.3.0`](../master-data/WellPlanningWellbore.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0`](../master-data/WellPressureTestAcquisitionJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](../master-data/WellPressureTestAcquisitionJob.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellSiteStructure:1.0.0`](../master-data/WellSiteStructure.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.0.0`](../master-data/Wellbore.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.1.0`](../master-data/Wellbore.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -473,6 +490,7 @@
 |&rarr; [`osdu:wks:reference-data--BitDullGaugeCode:1.0.0`](../reference-data/BitDullGaugeCode.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BitDullInnerOuter:1.0.0`](../reference-data/BitDullInnerOuter.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BitDullLocationCode:1.0.0`](../reference-data/BitDullLocationCode.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--BitFormationType:1.0.0`](../reference-data/BitFormationType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--BitReasonPulled:1.0.0`](../reference-data/BitReasonPulled.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BitReasonPulledCode:1.0.0`](../reference-data/BitReasonPulledCode.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BitType:1.0.0`](../reference-data/BitType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -524,6 +542,7 @@
 |&rarr; [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../reference-data/CollectionPurpose.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0`](../reference-data/ColumnBasedTableType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../reference-data/ColumnBasedTableType.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.1`](../reference-data/ColumnBasedTableType.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ColumnShapeType:1.0.0`](../reference-data/ColumnShapeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CompoundSpecificIsotopeComponents:1.0.0`](../reference-data/CompoundSpecificIsotopeComponents.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0`](../reference-data/CompressibilityMeasurementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -581,6 +600,7 @@
 |&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../reference-data/DrillingReasonType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.0`](../reference-data/DurationContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--DurationContext:1.0.1`](../reference-data/DurationContext.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--EdsExternalProcessType:1.0.0`](../reference-data/EdsExternalProcessType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0`](../reference-data/ElementalAnalysisMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0`](../reference-data/ElementalMeasurementMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -639,6 +659,7 @@
 |&rarr; [`osdu:wks:reference-data--GasIsotopeComponents:1.0.0`](../reference-data/GasIsotopeComponents.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GasReadingType:1.0.0`](../reference-data/GasReadingType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.0`](../reference-data/GeoLabelType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.1`](../reference-data/GeoLabelType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--GeoMagneticModel:1.0.0`](../reference-data/GeoMagneticModel.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](../reference-data/GeoPoliticalEntityType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](../reference-data/GeoReferencedImageType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -653,6 +674,7 @@
 |&rarr; [`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`](../reference-data/GravityMagneticDataAcquisitionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GravityModel:1.0.0`](../reference-data/GravityModel.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](../reference-data/HeaderKeyName.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--HoleOpenerType:1.0.0`](../reference-data/HoleOpenerType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HydrocarbonSealType:1.0.0`](../reference-data/HydrocarbonSealType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--IjkCellFace:1.0.0`](../reference-data/IjkCellFace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.0`](../reference-data/ImageLightingCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -671,6 +693,8 @@
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalType:1.0.0`](../reference-data/IsolatedIntervalType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0`](../reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--IsotopeRatioElements:1.0.0`](../reference-data/IsotopeRatioElements.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--JarActionType:1.0.0`](../reference-data/JarActionType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--JarType:1.0.0`](../reference-data/JarType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--KDirectionType:1.0.0`](../reference-data/KDirectionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--KerogenType:1.0.0`](../reference-data/KerogenType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--LaheeClass:1.0.0`](../reference-data/LaheeClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -696,9 +720,19 @@
 |&rarr; [`osdu:wks:reference-data--Minerals:1.0.0`](../reference-data/Minerals.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MudBaseType:1.0.0`](../reference-data/MudBaseType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--MudMotorBearingType:1.0.0`](../reference-data/MudMotorBearingType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--MudTracerType:1.0.0`](../reference-data/MudTracerType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MudTracerType:1.0.1`](../reference-data/MudTracerType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--NMRTestCondition:1.0.0`](../reference-data/NMRTestCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--NPTCauseSubType:1.0.0`](../reference-data/NPTCauseSubType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTCauseType:1.0.0`](../reference-data/NPTCauseType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTEquipmentType:1.0.0`](../reference-data/NPTEquipmentType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0`](../reference-data/NPTInvestigationStatusType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0`](../reference-data/NPTRiskAssessmentType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTRootCauseType:1.0.0`](../reference-data/NPTRootCauseType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0`](../reference-data/NPTSafetyClassificationType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTSeverityLevel:1.0.0`](../reference-data/NPTSeverityLevel.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTUnplannedEventType:1.0.0`](../reference-data/NPTUnplannedEventType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0`](../reference-data/NonGasIsotopeComponents.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](../reference-data/OAuth2FlowType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../reference-data/OSDUJsonExtensions.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -786,6 +820,7 @@
 |&rarr; [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../reference-data/ReferenceValueUpgradeLookUp.2.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReportingPeriod:1.0.0`](../reference-data/ReportingPeriod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--ReportingPeriod:1.0.1`](../reference-data/ReportingPeriod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--RepresentationRole:1.0.0`](../reference-data/RepresentationRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--RepresentationType:1.0.0`](../reference-data/RepresentationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0`](../reference-data/ReservoirDriveMechanismType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -819,6 +854,7 @@
 |&rarr; [`osdu:wks:reference-data--RockImageType:1.0.0`](../reference-data/RockImageType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](../reference-data/RockSampleAnalysisType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--RockSampleType:1.0.0`](../reference-data/RockSampleType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0`](../reference-data/RotarySteerableDeflectionMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](../reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SampleAcquisitionType:1.0.0`](../reference-data/SampleAcquisitionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../reference-data/SampleAnalysisFamily.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -904,6 +940,9 @@
 |&rarr; [`osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`](../reference-data/SoilGasSamplingMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SpatialGeometryType:1.0.0`](../reference-data/SpatialGeometryType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SpatialParameterType:1.0.0`](../reference-data/SpatialParameterType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0`](../reference-data/StabiliserBladeDesignType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0`](../reference-data/StabiliserOperatingDesign.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--StabiliserType:1.0.0`](../reference-data/StabiliserType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--StandardsOrganisation:1.0.0`](../reference-data/StandardsOrganisation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--StimAdditiveType:1.0.0`](../reference-data/StimAdditiveType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--StimFETestAnalysisMethod:1.0.0`](../reference-data/StimFETestAnalysisMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -936,6 +975,7 @@
 |&rarr; [`osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0`](../reference-data/TubularAssemblyActivityType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`](../reference-data/TubularAssemblyStatusType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularAssemblyType:1.0.0`](../reference-data/TubularAssemblyType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0`](../reference-data/TubularComponentCXNPosition.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--TubularComponentConnectionType:1.0.0`](../reference-data/TubularComponentConnectionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularComponentGrade:1.0.0`](../reference-data/TubularComponentGrade.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularComponentNozzleType:1.0.0`](../reference-data/TubularComponentNozzleType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -984,6 +1024,7 @@
 |&rarr; [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../reference-data/WellBusinessIntention.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellCondition:1.0.0`](../reference-data/WellCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--WellControlEventClassification:1.0.0`](../reference-data/WellControlEventClassification.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellFluidDirection:1.0.0`](../reference-data/WellFluidDirection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellFluidRole:1.0.0`](../reference-data/WellFluidRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellFluidType:1.0.0`](../reference-data/WellFluidType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1012,6 +1053,7 @@
 |&rarr; [`osdu:wks:reference-data--WellPressureDetailedTestCategory:1.0.0`](../reference-data/WellPressureDetailedTestCategory.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestCategory:1.0.0`](../reference-data/WellPressureTestCategory.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0`](../reference-data/WellPressureTestGaugeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--WellPressureTestMeasurementPeriodKind:1.0.0`](../reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestProbeType:1.0.0`](../reference-data/WellPressureTestProbeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestToolName:1.0.0`](../reference-data/WellPressureTestToolName.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0`](../reference-data/WellPressureTestValidityStatus.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1065,6 +1107,7 @@
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.1.0`](../work-product-component/ColumnBasedTable.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0`](../work-product-component/ColumnBasedTable.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](../work-product-component/ColumnBasedTable.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](../work-product-component/ColumnBasedTable.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.0.0`](../work-product-component/DataQuality.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.1.0`](../work-product-component/DataQuality.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.2.0`](../work-product-component/DataQuality.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1165,11 +1208,13 @@
 |&rarr; [`osdu:wks:work-product-component--ProcessedInSAR:1.2.0`](../work-product-component/ProcessedInSAR.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--ProductionValues:1.0.0`](../work-product-component/ProductionValues.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--ProductionValues:1.1.0`](../work-product-component/ProductionValues.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--ProductionValues:1.1.1`](../work-product-component/ProductionValues.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../work-product-component/ReservoirCompartmentInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.1.0`](../work-product-component/ReservoirCompartmentInterpretation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.2.0`](../work-product-component/ReservoirCompartmentInterpretation.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0`](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0`](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1`](../work-product-component/ReservoirEstimatedVolumes.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--ReservoirModelScenario:1.0.0`](../work-product-component/ReservoirModelScenario.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.1.0`](../work-product-component/RockFluidOrganizationInterpretation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1182,10 +1227,12 @@
 |&rarr; [`osdu:wks:work-product-component--RockImage:1.1.0`](../work-product-component/RockImage.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockImage:1.2.0`](../work-product-component/RockImage.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockImage:1.3.0`](../work-product-component/RockImage.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--RockImage:1.3.1`](../work-product-component/RockImage.1.3.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](../work-product-component/RockSampleAnalysis.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.2.0`](../work-product-component/RockSampleAnalysis.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.0`](../work-product-component/RockSampleAnalysis.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.1`](../work-product-component/RockSampleAnalysis.1.3.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SampleImage:1.0.0`](../work-product-component/SampleImage.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SampleImage:1.1.0`](../work-product-component/SampleImage.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`](../work-product-component/SamplesAnalysesReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1291,11 +1338,14 @@
 |&rarr; [`osdu:wks:work-product-component--WellMAASP:1.0.0`](../work-product-component/WellMAASP.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../work-product-component/WellOperationsReport.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.1.0`](../work-product-component/WellOperationsReport.2.1.0.md)|Patched; Conformal with semantic versioning; patched in v0.28.2|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0`](../work-product-component/WellOpsNonProductiveTime.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0`](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0`](../work-product-component/WellPressureTestRawMeasurement.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](../work-product-component/WellboreIntervalSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.1.0`](../work-product-component/WellboreIntervalSet.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.2.0`](../work-product-component/WellboreIntervalSet.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.3.0`](../work-product-component/WellboreIntervalSet.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.3.1`](../work-product-component/WellboreIntervalSet.1.3.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.0.0`](../work-product-component/WellboreMarkerSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../work-product-component/WellboreMarkerSet.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](../work-product-component/WellboreMarkerSet.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1303,6 +1353,7 @@
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.3.0`](../work-product-component/WellboreMarkerSet.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.4.0`](../work-product-component/WellboreMarkerSet.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](../work-product-component/WellboreMarkerSet.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.1`](../work-product-component/WellboreMarkerSet.1.5.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0`](../work-product-component/WellboreTrajectory.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../work-product-component/WellboreTrajectory.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.2.0`](../work-product-component/WellboreTrajectory.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1316,8 +1367,59 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 1**
+**Number of new Schemas: 52**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:dataset--FileCollection.NEMA.DICOM:1.0.0`](../dataset/FileCollection.NEMA.DICOM.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.1`](../abstract/AbstractColumnBasedTable.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.1`](../abstract/AbstractReferencePropertyType.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentBend:1.0.0`](../abstract/AbstractTubularComponentBend.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentBitRecord:1.0.0`](../abstract/AbstractTubularComponentBitRecord.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentConnection:1.0.0`](../abstract/AbstractTubularComponentConnection.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentHoleOpener:1.0.0`](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentJar:1.0.0`](../abstract/AbstractTubularComponentJar.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentMWDTool:1.0.0`](../abstract/AbstractTubularComponentMWDTool.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentMotor:1.0.0`](../abstract/AbstractTubularComponentMotor.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentPressureLoss:1.0.0`](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentRSS:1.0.0`](../abstract/AbstractTubularComponentRSS.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractTubularComponentStabiliser:1.0.0`](../abstract/AbstractTubularComponentStabiliser.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--BHARun:2.0.0`](../master-data/BHARun.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1`](../master-data/ColumnBasedTableTemplate.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--Coring:1.1.1`](../master-data/Coring.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--TubularComponent:2.3.0`](../master-data/TubularComponent.2.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](../master-data/WellPressureTestAcquisitionJob.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--BitFormationType:1.0.0`](../reference-data/BitFormationType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.1`](../reference-data/ColumnBasedTableType.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DurationContext:1.0.1`](../reference-data/DurationContext.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.1`](../reference-data/GeoLabelType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--HoleOpenerType:1.0.0`](../reference-data/HoleOpenerType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--JarActionType:1.0.0`](../reference-data/JarActionType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--JarType:1.0.0`](../reference-data/JarType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--MudMotorBearingType:1.0.0`](../reference-data/MudMotorBearingType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTCauseSubType:1.0.0`](../reference-data/NPTCauseSubType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTCauseType:1.0.0`](../reference-data/NPTCauseType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTEquipmentType:1.0.0`](../reference-data/NPTEquipmentType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0`](../reference-data/NPTInvestigationStatusType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0`](../reference-data/NPTRiskAssessmentType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTRootCauseType:1.0.0`](../reference-data/NPTRootCauseType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0`](../reference-data/NPTSafetyClassificationType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTSeverityLevel:1.0.0`](../reference-data/NPTSeverityLevel.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--NPTUnplannedEventType:1.0.0`](../reference-data/NPTUnplannedEventType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--ReportingPeriod:1.0.1`](../reference-data/ReportingPeriod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0`](../reference-data/RotarySteerableDeflectionMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0`](../reference-data/StabiliserBladeDesignType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0`](../reference-data/StabiliserOperatingDesign.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--StabiliserType:1.0.0`](../reference-data/StabiliserType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0`](../reference-data/TubularComponentCXNPosition.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellControlEventClassification:1.0.0`](../reference-data/WellControlEventClassification.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellPressureTestMeasurementPeriodKind:1.0.0`](../reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](../work-product-component/ColumnBasedTable.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--ProductionValues:1.1.1`](../work-product-component/ProductionValues.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1`](../work-product-component/ReservoirEstimatedVolumes.1.1.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--RockImage:1.3.1`](../work-product-component/RockImage.1.3.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.1`](../work-product-component/RockSampleAnalysis.1.3.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0`](../work-product-component/WellOpsNonProductiveTime.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0`](../work-product-component/WellPressureTestRawMeasurement.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.3.1`](../work-product-component/WellboreIntervalSet.1.3.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.1`](../work-product-component/WellboreMarkerSet.1.5.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

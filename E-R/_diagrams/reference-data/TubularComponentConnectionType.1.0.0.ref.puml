@@ -29,6 +29,12 @@ package "TubularComponentConnectionType Referenced-by View" <<rectangle>>
 class "<size:16>TubularComponentConnectionType</size>" as TubularComponentConnectionType <<reference-data>>
 left to right direction
 class "TubularComponentConnectionType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentConnection" <<abstract>> {
+TubularComponent  →  Connections[].ThreadTypeID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "TubularComponent" <<master-data>> {
@@ -36,6 +42,7 @@ TubularComponentBottomConnectionTypeID
 TubularComponentTopConnectionTypeID
 }
 }
+"Abstract" -->  "TubularComponentConnectionType"
 "MasterData" -->  "TubularComponentConnectionType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "TubularComponentConnectionType" -right-|>  "AbstractCommonResources"

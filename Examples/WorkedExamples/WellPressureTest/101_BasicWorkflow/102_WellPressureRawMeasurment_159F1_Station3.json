@@ -1,8 +1,8 @@
 {
   "id": "namespace:work-product-component--WellPressureTestRawMeasurement:0c4b5c5b-32cd-57d2-b6a7-bbff6801fb09",
-  "kind": "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0",
+  "kind": "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0",
   "version": 1562066009929332,
-    "acl": {
+  "acl": {
     "viewers": [
       "data.mastertotal.viewers@osduprod-opendes.dataservices.energy"
     ],
@@ -23,7 +23,7 @@
   "createTime": "2023-04-07T13:59:27.411Z",
   "modifyUser": "44adf31d-25cc-468d-aee0-7f3b7fcf100f",
   "modifyTime": "2023-07-19T02:02:24.084Z",
-   "tags": {
+  "tags": {
     "NameOfKey": "String value"
   },
   "meta": [
@@ -50,7 +50,6 @@
       "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
       "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
     ],
-
     "IsExtendedLoad": true,
     "IsDiscoverable": true,
     "Name": "Example Name",
@@ -76,27 +75,26 @@
             "PreTestStartTime": 50,
             "PreTestEndTime": 200
           },
-                    {
+          {
             "PreTestNumber": 2,
             "PreTestStartTime": 210,
             "PreTestEndTime": 475
           },
-                    {
+          {
             "PreTestNumber": 3,
             "PreTestStartTime": 500,
             "PreTestEndTime": 550
           }
-          
         ],
         "IsTubular": true,
         "DetailedTestTypeID": "namespace:reference-data--WellPressureDetailedTestCategory:LowMobility:",
         "DepthReference": {
-        "VerticalMeasurement": 866.2,
-        "VerticalMeasurementPathID": "osduprod-opendes:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementTypeID": "osduprod-opendes:reference-data--VerticalMeasurementType:RT:",
-        "VerticalMeasurementDescription": "RT",
-        "VerticalCRSID": "osduprod-opendes:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::3855:",
-        "VerticalMeasurementUnitOfMeasureID": "osduprod-opendes:reference-data--UnitOfMeasure:m:"
+          "VerticalMeasurement": 866.2,
+          "VerticalMeasurementPathID": "osduprod-opendes:reference-data--VerticalMeasurementPath:ELEV:",
+          "VerticalMeasurementTypeID": "osduprod-opendes:reference-data--VerticalMeasurementType:RT:",
+          "VerticalMeasurementDescription": "RT",
+          "VerticalCRSID": "osduprod-opendes:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::3855:",
+          "VerticalMeasurementUnitOfMeasureID": "osduprod-opendes:reference-data--UnitOfMeasure:m:"
         },
         "TestReliabilityID": "namespace:reference-data--WellPressureTestValidityStatus:Valid:"
       }
@@ -122,7 +120,7 @@
         "CurveSampleTypeID": "namespace:reference-data--CurveSampleType:float:",
         "CurveDescription": "DrawDown Pressure"
       },
-      { 
+      {
         "CurveID": "3",
         "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",

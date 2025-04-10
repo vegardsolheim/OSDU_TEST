@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--DurationContext:UptimeHours",
-      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -21,19 +21,17 @@
         ]
       },
       "data": {
-        "Name": "Uptime Hours",
-        "Description": "The amount of time in hours that the entity has remained in continuous operation",
+        "Name": "Uptime hours",
         "Code": "UptimeHours",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "(COMPANY: insert comment)": "Description proposed by Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Description": "The amount of time in hours that the entity has remained in continuous operation",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-03-03T16:51:43+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DurationContext:DowntimeHours",
-      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,19 +49,17 @@
         ]
       },
       "data": {
-        "Name": "Downtime Hours",
-        "Description": "The amount of time in hours that the entity has been unable to perform its intended function due to disruption of operations",
+        "Name": "Downtime hours",
         "Code": "DowntimeHours",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "(COMPANY: insert comment)": "Description proposed by Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Description": "The amount of time in hours that the entity has been unable to perform its intended function due to disruption of operations",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-03-03T16:51:43+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DurationContext:UptimeDays",
-      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -81,19 +77,17 @@
         ]
       },
       "data": {
-        "Name": "Uptime Days",
-        "Description": "The amount of time in days that the entity has remained in continuous operation",
+        "Name": "Uptime days",
         "Code": "UptimeDays",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "(COMPANY: insert comment)": "Description proposed by Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Description": "The amount of time in days that the entity has remained in continuous operation",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-03-03T16:51:43+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DurationContext:DowntimeDays",
-      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -111,19 +105,45 @@
         ]
       },
       "data": {
-        "Name": "Downtime Days",
-        "Description": "The amount of time in days that the entity has been unable to perform its intended function due to disruption of operations",
+        "Name": "Downtime days",
         "Code": "DowntimeDays",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "(COMPANY: insert comment)": "Description proposed by Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Description": "The amount of time in days that the entity has been unable to perform its intended function due to disruption of operations",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-03-03T16:51:43+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DurationContext:CalendarDays",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Calendar days",
+        "Code": "CalendarDays",
+        "Description": "The number of days in a specified calendar month.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-03-03T16:51:43+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DurationContext:Calendar%20Days",
-      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -141,14 +161,13 @@
         ]
       },
       "data": {
-        "Name": "Calendar Days",
-        "Description": "The number of days within a specified calendar month",
+        "Name": "Calendar days",
         "Code": "Calendar Days",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "(COMPANY: insert comment)": "Description proposed by Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"CalendarDays\" with Name=\"Calendar days\" instead. The number of days within a specified calendar month",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-03-03T16:51:43+00:00"
       }
     }
   ]

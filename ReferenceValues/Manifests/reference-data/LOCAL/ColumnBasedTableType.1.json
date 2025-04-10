@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:Facies",
-      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -53,7 +53,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:SaturationFunction",
-      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -125,7 +125,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:ColumnBasedTableTemplate",
-      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -158,7 +158,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:AdHoc",
-      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

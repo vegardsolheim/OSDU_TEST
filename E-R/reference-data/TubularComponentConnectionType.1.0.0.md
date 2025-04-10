@@ -157,6 +157,7 @@ Used to describe the type of tubular component connections.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md) | ThreadTypeID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTopConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentBottomConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | TubularComponentTopConnectionTypeID | one |  |
@@ -171,6 +172,8 @@ Used to describe the type of tubular component connections.
 | Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentBottomConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | TubularComponentTopConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | TubularComponentBottomConnectionTypeID | one |  |
+| Referred to by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | TubularComponentTopConnectionTypeID | one |  |
+| Referred to by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | TubularComponentBottomConnectionTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

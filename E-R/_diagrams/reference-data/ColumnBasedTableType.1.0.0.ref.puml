@@ -34,8 +34,15 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractColumnBasedTable" <<abstract>> {
 ProductionValues  →  ProductionValuesObservationDescription.ColumnBasedTableType
 ReservoirEstimatedVolumes  →  Volumes.ColumnBasedTableType
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.ColumnBasedTableType
 WellboreIntervalSet  →  IntervalProperties.ColumnBasedTableType
 WellboreMarkerSet  →  MarkerProperties.ColumnBasedTableType
+}
+}
+package "dataset Entities" as Dataset <<frame>>
+{
+class "File·TabularData" <<dataset>> {
+ColumnBasedTableTypeID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
@@ -45,6 +52,7 @@ ColumnBasedTableType
 }
 }
 "Abstract" -->  "ColumnBasedTableType"
+"Dataset" -->  "ColumnBasedTableType"
 "WorkProductComponent" -->  "ColumnBasedTableType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "ColumnBasedTableType" -right-|>  "AbstractCommonResources"

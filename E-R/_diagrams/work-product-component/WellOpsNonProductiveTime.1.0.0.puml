@@ -1,0 +1,111 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "WellOpsNonProductiveTime Outgoing Relationships View" <<rectangle>>
+{
+class "<size:48>WellOpsNonProductiveTime</size>" as WellOpsNonProductiveTime <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"WellOpsNonProductiveTime" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"WellOpsNonProductiveTime" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"WellOpsNonProductiveTime" --> "*" "AnyDataset" : "Datasets[]"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"WellOpsNonProductiveTime" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+"WellOpsNonProductiveTime" --> "1" "Organisation" : "EquipmentManufacturerID\nResponsibleCompanyID"
+abstract "NameAliases[]" <<nested array>>
+"WellOpsNonProductiveTime" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"WellOpsNonProductiveTime" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Rig" <<master-data>>
+abstract "VerticalMeasurement" <<nested>>
+"WellOpsNonProductiveTime" *-- "1" "VerticalMeasurement"
+"VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
+class "Risk" <<master-data>>
+"WellOpsNonProductiveTime" --> "1" "Risk" : "RiskID"
+class "Well" <<master-data>>
+"VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
+class "Wellbore" <<master-data>>
+"VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+class "DowntimeEvent" <<work-product-component>>
+"WellOpsNonProductiveTime" --> "1" "DowntimeEvent" : "DowntimeEventID"
+class "WellOperationsReport" <<work-product-component>>
+"WellOpsNonProductiveTime" --> "1" "WellOperationsReport" : "EndOperationsReportID\nStartOperationsReportID"
+class "WellOpsNonProductiveTime" <<work-product-component>>
+"WellOpsNonProductiveTime" --> "1" "WellOpsNonProductiveTime" : "ParentNPTEventID"
+class "WellboreMarkerSet" <<work-product-component>>
+"WellOpsNonProductiveTime" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
+class "WellboreTrajectory" <<work-product-component>>
+"VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.EquipmentFailureTypeID" → NPTEquipmentType
+==
+"data.InvestigationStatus[].InvestigationStatusTypeID" → NPTInvestigationStatusType
+==
+"data.NPTCauseSubTypeID" → NPTCauseSubType
+"data.NPTCauseTypeID" → NPTCauseType
+"data.RiskAssessmentTypeID" → NPTRiskAssessmentType
+"data.RootCauseTypeID" → NPTRootCauseType
+"data.SafetyClassificationID" → NPTSafetyClassificationType
+"data.SeverityLevelID" → NPTSeverityLevel
+"data.UnplannedEventTypeID" → NPTUnplannedEventType
+==
+"data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
+"data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath
+"data.VerticalMeasurement.VerticalMeasurementSourceID" → VerticalMeasurementSource
+"data.VerticalMeasurement.VerticalMeasurementTypeID" → VerticalMeasurementType
+"data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
+==
+"data.WellControlEventClassificationID" → WellControlEventClassification
+}
+"WellOpsNonProductiveTime" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"WellOpsNonProductiveTime" -right-|>  "AbstractCommonResources"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"WellOpsNonProductiveTime" -right-|>  "AbstractWPCGroupType"
+abstract "AbstractWorkProductComponent" <<Abstraction>>
+"WellOpsNonProductiveTime" -right-|>  "AbstractWorkProductComponent"
+}
+@enduml

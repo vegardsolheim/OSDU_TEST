@@ -236,6 +236,7 @@ A section of a wellbore drilled with a constant bit and/or under-reamer diameter
 | Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [BHARun.1.1.0](BHARun.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | HoleSectionID | one |  |
+| Referred to by | [BHARun.2.0.0](BHARun.2.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.1.0](CasingDesign.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.2.0](CasingDesign.1.2.0.md) | HoleSectionID | one |  |
@@ -278,6 +279,7 @@ A section of a wellbore drilled with a constant bit and/or under-reamer diameter
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

@@ -344,7 +344,7 @@
         "PressureTestTopMeasuredDepth": 12345.6,
         "PressureTestBottomMeasuredDepth": 12345.6,
         "TestNumber": 2,
-        "ActiveProbeTypeID": "namespace:reference-data--WellPressureTestProbeType:SCConventional:",
+        "ActiveProbeTypeID": "namespace:reference-data--WellPressureTestProbeType:chdt:",
         "ActiveGaugeID": "namespace:reference-data--WellPressureTestGaugeType:StandardQuartz:",
         "PreTests": [
           {

@@ -10,4 +10,4 @@ The resources are downloaded and cached in the `_doc/_DDMS/Cache` folder, when r
 the [OsduSchemaComposer Function](../OsduSchemaComposer.md#functions), functions "_Domain Update: augment Entity -
 Domain Association CSV and update Domain pages_" and/or "_Update PreferredSchemaVersions.1 with defaults_".
 
-Re refresh of the schema documentation is indicated if content in the [E-R/_SubDomains folders](../../E-R/_SubDomains) changed.
+A refresh of the schema documentation is indicated if content in the [E-R/_SubDomains folders](../../E-R/_SubDomains) changed.

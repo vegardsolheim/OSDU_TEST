@@ -162,6 +162,7 @@ A reference value catalog containing the names of the nested analysis objects in
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisTypeIDs[] | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | AnalysisTypeIDs[] | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | AnalysisTypeIDs[] | many (as array) |  |
+| Referred to by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | AnalysisTypeIDs[] | many (as array) | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

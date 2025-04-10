@@ -4,6 +4,10 @@
 
 # Rock Sample Analysis, Kentish Knock South 1
 
+## Deprecated Model
+
+Please note that this RockSampleAnalysis model and associated schemas have been deprecated, replaced by the generic [SampleAnalysis](../../../E-R/work-product-component/SamplesAnalysis.1.0.0.md) schema. Currently, there is no WorkedExample available, but one is expected to be delivered in upcoming releases.
+
 ## File and Document
 
 The examples are built based on the [Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf)
@@ -175,7 +179,7 @@ Guide.
 
 ## Cores (Coring)
 
-Please refer to the Core schema [documentation master-data--Coring](../../../E-R/master-data/Coring.1.1.0.md).
+Please refer to the Core schema [documentation master-data--Coring](../../../E-R/master-data/Coring.1.1.1.md).
 **_Important:_** A Coring record is **_either_** a conventional core **_or_** a sidewall core. This is easily identified
 by the root property name `ConventionalCoring` versus `SidewallCoring`.
 
@@ -1267,7 +1271,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
 ## Rock Sample Analyses
 
 The schema documentation for RockSampleAnalysis can be found
-[here](../../../E-R/work-product-component/RockSampleAnalysis.1.3.0.md). A rock sample analysis record captures an
+[here](../../../E-R/work-product-component/RockSampleAnalysis.1.3.1.md). A rock sample analysis record captures an
 experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The analysis record
 **_refers_** to a sample (but it is an optional relationship).
 

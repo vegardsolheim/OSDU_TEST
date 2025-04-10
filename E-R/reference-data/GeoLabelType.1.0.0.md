@@ -12,12 +12,13 @@ A reference value list to categorize GeoLabels (used by work-product-component--
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [GeoLabelType.1.xlsx](../../ReferenceValues/Authoring/GeoLabelType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.1`](GeoLabelType.1.0.1.md)
+* **Migration Guide (M25.5)** [`osdu:wks:reference-data--GeoLabelType:1.0.0` &rarr; `osdu:wks:reference-data--GeoLabelType:1.0.1`](../../Guides/MigrationGuides/M25.5/reference-data--GeoLabelType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-GeoLabelType.1.0.0.xlsx](../../Proposals/reference-data/schema-GeoLabelType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeoLabelType.1.0.0.json](../../Authoring/reference-data/GeoLabelType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoLabelType.1.0.0.json](../../Generated/reference-data/GeoLabelType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeoLabelType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GeoLabelType.1.0.0.json)
 * Link to &rarr; [Example Record GeoLabelType.1.0.0.json](../../Examples/reference-data/GeoLabelType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: GeoLabelSet Usage](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -162,6 +163,7 @@ A reference value list to categorize GeoLabels (used by work-product-component--
 
 # Reference Values for GeoLabelType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--GeoLabelType:1.0.1`.
 * Status: Authoring
 * Governance: OPEN
 * The table below **is truncated** and shows only 81 of total 131 values in the reference-values repository's manifest.

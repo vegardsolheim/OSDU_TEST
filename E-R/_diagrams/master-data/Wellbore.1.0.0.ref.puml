@@ -32,6 +32,7 @@ class "Wellbore" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BHARun  →  VerticalMeasurement.VerticalReferenceEntityID
 BlowoutPreventer  →  VerticalMeasurement.VerticalReferenceEntityID
 CementJob  →  VerticalMeasurement.VerticalReferenceEntityID
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -56,6 +57,7 @@ WellLicense  →  VerticalMeasurement.VerticalReferenceEntityID
 WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
 WellLogAcquisition  →  VerticalMeasurement.VerticalReferenceEntityID
+WellOpsNonProductiveTime  →  VerticalMeasurement.VerticalReferenceEntityID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
 WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalReferenceEntityID
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalReferenceEntityID

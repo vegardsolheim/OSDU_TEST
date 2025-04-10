@@ -1,0 +1,28 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractTubularComponentBend.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Abstract Tubular Component Bend",
+  "description": "Tubular Component Bend specific properties. Based on WITSML Tubular  Component 'Bend' ComplexType.",
+  "type": "object",
+  "properties": {
+    "BendAngle": {
+      "type": "number",
+      "title": "Bend Angle",
+      "description": "Bend Angle",
+      "x-osdu-frame-of-reference": "UOM:plane angle",
+      "x-osdu-attribution-authority": "Energistics",
+      "x-osdu-attribution-publication": "WITSML Tubular.TubularComponent.Bend.BendAngle",
+      "x-osdu-attribution-revision": "V2.1"
+    },
+    "BendOffset": {
+      "type": "number",
+      "title": "Bend Offset",
+      "description": "Offset distance from the bottom connection to the bend",
+      "x-osdu-frame-of-reference": "UOM:length",
+      "x-osdu-attribution-authority": "Energistics",
+      "x-osdu-attribution-publication": "WITSML Tubular.TubularComponent.Bend.BendOffset",
+      "x-osdu-attribution-revision": "V2.1"
+    }
+  }
+}
