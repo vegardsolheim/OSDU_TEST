@@ -345,28 +345,3 @@
 |YR|2025-01-31|Value in NAME4 Code is an abbreviation not the proper format|Year|
 
 [Back to TOC](#TOC)
-
-## `osdu:wks:reference-data--DispositionType:1.0.1`
-
-|Record `id` | Date | Change Note | Superseded by Name |
-|---|---|---|---|
-|Buyback|2025-03-21|Revised definition| |
-|Deferred|2025-03-22|Revised definition| |
-|Disposed|2025-03-24|New value and added definition| |
-|Flared|2025-03-25|Revised definition| |
-|Flowback|2025-03-26|Revised definition| |
-|Fuel|2025-03-27|Revised definition| |
-|GasLift|2025-04-02|Value was deprecated and superseded|GasLift|
-|LineFill|2025-04-04|New value and definition| |
-|LostOrStolen|2025-04-02|Value was deprecated and superseded|LostOrStolen|
-|Reinjected|2025-03-30|Revised definition| |
-|Sold|2025-03-31|Revised definition| |
-|Transferred|2025-04-01|Revised definition| |
-|Vented|2025-04-03|Revised definition| |
-|Disposal|2025-03-23|Value was deprecated and superseded|Disposed|
-|UsedOnSite|2025-04-02|Value was deprecated and superseded. Value was added as an alias|Fuel|
-|Gas%20Lift|2025-03-28|Revised definition| |
-|Lost%20or%20Stolen|2025-03-29|Revised definition| |
-|Used-on-site|2025-04-02|Value was deprecated and superseded. Value was added as an alias|Fuel|
-
-[Back to TOC](#TOC)

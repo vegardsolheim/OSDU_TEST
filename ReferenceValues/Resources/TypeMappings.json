@@ -91,10 +91,6 @@
     "AliasName": "PPDM List Name",
     "OSDU": "CalculationMethodType"
   },
-  "Disposition Type": {
-    "AliasName": "PPDM List Name",
-    "OSDU": "DispositionType"
-  },
   "Document Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "DocumentType"
@@ -222,10 +218,6 @@
   "Quantitative Accuracy Band": {
     "AliasName": "PPDM List Name",
     "OSDU": "QuantitativeAccuracyBand"
-  },
-  "R_ACTIVITY_TYPE": {
-    "AliasName": "PPDM Table Name",
-    "OSDU": "DispositionType"
   },
   "R_ADDITIVE_TYPE": {
     "AliasName": "PPDM Table Name",

@@ -394,7 +394,6 @@
   "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--DisplacedFluidType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--DispositionType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
-  "osdu:wks:reference-data--DispositionType:1.0.1": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--DocumentType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--DocumentType:1.0.1": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
