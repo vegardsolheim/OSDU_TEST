@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--DispositionType:Buyback",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -22,267 +22,17 @@
       },
       "data": {
         "Name": "Buyback",
-        "ID": "Buyback",
-        "Description": "Buyback is the purchase/transfer of hydrocarbon from off-lease facilities to the lease for the purpose of using it in the lease for operation purposes.",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
         "Code": "Buyback",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Flared",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Flared",
-        "ID": "Flared",
-        "Description": "Burned in a flare.",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
-        "Code": "Flared",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Sold",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Sold",
-        "ID": "Sold",
-        "Description": "Sold and transported to a buyer by pipeline.",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
-        "Code": "Sold",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Used-on-site",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Used-on-site",
-        "ID": "Used-on-site",
-        "Description": "Used for entity operations.",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
-        "Code": "Used-on-site",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Fuel",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Fuel",
-        "ID": "Fuel",
-        "Description": "Consumed by processing equipment.",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
-        "Code": "Fuel",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Vented",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Vented",
-        "ID": "Vented",
-        "Description": "Released into the atmosphere.",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
-        "Code": "Vented",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Disposal",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Disposal",
-        "ID": "Disposal",
-        "Description": "Disposed of.",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
-        "Code": "Disposal",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Gas%20Lift",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Gas Lift",
-        "ID": "Gas Lift",
-        "Description": "Injected into a producing well for artificial lift.",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
-        "Code": "Gas Lift",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Lost%20or%20Stolen",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Lost or Stolen",
-        "ID": "Lost or Stolen",
-        "Description": "Lost or stolen. ",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "PRODML",
-        "AttributionRevision": "2.2",
-        "Code": "Lost or Stolen",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Description": "The product was purchased or transferred from an external facility for use in lease or well operations.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DispositionType:Deferred",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -301,19 +51,16 @@
       },
       "data": {
         "Name": "Deferred",
-        "ID": "Deferred",
-        "Description": "Describes production values associated to a planned, or unplanned downtime event",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "AttributionRevision": "Evergreen",
         "Code": "Deferred",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Description": "Production values are associated to a planned or unplanned downtime event",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DispositionType:Transferred",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Disposed",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -331,20 +78,46 @@
         ]
       },
       "data": {
-        "Name": "Transferred",
-        "ID": "Transferred",
-        "Description": "Describes product transported from one physical location to another, either by tanker, truck, railroad, or pipeline.",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "AttributionRevision": "Evergreen",
-        "Code": "Transferred",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Name": "Disposed",
+        "Code": "Disposed",
+        "Description": "The product was disposed by an unspecific method or transaction.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Flared",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flared",
+        "Code": "Flared",
+        "Description": "The product was burned at the lease or well.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DispositionType:Flowback",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -363,19 +136,143 @@
       },
       "data": {
         "Name": "Flowback",
-        "ID": "Flowback",
-        "Description": "Describes product used in hydraulic fracturing subsequently recovered at the surface.",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "AttributionRevision": "Evergreen",
         "Code": "Flowback",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Description": "The product was used in a downhole operation, especially hydraulic fracturing, and subsequently recovered at the surface during clean up of the well for production.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Fuel",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fuel",
+        "NameAlias": [
+          {
+            "AliasName": "Field gas",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Used on site",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Fuel",
+        "Description": "The product was consumed as fuel at the lease or well.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Gas%20Lift",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas lift",
+        "Code": "Gas Lift",
+        "Description": "The product was injected into a producing well for artificial lift.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:LineFill",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Line fill",
+        "Code": "LineFill",
+        "Description": "The product was used to fill a pipeline.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Lost%20or%20Stolen",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lost or stolen",
+        "Code": "Lost or Stolen",
+        "Description": "The product was lost or stolen.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DispositionType:Reinjected",
-      "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -394,14 +291,247 @@
       },
       "data": {
         "Name": "Reinjected",
-        "ID": "Reinjected",
-        "Description": "Describes product subsequently injected into the same or another well for the purpose of storage, or enhanced recovery.",
-        "AttributionAuthority": "The Open Group",
-        "AttributionPublication": "OSDU Data Platform",
-        "AttributionRevision": "Evergreen",
         "Code": "Reinjected",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Description": "The product was subsequently injected into the same or another well for storage, disposal, or enhanced recovery.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Sold",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sold",
+        "Code": "Sold",
+        "Description": "The product was sold and transported to the buyer.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Transferred",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Transferred",
+        "Code": "Transferred",
+        "Description": "The product was moved, but not sold, from one physical location to another.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Vented",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vented",
+        "Code": "Vented",
+        "Description": "The product was released into the atmosphere.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Disposal",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Disposal",
+        "Code": "Disposal",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Disposed\" with Name=\"Disposed\" instead. The product was disposed by an unspecific method or transaction.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:UsedOnSite",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Used-on-site",
+        "Code": "UsedOnSite",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Fuel\" with Name=\"Fuel\" instead. The product was consumed for an operational purpose at the lease or well.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:GasLift",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Lift",
+        "Code": "GasLift",
+        "InactiveIndicator": true,
+        "AttributionPublication": "PRODML 2.3",
+        "AttributionAuthority": "PPDM Association",
+        "Description": "DEPRECATED: Please use Code=\"GasLift\" with Name=\"Gas Lift\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:LostOrStolen",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lost or Stolen",
+        "Code": "LostOrStolen",
+        "InactiveIndicator": true,
+        "AttributionPublication": "PRODML 2.4",
+        "AttributionAuthority": "PPDM Association",
+        "Description": "DEPRECATED: Please use Code=\"LostOrStolen\" with Name=\"Lost or Stolen\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DispositionType:Used-on-site",
+      "kind": "osdu:wks:reference-data--DispositionType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Used-on-site",
+        "Code": "Used-on-site",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Fuel\" with Name=\"Fuel\" instead. The product was consumed for an operational purpose at the lease or well.",
+        "AttributionPublication": "PRODML 2.2",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2025-04-08T15:42:23+00:00"
       }
     }
   ]
