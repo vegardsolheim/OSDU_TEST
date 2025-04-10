@@ -19,6 +19,15 @@ Non Productive Time (NPT) during Well Operations is the time taken to perform al
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--WellOpsNonProductiveTime
+
+* Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams WellOpsNonProductiveTime
 
 

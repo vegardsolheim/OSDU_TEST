@@ -23,19 +23,6 @@ DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## Data Domain for master-data--Coring
-
-* Governing Domain: &rarr; [Well](../_SubDomains/Domain-Well.md)
-* Consuming Domains:
-  * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
-  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
-  * &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
 # E-R Diagrams Coring
 
 

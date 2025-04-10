@@ -22,19 +22,6 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## Data Domain for master-data--Coring
-
-* Governing Domain: &rarr; [Well](../_SubDomains/Domain-Well.md)
-* Consuming Domains:
-  * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
-  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
-  * &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
 # E-R Diagrams Coring
 
 
