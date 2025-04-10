@@ -246,6 +246,7 @@ Definition of a drilling rig.
 | Referred to by | [Wellbore.1.5.1](Wellbore.1.5.1.md) | VerticalMeasurements[].RigID | one |  |
 | Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedRigID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | StatusInfo[].RigID | one |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](../work-product-component/WellOpsNonProductiveTime.1.0.0.md) | RigID | one |  |
 | Referred to by | [WellSiteStructure.1.0.0](WellSiteStructure.1.0.0.md) | VerticalMeasurements[].RigID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

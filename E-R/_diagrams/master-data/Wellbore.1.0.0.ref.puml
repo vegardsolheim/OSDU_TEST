@@ -220,6 +220,9 @@ class "WellOperationsReport" <<work-product-component>> {
 OperationsActivity[].WellboreID
 WellboreID
 }
+class "WellOpsNonProductiveTime" <<work-product-component>> {
+WellboreID
+}
 class "WellboreIntervalSet" <<work-product-component>> {
 WellboreID
 }

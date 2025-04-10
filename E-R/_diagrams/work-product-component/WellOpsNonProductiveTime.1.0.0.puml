@@ -59,6 +59,7 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "Rig" <<master-data>>
+"WellOpsNonProductiveTime" --> "1" "Rig" : "RigID"
 abstract "VerticalMeasurement" <<nested>>
 "WellOpsNonProductiveTime" *-- "1" "VerticalMeasurement"
 "VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
@@ -66,8 +67,11 @@ class "Risk" <<master-data>>
 "WellOpsNonProductiveTime" --> "1" "Risk" : "RiskID"
 class "Well" <<master-data>>
 "VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
+class "WellActivity" <<master-data>>
+"WellOpsNonProductiveTime" --> "1" "WellActivity" : "WellActivityID"
 class "Wellbore" <<master-data>>
 "VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+"WellOpsNonProductiveTime" --> "1" "Wellbore" : "WellboreID"
 class "DowntimeEvent" <<work-product-component>>
 "WellOpsNonProductiveTime" --> "1" "DowntimeEvent" : "DowntimeEventID"
 class "WellOperationsReport" <<work-product-component>>

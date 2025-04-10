@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # RockSampleAnalysis [Status: Accepted]
-DEPRECATED: Please replace with osdu:wks:work-product-component -- SampleAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.
+DEPRECATED: Please replace with osdu:wks:work-product-component--SamplesAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockSampleAnalysis:1.3.1`
 * Schema status: PUBLISHED
