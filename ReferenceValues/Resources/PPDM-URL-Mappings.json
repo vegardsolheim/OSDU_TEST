@@ -37,9 +37,6 @@
   "DataRuleDimensionType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set"
   ],
-  "DispositionType.1": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Disposition_Type"
-  ],
   "DocumentType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type"
   ],
