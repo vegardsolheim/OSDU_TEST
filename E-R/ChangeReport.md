@@ -2385,25 +2385,25 @@ AbstractCommonResources.1.0.1 is included. All example records are changed to dr
 Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-2025-02-14.md).
 
 1. **Production Accounting**<br>
-   Two reference value types changed governance from OSDU to PPDM requiring a schema version patch. Some values 
+   Two reference value types changed governance from OSDU to PPDM requiring a schema version patch. Some values
    originally published by OSDU are superseded. Details are documented in:
-   1. [`osdu:wks:reference-data--DurationContext:1.0.1`](../Guides/MigrationGuides/M25.5/reference-data--DurationContext.1.0.0.md) 
+   1. [`osdu:wks:reference-data--DurationContext:1.0.1`](../Guides/MigrationGuides/M25.5/reference-data--DurationContext.1.0.0.md)
    2. [`osdu:wks:reference-data--ReportingPeriod:1.0.1`](../Guides/MigrationGuides/M25.5/reference-data--ReportingPeriod.1.0.0.md)
       3. Patched [work-product-component--ProductionValues:1.1.1](../Guides/MigrationGuides/M25.5/work-product-component--ProductionValues.1.1.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
 2. **Subsurface**
    1. **Geology Petrophysics**
       1. Deprecates Type Specific Sample Schemas with new patch versions:
-         1. master-data--Coring:1.1.1 (use **master-data--Sample:2.1.0** instead), 
-         2. work-product-component--RockImage:1.3.1 (use **work-product-component--SampleImage:1.0.0** instead)  
+         1. master-data--Coring:1.1.1 (use **master-data--Sample:2.1.0** instead),
+         2. work-product-component--RockImage:1.3.1 (use **work-product-component--SampleImage:1.0.0** instead)
          3. work-product-component--RockSampleAnalysis:1.3.1 (use **work-product-component--SampleAnalysis:1.0.0** instead)
    2. **Reservoir**
-      1. Revised [work-product-component--ColumnBasedTable:1.4.0](../Guides/MigrationGuides/M25.5/work-product-component--ColumnBasedTable.1.3.0.md) 
-         with additional relationships to the subject (work-product-component or master-data) the table offers context to. 
+      1. Revised [work-product-component--ColumnBasedTable:1.4.0](../Guides/MigrationGuides/M25.5/work-product-component--ColumnBasedTable.1.3.0.md)
+         with additional relationships to the subject (work-product-component or master-data) the table offers context to.
       2. Patched [work-product-componentReservoirEstimatedVolumes:1.1.1](../Guides/MigrationGuides/M25.5/work-product-component--ReservoirEstimatedVolumes.1.1.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
       3. Updated Well Pressure Tests Capability to support Build Ups Pressure Tests
          1. [master-data--WellPressureTestAcquisitionJob:1.1.0](../Guides/MigrationGuides/M25.5/master-data--WellPressureTestAcquisitionJob.1.0.0.md) & [work-product-component--WellPressureTestRawMeasurement:1.1.0](../Guides/MigrationGuides/M25.5/work-product-component--WellPressureTestRawMeasurement.1.0.0.md) - with upgrade of Pre-Test concept to MeasurementPeriod (associated WellPressureTestMeasurementPeriodKind reference data object & list)
          2. Updated and curated reference values lists for WellPressureTestValidityStatus, WellPressureTestToolName, WellPressureTestprobeType & WellPressureTestGaugeType
-   2. **Geology/Petrophysics** 
+   2. **Geology/Petrophysics**
       1. Patched [work-product-component--WellboreIntervalSet:1.3.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreIntervalSet.1.3.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
       2. Patched [work-product-component--WellboreIntervalSet:1.5.1](../Guides/MigrationGuides/M25.5/work-product-component--WellboreMarkerSet.1.5.0.md) due to patched included AbstractReferencePropertyType:1.2.1.
 3. **Well**
@@ -2439,3 +2439,8 @@ Detailed report of changes _after_ [2025-02-14](./_ChangeReports/ChangeReport-20
 5. **Schema Fragments**
    1. [AbstractReferencePropertyType](../Guides/MigrationGuides/M25.5/abstract--AbstractReferencePropertyType.1.2.0.md) got patched with a regular expression for the `ValueType` property. Schema validation will now check whether the values are one of the strings mentioned in the description (_either "number" (floating point number), "integer",  "string", or "boolean"_)
    2. [AbstractColumnBasedTable](../Guides/MigrationGuides/M25.5/abstract--AbstractColumnBasedTable.1.2.0.md) got patched by including AbstractReferencePropertyType:1.2.1.
+
+
+# Milestone M25.6 Tag v0.28.6
+
+Detailed report of changes _after_ [2025-04-11](./_ChangeReports/ChangeReport-2025-04-11.md).
