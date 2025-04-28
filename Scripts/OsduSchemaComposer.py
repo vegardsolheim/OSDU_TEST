@@ -410,7 +410,7 @@ class OsduSchemaComposer(object):
                         items.insert(0, entity_version)  # happens with group-type migration
                     names[old_name] = items
                 else:
-                    Logger.log_error_or_warning(f'Error superseding {old_name} with {new_name}')
+                    Logger.log_error_or_warning(f'Error: incorrect superseding kind format: "{superseding}" with "{new_name}"; please use an exact, existing kind.')
 
     @staticmethod
     def __get_group_from_entity(entity: str):
