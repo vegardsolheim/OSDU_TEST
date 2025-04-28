@@ -400,7 +400,8 @@ class OsduSchemaComposer(object):
     def __group_type_migrations(self, names):
         for entity, dep in self.entity_dependencies.items():
             if superseding := dep.get(Constants.SUPERSEDING):
-                old_name = superseding.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+                kind_parts = Constants.kind_to_parts(superseding)
+                old_name = kind_parts[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
                 items = names.get(old_name)
                 new_name = dep.get(Constants.SYS_KIND)
                 if items and new_name:
