@@ -4,6 +4,14 @@
 
 # Milestone M25.6 Migration
 
+## reference-data Group Type
+
+* [Content change in osdu:wks:reference-data--OSDUJsonExtensions:1.0.0](reference-data--OSDUJsonExtensions.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links
