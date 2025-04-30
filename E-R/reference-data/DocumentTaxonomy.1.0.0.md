@@ -12,6 +12,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DocumentTaxonomy.1.xlsx](../../ReferenceValues/Published/DocumentTaxonomy.1.xlsx)
+* **Migration Guide (M25.6)** [`osdu:wks:reference-data--DocumentTaxonomy:1.0.0`](../../Guides/MigrationGuides/M25.6/reference-data--DocumentTaxonomy.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DocumentTaxonomy.1.0.0.xlsx](../../Proposals/reference-data/schema-DocumentTaxonomy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DocumentTaxonomy.1.0.0.json](../../Authoring/reference-data/DocumentTaxonomy.1.0.0.json)
 * Link to &rarr; [Generated Schema DocumentTaxonomy.1.0.0.json](../../Generated/reference-data/DocumentTaxonomy.1.0.0.json)
@@ -142,7 +143,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 
 * Status: Published
 * Governance: OPEN
-* The table below **is truncated** and shows only 100 of total 133 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 138 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DocumentTaxonomy](../../ReferenceValues/Manifests/reference-data/OPEN/DocumentTaxonomy.1.json).
 * Link to the reference value workbook for &rarr; [DocumentTaxonomy.1.xlsx](../../ReferenceValues/Published/DocumentTaxonomy.1.xlsx).
 
