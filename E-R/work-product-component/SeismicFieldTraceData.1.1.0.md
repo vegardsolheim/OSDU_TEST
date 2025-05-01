@@ -289,6 +289,7 @@ A logical dataset containing seismic traces. The traces are the original recordi
 |-----|-----|-----|-----|-----|
 | Referred to by | [SeismicAcquisitionDocuments.1.0.0](SeismicAcquisitionDocuments.1.0.0.md) | SeismicFieldTraceDataID | one |  |
 | Referred to by | [SeismicAcquisitionDocuments.1.1.0](SeismicAcquisitionDocuments.1.1.0.md) | SeismicFieldTraceDataID | one |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | SeismicFieldTraceDataID | one |  |
 | Referred to by | [SeismicHistogram.1.0.0](../content/SeismicHistogram.1.0.0.md) | SeismicRecordID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

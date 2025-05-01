@@ -1244,7 +1244,8 @@
 |&rarr; [`osdu:wks:work-product-component--SealedVolumeFramework:1.1.0`](../work-product-component/SealedVolumeFramework.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SealedVolumeFramework:1.2.0`](../work-product-component/SealedVolumeFramework.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0`](../work-product-component/SeismicAcquisitionDocuments.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0`](../work-product-component/SeismicAcquisitionDocuments.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0`](../work-product-component/SeismicAcquisitionDocuments.1.1.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0`](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0`](../work-product-component/SeismicBinGrid.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](../work-product-component/SeismicBinGrid.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.2.0`](../work-product-component/SeismicBinGrid.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1365,3 +1366,10 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+
+# Summary of New Schemas
+**Number of new Schemas: 1**
+
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0`](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md)|**New schema**|DEVELOPMENT|-|

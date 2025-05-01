@@ -1879,11 +1879,11 @@
       "data": {
         "Name": "GEOPHYSICS.SeismicSurveyAcquisitionReport",
         "ID": "GEOPHYSICS.SeismicSurveyAcquisitionReport",
-        "Description": "Report detailing the acquisition process for a seismic survey",
+        "Description": "Report detailing the acquisition process for a seismic survey. Refer to the `SeismicAcquisitionDocuments` schema and the `data.SeismicAcquisitionReport` property",
         "Code": "GEOPHYSICS.SeismicSurveyAcquisitionReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.",
-        "CommitDate": "2024-09-13T02:18:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA da843949.",
+        "CommitDate": "2025-05-01T02:36:41+00:00"
       }
     },
     {
@@ -3892,11 +3892,11 @@
       "data": {
         "Name": "GEOPHYSICS.SeismicObserverLog",
         "ID": "GEOPHYSICS.SeismicObserverLog",
-        "Description": "Documents produced during acquisition, containing reports on acquisition activities and progress. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+        "Description": "Documents produced during acquisition containing reports on acquisition activities and progress. Refer to the `SeismicAcquisitionDocuments` schema and `data.ObserverLogIDs` property",
         "Code": "GEOPHYSICS.SeismicObserverLog",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA ff6b32a3.",
-        "CommitDate": "2025-04-30T08:48:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA da843949.",
+        "CommitDate": "2025-05-01T02:36:41+00:00"
       }
     },
     {
@@ -3921,11 +3921,11 @@
       "data": {
         "Name": "GEOPHYSICS.SeismicLineLog",
         "ID": "GEOPHYSICS.SeismicLineLog",
-        "Description": "Documents produced at end of each line, including information on shotpoint ranges, tapes, and files. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+        "Description": "Documents produced at the end of each seismic line during acquisition, including information on shotpoint ranges, tapes, and files. Refer to the `SeismicAcquisitionDocuments` schema and the `data.LineLogIDs` property",
         "Code": "GEOPHYSICS.SeismicLineLog",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA ff6b32a3.",
-        "CommitDate": "2025-04-30T08:48:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA da843949.",
+        "CommitDate": "2025-05-01T02:36:41+00:00"
       }
     },
     {
@@ -3950,11 +3950,11 @@
       "data": {
         "Name": "GEOPHYSICS.SeismicReceiverLog",
         "ID": "GEOPHYSICS.SeismicReceiverLog",
-        "Description": "Documents produced during acquisition, including parameters , along with recording QC for each shot. The array consists of record IDs, which identify a OSDU file or dataset resource",
+        "Description": "Documents produced during acquisition, including parameters, along with recording QC for each shot. Refer to the `SeismicAcquisitionDocuments` and the `.data.ReceiverLogIDs` property",
         "Code": "GEOPHYSICS.SeismicReceiverLog",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA ff6b32a3.",
-        "CommitDate": "2025-04-30T08:48:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA da843949.",
+        "CommitDate": "2025-05-01T02:36:41+00:00"
       }
     },
     {
@@ -3979,11 +3979,11 @@
       "data": {
         "Name": "GEOPHYSICS.SeismicReceiverInformationTable",
         "ID": "GEOPHYSICS.SeismicReceiverInformationTable",
-        "Description": "Document collected during acquisition which includes a format description and attribute properties. Typically rows are collected for each line and shotpoint, with information on receivers. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+        "Description": "Documents collected during acquisition which include a format description and attribute properties. Typically rows are collected for each line and shotpoint with information on receivers. Refer to the `SeismicAcquisitionDocuments` schema and the `data.ReceiverInformationTableIDs` property",
         "Code": "GEOPHYSICS.SeismicReceiverInformationTable",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA ff6b32a3.",
-        "CommitDate": "2025-04-30T08:48:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA da843949.",
+        "CommitDate": "2025-05-01T02:36:41+00:00"
       }
     },
     {
@@ -4008,11 +4008,11 @@
       "data": {
         "Name": "GEOPHYSICS.SeismicSourceInformationTable",
         "ID": "GEOPHYSICS.SeismicSourceInformationTable",
-        "Description": "Document collected during acquisition which includes a format description and attribute properties. Typically rows are collected for each line and shotpoint, with information on sources, like volume, depth, and timing errors. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+        "Description": "Documents collected during acquisition which include a format description and attribute properties. Typically rows are collected for each line and shotpoint with information on sources, like volume, depth, and timing errors. Refer to the `SeismicAcquisitionDocuments` schema and the `.data.SourceInformationTableIDs` property",
         "Code": "GEOPHYSICS.SeismicSourceInformationTable",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA ff6b32a3.",
-        "CommitDate": "2025-04-30T08:48:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA da843949.",
+        "CommitDate": "2025-05-01T02:36:41+00:00"
       }
     }
   ]

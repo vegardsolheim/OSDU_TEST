@@ -1308,9 +1308,6 @@
     "osdu:wks:work-product-component--SealedVolumeFramework:1.0.0",
     "osdu:wks:work-product-component--SealedVolumeFramework:1.1.0"
   ],
-  "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0": [
-    "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0"
-  ],
   "osdu:wks:work-product-component--SeismicBinGrid:1.1.0": [
     "osdu:wks:work-product-component--SeismicBinGrid:1.0.0"
   ],

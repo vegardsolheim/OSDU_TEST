@@ -860,7 +860,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 80
+Total number of schemas in this group-type: 82
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -914,7 +914,9 @@ Total number of schemas in this group-type: 80
 * [SamplesAnalysis.1.0.0](work-product-component/SamplesAnalysis.1.0.0.md) &mdash; _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._
 * [SealedSurfaceFramework.1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedVolumeFramework.1.2.0](work-product-component/SealedVolumeFramework.1.2.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
+* [SeismicAcquisitionDocuments.1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._
 * [SeismicAcquisitionDocuments.1.1.0](work-product-component/SeismicAcquisitionDocuments.1.1.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._
+* [SeismicAcquisitionDocuments.2.0.0](work-product-component/SeismicAcquisitionDocuments.2.0.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._
 * [SeismicBinGrid.1.3.0](work-product-component/SeismicBinGrid.1.3.0.md) &mdash; _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._
 * [SeismicFault.2.0.0](work-product-component/SeismicFault.2.0.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFieldTraceData.1.1.0](work-product-component/SeismicFieldTraceData.1.1.0.md) &mdash; _A logical dataset containing seismic traces. The traces are the original recordings, prior to processing._
