@@ -62811,7 +62811,9 @@
         "targetGroup": "dataset",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "work-product-component--SeismicAcquisitionDocuments.1.1.0",
+    "superseded_by_latest": "work-product-component--SeismicAcquisitionDocuments.2.0.0"
   },
   "work-product-component--SeismicAcquisitionDocuments.1.1.0": {
     "dependencies": [
@@ -62941,7 +62943,9 @@
         "targetGroup": "dataset",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "work-product-component--SeismicAcquisitionDocuments.2.0.0",
+    "superseded_by_latest": "work-product-component--SeismicAcquisitionDocuments.2.0.0"
   },
   "work-product-component--SeismicAcquisitionDocuments.2.0.0": {
     "dependencies": [
@@ -63004,36 +63008,36 @@
       {
         "cardinality": "*",
         "name": "ObserverLogIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "dataset",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "LineLogIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "dataset",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "ReceiverLogIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "dataset",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "ReceiverInformationTableIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "dataset",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "ReceiverSignatureIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "dataset",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
@@ -63053,8 +63057,8 @@
       {
         "cardinality": "*",
         "name": "SourceInformationTableIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "dataset",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
@@ -63067,8 +63071,8 @@
       {
         "cardinality": "1",
         "name": "SeismicAcquisitionReport",
-        "targetEntity": "AnyObject",
-        "targetGroup": "dataset",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]

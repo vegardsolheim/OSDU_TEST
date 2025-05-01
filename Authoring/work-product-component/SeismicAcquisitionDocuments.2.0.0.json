@@ -1,0 +1,151 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicAcquisitionDocuments.2.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SeismicAcquisitionDocuments",
+  "description": "Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "PrincipalAcquisitionProjectID": {
+          "type": "string",
+          "title": "Principal Acquisition Project ID",
+          "description": "For most datasets, the acquisition project that generated the underlying field data.  For merges, probably absent (see processing project for set of acquisition projects used in processing this dataset).",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicAcquisitionSurvey:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SeismicFieldTraceDataID": {
+          "type": "string",
+          "title": "Seismic Field Trace Data ID",
+          "description": "Seismic dataset(s) containing unprocessed data, as acquired.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicFieldTraceData:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "HeaderDescriptionIDs": {
+          "type": "array",
+          "title": "Header Description IDs",
+          "description": "Description of the SEG-D headers.   May include a recorded example. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ObserverLogIDs": {
+          "type": "array",
+          "title": "ObserverLogIDs",
+          "description": "Documents produced during acquisition, containing reports on acquisition activities and progress. The array contains IDs referencing Document work product component records that hold the actual documents, which should be of the corresponding document type.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "LineLogIDs": {
+          "type": "array",
+          "title": "Line Log IDs",
+          "description": "Documents produced at end of each line, including information on shotpoint ranges, tapes, and files. The array contains IDs referencing Document work product component records that hold the actual documents, which should be of the corresponding document type.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ReceiverLogIDs": {
+          "type": "array",
+          "title": "Receiver Log IDs",
+          "description": "Documents produced during acquisition, including parameters , along with recording QC for each shot. The array contains IDs referencing Document work product component records that hold the actual documents, which should be of the corresponding document type.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ReceiverInformationTableIDs": {
+          "type": "array",
+          "title": "Receiver Information Table IDs",
+          "description": "Document collected during acquisition which includes a format description and attribute properties.  Typically rows are collected for each line and shotpoint, with information on receivers. The array contains IDs referencing Document work product component records that hold the actual documents, which should be of the corresponding document type.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ReceiverSignatureIDs": {
+          "type": "array",
+          "title": "Receiver Signature IDs",
+          "description": "Receiver response collected during acquisition.  May include response to differing receiver group orientations. The array contains IDs referencing Document work product component records that hold the actual documents, which should be of the corresponding document type.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SeismicNavigationIDs": {
+          "type": "array",
+          "title": "Seismic Navigation IDs",
+          "description": "Unprocessed navigation collected during seismic acquisition in formats including P1/11 or P1/90. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SourceSignatureIDs": {
+          "type": "array",
+          "title": "Source Signature IDs",
+          "description": "Seismic source recording acquired near the source. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SourceInformationTableIDs": {
+          "type": "array",
+          "title": "Source Information Table IDs",
+          "description": "Document collected during acquisition which includes a format description and attribute properties.  Typically rows are collected for each line and shotpoint, with information on sources, like volume, depth, and timing errors. The array contains IDs referencing Document work product component records that hold the actual documents, which should be of the corresponding document type.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "RecorderResponseIDs": {
+          "type": "array",
+          "title": "Recorder Response IDs",
+          "description": "Recording system  parameters and signature. The array consists of record IDs, which identify a OSDU file or dataset resource.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SeismicAcquisitionReport": {
+          "type": "string",
+          "title": "Seismic Acquisition Report",
+          "description": "Reference to a dataset containing the seismic acquisition report. This property contains an ID referencing a Document work product component record that holds the actual document report, which should be of the corresponding document type.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

@@ -368,7 +368,7 @@ Total number of schemas in this group-type: 89
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 188
+Total number of schemas in this group-type: 190
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -475,6 +475,8 @@ Total number of schemas in this group-type: 188
 * [SealedSurfaceFramework.1.1.0](work-product-component/SealedSurfaceFramework.1.1.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedVolumeFramework.1.0.0](work-product-component/SealedVolumeFramework.1.0.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedVolumeFramework.1.1.0](work-product-component/SealedVolumeFramework.1.1.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
+* [SeismicAcquisitionDocuments.1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._
+* [SeismicAcquisitionDocuments.1.1.0](work-product-component/SeismicAcquisitionDocuments.1.1.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._
 * [SeismicBinGrid.1.0.0](work-product-component/SeismicBinGrid.1.0.0.md) &mdash; _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._
 * [SeismicBinGrid.1.1.0](work-product-component/SeismicBinGrid.1.1.0.md) &mdash; _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._
 * [SeismicBinGrid.1.2.0](work-product-component/SeismicBinGrid.1.2.0.md) &mdash; _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._
