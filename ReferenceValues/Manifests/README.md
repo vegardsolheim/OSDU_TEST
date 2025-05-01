@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-05-01T05:47:55+00:00 UTC**
+**Youngest commit date for all manifests: 2025-05-01T09:33:28+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -133,7 +133,7 @@ There are some interdependencies between different reference value types, which 
 |DiscretisationSchemeType:1.0.0|OPEN|Published|3|`56f7c736`|Committed|&rarr; [DiscretisationSchemeType.1.xlsx](../Published/DiscretisationSchemeType.1.xlsx)|&rarr; [DiscretisationSchemeType.1.json](reference-data/OPEN/DiscretisationSchemeType.1.json) [126]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |DisplacedFluidType:1.0.0|OPEN|Published|38|`08e1c4c5`|Committed|&rarr; [DisplacedFluidType.1.xlsx](../Published/DisplacedFluidType.1.xlsx)|&rarr; [DisplacedFluidType.1.json](reference-data/OPEN/DisplacedFluidType.1.json) [127]|<tt>2025&#8209;02&#8209;09T17:44:00</tt>|
 |DispositionType:1.0.0|OPEN|Authoring|13|`56f7c736`|Committed|&rarr; [DispositionType.1.xlsx](../Authoring/DispositionType.1.xlsx)|&rarr; [DispositionType.1.json](reference-data/OPEN/DispositionType.1.json) [128]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
-|DocumentTaxonomy:1.0.0|OPEN|Published|138|`da843949`|Committed|&rarr; [DocumentTaxonomy.1.xlsx](../Published/DocumentTaxonomy.1.xlsx)|&rarr; [DocumentTaxonomy.1.json](reference-data/OPEN/DocumentTaxonomy.1.json) [129]|<tt>2025&#8209;05&#8209;01T02:36:41</tt>|
+|DocumentTaxonomy:1.0.0|OPEN|Published|138|`db686bad`|Committed|&rarr; [DocumentTaxonomy.1.xlsx](../Published/DocumentTaxonomy.1.xlsx)|&rarr; [DocumentTaxonomy.1.json](reference-data/OPEN/DocumentTaxonomy.1.json) [129]|<tt>2025&#8209;05&#8209;01T09:33:28</tt>|
 |DocumentType:1.0.1|OPEN|-|27|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type)|&rarr; [DocumentType.1.json](reference-data/OPEN/DocumentType.1.json) [130]|<tt>2023&#8209;10&#8209;19T15:56:50</tt>|
 |DomainType:1.0.0|FIXED|Published|3|`56f7c736`|Committed|&rarr; [DomainType.1.xlsx](../Published/DomainType.1.xlsx)|&rarr; [DomainType.1.json](reference-data/FIXED/DomainType.1.json) [131]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |DownTimeType:1.0.0|OPEN|Authoring|3|`56f7c736`|Committed|&rarr; [DownTimeType.1.xlsx](../Authoring/DownTimeType.1.xlsx)|&rarr; [DownTimeType.1.json](reference-data/OPEN/DownTimeType.1.json) [132]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
