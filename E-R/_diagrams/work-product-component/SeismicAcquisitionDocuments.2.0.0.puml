@@ -35,7 +35,7 @@ class "AnyDataset" <<dataset>>
 abstract "Artefacts[]" <<nested array>>
 "SeismicAcquisitionDocuments" *-- "*" "Artefacts[]"
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
-"SeismicAcquisitionDocuments" --> "*" "AnyDataset" : "Datasets[]\nHeaderDescriptionIDs[]\nRecorderResponseIDs[]\nSeismicNavigationIDs[]\nSourceSignatureIDs[]"
+"SeismicAcquisitionDocuments" --> "*" "AnyDataset" : "Datasets[]\nHeaderDescriptionIDs[]\nReceiverSignatureIDs[]\nRecorderResponseIDs[]\nSeismicNavigationIDs[]\nSourceSignatureIDs[]"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "SeismicAcquisitionDocuments" *-- "*" "GeoContexts[]"
@@ -67,7 +67,7 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 class "Document" <<work-product-component>>
-"SeismicAcquisitionDocuments" --> "*" "Document" : "LineLogIDs[]\nObserverLogIDs[]\nReceiverInformationTableIDs[]\nReceiverLogIDs[]\nReceiverSignatureIDs[]\nSourceInformationTableIDs[]"
+"SeismicAcquisitionDocuments" --> "*" "Document" : "LineLogIDs[]\nObserverLogIDs[]\nReceiverInformationTableIDs[]\nReceiverLogIDs[]\nSourceInformationTableIDs[]"
 "SeismicAcquisitionDocuments" --> "1" "Document" : "SeismicAcquisitionReport"
 class "SeismicFieldTraceData" <<work-product-component>>
 "SeismicAcquisitionDocuments" --> "1" "SeismicFieldTraceData" : "SeismicFieldTraceDataID"

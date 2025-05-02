@@ -63036,8 +63036,8 @@
       {
         "cardinality": "*",
         "name": "ReceiverSignatureIDs[]",
-        "targetEntity": "Document",
-        "targetGroup": "work-product-component",
+        "targetEntity": "AnyObject",
+        "targetGroup": "dataset",
         "type": "relation"
       },
       {

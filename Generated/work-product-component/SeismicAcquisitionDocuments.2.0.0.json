@@ -206,11 +206,10 @@
               "description": "Receiver response collected during acquisition.  May include response to differing receiver group orientations. The array contains IDs referencing Document work product component records that hold the actual documents, which should be of the corresponding document type.",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
-                    "GroupType": "work-product-component",
-                    "EntityType": "Document"
+                    "GroupType": "dataset"
                   }
                 ]
               }

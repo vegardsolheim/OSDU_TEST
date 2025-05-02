@@ -263,7 +263,6 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | LineLogIDs[] | many (as array) |  |
 | Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ReceiverLogIDs[] | many (as array) |  |
 | Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ReceiverInformationTableIDs[] | many (as array) |  |
-| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ReceiverSignatureIDs[] | many (as array) |  |
 | Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | SourceInformationTableIDs[] | many (as array) |  |
 | Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | SeismicAcquisitionReport | one |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps[].SchematicID | one |  |
