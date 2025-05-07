@@ -360,6 +360,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 | Referred to by | [GravityMagneticAcquisitionSurvey.1.0.0](GravityMagneticAcquisitionSurvey.1.0.0.md) | MovingPlatform.SeismicAcquisitionSurveyID | one |  |
 | Referred to by | [SeismicAcquisitionDocuments.1.0.0](../work-product-component/SeismicAcquisitionDocuments.1.0.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicAcquisitionDocuments.1.1.0](../work-product-component/SeismicAcquisitionDocuments.1.1.0.md) | PrincipalAcquisitionProjectID | one |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | PrecedingTimeLapseSurveyID | one |  |
 | Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | PrincipalAcquisitionProjectID | one |  |

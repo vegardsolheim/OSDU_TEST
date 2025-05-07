@@ -12,6 +12,7 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [PreferredSchemaVersion.1.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx)
+* **Migration Guide (M25.6)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M25.6/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M25.5)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M25.4)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M25.4/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M25.3)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M25.3/reference-data--PreferredSchemaVersion.1.0.0.md)
@@ -160,7 +161,7 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 743 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 744 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PreferredSchemaVersion](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json).
 * Link to the reference value workbook for &rarr; [PreferredSchemaVersion.1.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx).
 

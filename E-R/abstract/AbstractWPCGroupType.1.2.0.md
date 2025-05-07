@@ -175,6 +175,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [SealedSurfaceFramework.1.2.0](../work-product-component/SealedSurfaceFramework.1.2.0.md) | allOf | one |  |
 | Included by | [SealedVolumeFramework.1.2.0](../work-product-component/SealedVolumeFramework.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionDocuments.1.1.0](../work-product-component/SeismicAcquisitionDocuments.1.1.0.md) | allOf | one |  |
+| Included by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicBinGrid.1.3.0](../work-product-component/SeismicBinGrid.1.3.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | allOf | one |  |

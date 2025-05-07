@@ -2896,7 +2896,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Acquisition-Documents"></a>
 * **Seismic Acquisition Documents**<br>
   (OSDU entity type **SeismicAcquisitionDocuments** in group-type work-product-component) Description: _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicAcquisitionDocuments](../../E-R/work-product-component/SeismicAcquisitionDocuments.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicAcquisitionDocuments](../../E-R/work-product-component/SeismicAcquisitionDocuments.2.0.0.md)
 <a name="Seismic-Acquisition-Survey"></a>
 * **Seismic Acquisition Survey**<br>
   (OSDU entity type **SeismicAcquisitionSurvey** in group-type master-data) Description: _A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component._<br>

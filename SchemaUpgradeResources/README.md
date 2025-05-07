@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 435 configurations defined.
+There are 436 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -363,6 +363,7 @@ There are 435 configurations defined.
 |[osdu:wks:work-product-component--SealedVolumeFramework:1.1.0](work-product-component/SealedVolumeFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedVolumeFramework:1.2.0](work-product-component/SealedVolumeFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0](work-product-component/SeismicAcquisitionDocuments.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0](work-product-component/SeismicAcquisitionDocuments.2.0.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicBinGrid:1.1.0](work-product-component/SeismicBinGrid.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicBinGrid:1.2.0](work-product-component/SeismicBinGrid.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicBinGrid:1.3.0](work-product-component/SeismicBinGrid.1.3.0.json)|_Default_|

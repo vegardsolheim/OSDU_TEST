@@ -12,6 +12,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SchemaUpgradeChain.1.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx)
+* **Migration Guide (M25.6)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M25.6/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M25.5)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M25.4)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M25.4/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M25.3)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M25.3/reference-data--SchemaUpgradeChain.1.0.0.md)
@@ -160,7 +161,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 667 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 668 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SchemaUpgradeChain](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json).
 * Link to the reference value workbook for &rarr; [SchemaUpgradeChain.1.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx).
 

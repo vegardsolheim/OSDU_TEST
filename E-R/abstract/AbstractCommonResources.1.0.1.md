@@ -125,6 +125,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SaturationMeasurementLocation.1.0.0](../reference-data/SaturationMeasurementLocation.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationPressureType.1.0.0](../reference-data/SaturationPressureType.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationProcessMethod.1.0.0](../reference-data/SaturationProcessMethod.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.4.0](../master-data/SeismicProcessingProject.1.4.0.md) | allOf | one |  |
 | Included by | [TensileStrengthMethod.1.0.0](../reference-data/TensileStrengthMethod.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | allOf | one |  |

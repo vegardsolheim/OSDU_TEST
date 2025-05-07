@@ -1879,11 +1879,11 @@
       "data": {
         "Name": "GEOPHYSICS.SeismicSurveyAcquisitionReport",
         "ID": "GEOPHYSICS.SeismicSurveyAcquisitionReport",
-        "Description": "Report detailing the acquisition process for a seismic survey",
+        "Description": "Report detailing the acquisition process for a seismic survey. Refer to the `SeismicAcquisitionDocuments` schema and the `data.SeismicAcquisitionReport` property",
         "Code": "GEOPHYSICS.SeismicSurveyAcquisitionReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.",
-        "CommitDate": "2024-09-13T02:18:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA db686bad.",
+        "CommitDate": "2025-05-01T09:33:28+00:00"
       }
     },
     {
@@ -3868,6 +3868,151 @@
         "AttributionAuthority": "OSDU",
         "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.",
         "CommitDate": "2024-09-13T02:18:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicObserverLog",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicObserverLog",
+        "ID": "GEOPHYSICS.SeismicObserverLog",
+        "Description": "Documents produced during acquisition containing reports on acquisition activities and progress. Refer to the `SeismicAcquisitionDocuments` schema and the `data.ObserverLogIDs` property",
+        "Code": "GEOPHYSICS.SeismicObserverLog",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA db686bad.",
+        "CommitDate": "2025-05-01T09:33:28+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicLineLog",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicLineLog",
+        "ID": "GEOPHYSICS.SeismicLineLog",
+        "Description": "Documents produced at the end of each seismic line during acquisition, including information on shotpoint ranges, tapes, and files. Refer to the `SeismicAcquisitionDocuments` schema and the `data.LineLogIDs` property",
+        "Code": "GEOPHYSICS.SeismicLineLog",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA db686bad.",
+        "CommitDate": "2025-05-01T09:33:28+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicReceiverLog",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicReceiverLog",
+        "ID": "GEOPHYSICS.SeismicReceiverLog",
+        "Description": "Documents produced during acquisition, including parameters, along with recording QC for each shot. Refer to the `SeismicAcquisitionDocuments` and the `data.ReceiverLogIDs` property",
+        "Code": "GEOPHYSICS.SeismicReceiverLog",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA db686bad.",
+        "CommitDate": "2025-05-01T09:33:28+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicReceiverInformationTable",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicReceiverInformationTable",
+        "ID": "GEOPHYSICS.SeismicReceiverInformationTable",
+        "Description": "Documents collected during acquisition which include a format description and attribute properties. Typically rows are collected for each line and shotpoint with information on receivers. Refer to the `SeismicAcquisitionDocuments` schema and the `data.ReceiverInformationTableIDs` property",
+        "Code": "GEOPHYSICS.SeismicReceiverInformationTable",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA db686bad.",
+        "CommitDate": "2025-05-01T09:33:28+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicSourceInformationTable",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicSourceInformationTable",
+        "ID": "GEOPHYSICS.SeismicSourceInformationTable",
+        "Description": "Documents collected during acquisition which include a format description and attribute properties. Typically rows are collected for each line and shotpoint with information on sources, like volume, depth, and timing errors. Refer to the `SeismicAcquisitionDocuments` schema and the `data.SourceInformationTableIDs` property",
+        "Code": "GEOPHYSICS.SeismicSourceInformationTable",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA db686bad.",
+        "CommitDate": "2025-05-01T09:33:28+00:00"
       }
     }
   ]
