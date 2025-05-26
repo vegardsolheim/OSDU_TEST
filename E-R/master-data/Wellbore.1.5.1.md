@@ -17,7 +17,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Link to &rarr; [Community Schema Registration Resource Wellbore.1.5.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Wellbore.1.5.1.json)
 * Link to &rarr; [Example Record Wellbore.1.5.1.json](../../Examples/master-data/Wellbore.1.5.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: A Note about Deprecated Sample-related Schemas](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)

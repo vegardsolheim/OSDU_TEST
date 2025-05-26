@@ -4,19 +4,33 @@
 
 # OSDU UNIFIED SAMPLE CONCEPT (ROCK AND FLUIDS) 
 
-The Unified Sample model provides a means to harmonize the “sample” concept for both rock and fluid sample types as well as associated processes used to acquire, create, store, analyze and characterize samples. It leverages the commonalities available between both rock and fluid samples as well as accounting for the differences between both sample types. A key deliverable for this approach is establishing the relationship, where applicable, between rock and fluid samples which are acquired from a single source e.g. fluid samples extracted from core samples acquired from target formations.
+The Unified Sample model provides a means to harmonize the “sample” concept for both rock and fluid sample types as well as associated processes used to acquire, create, store, analyze and characterize samples. It leverages the commonalities available between both rock and fluid samples as well as accounting for the differences between both sample types. A key deliverable for this approach is establishing the relationship, where applicable, between rock and fluid samples which are acquired from a single source; e.g. fluid samples extracted from core samples acquired from target formations.
 
 The E-R diagram showing the relationships between the different objects as well as the list of all objects defined for tne Unified Sample Model can be seen below :
 
 ## E-R Diagram 
 
 
-| ![RockFluidSampleUnifiedWKS_OSDU_ERD_2024Jan25](./Illustrations/RockFluidSampleUnifiedERD.drawio.png) |
+| ![RockFluidSampleUnifiedERD-ERDSimple](./Illustrations/RockFluidSampleUnifiedERD-ERDSimple.drawio.png) |
 |:-----------------------------------------------------------------------------------------------------:|
-|         **The complete E-R Diagram**  (This png image has embedded draw.io instructions)              |
+|         **The simplified E-R Diagram**  (This png image has embedded draw.io metadata, making it editable again in its native form.)              |
 
+## A Note about Deprecated Sample-related Schemas
+Before the creation of the "unified" data model, and the development of the [RAFS (Rock and Fluid Sample) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/wikis/home), some schemas were published in OSDU without this unified approach. As a result of the unified approach, some of those older schemas are in the process of being deprecated (Jan. 2025), and should not be used moving forward.
 
-## Master Data Schema 
+Schemas that should no longer be used:
+
+1. `RockSample` >> Use `Sample` instead
+2. `Coring` >> Use `SampleAcquisitionJob` and `Sample.SampleAcquisition` instead
+3. `RockSampleAnalysis` >> Use `SamplesAnalysis` and `SamplesAnalysesReport` instead
+4. `RockImage` >> Use `SampleImage` instead
+
+As the data model evolves, certain other schemas - particularly reference schemas - are expected to be consolidated.
+
+More information can be found in the [Petrophysics DD Project Issue 62](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/home/-/issues/62).
+
+## Master Data Schemas 
+
  
 - [SampleAcquisitionJob](../../../Generated/master-data/SampleAcquisitionJob.1.0.0.json)
 - [Sample](../../../Generated/master-data/Sample.2.1.0.json)
@@ -226,7 +240,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 ![Illustrations/KKS1-location.png](../RockSampleAnalysis/Illustrations/KKS1-location.png)
 
-# MODELLING THE SAMPLE CONTAINER 
+# SAMPLE CONTAINER 
  
 The sample container is used in storing samples generated or acquired through some sample creation process (e.g. initial acquisition events / operations, sample recombination processes, sub sampling processes, etc.). Sample containers are usually associated with the lifecycle of the sample and could change over time especially during chain of custody events. Sample containers will also typically undergo a certification process to determine its viability for both storage and transportation. Information about the certification process are part of the collection of attributes stored within the sample container data object.
 
@@ -238,28 +252,40 @@ Sample Container Data Model and usage can be seen below:
 - Example 2: Sample Container for a Rock Sample 
 
 
-# MODELLING THE SAMPLE ACQUISITION JOB 
+# SAMPLE ACQUISITION
 
-The sample acquisition process is a critical piece in modelling the Unified Sample object. It seeks to provide information and understanding on the sample acquisition method used, acquisition parameters recorded during sample retrieval, site from which the sample was acquired, equipment used, quality control applied as well as other relevant information needed for the subsequent laboratory analysis. There are two (2) master data objects primarily responsible for modelling the acquisition process – SampleAcquisitionJob and SampleAcquisition events. The information here provides information about the Sample Acquisition Job object.
+The sample acquisition process is a critical piece in modelling the Unified Sample object. It seeks to provide information and understanding on the sample acquisition method used, acquisition parameters recorded during sample retrieval, site from which the sample was acquired, equipment used, quality control applied as well as other relevant information needed for the subsequent laboratory analysis. There are two (2) master data objects primarily responsible for modelling the acquisition process – `SampleAcquisitionJob` and `SampleAcquisition` events. The information here provides information about the Sample Acquisition Job object.
 
-The sample acquisition job is an overarching project containing a series of activities capable of handling acquisition of samples using varied sample acquisition events. High level information about the project, its description, operator, and service companies involved are captured within this object definition. An important note here is that the model accommodates a single acquisition job having multiple acquisition events of varying types e.g. a single acquisition job used for both conventional core sample acquisition events as well as formation sample acquisition events. 
+The **sample acquisition job** is an overarching project containing a series of activities capable of handling acquisition of samples using varied sample acquisition events. High level information about the project, its description, operator, and service companies involved are captured within this object definition. An important note here is that the model accommodates a single acquisition job having multiple acquisition events of varying types e.g. a single acquisition job used for both conventional core sample acquisition events as well as formation sample acquisition events. 
 
 Sample Acquisition Job Data Model and usage can be seen below:
 - Sample Acquisition Job Schema.
 - Sample Acquisition Job ERD
 - Example 1:  Sample Acquisition Job used in acquiring both rock and fluid samples.
 
+**Sample Acquisition** is a nested object within the `Sample` schema. It captures information about the acquisition of the sample from the original source location from which it was obtained, before subsequent sub-sampling and analysis. This set of attributes should only be used when associating the sample with an acquisition event from its original source and not for sub-sampling or derivative sources.
 
-# MODELLING THE SAMPLE 
+# SAMPLE 
 
 |            ![WellboreSample](./Illustrations/WellboreSample.drawio.png)            |
 |:----------------------------------------------------------------------------------:|
 | A Sample acquired in a Wellbore (This png image has embedded draw.io instructions) |
 
+The `Sample` schema represents a physical rock or fluid specimen such as a core slab, a core plug, rock cuttings, or a vial of oil. The sample is defined by various attributes and reference lists such as `SampleType`.
+
+This is because physical specimens are often modified. In many cases, various smaller specimens come from larger specimens via cutting, crushing, or other methods. For example, a conventional core section is cut into a slab, a plug is drilled from that slab, and an endtrim is cut from that plug. In some cases two batches of specimens are recombined. The `Sample` schema is used for any of these kinds of samples/specimens, and the chain of relationship of these _physical_ specimens to each other is captured via `ParentSampleIDs`. 
+
 
 ## SAMPLE CREATION PROCESS 
 
-Outlined below are the high level processes that can be used in the creation of samples.
+Look for `SampleOriginTypeID` to identify this.
+
+This is the process of extracting a piece of a sample while ensuring the smaller sample extracted has the same chemical composition and properties of the larger sample. In fluids, aliquoting of samples is an example of the sub-sampling process in action. For rock samples, as mentioned elsewhere, a conventional core section is cut into a slab, a plug is drilled from that slab, and an endtrim is cut from that plug.
+
+### Sample Preparation 
+
+At various times in their life cycle, rock and fluid samples are prepared for subsequent steps via slicing, crushing, cleaning, acidizing, washing, drying, and more. The properties referring to reference lists `SamplePreparationMethod` and `SamplePreparationType` help capture this information, as it can affect the interpretation of sample lab analysis.
+
 
 ### Initial Sample Acquisition Events 
 
@@ -358,13 +384,33 @@ Involves the collection and analysis of sediment samples from the top layer of t
 - Example: Sample object with Surface Sediment Sample Acquisition Event 
 
 
-# MODELLING THE CHAIN OF CUSTODY 
+# CHAIN OF CUSTODY EVENT
 
 
-# MODELLING THE SAMPLE ANALYSIS 
+# SAMPLE ANALYSIS REPORT
+ The `SamplesAnalysesReport` work-product-component is intended to catalog a document that is delivered in its full form (e.g. PDF, Excel, etc.), which contains more than one type of rock and/or fluid analysis. Often it also references more than rock or fluid sample, and sometimes references even more than one wellbore. Such a document may be only a few pages or hundreds of pages. 
 
+ If data is delivered in a form where it contains only one `SampleAnalysisType` from one site/facility/wellbore, then `SamplesAnalyesReport` is optional and unneeded. 
 
-# MODELLING SAMPLE ANALYSIS REPORT 
- 
+# SAMPLE ANALYSIS 
+The `SamplesAnalysis` work-product-component is intended to catalog a single dataset of a single `SampleAnalysisType`. Note that SampleAnalysisType is an array, technically allowing multiples, only to flexibly account for edge cases or imperfections in the reference list; However typically only one `SampleAnalysisType` should characterize the entire dataset.
+
+Sometimes a `SamplesAnalysis` record will have a file of its own, representing its dataset. In other cases, a `SamplesAnalysis` record will reference a parent `SamplesAnalysesReport` and the location in that original report where the current dataset can be found. These references and relationships can be established in an ingestion and/or enrichment process.
+
+# SAMPLES ANALYSIS CONTENT
+In the OSDU Data Platform, data content (as opposed to a data catalog record/metadata), can be captured various ways. 
+
+1. In rare cases, no content/file is necessary. All data needed is captured in the OSDU well known schema.
+2. Sometimes a file is attached via `Datasets`
+3. Sometimes an optimized dataset is related via `DDMSDatasets`
+
+When content must be captured and a DDMS exists, the DDMS option is the optimal solution recommended by the OSDU Forum.
+
+(See the OSDU Schema Usage Guide for more on this.)
+
+For Rock and Fluid Samples (RAFS), there is a RAFS DDMS. This DDMS supports more than 40 Sample Analysis Types via structured schemas and optimized indexing and storage. 
+
+Learn more in the [RAFS DDMS wiki](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/wikis/home) and associated pages.
 
 # TRANSITIONING TO THE UNIFIED SAMPLE MODEL
+See "A Note about Deprecated Sample-related Schemas" above.
