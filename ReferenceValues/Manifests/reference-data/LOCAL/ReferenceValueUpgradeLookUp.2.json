@@ -893,6 +893,81 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:DispositionType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DispositionType",
+        "Description": "Reference value upgrade look-up table and usage references for DispositionType.",
+        "Code": "DispositionType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--DispositionType:Disposal:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:Disposed:"
+          },
+          "{{NAMESPACE}}:reference-data--DispositionType:Gas%20Lift:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:GasLift:"
+          },
+          "{{NAMESPACE}}:reference-data--DispositionType:Lost%20or%20Stolen:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:LostOrStolen:"
+          },
+          "{{NAMESPACE}}:reference-data--DispositionType:Used-on-site:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:Fuel:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--FlowTest:1.0.0": [
+            {
+              "Path": "data.Disposition",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
+            {
+              "Path": "data.DispositionIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.1.0": [
+            {
+              "Path": "data.DispositionIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.1.1": [
+            {
+              "Path": "data.DispositionIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:DrillingReasonType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
       "acl": {
@@ -5795,8 +5870,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 65c9a1e6.",
-        "CommitDate": "2025-05-01T03:14:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -9812,8 +9886,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 65c9a1e6.",
-        "CommitDate": "2025-05-01T03:14:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -13566,8 +13639,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 65c9a1e6.",
-        "CommitDate": "2025-05-01T03:14:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -19426,8 +19498,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 65c9a1e6.",
-        "CommitDate": "2025-05-01T03:14:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -22892,6 +22963,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DispositionType:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -24701,6 +24780,14 @@
             }
           ],
           "osdu:wks:reference-data--QuantityMethod:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--QuantityMethod:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -26669,6 +26756,14 @@
             }
           ],
           "osdu:wks:reference-data--WellSiteStructureType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -28981,8 +29076,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 65c9a1e6.",
-        "CommitDate": "2025-05-01T03:14:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -32171,6 +32265,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DispositionType:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -33980,6 +34082,14 @@
             }
           ],
           "osdu:wks:reference-data--QuantityMethod:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--QuantityMethod:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -35948,6 +36058,14 @@
             }
           ],
           "osdu:wks:reference-data--WellSiteStructureType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -38260,8 +38378,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 65c9a1e6.",
-        "CommitDate": "2025-05-01T03:14:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -41441,6 +41558,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DispositionType:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -43250,6 +43375,14 @@
             }
           ],
           "osdu:wks:reference-data--QuantityMethod:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--QuantityMethod:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -45218,6 +45351,14 @@
             }
           ],
           "osdu:wks:reference-data--WellSiteStructureType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -47530,8 +47671,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 65c9a1e6.",
-        "CommitDate": "2025-05-01T03:14:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
