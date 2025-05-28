@@ -587,6 +587,7 @@
 |&rarr; [`osdu:wks:reference-data--DiscretisationSchemeType:1.0.0`](../reference-data/DiscretisationSchemeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DisplacedFluidType:1.0.0`](../reference-data/DisplacedFluidType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DispositionType:1.0.0`](../reference-data/DispositionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--DispositionType:1.0.1`](../reference-data/DispositionType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DocumentTaxonomy:1.0.0`](../reference-data/DocumentTaxonomy.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DocumentType:1.0.0`](../reference-data/DocumentType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DocumentType:1.0.1`](../reference-data/DocumentType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -815,6 +816,7 @@
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../reference-data/QualityDataRuleSet.2.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--QuantityMethod:1.0.0`](../reference-data/QuantityMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--QuantityMethod:1.0.1`](../reference-data/QuantityMethod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReasonTripType:1.0.0`](../reference-data/ReasonTripType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0`](../reference-data/ReferenceDataIndexTemplate.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1061,6 +1063,7 @@
 |&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](../reference-data/WellSiteProductType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellSiteStructureType:1.0.0`](../reference-data/WellSiteStructureType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellSiteStructureType:1.0.1`](../reference-data/WellSiteStructureType.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../reference-data/WellStatusSummary.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellTechnologyApplied:1.0.0`](../reference-data/WellTechnologyApplied.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellTreatmentType:1.0.0`](../reference-data/WellTreatmentType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1368,8 +1371,11 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 1**
+**Number of new Schemas: 4**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:reference-data--DispositionType:1.0.1`](../reference-data/DispositionType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--QuantityMethod:1.0.1`](../reference-data/QuantityMethod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellSiteStructureType:1.0.1`](../reference-data/WellSiteStructureType.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0`](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

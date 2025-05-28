@@ -215,6 +215,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [DisplacedFluidType.1.0.0](../reference-data/DisplacedFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [DispositionType.1.0.0](../reference-data/DispositionType.1.0.0.md) | allOf | one |  |
+| Included by | [DispositionType.1.0.1](../reference-data/DispositionType.1.0.1.md) | allOf | one |  |
 | Included by | [DocumentTaxonomy.1.0.0](../reference-data/DocumentTaxonomy.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.1](../reference-data/DocumentType.1.0.1.md) | allOf | one |  |
@@ -442,6 +443,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [QualityDataRuleSet.2.0.1](../reference-data/QualityDataRuleSet.2.0.1.md) | allOf | one | Deprecated |
 | Included by | [QuantitativeAccuracyBand.1.0.0](../reference-data/QuantitativeAccuracyBand.1.0.0.md) | allOf | one |  |
 | Included by | [QuantityMethod.1.0.0](../reference-data/QuantityMethod.1.0.0.md) | allOf | one |  |
+| Included by | [QuantityMethod.1.0.1](../reference-data/QuantityMethod.1.0.1.md) | allOf | one |  |
 | Included by | [ReasonTripType.1.0.0](../reference-data/ReasonTripType.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceDataIndexTemplate.1.0.0](../reference-data/ReferenceDataIndexTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceValueUpgradeLookUp.1.0.0](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) | allOf | one |  |
@@ -695,6 +697,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteProductType.1.0.0](../reference-data/WellSiteProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteStructureType.1.0.0](../reference-data/WellSiteStructureType.1.0.0.md) | allOf | one |  |
+| Included by | [WellSiteStructureType.1.0.1](../reference-data/WellSiteStructureType.1.0.1.md) | allOf | one |  |
 | Included by | [WellStatusSummary.1.0.0](../reference-data/WellStatusSummary.1.0.0.md) | allOf | one |  |
 | Included by | [WellTechnologyApplied.1.0.0](../reference-data/WellTechnologyApplied.1.0.0.md) | allOf | one |  |
 | Included by | [WellTreatmentType.1.0.0](../reference-data/WellTreatmentType.1.0.0.md) | allOf | one |  |

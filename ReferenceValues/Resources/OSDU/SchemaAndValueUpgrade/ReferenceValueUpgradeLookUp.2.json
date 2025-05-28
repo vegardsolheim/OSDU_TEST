@@ -838,6 +838,60 @@
       ]
     }
   },
+  "DispositionType": {
+    "Code": "DispositionType",
+    "Description": "Reference value upgrade look-up table and usage references for DispositionType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--DispositionType:Disposal:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:Disposed:"
+      },
+      "{{NAMESPACE}}:reference-data--DispositionType:Gas%20Lift:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:GasLift:"
+      },
+      "{{NAMESPACE}}:reference-data--DispositionType:Lost%20or%20Stolen:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:LostOrStolen:"
+      },
+      "{{NAMESPACE}}:reference-data--DispositionType:Used-on-site:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:Fuel:"
+      }
+    },
+    "Name": "DispositionType",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--FlowTest:1.0.0": [
+        {
+          "Path": "data.Disposition",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--ProductionValues:1.0.0": [
+        {
+          "Path": "data.DispositionIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--ProductionValues:1.1.0": [
+        {
+          "Path": "data.DispositionIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--ProductionValues:1.1.1": [
+        {
+          "Path": "data.DispositionIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "DrillingReasonType": {
     "Code": "DrillingReasonType",
     "Description": "Reference value upgrade look-up table and usage references for DrillingReasonType.",
@@ -22529,6 +22583,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--DispositionType:1.0.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -24338,6 +24400,14 @@
         }
       ],
       "osdu:wks:reference-data--QuantityMethod:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--QuantityMethod:1.0.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -26306,6 +26376,14 @@
         }
       ],
       "osdu:wks:reference-data--WellSiteStructureType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -31786,6 +31864,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--DispositionType:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -33595,6 +33681,14 @@
         }
       ],
       "osdu:wks:reference-data--QuantityMethod:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--QuantityMethod:1.0.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -35563,6 +35657,14 @@
         }
       ],
       "osdu:wks:reference-data--WellSiteStructureType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -41034,6 +41136,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--DispositionType:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -42843,6 +42953,14 @@
         }
       ],
       "osdu:wks:reference-data--QuantityMethod:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--QuantityMethod:1.0.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -44811,6 +44929,14 @@
         }
       ],
       "osdu:wks:reference-data--WellSiteStructureType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
