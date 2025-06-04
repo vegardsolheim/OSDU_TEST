@@ -10,7 +10,7 @@ A single bottom hole assembly run. This represents the period beginning when the
 * Schema status: PUBLISHED
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--BHARun:1.1.0`](BHARun.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--BHARun:1.2.0`](BHARun.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--BHARun:1.1.0`](BHARun.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--BHARun:2.0.0`](BHARun.2.0.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--BHARun:1.0.0` &rarr; `osdu:wks:master-data--BHARun:1.1.0`](../../Guides/MigrationGuides/M19/master-data--BHARun.1.0.0.md)
 * Link to &rarr; Proposal workbook [BHARun.1.0.0.xlsx](../../Proposals/master-data/BHARun.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BHARun.1.0.0.json](../../Authoring/master-data/BHARun.1.0.0.json)

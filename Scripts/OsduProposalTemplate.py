@@ -60,7 +60,7 @@ class OsduProposalTemplate(object):
         self.r_row_gry = self.wb.add_format({'bold': False, 'bg_color': '#e8e8e8', 'border': 1})
         self.r_row_sta = self.wb.add_format({'bold': False, 'bg_color': '#f0e8e8', 'border': 1})
 
-    def __set_header_validations(self, ws: WS.Worksheet):
+    def __set_header_validations(self, ws: WS.Worksheet, is_main_sheet: bool):
         row = 1
         col = self.__look_up_header_column_no('Group Type')
         cell = xls_utility.xl_rowcol_to_cell(row, col)
@@ -123,6 +123,17 @@ class OsduProposalTemplate(object):
                                   'source': '=State',
                                   'error_title': self.INVALID_CHOICE,
                                   'error_message': 'State not in list.'})
+        if is_main_sheet:
+            col = self.__look_up_header_column_no(Pgc.HDR_SSK)
+            cell = xls_utility.xl_rowcol_to_cell(row, col)
+            ws.data_validation(cell, {'validate': 'custom',
+                                      'input_title': f'{Pgc.HDR_SSK}:',
+                                      'source': 'TRUE',
+                                      'error_type': 'information',
+                                      'input_message': 'Only required for renamed entities or entities, which changed '
+                                                       'group-type. Enter the full kind, which is superseded by this '
+                                                       'new proposal, for example '
+                                                       'osdu:wks:group-type--EntityName:1.2.3'})
 
     @staticmethod
     def __set_column_widths(ws: WS.Worksheet):
@@ -249,20 +260,22 @@ class OsduProposalTemplate(object):
     def add_main_sheet(self, entity_prp: dict) -> WS.Worksheet:
         sheet_name = entity_prp.get(Pgc.HDR_VER, 'NoVersion')
         ws = self.wb.add_worksheet(name=sheet_name)
-        self.__set_up_sheet(entity_prp, ws, sheet_name)
+        self.__set_up_sheet(entity_prp, ws, sheet_name, True)
         ws.activate()
         return ws
 
     def add_nested_sheet(self, entity_prp: dict) -> WS.Worksheet:
         sheet_name = entity_prp.get(Pgc.HDR_NAM, 'NoName')
         ws = self.wb.add_worksheet(name=sheet_name)
-        self.__set_up_sheet(entity_prp, ws, sheet_name)
+        self.__set_up_sheet(entity_prp, ws, sheet_name, False)
         return ws
 
-    def __set_up_sheet(self, entity_prp, ws: WS, sheet_name: str):
+    def __set_up_sheet(self, entity_prp, ws: WS, sheet_name: str, is_main_sheet: bool):
         self.sheets[sheet_name] = {self.SHEET: ws, self.RECORDS: [], self.LAST_ROW: self.start_row}
 
         for key, item in self.headers.items():
+            if not is_main_sheet and item[self.T_HDR_NAM] == Pgc.HDR_SSK:
+                continue
             c_no = item['no']
             ws.write(0, c_no, item[self.T_HDR_NAM], item[self.T_HDR_FMT])
             v = None if c_no >= self.DERIVED_C_NO else entity_prp.get(item[self.T_HDR_NAM])
@@ -274,7 +287,7 @@ class OsduProposalTemplate(object):
             ws.write(2, c_no, item.get(self.R_HDR_TIT, ''), item[self.R_HDR_FMT])
             ws.write(3, c_no, item[self.R_HDR_NAM], item[self.R_HDR_FMT])
         ws.freeze_panes(4, 5)  # keep the description and type visible
-        self.__set_header_validations(ws)
+        self.__set_header_validations(ws, is_main_sheet)
         self.__set_property_validations(ws)
         self.__set_column_widths(ws)
         col = self.__look_up_record_column_no(Pgc.REC_STS)

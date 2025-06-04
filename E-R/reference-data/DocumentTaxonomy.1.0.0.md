@@ -12,6 +12,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DocumentTaxonomy.1.xlsx](../../ReferenceValues/Published/DocumentTaxonomy.1.xlsx)
+* **Migration Guide (M25.6)** [`osdu:wks:reference-data--DocumentTaxonomy:1.0.0`](../../Guides/MigrationGuides/M25.6/reference-data--DocumentTaxonomy.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DocumentTaxonomy.1.0.0.xlsx](../../Proposals/reference-data/schema-DocumentTaxonomy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DocumentTaxonomy.1.0.0.json](../../Authoring/reference-data/DocumentTaxonomy.1.0.0.json)
 * Link to &rarr; [Generated Schema DocumentTaxonomy.1.0.0.json](../../Generated/reference-data/DocumentTaxonomy.1.0.0.json)
@@ -142,7 +143,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 
 * Status: Published
 * Governance: OPEN
-* The table below **is truncated** and shows only 100 of total 133 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 138 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DocumentTaxonomy](../../ReferenceValues/Manifests/reference-data/OPEN/DocumentTaxonomy.1.json).
 * Link to the reference value workbook for &rarr; [DocumentTaxonomy.1.xlsx](../../ReferenceValues/Published/DocumentTaxonomy.1.xlsx).
 
@@ -218,7 +219,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 |GEOPHYSICS.SeismicInterpretation|GEOPHYSICS.SeismicInterpretation|GEOPHYSICS.SeismicInterpretation|-|Interpretation of seismic survey data (both field level and borehole) in order to determine sequence stratigraphy of the source rock|GEOPHYSICS.SeismicInterpretation|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |GEOPHYSICS.SeismicInversion|GEOPHYSICS.SeismicInversion|GEOPHYSICS.SeismicInversion|-|Reports covering the creation of seismic inversions and quantitative interpretations|GEOPHYSICS.SeismicInversion|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |GEOPHYSICS.SeismicProcessingReport|GEOPHYSICS.SeismicProcessingReport|GEOPHYSICS.SeismicProcessingReport|-|Report detailing the data processing for a seismic survey|GEOPHYSICS.SeismicProcessingReport|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
-|GEOPHYSICS.SeismicSurveyAcquisitionReport|GEOPHYSICS.SeismicSurveyAcquisitionReport|GEOPHYSICS.SeismicSurveyAcquisitionReport|-|Report detailing the acquisition process for a seismic survey|GEOPHYSICS.SeismicSurveyAcquisitionReport|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
+|GEOPHYSICS.SeismicSurveyAcquisitionReport|GEOPHYSICS.SeismicSurveyAcquisitionReport|GEOPHYSICS.SeismicSurveyAcquisitionReport|-|Report detailing the acquisition process for a seismic survey. Refer to the `SeismicAcquisitionDocuments` schema and the `data.SeismicAcquisitionReport` property|GEOPHYSICS.SeismicSurveyAcquisitionReport|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA db686bad.|2025-05-01T09:33:28+00:00|
 |GEOPHYSICS.SeismicVelocityAnalysis|GEOPHYSICS.SeismicVelocityAnalysis|GEOPHYSICS.SeismicVelocityAnalysis|-|Reports dealing with the speed of transmission of seismic waves through various types of rock|GEOPHYSICS.SeismicVelocityAnalysis|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |GEOPHYSICS.VerticalSeismicProfiling|GEOPHYSICS.VerticalSeismicProfiling|GEOPHYSICS.VerticalSeismicProfiling|-|All VSP documentation, and borehole seismic survey documents|GEOPHYSICS.VerticalSeismicProfiling|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |MULTI_DISCIPLINARY.FieldDevelopmentPlan|MULTI_DISCIPLINARY.FieldDevelopmentPlan|MULTI_DISCIPLINARY.FieldDevelopmentPlan|-|Field development plan|MULTI_DISCIPLINARY.FieldDevelopmentPlan|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|

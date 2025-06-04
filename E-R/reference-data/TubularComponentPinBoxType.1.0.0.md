@@ -158,6 +158,7 @@ The type of collar used to couple the tubular with another tubing string.
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | TubularComponentBoxPinConfigID | one |  |
 | Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentBoxPinConfigID | one |  |
 | Referred to by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | TubularComponentBoxPinConfigID | one |  |
+| Referred to by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | TubularComponentBoxPinConfigID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

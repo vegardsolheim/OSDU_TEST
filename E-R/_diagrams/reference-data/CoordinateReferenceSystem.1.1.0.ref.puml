@@ -38,6 +38,7 @@ SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.Coordinate
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BHARun  →  VerticalMeasurement.VerticalCRSID
 BlowoutPreventer  →  VerticalMeasurement.VerticalCRSID
 CementJob  →  VerticalMeasurement.VerticalCRSID
 Coring  →  VerticalMeasurement.VerticalCRSID
@@ -62,6 +63,7 @@ WellLicense  →  VerticalMeasurement.VerticalCRSID
 WellLog  →  SeismicReferenceElevation.VerticalCRSID
 WellLog  →  VerticalMeasurement.VerticalCRSID
 WellLogAcquisition  →  VerticalMeasurement.VerticalCRSID
+WellOpsNonProductiveTime  →  VerticalMeasurement.VerticalCRSID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalCRSID
 WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalCRSID
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalCRSID

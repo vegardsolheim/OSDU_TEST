@@ -180,12 +180,6 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--BiostratigraphicInterpretationType:1.0.0",
-    "Key": "BiostratigraphicInterpretationType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicInterpretationType.1.json",
-    "LastCommitDate": "2025-04-02T09:48:45+00:00"
-  },
-  {
     "kind": "reference-data--ChronoStratigraphicScheme:1.0.0",
     "Key": "ChronoStratigraphicScheme.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphicScheme.1.json",
@@ -238,6 +232,12 @@
     "Key": "BitDullLocationCode.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullLocationCode.1.json",
     "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitFormationType:1.0.0",
+    "Key": "BitFormationType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitFormationType.1.json",
+    "LastCommitDate": "2025-04-01T11:20:06+00:00"
   },
   {
     "kind": "reference-data--BitReasonPulled:1.0.0",
@@ -777,7 +777,7 @@
     "kind": "reference-data--DocumentTaxonomy:1.0.0",
     "Key": "DocumentTaxonomy.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DocumentTaxonomy.1.json",
-    "LastCommitDate": "2024-09-13T02:18:39+00:00"
+    "LastCommitDate": "2025-05-01T09:33:28+00:00"
   },
   {
     "kind": "reference-data--DocumentType:1.0.1",
@@ -1206,6 +1206,12 @@
     "LastCommitDate": "2024-02-28T14:01:34+00:00"
   },
   {
+    "kind": "reference-data--HoleOpenerType:1.0.0",
+    "Key": "HoleOpenerType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HoleOpenerType.1.json",
+    "LastCommitDate": "2025-04-01T11:02:35+00:00"
+  },
+  {
     "kind": "reference-data--HydrocarbonSealType:1.0.0",
     "Key": "HydrocarbonSealType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HydrocarbonSealType.1.json",
@@ -1300,6 +1306,18 @@
     "Key": "IsotopeRatioElements.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsotopeRatioElements.1.json",
     "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--JarActionType:1.0.0",
+    "Key": "JarActionType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/JarActionType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--JarType:1.0.0",
+    "Key": "JarType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/JarType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
   },
   {
     "kind": "reference-data--KDirectionType:1.0.0",
@@ -1428,6 +1446,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--MudMotorBearingType:1.0.0",
+    "Key": "MudMotorBearingType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudMotorBearingType.1.json",
+    "LastCommitDate": "2025-04-01T11:02:35+00:00"
+  },
+  {
     "kind": "reference-data--MudTracerType:1.0.1",
     "Key": "MudTracerType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudTracerType.1.json",
@@ -1438,6 +1462,60 @@
     "Key": "NMRTestCondition.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NMRTestCondition.1.json",
     "LastCommitDate": "2025-02-09T17:44:00+00:00"
+  },
+  {
+    "kind": "reference-data--NPTCauseSubType:1.0.0",
+    "Key": "NPTCauseSubType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTCauseSubType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--NPTCauseType:1.0.0",
+    "Key": "NPTCauseType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTCauseType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--NPTEquipmentType:1.0.0",
+    "Key": "NPTEquipmentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTEquipmentType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--NPTInvestigationStatusType:1.0.0",
+    "Key": "NPTInvestigationStatusType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTInvestigationStatusType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--NPTRiskAssessmentType:1.0.0",
+    "Key": "NPTRiskAssessmentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTRiskAssessmentType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--NPTRootCauseType:1.0.0",
+    "Key": "NPTRootCauseType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTRootCauseType.1.json",
+    "LastCommitDate": "2025-04-01T16:01:34+00:00"
+  },
+  {
+    "kind": "reference-data--NPTSafetyClassificationType:1.0.0",
+    "Key": "NPTSafetyClassificationType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTSafetyClassificationType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--NPTSeverityLevel:1.0.0",
+    "Key": "NPTSeverityLevel.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTSeverityLevel.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--NPTUnplannedEventType:1.0.0",
+    "Key": "NPTUnplannedEventType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/NPTUnplannedEventType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
   },
   {
     "kind": "reference-data--NonGasIsotopeComponents:1.0.0",
@@ -1455,7 +1533,7 @@
     "kind": "reference-data--OSDUJsonExtensions:1.0.0",
     "Key": "OSDUJsonExtensions.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/OSDUJsonExtensions.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-04-24T06:55:03+00:00"
   },
   {
     "kind": "reference-data--ObjectiveType:1.0.0",
@@ -1725,7 +1803,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-04-03T13:57:34+00:00"
+    "LastCommitDate": "2025-05-01T05:47:55+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1968,6 +2046,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--RotarySteerableDeflectionMethod:1.0.0",
+    "Key": "RotarySteerableDeflectionMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/RotarySteerableDeflectionMethod.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
     "kind": "reference-data--WordFormatType:1.0.0",
     "Key": "WordFormatType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WordFormatType.1.json",
@@ -2199,13 +2283,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-03-28T20:51:40+00:00"
+    "LastCommitDate": "2025-05-01T03:43:27+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-03-28T20:51:40+00:00"
+    "LastCommitDate": "2025-05-01T03:43:27+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2394,6 +2478,24 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--StabiliserBladeDesignType:1.0.0",
+    "Key": "StabiliserBladeDesignType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StabiliserBladeDesignType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--StabiliserOperatingDesign:1.0.0",
+    "Key": "StabiliserOperatingDesign.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StabiliserOperatingDesign.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
+    "kind": "reference-data--StabiliserType:1.0.0",
+    "Key": "StabiliserType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StabiliserType.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
+  },
+  {
     "kind": "reference-data--StimAdditiveType:1.0.0",
     "Key": "StimAdditiveType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimAdditiveType.1.json",
@@ -2542,6 +2644,12 @@
     "Key": "TubularAssemblyType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularAssemblyType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--TubularComponentCXNPosition:1.0.0",
+    "Key": "TubularComponentCXNPosition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularComponentCXNPosition.1.json",
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
   },
   {
     "kind": "reference-data--TubularComponentConnectionType:1.0.0",
@@ -2760,6 +2868,12 @@
     "LastCommitDate": "2023-10-19T16:52:32+00:00"
   },
   {
+    "kind": "reference-data--WellControlEventClassification:1.0.0",
+    "Key": "WellControlEventClassification.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellControlEventClassification.1.json",
+    "LastCommitDate": "2025-04-01T16:01:34+00:00"
+  },
+  {
     "kind": "reference-data--WellFluidDirection:1.0.0",
     "Key": "WellFluidDirection.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellFluidDirection.1.json",
@@ -2931,7 +3045,7 @@
     "kind": "reference-data--WellPressureTestMeasurementPeriodKind:1.0.0",
     "Key": "WellPressureTestMeasurementPeriodKind.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestMeasurementPeriodKind.1.json",
-    "LastCommitDate": "2025-03-28T10:09:58+00:00"
+    "LastCommitDate": "2025-04-09T10:58:49+00:00"
   },
   {
     "kind": "reference-data--WellPressureTestProbeType:1.0.0",
@@ -3063,6 +3177,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-04-03T13:55:07+00:00"
+    "LastCommitDate": "2025-05-01T03:14:01+00:00"
   }
 ]

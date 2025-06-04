@@ -573,6 +573,36 @@
         "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
         "CommitDate": "2024-02-09T16:51:15+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDUJsonExtensions:x-osdu-superseding-kind",
+      "kind": "osdu:wks:reference-data--OSDUJsonExtensions:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "x-osdu-superseding-kind",
+        "Description": "A JSON extension tag providing a reverse pointer to a previous version with a different name or group-type, which is superseded by the current, new proposal/schema. Not to be used for 'normal', incremented version numbers where entity name and group-type stay unchanged. \nExample for osdu:wks:master-data--TubularUmbilical:2.0.0 group-type migration: \"x-osdu-superseding-kind\": \"osdu:wks:work-product-component--TubularUmbilical:1.2.0\"\nScope: Schema",
+        "Code": "x-osdu-superseding-kind",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
+        "AttributionRevision": "M22 and later",
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 079f2c1e.",
+        "CommitDate": "2025-04-24T06:55:03+00:00"
+      }
     }
   ]
 }
