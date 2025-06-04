@@ -4,11 +4,11 @@
 
 [[_TOC_]]
 
-# BiostratigraphicStudy [Status: Pending]
+# BiostratigraphicStudy [Status: Accepted]
 A biostratigraphic study, containing sample fossil counts, interpretations and event correlations. This work product component documents fossil data across stratigraphic sections to identify bioevents and establish temporal relationships between rock layers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0`
-* Schema status: DEVELOPMENT
-* First deployed with milestone M25.5, tag v0.28.5
+* Schema status: PUBLISHED
+* First deployed with milestone M25.6, tag v0.28.6
 * Governance Authorities: OSDU
 * Supported formats: `CSV `, ` SBG `, ` DEX`
 * Link to &rarr; Proposal workbook [BiostratigraphicStudy.1.0.0.xlsx](../../Proposals/work-product-component/BiostratigraphicStudy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -224,7 +224,7 @@ A biostratigraphic study, containing sample fossil counts, interpretations and e
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreIDs[]<br> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)| |string|optional|Wellbore IDs|The wellbores used within the study. Can be one or many wellbores. Use `SampleIDs`whereever possible.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SampleIDs[]<br> &rarr; [Sample](../master-data/Sample.2.1.0.md)| |string|optional|Sample IDs|The samples used in the study.|<code>^[\w\-\.]+:master-data\-\-Sample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Sample](../master-data/Sample.2.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SampleIDs[]<br> &rarr; [Sample](../master-data/Sample.2.1.0.md)| |string|required|Sample IDs|The samples used in the study.|<code>^[\w\-\.]+:master-data\-\-Sample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Sample](../master-data/Sample.2.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AnalysisDate| |string|optional|Analysis Date|The date the batch of biostratigraphic sample analysis was completed.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AnalysisOrganisationID<br> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)| |string|optional|Analysis Organisation ID|Identifies the Organisation that produces/produced this analysis.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_An array containing operational or quality comments pertaining to a biostratigraphic sample analysis. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|

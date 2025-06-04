@@ -180,6 +180,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--BiostratigraphicInterpretationType:1.0.0",
+    "Key": "BiostratigraphicInterpretationType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicInterpretationType.1.json",
+    "LastCommitDate": "2025-04-02T09:48:45+00:00"
+  },
+  {
     "kind": "reference-data--ChronoStratigraphicScheme:1.0.0",
     "Key": "ChronoStratigraphicScheme.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphicScheme.1.json",
@@ -1533,7 +1539,7 @@
     "kind": "reference-data--OSDUJsonExtensions:1.0.0",
     "Key": "OSDUJsonExtensions.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/OSDUJsonExtensions.1.json",
-    "LastCommitDate": "2025-04-24T06:55:03+00:00"
+    "LastCommitDate": "2025-04-28T05:47:30+00:00"
   },
   {
     "kind": "reference-data--ObjectiveType:1.0.0",
@@ -3177,6 +3183,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-05-01T03:14:01+00:00"
+    "LastCommitDate": "2025-06-04T14:13:23+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "CSV ",
     " SBG ",
@@ -126,7 +126,10 @@
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicDiscipline:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
-      }
+      },
+      "required": [
+        "SampleIDs"
+      ]
     }
   ]
 }

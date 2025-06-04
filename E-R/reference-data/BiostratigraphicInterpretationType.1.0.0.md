@@ -8,7 +8,7 @@
 Classification of an biostratigraphic interpretation, resulting in specific output types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M25.5, tag v0.28.5
+* First deployed with milestone M25.6, tag v0.28.6
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [BiostratigraphicInterpretationType.1.xlsx](../../ReferenceValues/Published/BiostratigraphicInterpretationType.1.xlsx)

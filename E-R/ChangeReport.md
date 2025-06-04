@@ -2448,7 +2448,8 @@ Detailed report of changes _after_ [2025-04-11](./_ChangeReports/ChangeReport-20
 1. **Subsurface**
    1. **Geophysics**
       1. **BREAKING CHANGE:** Superseded [SeismicAcquisitionDocuments.1.1.0](../E-R/work-product-component/SeismicAcquisitionDocuments.1.1.0.md) with a new [SeismicAcquisitionDocuments.2.0.0](../E-R/work-product-component/SeismicAcquisitionDocuments.2.0.0.md) schema version. The revised schema includes updated property descriptions and establishes clear relationships to the `Document` work product component schema for several properties, with _typed_ property relationships and matching available Document types.
-
+    2. **Geology Petrophysics**
+       1. Added new [BiostratigraphicStudy.1.0.0](../E-R/work-product-component/BiostratigraphicStudy.1.0.0.md) WPC schema and [BiostratigraphicInterpretationType](../E-R/reference-data/BiostratigraphicInterpretationType.1.0.0.md) reference value list
 2. **Generic**
    1.  **Documents**<BR>
        1. Updated DocumentTaxonomy reference values to include additional GEOPHYSICS domain document types required by the revised [SeismicAcquisitionDocuments.2.0.0](../E-R/work-product-component/SeismicAcquisitionDocuments.2.0.0.md) schema 
