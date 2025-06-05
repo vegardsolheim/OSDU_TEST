@@ -19,6 +19,9 @@ Content changes (schema unchanged) [osdu:wks:reference-data--SchemaUpgradeSpecif
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--DispositionType:1.0.1 | osdu:wks:reference-data--DispositionType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--DispositionType:1.0.0 to osdu:wks:reference-data--DispositionType:1.0.1 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--QuantityMethod:1.0.1 | osdu:wks:reference-data--QuantityMethod:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--QuantityMethod:1.0.0 to osdu:wks:reference-data--QuantityMethod:1.0.1 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--WellSiteStructureType:1.0.1 | osdu:wks:reference-data--WellSiteStructureType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--WellSiteStructureType:1.0.0 to osdu:wks:reference-data--WellSiteStructureType:1.0.1 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0 | osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0 | Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0 to osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0 | Value added. |
 
 # Value Spreadsheet and Manifest

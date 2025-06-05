@@ -16,8 +16,8 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 * Link to &rarr; [Generated Schema RockSample.1.1.0.json](../../Generated/master-data/RockSample.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockSample.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/RockSample.1.1.0.json)
 * Link to &rarr; [Example Record RockSample.1.1.0.json](../../Examples/master-data/RockSample.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Rock Image, Kentish Knock South 1](../../Examples/WorkedExamples/RockImage/README.md)
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: A Note about Deprecated Sample-related Schemas](../../Examples/WorkedExamples/RockImage/README.md)
+* Link to worked examples in context &rarr; [Topic: A Note about Deprecated Sample-related Schemas](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

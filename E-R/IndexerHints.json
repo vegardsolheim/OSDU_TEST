@@ -3190,6 +3190,9 @@
   "osdu:wks:reference-data--DispositionType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DispositionType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3888,6 +3891,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--QuantityMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--QuantityMethod:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReasonTripType:1.0.0": {
@@ -4632,6 +4638,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellSiteStructureType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellSiteStructureType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellStatusSummary:1.0.0": {

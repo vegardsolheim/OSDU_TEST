@@ -266,6 +266,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [DiscoverabilityBySearch.1.0.0](../reference-data/DiscoverabilityBySearch.1.0.0.md) | allOf | one |  |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [DispositionType.1.0.0](../reference-data/DispositionType.1.0.0.md) | allOf | one |  |
+| Included by | [DispositionType.1.0.1](../reference-data/DispositionType.1.0.1.md) | allOf | one |  |
 | Included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one |  |
 | Included by | [Document.1.1.0](../work-product-component/Document.1.1.0.md) | allOf | one |  |
 | Included by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | allOf | one |  |
@@ -678,6 +679,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [QualityDataRuleSet.2.0.1](../reference-data/QualityDataRuleSet.2.0.1.md) | allOf | one |  |
 | Included by | [QuantitativeAccuracyBand.1.0.0](../reference-data/QuantitativeAccuracyBand.1.0.0.md) | allOf | one |  |
 | Included by | [QuantityMethod.1.0.0](../reference-data/QuantityMethod.1.0.0.md) | allOf | one |  |
+| Included by | [QuantityMethod.1.0.1](../reference-data/QuantityMethod.1.0.1.md) | allOf | one |  |
 | Included by | [ReasonTripType.1.0.0](../reference-data/ReasonTripType.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceDataIndexTemplate.1.0.0](../reference-data/ReferenceDataIndexTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceLevel.1.0.0](../master-data/ReferenceLevel.1.0.0.md) | allOf | one |  |
@@ -1144,6 +1146,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellSiteProductType.1.0.0](../reference-data/WellSiteProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteStructureType.1.0.0](../reference-data/WellSiteStructureType.1.0.0.md) | allOf | one |  |
+| Included by | [WellSiteStructureType.1.0.1](../reference-data/WellSiteStructureType.1.0.1.md) | allOf | one |  |
 | Included by | [WellStatusSummary.1.0.0](../reference-data/WellStatusSummary.1.0.0.md) | allOf | one |  |
 | Included by | [WellTechnologyApplied.1.0.0](../reference-data/WellTechnologyApplied.1.0.0.md) | allOf | one |  |
 | Included by | [WellTreatmentType.1.0.0](../reference-data/WellTreatmentType.1.0.0.md) | allOf | one |  |

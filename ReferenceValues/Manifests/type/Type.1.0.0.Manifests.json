@@ -16359,14 +16359,14 @@
       },
       "data": {
         "Name": "DispositionType",
-        "Description": "Describes the interim or final stages of movement, or use, of product within the value stream.",
+        "Description": "The result of a stage of movement, or use, of a product within the value stream of a well or facility.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DispositionType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DispositionType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DispositionType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--DispositionType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -16396,14 +16396,14 @@
       },
       "data": {
         "Name": "DispositionType.1",
-        "Description": "Describes the interim or final stages of movement, or use, of product within the value stream.",
+        "Description": "The result of a stage of movement, or use, of a product within the value stream of a well or facility.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DispositionType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DispositionType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DispositionType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--DispositionType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -30979,14 +30979,14 @@
       },
       "data": {
         "Name": "QuantityMethod",
-        "Description": "The context as to how a production metric value was captured or created and the appropriateness of its use for analytics and reporting.",
+        "Description": "The method to measure or derive a production volume or related property suitable for accounting, reporting and analytics.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QuantityMethod.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QuantityMethod.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--QuantityMethod:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -31016,14 +31016,14 @@
       },
       "data": {
         "Name": "QuantityMethod.1",
-        "Description": "The context as to how a production metric value was captured or created and the appropriateness of its use for analytics and reporting.",
+        "Description": "The method to measure or derive a production volume or related property suitable for accounting, reporting and analytics.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QuantityMethod.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QuantityMethod.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--QuantityMethod:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -46558,14 +46558,14 @@
       },
       "data": {
         "Name": "WellSiteStructureType",
-        "Description": "A classification of a Well Site Structure instance, often in a structured way using a hierarchical code convention, e.g., generic 'Platform' and 'Platform (Gravity Base)'.",
+        "Description": "An oil and gas platform is a facility type that is designed to extract, process, and or store petroleum produced from one or more wells.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellSiteStructureType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellSiteStructureType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -46595,14 +46595,14 @@
       },
       "data": {
         "Name": "WellSiteStructureType.1",
-        "Description": "A classification of a Well Site Structure instance, often in a structured way using a hierarchical code convention, e.g., generic 'Platform' and 'Platform (Gravity Base)'.",
+        "Description": "An oil and gas platform is a facility type that is designed to extract, process, and or store petroleum produced from one or more wells.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellSiteStructureType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellSiteStructureType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",

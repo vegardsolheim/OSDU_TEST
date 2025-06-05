@@ -692,6 +692,9 @@
   "osdu:wks:reference-data--DataQualityRuleSet:1.0.1": [
     "osdu:wks:reference-data--DataQualityRuleSet:1.0.0"
   ],
+  "osdu:wks:reference-data--DispositionType:1.0.1": [
+    "osdu:wks:reference-data--DispositionType:1.0.0"
+  ],
   "osdu:wks:reference-data--DocumentType:1.0.1": [
     "osdu:wks:reference-data--DocumentType:1.0.0"
   ],
@@ -788,6 +791,9 @@
   "osdu:wks:reference-data--QualityDataRuleSet:2.0.1": [
     "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
     "osdu:wks:reference-data--QualityDataRuleSet:2.0.0"
+  ],
+  "osdu:wks:reference-data--QuantityMethod:1.0.1": [
+    "osdu:wks:reference-data--QuantityMethod:1.0.0"
   ],
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0": [
     "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0"
@@ -899,6 +905,9 @@
   "osdu:wks:reference-data--VerticalMeasurementType:1.0.2": [
     "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
     "osdu:wks:reference-data--VerticalMeasurementType:1.0.1"
+  ],
+  "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
+    "osdu:wks:reference-data--WellSiteStructureType:1.0.0"
   ],
   "osdu:wks:reference-data--WellboreOpeningType:1.0.1": [
     "osdu:wks:reference-data--WellboreOpeningType:1.0.0"
