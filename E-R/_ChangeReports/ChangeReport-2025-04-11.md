@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 818-Fixing-Missed-Items-M25</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 802-biostratigraphy-wpc-generation</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-04-11T13:10:38+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|f95579ecb3db34ad42020ea528c6c9723bb0cdf9|_To be updated manually when publishing to the community repository._|
@@ -483,6 +483,7 @@
 |&rarr; [`osdu:wks:reference-data--BiostratigraphicCountMethods:1.0.0`](../reference-data/BiostratigraphicCountMethods.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BiostratigraphicDiscipline:1.0.0`](../reference-data/BiostratigraphicDiscipline.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BiostratigraphicEventType:1.0.0`](../reference-data/BiostratigraphicEventType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0`](../reference-data/BiostratigraphicInterpretationType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--Biozone:1.0.0`](../reference-data/Biozone.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BitDullBearingCode:1.0.0`](../reference-data/BitDullBearingCode.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BitDullCode:1.0.0`](../reference-data/BitDullCode.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1101,6 +1102,7 @@
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](../work-product-component/AquiferInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.1.0`](../work-product-component/AquiferInterpretation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.2.0`](../work-product-component/AquiferInterpretation.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0`](../work-product-component/BiostratigraphicStudy.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--CementJob:1.0.0`](../work-product-component/CementJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--CementJob:1.1.0`](../work-product-component/CementJob.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--CementJob:1.2.0`](../work-product-component/CementJob.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1371,11 +1373,13 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 4**
+**Number of new Schemas: 6**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0`](../reference-data/BiostratigraphicInterpretationType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DispositionType:1.0.1`](../reference-data/DispositionType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QuantityMethod:1.0.1`](../reference-data/QuantityMethod.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellSiteStructureType:1.0.1`](../reference-data/WellSiteStructureType.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0`](../work-product-component/BiostratigraphicStudy.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0`](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

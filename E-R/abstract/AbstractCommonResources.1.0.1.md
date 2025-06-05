@@ -68,6 +68,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AromaticGCMSCompounds.1.0.0](../reference-data/AromaticGCMSCompounds.1.0.0.md) | allOf | one |  |
+| Included by | [BiostratigraphicInterpretationType.1.0.0](../reference-data/BiostratigraphicInterpretationType.1.0.0.md) | allOf | one |  |
+| Included by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | allOf | one |  |
 | Included by | [BulkPyrolysisMethod.1.0.0](../reference-data/BulkPyrolysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableTemplate.1.0.1](../master-data/ColumnBasedTableTemplate.1.0.1.md) | allOf | one |  |

@@ -111,6 +111,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BiostratigraphicCountMethods.1.0.0](../reference-data/BiostratigraphicCountMethods.1.0.0.md) | allOf | one |  |
 | Included by | [BiostratigraphicDiscipline.1.0.0](../reference-data/BiostratigraphicDiscipline.1.0.0.md) | allOf | one |  |
 | Included by | [BiostratigraphicEventType.1.0.0](../reference-data/BiostratigraphicEventType.1.0.0.md) | allOf | one |  |
+| Included by | [BiostratigraphicInterpretationType.1.0.0](../reference-data/BiostratigraphicInterpretationType.1.0.0.md) | allOf | one |  |
 | Included by | [Biozone.1.0.0](../reference-data/Biozone.1.0.0.md) | allOf | one |  |
 | Included by | [BitDullBearingCode.1.0.0](../reference-data/BitDullBearingCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitDullCode.1.0.0](../reference-data/BitDullCode.1.0.0.md) | allOf | one |  |

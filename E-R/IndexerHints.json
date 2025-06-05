@@ -2855,6 +2855,9 @@
   "osdu:wks:reference-data--BiostratigraphicEventType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--Biozone:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -4792,6 +4795,17 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened"
+  },
+  "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Remarks[]": "flattened"
   },
   "osdu:wks:work-product-component--CementJob:1.0.0": {
     "data.Artefacts[]": "flattened",
