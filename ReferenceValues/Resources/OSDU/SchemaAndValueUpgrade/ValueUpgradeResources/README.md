@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 51 reference-value lists provide migration configurations:
+In total 52 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -12,6 +12,7 @@ In total 51 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--CompressionMethodType](Configurations/CompressionMethodType.json) | 3 |
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
 | [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
+| [osdu:wks:reference-data--DispositionType](Configurations/DispositionType.json) | 4 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
 | [osdu:wks:reference-data--DurationContext](Configurations/DurationContext.json) | 1 |
 | [osdu:wks:reference-data--FacetRole](Configurations/FacetRole.json) | 16 |

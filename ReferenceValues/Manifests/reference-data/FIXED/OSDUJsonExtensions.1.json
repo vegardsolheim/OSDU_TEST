@@ -600,8 +600,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "M22 and later",
-        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 079f2c1e.",
-        "CommitDate": "2025-04-24T06:55:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA dd22028e.",
+        "CommitDate": "2025-04-28T05:47:30+00:00"
       }
     }
   ]

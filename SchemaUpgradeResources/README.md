@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 436 configurations defined.
+There are 439 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -188,6 +188,7 @@ There are 436 configurations defined.
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DataQualityRule:1.1.0](reference-data/DataQualityRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data/DataQualityRuleSet.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--DispositionType:1.0.1](reference-data/DispositionType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DocumentType:1.0.1](reference-data/DocumentType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DurationContext:1.0.1](reference-data/DurationContext.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FacetRole:1.1.0](reference-data/FacetRole.1.1.0.json)|_Default_|
@@ -219,6 +220,7 @@ There are 436 configurations defined.
 |[osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|**Customized**|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.json)|_Default_|
+|[osdu:wks:reference-data--QuantityMethod:1.0.1](reference-data/QuantityMethod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)|_Default_|
 |[osdu:wks:reference-data--ReportingPeriod:1.0.1](reference-data/ReportingPeriod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReservoirSegmentType:1.0.1](reference-data/ReservoirSegmentType.1.0.1.json)|_Default_|
@@ -257,6 +259,7 @@ There are 436 configurations defined.
 |[osdu:wks:reference-data--VerticalMeasurementType:1.0.2](reference-data/VerticalMeasurementType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--WellboreOpeningType:1.0.1](reference-data/WellboreOpeningType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WellboreReason:1.0.1](reference-data/WellboreReason.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--WellSiteStructureType:1.0.1](reference-data/WellSiteStructureType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowPersonaType:1.0.1](reference-data/WorkflowPersonaType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowUsageType:1.0.1](reference-data/WorkflowUsageType.1.0.1.json)|_Default_|
 |[osdu:wks:work-product-component--Activity:1.1.0](work-product-component/Activity.1.1.0.json)|_Default_|

@@ -821,8 +821,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--DisplacedFluidType](../../E-R/reference-data/DisplacedFluidType.1.0.0.md)
 <a name="Disposition-Type"></a>
 * **Disposition Type**<br>
-  (OSDU entity type **DispositionType** in group-type reference-data) Description: _Describes the interim or final stages of movement, or use, of product within the value stream._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DispositionType](../../E-R/reference-data/DispositionType.1.0.0.md)
+  (OSDU entity type **DispositionType** in group-type reference-data) Description: _The result of a stage of movement, or use, of a product within the value stream of a well or facility._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DispositionType](../../E-R/reference-data/DispositionType.1.0.1.md)
 <a name="District"></a>
 * **District**<br>
   (GeoPoliticalEntityType) Area governed by a District-like related system. District is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -2384,8 +2384,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
 <a name="Quantity-Method"></a>
 * **Quantity Method**<br>
-  (OSDU entity type **QuantityMethod** in group-type reference-data) Description: _The context as to how a production metric value was captured or created and the appropriateness of its use for analytics and reporting._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--QuantityMethod](../../E-R/reference-data/QuantityMethod.1.0.0.md)
+  (OSDU entity type **QuantityMethod** in group-type reference-data) Description: _The method to measure or derive a production volume or related property suitable for accounting, reporting and analytics._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--QuantityMethod](../../E-R/reference-data/QuantityMethod.1.0.1.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -3835,8 +3835,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [master-data--WellSiteStructure](../../E-R/master-data/WellSiteStructure.1.0.0.md)
 <a name="Well-Site-Structure-Type"></a>
 * **Well Site Structure Type**<br>
-  (OSDU entity type **WellSiteStructureType** in group-type reference-data) Description: _A classification of a Well Site Structure instance, often in a structured way using a hierarchical code convention, e.g., generic 'Platform' and 'Platform (Gravity Base)'._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--WellSiteStructureType](../../E-R/reference-data/WellSiteStructureType.1.0.0.md)
+  (OSDU entity type **WellSiteStructureType** in group-type reference-data) Description: _An oil and gas platform is a facility type that is designed to extract, process, and or store petroleum produced from one or more wells._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellSiteStructureType](../../E-R/reference-data/WellSiteStructureType.1.0.1.md)
 <a name="Well-Status-Summary"></a>
 * **Well Status Summary**<br>
   (OSDU entity type **WellStatusSummary** in group-type reference-data) Description: _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._<br>
