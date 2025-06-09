@@ -11,6 +11,7 @@ Missing description for FluidSaturantType
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FluidSaturantType.1.xlsx](../../ReferenceValues/Authoring/FluidSaturantType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidSaturantType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidSaturantType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidSaturantType.1.0.0.json](../../Authoring/reference-data/FluidSaturantType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidSaturantType.1.0.0.json](../../Generated/reference-data/FluidSaturantType.1.0.0.json)

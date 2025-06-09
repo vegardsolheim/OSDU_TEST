@@ -261,6 +261,7 @@ A downtime event is an event that spans a discrete period that negatively affect
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractDowntimeContext.1.0.0](../abstract/AbstractDowntimeContext.1.0.0.md) | DowntimeEventID | one |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](WellOpsNonProductiveTime.1.0.0.md) | DowntimeEventID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -693,6 +693,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Coring:1.1.1": [
+        {
+          "Path": "data.ConventionalCoring.CoreTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Sample:2.0.0": [
         {
           "Path": "data.SampleTypeID",
@@ -749,6 +757,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.PreservationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.PreservationTypeID",
           "SearchModeIDs": [
@@ -817,6 +833,60 @@
           "Path": "data.DataRules[].DataQualityRuleID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ]
+    }
+  },
+  "DispositionType": {
+    "Code": "DispositionType",
+    "Description": "Reference value upgrade look-up table and usage references for DispositionType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--DispositionType:Disposal:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:Disposed:"
+      },
+      "{{NAMESPACE}}:reference-data--DispositionType:Gas%20Lift:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:GasLift:"
+      },
+      "{{NAMESPACE}}:reference-data--DispositionType:Lost%20or%20Stolen:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:LostOrStolen:"
+      },
+      "{{NAMESPACE}}:reference-data--DispositionType:Used-on-site:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:Fuel:"
+      }
+    },
+    "Name": "DispositionType",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--FlowTest:1.0.0": [
+        {
+          "Path": "data.Disposition",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--ProductionValues:1.0.0": [
+        {
+          "Path": "data.DispositionIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--ProductionValues:1.1.0": [
+        {
+          "Path": "data.DispositionIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--ProductionValues:1.1.1": [
+        {
+          "Path": "data.DispositionIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
         }
       ]
@@ -1935,6 +2005,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Basin:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2186,6 +2264,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -3069,6 +3155,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--TubularExternalComponent:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -3446,6 +3540,14 @@
         }
       ],
       "osdu:wks:work-product-component--AquiferInterpretation:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -4485,6 +4587,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -4510,6 +4620,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -4606,6 +4724,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -5350,6 +5476,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -5866,6 +6000,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Basin:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6099,6 +6241,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -6975,6 +7125,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -7374,6 +7532,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--CementJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -8406,6 +8572,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -8431,6 +8605,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -8527,6 +8709,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -9278,6 +9468,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -9550,6 +9748,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Basin:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -9783,6 +9989,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10666,6 +10880,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--TubularExternalComponent:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -11043,6 +11265,14 @@
         }
       ],
       "osdu:wks:work-product-component--AquiferInterpretation:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -12082,6 +12312,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -12107,6 +12345,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -12203,6 +12449,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -12947,6 +13201,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -13422,6 +13684,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Basin:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -13655,6 +13925,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -14545,6 +14823,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.2.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -15100,6 +15386,20 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--CementJob:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -16930,6 +17230,20 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -16973,6 +17287,20 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -17141,6 +17469,20 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -18557,6 +18899,20 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -19697,6 +20053,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Basin:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -19930,6 +20294,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -20801,6 +21173,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--TubularExternalComponent:2.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -21409,6 +21789,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--Biozone:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -21458,6 +21846,14 @@
         }
       ],
       "osdu:wks:reference-data--BitDullLocationCode:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitFormationType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -22233,6 +22629,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--DispositionType:1.0.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -22929,6 +23333,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--HoleOpenerType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--HydrocarbonSealType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -23066,6 +23478,22 @@
         }
       ],
       "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--JarActionType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--JarType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -23273,6 +23701,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--MudMotorBearingType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--MudTracerType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -23290,6 +23726,78 @@
         }
       ],
       "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTCauseSubType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTCauseType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTEquipmentType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTRootCauseType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTSeverityLevel:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTUnplannedEventType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -23945,6 +24453,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--QuantityMethod:1.0.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReasonTripType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -24250,6 +24766,14 @@
         }
       ],
       "osdu:wks:reference-data--RockSampleType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -24937,6 +25461,30 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--StabiliserType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--StandardsOrganisation:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -25186,6 +25734,14 @@
         }
       ],
       "osdu:wks:reference-data--TubularAssemblyType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -25577,6 +26133,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--WellControlEventClassification:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--WellFluidDirection:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -25865,6 +26429,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--WellStatusSummary:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -26066,6 +26638,14 @@
         }
       ],
       "osdu:wks:work-product-component--AquiferInterpretation:1.2.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -27105,6 +27685,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -27130,6 +27718,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -27226,6 +27822,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -27970,6 +28574,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -28738,6 +29350,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Basin:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -28971,6 +29591,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -29842,6 +30470,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--TubularExternalComponent:2.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -30450,6 +31086,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--Biozone:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -30499,6 +31143,14 @@
         }
       ],
       "osdu:wks:reference-data--BitDullLocationCode:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitFormationType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -31274,6 +31926,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--DispositionType:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -31970,6 +32630,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--HoleOpenerType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--HydrocarbonSealType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -32107,6 +32775,22 @@
         }
       ],
       "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--JarActionType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--JarType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -32314,6 +32998,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--MudMotorBearingType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--MudTracerType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -32331,6 +33023,78 @@
         }
       ],
       "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTCauseSubType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTCauseType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTEquipmentType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTRootCauseType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTSeverityLevel:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTUnplannedEventType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -32986,6 +33750,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--QuantityMethod:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReasonTripType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -33291,6 +34063,14 @@
         }
       ],
       "osdu:wks:reference-data--RockSampleType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -33978,6 +34758,30 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--StabiliserType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--StandardsOrganisation:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -34227,6 +35031,14 @@
         }
       ],
       "osdu:wks:reference-data--TubularAssemblyType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -34618,6 +35430,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--WellControlEventClassification:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--WellFluidDirection:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -34906,6 +35726,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--WellStatusSummary:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -35107,6 +35935,14 @@
         }
       ],
       "osdu:wks:work-product-component--AquiferInterpretation:1.2.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -36146,6 +36982,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -36171,6 +37015,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -36267,6 +37119,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -37011,6 +37871,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -37770,6 +38638,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Basin:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -38003,6 +38879,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -38874,6 +39758,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--TubularExternalComponent:2.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -39482,6 +40374,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--Biozone:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -39531,6 +40431,14 @@
         }
       ],
       "osdu:wks:reference-data--BitDullLocationCode:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitFormationType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -40306,6 +41214,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--DispositionType:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--DocumentTaxonomy:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -41002,6 +41918,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--HoleOpenerType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--HydrocarbonSealType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -41139,6 +42063,22 @@
         }
       ],
       "osdu:wks:reference-data--IsotopeRatioElements:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--JarActionType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--JarType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -41346,6 +42286,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--MudMotorBearingType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--MudTracerType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -41363,6 +42311,78 @@
         }
       ],
       "osdu:wks:reference-data--NMRTestCondition:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTCauseSubType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTCauseType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTEquipmentType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTRootCauseType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTSeverityLevel:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--NPTUnplannedEventType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -42018,6 +43038,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--QuantityMethod:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReasonTripType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -42323,6 +43351,14 @@
         }
       ],
       "osdu:wks:reference-data--RockSampleType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -43010,6 +44046,30 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--StabiliserType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--StandardsOrganisation:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -43259,6 +44319,14 @@
         }
       ],
       "osdu:wks:reference-data--TubularAssemblyType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -43650,6 +44718,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--WellControlEventClassification:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--WellFluidDirection:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -43938,6 +45014,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--WellStatusSummary:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -44139,6 +45223,14 @@
         }
       ],
       "osdu:wks:work-product-component--AquiferInterpretation:1.2.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -45178,6 +46270,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -45203,6 +46303,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -45299,6 +46407,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -46050,6 +47166,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -46264,6 +47388,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.RockImageTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--SampleImage:1.0.0": [
         {
           "Path": "data.ImageTypeID",
@@ -46413,6 +47545,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.SampleOrientationID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.SampleOrientationID",
           "SearchModeIDs": [
@@ -47076,6 +48216,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.SidewallCoring.CoreTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.SidewallCoring.CoreTypeID",
           "SearchModeIDs": [
@@ -47872,6 +49020,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--TubularComponent:1.0.0": [
         {
           "Path": "data.TubularComponentTypeID",
@@ -47955,6 +49111,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.2.0": [
+        {
+          "Path": "data.SectionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.3.0": [
         {
           "Path": "data.SectionTypeID",
           "SearchModeIDs": [
@@ -48106,6 +49270,14 @@
     },
     "Name": "VerticalMeasurementPath",
     "UsingKinds": {
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--BlowoutPreventer:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -48123,6 +49295,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
           "SearchModeIDs": [
@@ -48658,6 +49838,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -48683,6 +49871,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
           "SearchModeIDs": [
@@ -48811,6 +50007,14 @@
         },
         {
           "Path": "data.SeismicReferenceElevation.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
@@ -49061,6 +50265,14 @@
     },
     "Name": "VerticalMeasurementType",
     "UsingKinds": {
+      "osdu:wks:master-data--BHARun:2.0.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--BlowoutPreventer:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -49078,6 +50290,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Coring:1.1.1": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeIDs": [
@@ -49661,6 +50881,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--RockImage:1.3.1": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -49686,6 +50914,14 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeIDs": [
@@ -49990,6 +51226,14 @@
         },
         {
           "Path": "data.SeismicReferenceElevation.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]

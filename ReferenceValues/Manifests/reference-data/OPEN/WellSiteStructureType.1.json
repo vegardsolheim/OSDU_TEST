@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Pad",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Pad.SingleWell",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -61,7 +61,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Pad.MultiWell",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -90,7 +90,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Subsea.Template",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -119,7 +119,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Subsea.SingleWell",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -148,7 +148,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Platform",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -177,7 +177,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Platform.RigidLeg",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -211,7 +211,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Platform.TensionLeg",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -245,7 +245,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Platform.Spar",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -274,7 +274,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Platform.GravityBase",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -308,7 +308,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:Platform.CompliantTower",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -337,7 +337,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:ArtificialIsland",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -366,7 +366,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:ArtificialIsland.Revetment",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -395,7 +395,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:ArtificialIsland.Caisson",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -424,7 +424,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--WellSiteStructureType:ArtificialIsland.Ice",
-      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.0",
+      "kind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

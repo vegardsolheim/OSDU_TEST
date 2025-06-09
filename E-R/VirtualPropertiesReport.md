@@ -91,6 +91,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--BHARun:1.0.0](master-data/BHARun.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--BHARun:2.0.0](master-data/BHARun.2.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--Basin:1.1.0](master-data/Basin.1.1.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--Basin:1.2.0](master-data/Basin.1.2.0.md) |  data.SpatialLocation | data.BasinName | |
@@ -121,8 +122,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Coring:1.0.0](master-data/Coring.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Coring:1.1.0](master-data/Coring.1.1.0.md) |  data.SpatialLocation | data.Name | |
-|&rarr; [osdu:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
-|&rarr; [osdu:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md) |  data.SpatialLocation |  | No name found|
+|&rarr; [osdu:wks:master-data--Coring:1.1.1](master-data/Coring.1.1.1.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.1.0](master-data/EvaluationPlan.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md) |  data.SpatialLocation | data.FieldName | |
@@ -231,6 +231,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--TubularComponent:2.1.0](master-data/TubularComponent.2.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--TubularComponent:2.2.0](master-data/TubularComponent.2.2.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--TubularComponent:2.3.0](master-data/TubularComponent.2.3.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--UserProfile:1.0.0](master-data/UserProfile.1.0.0.md) |  data.SpatialLocation | data.Name | |
@@ -315,6 +316,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--BiostratigraphicCountMethods:1.0.0](reference-data/BiostratigraphicCountMethods.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BiostratigraphicDiscipline:1.0.0](reference-data/BiostratigraphicDiscipline.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BiostratigraphicEventType:1.0.0](reference-data/BiostratigraphicEventType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--BiostratigraphicInterpretationType:1.0.0](reference-data/BiostratigraphicInterpretationType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--Biozone:1.0.0](reference-data/Biozone.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BitDullBearingCode:1.0.0](reference-data/BitDullBearingCode.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BitDullCode:1.0.0](reference-data/BitDullCode.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -322,6 +324,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--BitDullGaugeCode:1.0.0](reference-data/BitDullGaugeCode.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BitDullInnerOuter:1.0.0](reference-data/BitDullInnerOuter.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BitDullLocationCode:1.0.0](reference-data/BitDullLocationCode.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--BitFormationType:1.0.0](reference-data/BitFormationType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BitReasonPulled:1.0.0](reference-data/BitReasonPulled.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BitReasonPulledCode:1.0.0](reference-data/BitReasonPulledCode.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--BitType:1.0.0](reference-data/BitType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -418,6 +421,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--DiscretisationSchemeType:1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DisplacedFluidType:1.0.0](reference-data/DisplacedFluidType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DispositionType:1.0.0](reference-data/DispositionType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--DispositionType:1.0.1](reference-data/DispositionType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DocumentTaxonomy:1.0.0](reference-data/DocumentTaxonomy.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DocumentType:1.0.0](reference-data/DocumentType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DocumentType:1.0.1](reference-data/DocumentType.1.0.1.md) |  - | data.Name | No location defined in schema|
@@ -505,6 +509,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--GravityModel:1.0.0](reference-data/GravityModel.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data/HeaderKeyName.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--HoleOpenerType:1.0.0](reference-data/HoleOpenerType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--HydrocarbonSealType:1.0.0](reference-data/HydrocarbonSealType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--IjkCellFace:1.0.0](reference-data/IjkCellFace.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ImageLightingCondition:1.0.0](reference-data/ImageLightingCondition.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -523,6 +528,8 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--IsolatedIntervalType:1.0.0](reference-data/IsolatedIntervalType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0](reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--IsotopeRatioElements:1.0.0](reference-data/IsotopeRatioElements.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--JarActionType:1.0.0](reference-data/JarActionType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--JarType:1.0.0](reference-data/JarType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--KDirectionType:1.0.0](reference-data/KDirectionType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--KerogenType:1.0.0](reference-data/KerogenType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--LaheeClass:1.0.0](reference-data/LaheeClass.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -548,9 +555,19 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--Minerals:1.0.0](reference-data/Minerals.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MudBaseType:1.0.0](reference-data/MudBaseType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MudClass:1.0.0](reference-data/MudClass.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--MudMotorBearingType:1.0.0](reference-data/MudMotorBearingType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MudTracerType:1.0.0](reference-data/MudTracerType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MudTracerType:1.0.1](reference-data/MudTracerType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--NMRTestCondition:1.0.0](reference-data/NMRTestCondition.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTCauseSubType:1.0.0](reference-data/NPTCauseSubType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTCauseType:1.0.0](reference-data/NPTCauseType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTEquipmentType:1.0.0](reference-data/NPTEquipmentType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTInvestigationStatusType:1.0.0](reference-data/NPTInvestigationStatusType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTRiskAssessmentType:1.0.0](reference-data/NPTRiskAssessmentType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTRootCauseType:1.0.0](reference-data/NPTRootCauseType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTSafetyClassificationType:1.0.0](reference-data/NPTSafetyClassificationType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTSeverityLevel:1.0.0](reference-data/NPTSeverityLevel.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--NPTUnplannedEventType:1.0.0](reference-data/NPTUnplannedEventType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--NonGasIsotopeComponents:1.0.0](reference-data/NonGasIsotopeComponents.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--OAuth2FlowType:1.0.0](reference-data/OAuth2FlowType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--OSDUJsonExtensions:1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -633,6 +650,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--QuantityMethod:1.0.0](reference-data/QuantityMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--QuantityMethod:1.0.1](reference-data/QuantityMethod.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReasonTripType:1.0.0](reference-data/ReasonTripType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0](reference-data/ReferenceDataIndexTemplate.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -672,6 +690,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--RockImageType:1.0.0](reference-data/RockImageType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--RockSampleAnalysisType:1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--RockSampleType:1.0.0](reference-data/RockSampleType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0](reference-data/RotarySteerableDeflectionMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0](reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SampleAcquisitionType:1.0.0](reference-data/SampleAcquisitionType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SampleAnalysisFamily:1.0.0](reference-data/SampleAnalysisFamily.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -757,6 +776,9 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0](reference-data/SoilGasSamplingMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SpatialGeometryType:1.0.0](reference-data/SpatialGeometryType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SpatialParameterType:1.0.0](reference-data/SpatialParameterType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--StabiliserBladeDesignType:1.0.0](reference-data/StabiliserBladeDesignType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--StabiliserOperatingDesign:1.0.0](reference-data/StabiliserOperatingDesign.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--StabiliserType:1.0.0](reference-data/StabiliserType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data/StandardsOrganisation.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--StimAdditiveType:1.0.0](reference-data/StimAdditiveType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--StimFETestAnalysisMethod:1.0.0](reference-data/StimFETestAnalysisMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -789,6 +811,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--TubularAssemblyActivityType:1.0.0](reference-data/TubularAssemblyActivityType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--TubularAssemblyType:1.0.0](reference-data/TubularAssemblyType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--TubularComponentCXNPosition:1.0.0](reference-data/TubularComponentCXNPosition.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--TubularComponentConnectionType:1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--TubularComponentGrade:1.0.0](reference-data/TubularComponentGrade.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--TubularComponentNozzleType:1.0.0](reference-data/TubularComponentNozzleType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -837,6 +860,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--WellBusinessIntention:1.0.0](reference-data/WellBusinessIntention.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0](reference-data/WellBusinessIntentionOutcome.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellCondition:1.0.0](reference-data/WellCondition.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--WellControlEventClassification:1.0.0](reference-data/WellControlEventClassification.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellFluidDirection:1.0.0](reference-data/WellFluidDirection.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellFluidRole:1.0.0](reference-data/WellFluidRole.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellFluidType:1.0.0](reference-data/WellFluidType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -873,6 +897,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--WellRole:1.0.0](reference-data/WellRole.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellSiteProductType:1.0.0](reference-data/WellSiteProductType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellSiteStructureType:1.0.0](reference-data/WellSiteStructureType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--WellSiteStructureType:1.0.1](reference-data/WellSiteStructureType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellStatusSummary:1.0.0](reference-data/WellStatusSummary.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellTechnologyApplied:1.0.0](reference-data/WellTechnologyApplied.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellTreatmentType:1.0.0](reference-data/WellTreatmentType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -912,6 +937,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--BiostratigraphicStudy:1.0.0](work-product-component/BiostratigraphicStudy.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.2.0](work-product-component/CementJob.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
@@ -933,8 +959,6 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--Document:1.2.0](work-product-component/Document.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--Document:1.3.0](work-product-component/Document.1.3.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--DowntimeEvent:1.0.0](work-product-component/DowntimeEvent.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
-|&rarr; [osdu:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
-|&rarr; [osdu:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--EarthModelInterpretation:1.0.0](work-product-component/EarthModelInterpretation.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--EarthModelInterpretation:1.1.0](work-product-component/EarthModelInterpretation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--EarthModelInterpretation:1.2.0](work-product-component/EarthModelInterpretation.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
@@ -1043,10 +1067,12 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--RockImage:1.1.0](work-product-component/RockImage.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockImage:1.2.0](work-product-component/RockImage.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.1](work-product-component/RockImage.1.3.1.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.1.0](work-product-component/RockSampleAnalysis.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.2.0](work-product-component/RockSampleAnalysis.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.3.1](work-product-component/RockSampleAnalysis.1.3.1.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SampleImage:1.0.0](work-product-component/SampleImage.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SampleImage:1.1.0](work-product-component/SampleImage.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0](work-product-component/SamplesAnalysesReport.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
@@ -1059,6 +1085,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--SealedVolumeFramework:1.2.0](work-product-component/SealedVolumeFramework.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.0.0](work-product-component/SeismicAcquisitionDocuments.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0](work-product-component/SeismicAcquisitionDocuments.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0](work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](work-product-component/SeismicBinGrid.1.0.0.md) | 1: data.SpatialArea<br>2: data.ABCDBinGridSpatialLocation<br>3: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.1.0](work-product-component/SeismicBinGrid.1.1.0.md) | 1: data.SpatialArea<br>2: data.ABCDBinGridSpatialLocation<br>3: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.2.0](work-product-component/SeismicBinGrid.1.2.0.md) | 1: data.SpatialArea<br>2: data.ABCDBinGridSpatialLocation<br>3: data.SpatialPoint | data.Name | Spatial priority as per schema|
@@ -1152,6 +1179,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--WellMAASP:1.0.0](work-product-component/WellMAASP.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.1.0](work-product-component/WellOperationsReport.2.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0](work-product-component/WellOpsNonProductiveTime.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0](work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0](work-product-component/WellPressureTestRawMeasurement.1.1.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--WellboreIntervalSet:1.0.0](work-product-component/WellboreIntervalSet.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

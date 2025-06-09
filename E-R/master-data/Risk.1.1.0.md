@@ -297,6 +297,7 @@ Possible risk potentially encountered during the run of a drilling program or a 
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].RiskIDs[] | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | RiskIDs[] | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].RiskIDs[] | many (as array) |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](../work-product-component/WellOpsNonProductiveTime.1.0.0.md) | RiskID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

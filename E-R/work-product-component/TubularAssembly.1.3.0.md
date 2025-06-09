@@ -280,6 +280,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TubularID | one |  |
 | Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | TubularID | one |  |
 | Referred to by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | TubularID | one |  |
+| Referred to by | [BHARun.2.0.0](../master-data/BHARun.2.0.0.md) | TubularID | one |  |
 | Referred to by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | TubularID | one |  |
 | Referred to by | [CasingDesign.1.1.0](../master-data/CasingDesign.1.1.0.md) | TubularID | one |  |
 | Referred to by | [CasingDesign.1.2.0](../master-data/CasingDesign.1.2.0.md) | TubularID | one |  |

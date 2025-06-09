@@ -32,6 +32,7 @@ class "VerticalMeasurementType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BHARun  →  VerticalMeasurement.VerticalMeasurementTypeID
 BlowoutPreventer  →  VerticalMeasurement.VerticalMeasurementTypeID
 CementJob  →  VerticalMeasurement.VerticalMeasurementTypeID
 Coring  →  VerticalMeasurement.VerticalMeasurementTypeID
@@ -56,6 +57,7 @@ WellLicense  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementTypeID
 WellLog  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementTypeID
+WellOpsNonProductiveTime  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalMeasurementTypeID

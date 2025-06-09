@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 85
+Total number of schemas in this group-type: 95
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -112,6 +112,16 @@ Total number of schemas in this group-type: 85
 * [AbstractTechnicalAssurance.1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractTimeSeriesLink.1.0.0](abstract/AbstractTimeSeriesLink.1.0.0.md) &mdash; _Defines the link between a work-product-component (likely a representation in the RESQML sense) and a time series work-product-component holding the entire list of time steps in a series._
 * [AbstractTrigger.1.0.0](abstract/AbstractTrigger.1.0.0.md) &mdash; _A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow._
+* [AbstractTubularComponentBend.1.0.0](abstract/AbstractTubularComponentBend.1.0.0.md) &mdash; _Tubular Component Bend specific properties. Based on WITSML Tubular  Component 'Bend' ComplexType._
+* [AbstractTubularComponentBitRecord.1.0.0](abstract/AbstractTubularComponentBitRecord.1.0.0.md) &mdash; _Tubular Component Bit Record specific properties. Based on WITSML Tubular  Component 'BitRecord' ComplexType._
+* [AbstractTubularComponentConnection.1.0.0](abstract/AbstractTubularComponentConnection.1.0.0.md) &mdash; _Tubular Connection specific properties. Based on WITSML Tubular  Component 'Connection' ComplexType._
+* [AbstractTubularComponentHoleOpener.1.0.0](abstract/AbstractTubularComponentHoleOpener.1.0.0.md) &mdash; _Hole Opener Component Schema. Describes the hole-opener tool (often called a ‘reamer’) used on the tubular string. Based on the WITSML Tubular 'HoleOpener' ComplexType_
+* [AbstractTubularComponentJar.1.0.0](abstract/AbstractTubularComponentJar.1.0.0.md) &mdash; _Captures information about drilling jars, which are mechanical or hydraulic devices used in the drill stem to deliver an impact load to another component of the drill stem, especially when that component is stuck._
+* [AbstractTubularComponentMotor.1.0.0](abstract/AbstractTubularComponentMotor.1.0.0.md) &mdash; _Mud Motor Tubular Component specific properties. Based on WITSML Tubular  Component 'Motor' ComplexType._
+* [AbstractTubularComponentMWDTool.1.0.0](abstract/AbstractTubularComponentMWDTool.1.0.0.md) &mdash; _Tubular MWD Tool Component Schema. Used to capture operating parameters of the MWD / LWD tool. Based on WITSML Tubular  Component 'MwdTool' ComplexType._
+* [AbstractTubularComponentPressureLoss.1.0.0](abstract/AbstractTubularComponentPressureLoss.1.0.0.md) &mdash; _Tubular Component Measured Pressure Losses - Flow rate versus Pressure_
+* [AbstractTubularComponentRSS.1.0.0](abstract/AbstractTubularComponentRSS.1.0.0.md) &mdash; _Rotary Steerable Tool Tubular Component specific properties. Based on WITSML Tubular  Component 'RotarySteerableTool' ComplexType._
+* [AbstractTubularComponentStabiliser.1.0.0](abstract/AbstractTubularComponentStabiliser.1.0.0.md) &mdash; _Stabiliser Tubular Component specific properties. Based on the WITSML Tubular schema 'Stabiliser' ComplexType._
 * [AbstractUnstructuredColumnLayerGridPatch.1.0.0](abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractUnstructuredGridPatch.1.0.0](abstract/AbstractUnstructuredGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractVectorHeaderMapping.1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
@@ -206,7 +216,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 72
+Total number of schemas in this group-type: 70
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -215,7 +225,7 @@ Total number of schemas in this group-type: 72
 * [ActivityTemplateArc.1.1.0](master-data/ActivityTemplateArc.1.1.0.md) &mdash; _An 'arc' establishing a link between ActivityTemplate output and input parameters._
 * [Agreement.1.1.0](master-data/Agreement.1.1.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
 * [Basin.1.2.0](master-data/Basin.1.2.0.md) &mdash; _A natural geographic area covering a single depositional system._
-* [BHARun.1.2.0](master-data/BHARun.1.2.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
+* [BHARun.2.0.0](master-data/BHARun.2.0.0.md) &mdash; _Planned and/or actual bottom hole assembly run including running parameters. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BlowoutPreventer.1.0.0](master-data/BlowoutPreventer.1.0.0.md) &mdash; _Information related to a Blowout Preventer actually or planned to be installed during well operations._
 * [BlowoutPreventerComponent.1.0.0](master-data/BlowoutPreventerComponent.1.0.0.md) &mdash; _Information related to a component associated with a blowout preventer._
 * [BoundaryFeature.1.1.0](master-data/BoundaryFeature.1.1.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
@@ -226,9 +236,7 @@ Total number of schemas in this group-type: 72
 * [ColumnBasedTableTemplate.1.0.1](master-data/ColumnBasedTableTemplate.1.0.1.md) &mdash; _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._
 * [ConnectedSourceDataJob.1.7.0](master-data/ConnectedSourceDataJob.1.7.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
-* [Coring.1.1.0](master-data/Coring.1.1.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
-* [DrillholeCollar.1.0.0](master-data/DrillholeCollar.1.0.0.md) &mdash; _This is an example drill hole collar schema for the mining industry._
-* [DrillholePlanningDrillholeCollar.1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md) &mdash; _A planning or planned drillhole, location, targets, etc_
+* [Coring.1.1.1](master-data/Coring.1.1.1.md) &mdash; _~~DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version instead. Look for the tab sample acquisition. The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.~~_
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.1.0](master-data/Field.1.1.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
 * [FluidsProgram.1.2.0](master-data/FluidsProgram.1.2.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
@@ -265,7 +273,7 @@ Total number of schemas in this group-type: 72
 * [StorageFacility.1.2.0](master-data/StorageFacility.1.2.0.md) &mdash; _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * [SurveyProgram.1.2.0](master-data/SurveyProgram.1.2.0.md) &mdash; _The plan for obtaining directional survey data by survey sections, acquired during a drilling campaign or later post-drilling work._
 * [TubularAssembly.2.1.0](master-data/TubularAssembly.2.1.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). Tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out e.g. a drillstring or workstring._
-* [TubularComponent.2.2.0](master-data/TubularComponent.2.2.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularComponent.2.3.0](master-data/TubularComponent.2.3.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularExternalComponent.2.0.0](master-data/TubularExternalComponent.2.0.0.md) &mdash; _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._
 * [TubularUmbilical.2.0.0](master-data/TubularUmbilical.2.0.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
 * [UserProfile.1.0.0](master-data/UserProfile.1.0.0.md) &mdash; _A user profile for an individual using the OSDU data platform. This profile represents one given instance of the user activation._
@@ -289,7 +297,7 @@ Total number of schemas in this group-type: 72
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 523
+Total number of schemas in this group-type: 544
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -324,12 +332,14 @@ Total number of schemas in this group-type: 523
 * [BiostratigraphicCountMethods.1.0.0](reference-data/BiostratigraphicCountMethods.1.0.0.md) &mdash; _Methodology used  for counting fossil occurrences._
 * [BiostratigraphicDiscipline.1.0.0](reference-data/BiostratigraphicDiscipline.1.0.0.md) &mdash; _List of biostratigraphic disciplines which are defined by the fossil group analysed, e.g., palynology._
 * [BiostratigraphicEventType.1.0.0](reference-data/BiostratigraphicEventType.1.0.0.md) &mdash; _Definitions of various types of biostratigraphic events, such as the first downhole occurrence of an event taxa._
+* [BiostratigraphicInterpretationType.1.0.0](reference-data/BiostratigraphicInterpretationType.1.0.0.md) &mdash; _Classification of an biostratigraphic interpretation, resulting in specific output types._
 * [Biozone.1.0.0](reference-data/Biozone.1.0.0.md) &mdash; _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._
 * [BitDullBearingCode.1.0.0](reference-data/BitDullBearingCode.1.0.0.md) &mdash; _IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types._
 * [BitDullCode.1.0.1](reference-data/BitDullCode.1.0.1.md) &mdash; _IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types._
 * [BitDullGaugeCode.1.0.0](reference-data/BitDullGaugeCode.1.0.0.md) &mdash; _IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types._
 * [BitDullInnerOuter.1.0.0](reference-data/BitDullInnerOuter.1.0.0.md) &mdash; _IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types._
 * [BitDullLocationCode.1.0.0](reference-data/BitDullLocationCode.1.0.0.md) &mdash; _IADC Dull Grade Location Codes for Roller Cone and Fixed Cutter Bit Types._
+* [BitFormationType.1.0.0](reference-data/BitFormationType.1.0.0.md) &mdash; _Bit Formation Type_
 * [BitReasonPulled.1.0.0](reference-data/BitReasonPulled.1.0.0.md) &mdash; _The IADC list of reasons why a bit might have been pulled_
 * [BitReasonPulledCode.1.0.0](reference-data/BitReasonPulledCode.1.0.0.md) &mdash; _IADC Dull Grade Reason Pulled or Run Terminated Codes for Roller Cone and Fixed Cutter Bit Types._
 * [BitType.1.0.2](reference-data/BitType.1.0.2.md) &mdash; _The general type of drilling bit used to create a wellbore interval._ **(PPDM governed)**
@@ -413,7 +423,7 @@ Total number of schemas in this group-type: 523
 * [DiscoverabilityBySearch.1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) &mdash; _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._
 * [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) &mdash; _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._
 * [DisplacedFluidType.1.0.0](reference-data/DisplacedFluidType.1.0.0.md) &mdash; _The type of fluid being displaced from the rock sample during saturation or desaturation measurements._
-* [DispositionType.1.0.0](reference-data/DispositionType.1.0.0.md) &mdash; _Describes the interim or final stages of movement, or use, of product within the value stream._
+* [DispositionType.1.0.1](reference-data/DispositionType.1.0.1.md) &mdash; _The result of a stage of movement, or use, of a product within the value stream of a well or facility._ **(PPDM governed)**
 * [DocumentTaxonomy.1.0.0](reference-data/DocumentTaxonomy.1.0.0.md) &mdash; _The Document Taxonomy provides a structured taxonomy for categorising document types. This taxonomy adheres to a consistent naming convention of a DISCIPLINE followed by a relevant DocumentType. In the practical implementation it uses a dot-based nomenclature e.g., <DISCIPLINE>.<DocumentType>, allowing for a two level hierarchy of the document type to support classification and search._
 * [DocumentType.1.0.1](reference-data/DocumentType.1.0.1.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._ **(PPDM governed)**
 * [DomainType.1.0.0](reference-data/DomainType.1.0.0.md) &mdash; _The vertical domain type of models, interpretations and representations._
@@ -491,6 +501,7 @@ Total number of schemas in this group-type: 523
 * [GravityMagneticDataAcquisitionType.1.0.0](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.This could be one or several acquisition types that were acquired simultaneously in the same survey._
 * [GravityModel.1.0.0](reference-data/GravityModel.1.0.0.md) &mdash; _The name of the model used to calculate local gravity field for a given location._
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
+* [HoleOpenerType.1.0.0](reference-data/HoleOpenerType.1.0.0.md) &mdash; _HoleOpenerType to be properly defined_
 * [HydrocarbonSealType.1.0.0](reference-data/HydrocarbonSealType.1.0.0.md) &mdash; _A classification of hydrocarbon seals based on their geological characteristics and sealing mechanisms. A hydrocarbon seal is a geological barrier that prevents the upward migration of hydrocarbons (such as oil and gas) from a subsurface reservoir._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
 * [ImageLightingCondition.1.0.1](reference-data/ImageLightingCondition.1.0.1.md) &mdash; _The light used to illuminate a rock sample._ **(PPDM governed)**
@@ -508,6 +519,8 @@ Total number of schemas in this group-type: 523
 * [IsolatedIntervalType.1.0.0](reference-data/IsolatedIntervalType.1.0.0.md) &mdash; _The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner and OpenHole._
 * [IsolatedIntervalZoneAccessMechanism.1.0.0](reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md) &mdash; _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down, Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._
 * [IsotopeRatioElements.1.0.0](reference-data/IsotopeRatioElements.1.0.0.md) &mdash; _Stable isotopic elements whose ratios are measured in isotope analysis._
+* [JarActionType.1.0.0](reference-data/JarActionType.1.0.0.md) &mdash; _Jar Action Type_
+* [JarType.1.0.0](reference-data/JarType.1.0.0.md) &mdash; _Jar Type_
 * [KDirectionType.1.0.0](reference-data/KDirectionType.1.0.0.md) &mdash; _An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic._
 * [KerogenType.1.0.0](reference-data/KerogenType.1.0.0.md) &mdash; _The type of solid, insoluble organic matter in sedimentary rocks._
 * [LaheeClass.1.0.0](reference-data/LaheeClass.1.0.0.md) &mdash; _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the operator at the time of drilling._ **(PPDM governed)**
@@ -529,9 +542,19 @@ Total number of schemas in this group-type: 523
 * [Minerals.1.0.0](reference-data/Minerals.1.0.0.md) &mdash; _Names of minerals identified via mineralogy analysis of rock._
 * [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
 * [MudClass.1.0.0](reference-data/MudClass.1.0.0.md) &mdash; _The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown_
+* [MudMotorBearingType.1.0.0](reference-data/MudMotorBearingType.1.0.0.md) &mdash; _Specifies the bearing type of a mud motor._
 * [MudTracerType.1.0.1](reference-data/MudTracerType.1.0.1.md) &mdash; _A mud-additive with a unique signature or traceability to help understand mud-movement and/or contamination in subsequent rock, fluid, and subsurface tests._
 * [NMRTestCondition.1.0.0](reference-data/NMRTestCondition.1.0.0.md) &mdash; _The pore space conditions of a rock sample undergoing nuclear magnetic resonance analysis._
 * [NonGasIsotopeComponents.1.0.0](reference-data/NonGasIsotopeComponents.1.0.0.md) &mdash; _Types of non-gas compounds, such as aromatics, saturates, water or bitumen, used in isotope analysis._
+* [NPTCauseSubType.1.0.0](reference-data/NPTCauseSubType.1.0.0.md) &mdash; _Non-Productive Time Cause Sub Type. Sub-types are parented by a Cause type and provide additional detail on assigned causes of NPT._
+* [NPTCauseType.1.0.0](reference-data/NPTCauseType.1.0.0.md) &mdash; _Non-Productive Time Cause Type_
+* [NPTEquipmentType.1.0.0](reference-data/NPTEquipmentType.1.0.0.md) &mdash; _Non-Productive Time Equipment Type - types of Rig/Work Unit, other Surface and Downhole Equipment list whose failure may cause NPT_
+* [NPTInvestigationStatusType.1.0.0](reference-data/NPTInvestigationStatusType.1.0.0.md) &mdash; _Non-Productive Time Investigation Status Type_
+* [NPTRiskAssessmentType.1.0.0](reference-data/NPTRiskAssessmentType.1.0.0.md) &mdash; _Non-Productive Time Risk Assessment Type_
+* [NPTRootCauseType.1.0.0](reference-data/NPTRootCauseType.1.0.0.md) &mdash; _Non-Productive Time Root Cause Type_
+* [NPTSafetyClassificationType.1.0.0](reference-data/NPTSafetyClassificationType.1.0.0.md) &mdash; _Non-Productive Time Safety Classification Type_
+* [NPTSeverityLevel.1.0.0](reference-data/NPTSeverityLevel.1.0.0.md) &mdash; _Non-Productive Time SeverityLevel - gradational scale based on assessed Time and/or Cost impact to the ongoing well activity_
+* [NPTUnplannedEventType.1.0.0](reference-data/NPTUnplannedEventType.1.0.0.md) &mdash; _Non-Productive Time Unplanned Event Type - Equipment Failure causing NPT, non-Equipment Failure NPTs and no operations impact  Equipment Failures (no NPT)._
 * [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
 * [ObligationType.1.0.1](reference-data/ObligationType.1.0.1.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._ **(PPDM governed)**
@@ -597,7 +620,7 @@ Total number of schemas in this group-type: 523
 * [QualityDataRule.1.1.1](reference-data/QualityDataRule.1.1.1.md) &mdash; _~~DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule~~_
 * [QualityDataRuleSet.2.0.1](reference-data/QualityDataRuleSet.2.0.1.md) &mdash; _~~DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to assess a specific aspect in the trustworthiness of data.~~_
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._ **(PPDM governed)**
-* [QuantityMethod.1.0.0](reference-data/QuantityMethod.1.0.0.md) &mdash; _The context as to how a production metric value was captured or created and the appropriateness of its use for analytics and reporting._
+* [QuantityMethod.1.0.1](reference-data/QuantityMethod.1.0.1.md) &mdash; _The method to measure or derive a production volume or related property suitable for accounting, reporting and analytics._ **(PPDM governed)**
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
 * [ReferenceDataIndexTemplate.1.0.0](reference-data/ReferenceDataIndexTemplate.1.0.0.md) &mdash; _The formal indexing schema for all reference-data entities, which do not contain any individual properties. ReferenceDataIndexTemplate is not supposed to be populated with reference values. No manifest is provided by OSDU._
 * [ReferenceValueUpgradeLookUp.2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
@@ -627,6 +650,7 @@ Total number of schemas in this group-type: 523
 * [RockImageType.1.0.0](reference-data/RockImageType.1.0.0.md) &mdash; _The type of image taken of a rock sample. For example a photograph or CT image_
 * [RockSampleAnalysisType.1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md) &mdash; _A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU._
 * [RockSampleType.1.0.0](reference-data/RockSampleType.1.0.0.md) &mdash; _The classification of rock samples._
+* [RotarySteerableDeflectionMethod.1.0.0](reference-data/RotarySteerableDeflectionMethod.1.0.0.md) &mdash; _Method used by the RSS to direct the deviation of the trajectory: point the bit or push the bit_
 * [SampleAcquisitionType.1.0.0](reference-data/SampleAcquisitionType.1.0.0.md) &mdash; _This is a reference list of the different types of sample acquisition events used in acquiring samples. i.e. downhole sample acquisition type, outcrop, coring, non-facility site, etc_
 * [SampleAnalysisFamily.1.0.0](reference-data/SampleAnalysisFamily.1.0.0.md) &mdash; _The higher level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like "compositional analysis". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive._
 * [SampleAnalysisSubFamily.1.0.0](reference-data/SampleAnalysisSubFamily.1.0.0.md) &mdash; _The lower level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique._
@@ -697,6 +721,9 @@ Total number of schemas in this group-type: 523
 * [SoilGasSamplingMethod.1.0.0](reference-data/SoilGasSamplingMethod.1.0.0.md) &mdash; _Methodology detailing how the soil gas sample was acquired_
 * [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md) &mdash; _Used to describe the type of spatial geometries._
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md) &mdash; _Used to describe the type of spatial parameters._
+* [StabiliserBladeDesignType.1.0.0](reference-data/StabiliserBladeDesignType.1.0.0.md) &mdash; _Classification based on Blade Types_
+* [StabiliserOperatingDesign.1.0.0](reference-data/StabiliserOperatingDesign.1.0.0.md) &mdash; _Classification based on operating design of the stabiliser_
+* [StabiliserType.1.0.0](reference-data/StabiliserType.1.0.0.md) &mdash; _Classification based on stabiliser type_
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md) &mdash; _The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data._
 * [StimAdditiveType.1.0.0](reference-data/StimAdditiveType.1.0.0.md) &mdash; _The types of fluid additives that may be added to a Stimulation Fluid._
 * [StimFETestAnalysisMethod.1.0.0](reference-data/StimFETestAnalysisMethod.1.0.0.md) &mdash; _The analysis methods used in a Fluid Efficiency Test for a Stimulation Job Pumping Diagnostic Session._
@@ -727,6 +754,7 @@ Total number of schemas in this group-type: 523
 * [TubularAssemblyStatusType.1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md) &mdash; _Used to describe the status of the Tubular Assembly, such as Pulled, Installed,....._
 * [TubularAssemblyType.1.0.0](reference-data/TubularAssemblyType.1.0.0.md) &mdash; _Used to describe the type of tubular assemblies._
 * [TubularComponentConnectionType.1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md) &mdash; _Used to describe the type of tubular component connections._
+* [TubularComponentCXNPosition.1.0.0](reference-data/TubularComponentCXNPosition.1.0.0.md) &mdash; _Specifies the position of a connection on a tubular component._
 * [TubularComponentGrade.1.0.0](reference-data/TubularComponentGrade.1.0.0.md) &mdash; _Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing._
 * [TubularComponentNozzleType.1.0.0](reference-data/TubularComponentNozzleType.1.0.0.md) &mdash; _Type of Nozzle installed in TubularComponent_
 * [TubularComponentPinBoxType.1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md) &mdash; _The type of collar used to couple the tubular with another tubing string._
@@ -770,6 +798,7 @@ Total number of schemas in this group-type: 523
 * [WellBusinessIntention.1.0.0](reference-data/WellBusinessIntention.1.0.0.md) &mdash; _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._ **(PPDM governed)**
 * [WellBusinessIntentionOutcome.1.0.0](reference-data/WellBusinessIntentionOutcome.1.0.0.md) &mdash; _Outcome [Well Business Intention Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention]._ **(PPDM governed)**
 * [WellCondition.1.0.0](reference-data/WellCondition.1.0.0.md) &mdash; _Condition [Well Condition] is the operational state of a well component relative to the Role [Well Role]._ **(PPDM governed)**
+* [WellControlEventClassification.1.0.0](reference-data/WellControlEventClassification.1.0.0.md) &mdash; _Well Control Event Classification levels_
 * [WellFluidDirection.1.0.0](reference-data/WellFluidDirection.1.0.0.md) &mdash; _Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well._ **(PPDM governed)**
 * [WellFluidRole.1.0.0](reference-data/WellFluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid._
 * [WellFluidType.1.0.0](reference-data/WellFluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid._
@@ -806,7 +835,7 @@ Total number of schemas in this group-type: 523
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._ **(PPDM governed)**
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._ **(PPDM governed)**
 * [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._
-* [WellSiteStructureType.1.0.0](reference-data/WellSiteStructureType.1.0.0.md) &mdash; _A classification of a Well Site Structure instance, often in a structured way using a hierarchical code convention, e.g., generic 'Platform' and 'Platform (Gravity Base)'._
+* [WellSiteStructureType.1.0.1](reference-data/WellSiteStructureType.1.0.1.md) &mdash; _An oil and gas platform is a facility type that is designed to extract, process, and or store petroleum produced from one or more wells._
 * [WellStatusSummary.1.0.0](reference-data/WellStatusSummary.1.0.0.md) &mdash; _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._
 * [WellTechnologyApplied.1.0.0](reference-data/WellTechnologyApplied.1.0.0.md) &mdash; _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._
 * [WellTreatmentType.1.0.0](reference-data/WellTreatmentType.1.0.0.md) &mdash; _Describes the type of treatment applied to a specific well or wellbore (such as acidizing,… )_
@@ -838,6 +867,7 @@ Total number of schemas in this group-type: 81
 
 * [Activity.1.4.0](work-product-component/Activity.1.4.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
+* [BiostratigraphicStudy.1.0.0](work-product-component/BiostratigraphicStudy.1.0.0.md) &mdash; _A biostratigraphic study, containing sample fossil counts, interpretations and event correlations. This work product component documents fossil data across stratigraphic sections to identify bioevents and establish temporal relationships between rock layers._
 * [CementJob.1.3.0](work-product-component/CementJob.1.3.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [CollaborationProjectCollection.1.0.0](work-product-component/CollaborationProjectCollection.1.0.0.md) &mdash; _A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement"._
 * [ColumnBasedTable.1.4.0](work-product-component/ColumnBasedTable.1.4.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
@@ -845,8 +875,6 @@ Total number of schemas in this group-type: 81
 * [DataQualitySummary.1.0.0](work-product-component/DataQualitySummary.1.0.0.md) &mdash; _This is used to store the latest summary of data quality evaluation results for each RuleSet and is associated by reference to a work product component or master data object. Only 1 DataQualitySummary per WPC/Master Object_
 * [Document.1.3.0](work-product-component/Document.1.3.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [DowntimeEvent.1.0.0](work-product-component/DowntimeEvent.1.0.0.md) &mdash; _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._
-* [DrillholeLithology.1.0.0](work-product-component/DrillholeLithology.1.0.0.md) &mdash; _A Proposed Schema for drillhole lithology. Enter a meaningful description for DrillholeLithology._
-* [DrillholeSurvey.1.0.0](work-product-component/DrillholeSurvey.1.0.0.md) &mdash; _A placeholder schema for a proposed Drillhole Survey for the mining industry_
 * [EarthModelInterpretation.1.2.0](work-product-component/EarthModelInterpretation.1.2.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.3.0](work-product-component/FaultInterpretation.1.3.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
 * [FaultSystem.1.4.1](work-product-component/FaultSystem.1.4.1.md) &mdash; _~~DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~~~_
@@ -881,14 +909,14 @@ Total number of schemas in this group-type: 81
 * [ReservoirModelScenario.1.0.0](work-product-component/ReservoirModelScenario.1.0.0.md) &mdash; _Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context_
 * [RockFluidOrganizationInterpretation.1.2.0](work-product-component/RockFluidOrganizationInterpretation.1.2.0.md) &mdash; _A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related._
 * [RockFluidUnitInterpretation.1.3.0](work-product-component/RockFluidUnitInterpretation.1.3.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
-* [RockImage.1.3.0](work-product-component/RockImage.1.3.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
-* [RockSampleAnalysis.1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
+* [RockImage.1.3.1](work-product-component/RockImage.1.3.1.md) &mdash; _~~DEPRECATED: Please use osdu:wks:work-product-component--SampleImage:1.0.0 or the latest version of SampleImage instead. An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.~~_
+* [RockSampleAnalysis.1.3.1](work-product-component/RockSampleAnalysis.1.3.1.md) &mdash; _~~DEPRECATED: Please replace with osdu:wks:work-product-component--SamplesAnalysis:1.0.0 or the latest version of SampleAnalysis. The meta-data about a rock sample analysis related to core or outcrop rock samples.~~_
 * [SampleImage.1.1.0](work-product-component/SampleImage.1.1.0.md) &mdash; _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_
 * [SamplesAnalysesReport.1.0.0](work-product-component/SamplesAnalysesReport.1.0.0.md) &mdash; _Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component._
 * [SamplesAnalysis.1.0.0](work-product-component/SamplesAnalysis.1.0.0.md) &mdash; _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._
 * [SealedSurfaceFramework.1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedVolumeFramework.1.2.0](work-product-component/SealedVolumeFramework.1.2.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
-* [SeismicAcquisitionDocuments.1.1.0](work-product-component/SeismicAcquisitionDocuments.1.1.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._
+* [SeismicAcquisitionDocuments.2.0.0](work-product-component/SeismicAcquisitionDocuments.2.0.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._
 * [SeismicBinGrid.1.3.0](work-product-component/SeismicBinGrid.1.3.0.md) &mdash; _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._
 * [SeismicFault.2.0.0](work-product-component/SeismicFault.2.0.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFieldTraceData.1.1.0](work-product-component/SeismicFieldTraceData.1.1.0.md) &mdash; _A logical dataset containing seismic traces. The traces are the original recordings, prior to processing._
@@ -916,6 +944,7 @@ Total number of schemas in this group-type: 81
 * [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellMAASP.1.0.0](work-product-component/WellMAASP.1.0.0.md) &mdash; _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
 * [WellOperationsReport.2.1.0](work-product-component/WellOperationsReport.2.1.0.md) &mdash; _A standard report of all drilling, completion or other well work operations conducted on a well during a given reporting period, usually a 24-hour day, not necessarily aligned with the local time zone._
+* [WellOpsNonProductiveTime.1.0.0](work-product-component/WellOpsNonProductiveTime.1.0.0.md) &mdash; _Non Productive Time (NPT) during Well Operations is the time taken to perform all remedial activities that DO NOT continue to progress towards the planned objective(s). NPT will  include all subsequent time taken to reach the same stage in the work programme prior to the NPT event occurring e.g. reach the same depth before stuck pipe event and back-off etc. NPTs caused by an Equipment Failure may be associated to a DowntimeEvent. An NPT start must align to an Operations Report Activity; similarly, an NPT must end at the end of an Operations Report activity._
 * [WellPressureTestRawMeasurement.1.1.0](work-product-component/WellPressureTestRawMeasurement.1.1.0.md) &mdash; _Entity aiming to capture raw measurements from Well Pressure Tests. It aims to capture single test file gathering raw measurements before any kind of processing, composing, interpretation or analysis_
 
 ---

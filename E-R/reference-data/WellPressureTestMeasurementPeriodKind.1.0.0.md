@@ -11,7 +11,7 @@ In Well Pressure Test - records can be splitted in small individual, discrete ev
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellPressureTestMeasurementPeriodKind.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx)
+* Reference value workbook [WellPressureTestMeasurementPeriodKind.1.xlsx](../../ReferenceValues/Published/WellPressureTestMeasurementPeriodKind.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellPressureTestMeasurementPeriodKind.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureTestMeasurementPeriodKind.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestMeasurementPeriodKind.1.0.0.json](../../Authoring/reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestMeasurementPeriodKind.1.0.0.json](../../Generated/reference-data/WellPressureTestMeasurementPeriodKind.1.0.0.json)
@@ -140,24 +140,24 @@ In Well Pressure Test - records can be splitted in small individual, discrete ev
 
 # Reference Values for WellPressureTestMeasurementPeriodKind
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellPressureTestMeasurementPeriodKind](../../ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestMeasurementPeriodKind.1.json).
-* Link to the reference value workbook for &rarr; [WellPressureTestMeasurementPeriodKind.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx).
+* Link to the reference value workbook for &rarr; [WellPressureTestMeasurementPeriodKind.1.xlsx](../../ReferenceValues/Published/WellPressureTestMeasurementPeriodKind.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellPressureTestMeasurementPeriodKind:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BuildUp|BuildUp|Build Up|-|A period during which the well is shut in after a period of production or injection, allowing pressure to build up in the wellbore and reservoir.|BuildUp|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|ClosedIn|ClosedIn|Closed In|-|A phase where the well is completely shut in, with no production or injection occurring, to monitor pressure stabilization.|ClosedIn|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|ConstantRateDrawdown|Drawdown.ConstantRate|Constant Rate Drawdown|-|A test period where the well is produced at a constant rate to observe the pressure decline over time.|ConstantRateDrawdown|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|ConstantRateInjection|Injection.ConstantRate|Constant Rate Injection|-|A test period where fluids are injected into the well at a constant rate to observe the pressure increase and reservoir response.|ConstantRateInjection|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|FallOff|FallOff|Fall Off|-|A period following an injection phase where the well is shut in, allowing the pressure to fall off and stabilize.|FallOff|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|PostTest|PostTest|Post Test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pull&nbsp;out&nbsp;of&nbsp;Hole"<br>&nbsp;&nbsp;}<br>]|The phase after the completion of a test where the testing equipment is removed from the wellbore.|PostTest|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|PreTest|PreTest|Pre Test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Run&nbsp;in&nbsp;Hole"<br>&nbsp;&nbsp;}<br>]|The phase before the start of a test where the testing equipment is run into the wellbore and positioned for testing.|PreTest|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|ProductionTest|ProductionTest|Production Test|-|A phase where the well is producing that evaluates the performance, reservoir characteristics, and pressure behavior.|ProductionTest|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|VariableRateDrawdown|Drawdown.VariableRate|Variable Rate Drawdown|-|A test period where the well is produced at varying rates to analyze the pressure response under different flow conditions.|VariableRateDrawdown|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
-|VariableRateInjection|Injection.VariableRate|Variable Rate Injection|-|A test period where fluids are injected at varying rates to study the pressure response under different injection conditions.|VariableRateInjection|Workbook ReferenceValues/Authoring/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA c7d97e02.|2025-03-28T10:09:58+00:00|
+|BuildUp|BuildUp|Build Up|-|A period during which the well is shut in after a period of production or injection, allowing pressure to build up in the wellbore and reservoir.|BuildUp|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ClosedIn|ClosedIn|Closed In|-|A phase where the well is completely shut in, with no production or injection occurring, to monitor pressure stabilization.|ClosedIn|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ConstantRateDrawdown|Drawdown.ConstantRate|Constant Rate Drawdown|-|A test period where the well is produced at a constant rate to observe the pressure decline over time.|ConstantRateDrawdown|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ConstantRateInjection|Injection.ConstantRate|Constant Rate Injection|-|A test period where fluids are injected into the well at a constant rate to observe the pressure increase and reservoir response.|ConstantRateInjection|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|FallOff|FallOff|Fall Off|-|A period following an injection phase where the well is shut in, allowing the pressure to fall off and stabilize.|FallOff|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PostTest|PostTest|Post Test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pull&nbsp;out&nbsp;of&nbsp;Hole"<br>&nbsp;&nbsp;}<br>]|The phase after the completion of a test where the testing equipment is removed from the wellbore.|PostTest|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|PreTest|PreTest|Pre Test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Run&nbsp;in&nbsp;Hole"<br>&nbsp;&nbsp;}<br>]|The phase before the start of a test where the testing equipment is run into the wellbore and positioned for testing.|PreTest|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|ProductionTest|ProductionTest|Production Test|-|A phase where the well is producing that evaluates the performance, reservoir characteristics, and pressure behavior.|ProductionTest|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|VariableRateDrawdown|Drawdown.VariableRate|Variable Rate Drawdown|-|A test period where the well is produced at varying rates to analyze the pressure response under different flow conditions.|VariableRateDrawdown|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
+|VariableRateInjection|Injection.VariableRate|Variable Rate Injection|-|A test period where fluids are injected at varying rates to study the pressure response under different injection conditions.|VariableRateInjection|Workbook Published/WellPressureTestMeasurementPeriodKind.1.xlsx; commit SHA fe755adf.|2025-04-09T10:58:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

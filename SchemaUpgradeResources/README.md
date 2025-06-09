@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 430 configurations defined.
+There are 439 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -52,6 +52,7 @@ There are 430 configurations defined.
 |[osdu:wks:master-data--Basin:1.2.0](master-data/Basin.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--BHARun:2.0.0](master-data/BHARun.2.0.0.json)|**Customized**|
 |[osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.json)|_Default_|
@@ -68,6 +69,7 @@ There are 430 configurations defined.
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0](master-data/ConnectedSourceRegistryEntry.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--Coring:1.1.0](master-data/Coring.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--Coring:1.1.1](master-data/Coring.1.1.1.json)|_Default_|
 |[osdu:wks:master-data--EvaluationPlan:1.1.0](master-data/EvaluationPlan.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Field:1.1.0](master-data/Field.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.json)|_Default_|
@@ -139,6 +141,7 @@ There are 430 configurations defined.
 |[osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--TubularComponent:2.1.0](master-data/TubularComponent.2.1.0.json)|_Default_|
 |[osdu:wks:master-data--TubularComponent:2.2.0](master-data/TubularComponent.2.2.0.json)|_Default_|
+|[osdu:wks:master-data--TubularComponent:2.3.0](master-data/TubularComponent.2.3.0.json)|_Default_|
 |[osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.json)|_Default_|
@@ -185,6 +188,7 @@ There are 430 configurations defined.
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DataQualityRule:1.1.0](reference-data/DataQualityRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data/DataQualityRuleSet.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--DispositionType:1.0.1](reference-data/DispositionType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DocumentType:1.0.1](reference-data/DocumentType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DurationContext:1.0.1](reference-data/DurationContext.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FacetRole:1.1.0](reference-data/FacetRole.1.1.0.json)|_Default_|
@@ -216,6 +220,7 @@ There are 430 configurations defined.
 |[osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|**Customized**|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.json)|_Default_|
+|[osdu:wks:reference-data--QuantityMethod:1.0.1](reference-data/QuantityMethod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)|_Default_|
 |[osdu:wks:reference-data--ReportingPeriod:1.0.1](reference-data/ReportingPeriod.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReservoirSegmentType:1.0.1](reference-data/ReservoirSegmentType.1.0.1.json)|_Default_|
@@ -254,6 +259,7 @@ There are 430 configurations defined.
 |[osdu:wks:reference-data--VerticalMeasurementType:1.0.2](reference-data/VerticalMeasurementType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--WellboreOpeningType:1.0.1](reference-data/WellboreOpeningType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WellboreReason:1.0.1](reference-data/WellboreReason.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--WellSiteStructureType:1.0.1](reference-data/WellSiteStructureType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowPersonaType:1.0.1](reference-data/WorkflowPersonaType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowUsageType:1.0.1](reference-data/WorkflowUsageType.1.0.1.json)|_Default_|
 |[osdu:wks:work-product-component--Activity:1.1.0](work-product-component/Activity.1.1.0.json)|_Default_|
@@ -349,15 +355,18 @@ There are 430 configurations defined.
 |[osdu:wks:work-product-component--RockImage:1.1.0](work-product-component/RockImage.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockImage:1.2.0](work-product-component/RockImage.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--RockImage:1.3.1](work-product-component/RockImage.1.3.1.json)|_Default_|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.1.0](work-product-component/RockSampleAnalysis.1.1.0.json)|**Customized**|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.2.0](work-product-component/RockSampleAnalysis.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](work-product-component/RockSampleAnalysis.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--RockSampleAnalysis:1.3.1](work-product-component/RockSampleAnalysis.1.3.1.json)|_Default_|
 |[osdu:wks:work-product-component--SampleImage:1.1.0](work-product-component/SampleImage.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.1.0](work-product-component/SealedSurfaceFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedVolumeFramework:1.1.0](work-product-component/SealedVolumeFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedVolumeFramework:1.2.0](work-product-component/SealedVolumeFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicAcquisitionDocuments:1.1.0](work-product-component/SeismicAcquisitionDocuments.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--SeismicAcquisitionDocuments:2.0.0](work-product-component/SeismicAcquisitionDocuments.2.0.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicBinGrid:1.1.0](work-product-component/SeismicBinGrid.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicBinGrid:1.2.0](work-product-component/SeismicBinGrid.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicBinGrid:1.3.0](work-product-component/SeismicBinGrid.1.3.0.json)|_Default_|

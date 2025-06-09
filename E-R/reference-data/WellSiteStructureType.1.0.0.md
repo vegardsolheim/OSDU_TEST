@@ -12,6 +12,8 @@ A classification of a Well Site Structure instance, often in a structured way us
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellSiteStructureType.1.xlsx](../../ReferenceValues/Published/WellSiteStructureType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--WellSiteStructureType:1.0.1`](WellSiteStructureType.1.0.1.md)
+* **Migration Guide (M25.6)** [`osdu:wks:reference-data--WellSiteStructureType:1.0.0` &rarr; `osdu:wks:reference-data--WellSiteStructureType:1.0.1`](../../Guides/MigrationGuides/M25.6/reference-data--WellSiteStructureType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellSiteStructureType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellSiteStructureType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellSiteStructureType.1.0.0.json](../../Authoring/reference-data/WellSiteStructureType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellSiteStructureType.1.0.0.json](../../Generated/reference-data/WellSiteStructureType.1.0.0.json)
@@ -140,6 +142,7 @@ A classification of a Well Site Structure instance, often in a structured way us
 
 # Reference Values for WellSiteStructureType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--WellSiteStructureType:1.0.1`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.

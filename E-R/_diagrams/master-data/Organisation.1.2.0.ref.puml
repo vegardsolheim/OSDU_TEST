@@ -204,6 +204,9 @@ LogRuns[].ContractorCompanyID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "BiostratigraphicStudy" <<work-product-component>> {
+AnalysisOrganisationID
+}
 class "CementJob" <<work-product-component>> {
 CementStages[].CementingFluid[].CementAdditives[].AdditiveVendorID
 CementStages[].CementingFluid[].FluidSupplier
@@ -260,6 +263,10 @@ OperationsActivity[].ServiceProviderID
 Personnel[].OrganizationID
 StewardingCompanyID
 StewardingCompanyTeamID
+}
+class "WellOpsNonProductiveTime" <<work-product-component>> {
+EquipmentManufacturerID
+ResponsibleCompanyID
 }
 class "WellboreTrajectory" <<work-product-component>> {
 CompanyID

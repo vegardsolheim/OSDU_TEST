@@ -19,6 +19,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ConventionalCoreType | ConventionalCoreType | Reference value upgrade look-up table and usage references for ConventionalCoreType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:CorePreservationType | CorePreservationType | Reference value upgrade look-up table and usage references for CorePreservationType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:DurationContext | DurationContext | Reference value upgrade look-up table and usage references for DurationContext. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FacetRole | FacetRole | Reference value upgrade look-up table and usage references for FacetRole. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |
@@ -30,6 +32,11 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus | ResourceCurationStatus | Reference value upgrade look-up table and usage references for ResourceCurationStatus. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus | ResourceLifecycleStatus | Reference value upgrade look-up table and usage references for ResourceLifecycleStatus. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:RockImageType | RockImageType | Reference value upgrade look-up table and usage references for RockImageType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleOrientationType | SampleOrientationType | Reference value upgrade look-up table and usage references for SampleOrientationType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:SidewallCoreType | SidewallCoreType | Reference value upgrade look-up table and usage references for SidewallCoreType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularComponentType | TubularComponentType | Reference value upgrade look-up table and usage references for TubularComponentType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularSectionType | TubularSectionType | Reference value upgrade look-up table and usage references for TubularSectionType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellPressureTestGaugeType | WellPressureTestGaugeType | Reference value upgrade look-up table and usage references for WellPressureTestGaugeType. | Value added. |

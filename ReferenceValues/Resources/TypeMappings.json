@@ -91,6 +91,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "CalculationMethodType"
   },
+  "Disposition Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "DispositionType"
+  },
   "Document Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "DocumentType"
@@ -215,9 +219,21 @@
     "AliasName": "PPDM List Name",
     "OSDU": "DataRuleDimensionType"
   },
+  "Quantification Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "QuantityMethod"
+  },
   "Quantitative Accuracy Band": {
     "AliasName": "PPDM List Name",
     "OSDU": "QuantitativeAccuracyBand"
+  },
+  "Quantity Method": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "QuantityMethod"
+  },
+  "R_ACTIVITY_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "DispositionType"
   },
   "R_ADDITIVE_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -330,6 +346,10 @@
   "R_VERTICAL_DATUM_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "VerticalMeasurementType"
+  },
+  "R_VOLUME_METHOD": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "QuantityMethod"
   },
   "R_Velocity_Type": {
     "AliasName": "PPDM Table Name",
