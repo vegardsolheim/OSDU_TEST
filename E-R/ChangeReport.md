@@ -2452,4 +2452,9 @@ Detailed report of changes _after_ [2025-04-11](./_ChangeReports/ChangeReport-20
        1. Added new [BiostratigraphicStudy.1.0.0](../E-R/work-product-component/BiostratigraphicStudy.1.0.0.md) WPC schema, along with [BiostratigraphicInterpretationType](../E-R/reference-data/BiostratigraphicInterpretationType.1.0.0.md) and [BiostratigraphicDiscipline](../E-R/reference-data/BiostratigraphicDiscipline.1.0.0.md) reference value lists
 2. **Generic**
    1.  **Documents**<BR>
-       1. Updated DocumentTaxonomy reference values to include additional GEOPHYSICS domain document types required by the revised [SeismicAcquisitionDocuments.2.0.0](../E-R/work-product-component/SeismicAcquisitionDocuments.2.0.0.md) schema 
+       1. Updated DocumentTaxonomy reference values to include additional GEOPHYSICS domain document types required by the revised [SeismicAcquisitionDocuments.2.0.0](../E-R/work-product-component/SeismicAcquisitionDocuments.2.0.0.md) schema
+
+
+# Milestone M25.7 Tag v0.28.7
+
+Detailed report of changes _after_ [2025-06-09](./_ChangeReports/ChangeReport-2025-06-09.md).
