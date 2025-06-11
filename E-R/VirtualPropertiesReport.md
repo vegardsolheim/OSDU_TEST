@@ -985,6 +985,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.0.0](work-product-component/GenericProperty.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.1.0](work-product-component/GenericProperty.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.2.0](work-product-component/GenericProperty.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--GenericProperty:1.3.0](work-product-component/GenericProperty.1.3.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.0.0](work-product-component/GenericRepresentation.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.2.0](work-product-component/GenericRepresentation.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

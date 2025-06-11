@@ -477,6 +477,7 @@ Used to describe the unit of measures.
 | Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | PropertyUnitID | one |  |
 | Referred to by | [GenericProperty.1.1.0](../work-product-component/GenericProperty.1.1.0.md) | PropertyUnitID | one |  |
 | Referred to by | [GenericProperty.1.2.0](../work-product-component/GenericProperty.1.2.0.md) | PropertyUnitID | one |  |
+| Referred to by | [GenericProperty.1.3.0](../work-product-component/GenericProperty.1.3.0.md) | PropertyUnitID | one |  |
 | Referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | DefaultUnitOfMeasureID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveUOM | one |  |
 | Referred to by | [PPFGDataset.1.1.0](../work-product-component/PPFGDataset.1.1.0.md) | Curves[].CurveUOM | one |  |

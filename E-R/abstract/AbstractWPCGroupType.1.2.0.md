@@ -131,6 +131,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | allOf | one |  |
 | Included by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | allOf | one |  |
 | Included by | [GenericProperty.1.2.0](../work-product-component/GenericProperty.1.2.0.md) | allOf | one |  |
+| Included by | [GenericProperty.1.3.0](../work-product-component/GenericProperty.1.3.0.md) | allOf | one |  |
 | Included by | [GenericRepresentation.1.2.0](../work-product-component/GenericRepresentation.1.2.0.md) | allOf | one |  |
 | Included by | [GeobodyBoundaryInterpretation.1.2.0](../work-product-component/GeobodyBoundaryInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [GeobodyInterpretation.1.2.0](../work-product-component/GeobodyInterpretation.1.2.0.md) | allOf | one |  |

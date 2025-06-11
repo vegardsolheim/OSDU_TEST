@@ -126,6 +126,7 @@ ColumnBasedTableType  →  Columns[].UnitOfMeasureID
 ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
 File.TabularData  →  Columns[].UnitOfMeasureID
 File.TabularData  →  KeyColumns[].UnitOfMeasureID
+GenericProperty  →  UnitOfMeasureID
 GeoLabelType  →  UnitOfMeasureID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {

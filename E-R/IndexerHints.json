@@ -5362,6 +5362,17 @@
     "data.LineageAssertions[]": "flattened",
     "data.FacetIDs[]": "object"
   },
+  "osdu:wks:work-product-component--GenericProperty:1.3.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.FacetIDs[]": "object"
+  },
   "osdu:wks:work-product-component--GenericRepresentation:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",

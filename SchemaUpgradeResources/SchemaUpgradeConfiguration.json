@@ -1071,13 +1071,6 @@
     "osdu:wks:work-product-component--GenericImage:1.0.0",
     "osdu:wks:work-product-component--GenericImage:1.1.0"
   ],
-  "osdu:wks:work-product-component--GenericProperty:1.1.0": [
-    "osdu:wks:work-product-component--GenericProperty:1.0.0"
-  ],
-  "osdu:wks:work-product-component--GenericProperty:1.2.0": [
-    "osdu:wks:work-product-component--GenericProperty:1.0.0",
-    "osdu:wks:work-product-component--GenericProperty:1.1.0"
-  ],
   "osdu:wks:work-product-component--GenericRepresentation:1.1.0": [
     "osdu:wks:work-product-component--GenericRepresentation:1.0.0"
   ],

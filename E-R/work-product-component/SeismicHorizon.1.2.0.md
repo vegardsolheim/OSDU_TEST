@@ -295,6 +295,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 | Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | SeismicHorizonIDs[] | many (as array) |  |
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | SeismicHorizonIDs[] | many (as array) |  |
 | Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | SeismicHorizonIDs[] | many (as array) |  |

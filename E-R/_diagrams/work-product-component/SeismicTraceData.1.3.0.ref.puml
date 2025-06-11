@@ -26,7 +26,7 @@ skinparam class {
 }
 package "SeismicTraceData Referenced-by View" <<rectangle>>
 {
-class "<size:16>SeismicTraceData</size>" as SeismicTraceData <<work-product-component>>
+class "<size:24>SeismicTraceData</size>" as SeismicTraceData <<work-product-component>>
 left to right direction
 class "SeismicTraceData" <<work-product-component>>
 package "content Entities" as Content <<frame>>
@@ -39,6 +39,9 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "FaultSystem" <<work-product-component>> {
 SeismicTraceDataIDs[]
+}
+class "GenericProperty" <<work-product-component>> {
+PropertyTopologyID
 }
 class "SeismicFault" <<work-product-component>> {
 SeismicTraceDataIDs[]

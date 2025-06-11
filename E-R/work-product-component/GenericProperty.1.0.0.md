@@ -10,7 +10,6 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 * Schema status: PUBLISHED
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--GenericProperty:1.1.0`](GenericProperty.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--GenericProperty:1.2.0`](GenericProperty.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--GenericProperty:1.0.0` &rarr; `osdu:wks:work-product-component--GenericProperty:1.1.0`](../../Guides/MigrationGuides/M17/GenericProperty.1.0.0.md)
 * Link to &rarr; Proposal workbook [GenericProperty.1.0.0.xlsx](../../Proposals/work-product-component/GenericProperty.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericProperty.1.0.0.json](../../Authoring/work-product-component/GenericProperty.1.0.0.json)

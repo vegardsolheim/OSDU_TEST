@@ -285,6 +285,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 | Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | ClassificationTableID | one |  |
 | Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | ClassificationTableID | one |  |
 | Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | ClassificationTableID | one |  |
+| Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | ClassificationTableID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -81,6 +81,7 @@ The purpose of this schema is best understood in the context of a columnar datas
 | Included by | [ColumnBasedTableType.1.1.1](../reference-data/ColumnBasedTableType.1.1.1.md) | Columns[] | many (as array) |  |
 | Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | Columns[] | many (as array) |  |
+| Included by | [GenericProperty.1.3.0](../work-product-component/GenericProperty.1.3.0.md) | allOf | one |  |
 | Included by | [GeoLabelType.1.0.1](../reference-data/GeoLabelType.1.0.1.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

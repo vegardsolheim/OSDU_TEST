@@ -253,6 +253,7 @@ Stores an ordered list of times, for example used for time-dependent properties 
 | Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | TimeSeriesID | one |  |
 | Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | TimeSeriesID | one |  |
 | Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | TimeSeriesID | one |  |
+| Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | TimeSeriesID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](SeismicTraceData.1.2.0.md) | TimeLapse.TimeSeriesID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](SeismicTraceData.1.3.0.md) | TimeLapse.TimeSeriesID | one |  |
 | Referred to by | [SeismicTraceData.1.4.0](SeismicTraceData.1.4.0.md) | TimeLapse.TimeSeriesID | one |  |
