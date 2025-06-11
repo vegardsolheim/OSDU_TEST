@@ -2458,3 +2458,7 @@ Detailed report of changes _after_ [2025-04-11](./_ChangeReports/ChangeReport-20
 # Milestone M25.7 Tag v0.28.7
 
 Detailed report of changes _after_ [2025-06-09](./_ChangeReports/ChangeReport-2025-06-09.md).
+
+1. **Subsurface**
+   1. **Reservoir**
+      1. [GenericProperty](../E-R/work-product-component/GenericProperty.1.3.0.md) ia updated to new semantic version **1.3.0**. This update extends the typed `PropertyTopologyID` relationship to include `SeismicTraceData`, to accommodate **geophysical-related properties**. The updated `GenericProperty` work product component also inherits an updated relationship to [AbstractReferencePropertyType.1.2.1](../E-R/abstract/AbstractReferencePropertyType.1.2.1.md).   
