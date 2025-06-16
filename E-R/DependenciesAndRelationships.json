@@ -2695,7 +2695,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractReferencePropertyType.1.1.0",
-    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.1"
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.2"
   },
   "abstract--AbstractReferencePropertyType.1.1.0": {
     "dependencies": [
@@ -2730,7 +2730,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractReferencePropertyType.1.2.0",
-    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.1"
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.2"
   },
   "abstract--AbstractReferencePropertyType.1.2.0": {
     "dependencies": [
@@ -2772,7 +2772,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractReferencePropertyType.1.2.1",
-    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.1"
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.2"
   },
   "abstract--AbstractReferencePropertyType.1.2.1": {
     "dependencies": [
@@ -2783,6 +2783,48 @@
     "group": "abstract",
     "inherited_from": [],
     "kind": "osdu:wks:AbstractReferencePropertyType:1.2.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "UnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UnitQuantityID",
+        "targetEntity": "UnitQuantity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacetIDs[]",
+        "targetEntity": "AbstractFacet.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "abstract--AbstractReferencePropertyType.1.2.2",
+    "superseded_by_latest": "abstract--AbstractReferencePropertyType.1.2.2"
+  },
+  "abstract--AbstractReferencePropertyType.1.2.2": {
+    "dependencies": [
+      "AbstractPropertyType.1.0.0",
+      "AbstractFacet.1.0.0"
+    ],
+    "entity_name": "AbstractReferencePropertyType",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferencePropertyType:1.2.2",
     "relations": [
       {
         "cardinality": "1",
@@ -54449,7 +54491,7 @@
       "AbstractCommonResources.1.0.1",
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractReferencePropertyType.1.2.1"
+      "AbstractReferencePropertyType.1.2.2"
     ],
     "entity_name": "GenericProperty",
     "group": "work-product-component",
@@ -54485,7 +54527,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractReferencePropertyType.1.2.1",
+        "targetEntity": "AbstractReferencePropertyType.1.2.2",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -54568,6 +54610,7 @@
       },
       {
         "cardinality": "1",
+        "isDeprecated": true,
         "name": "PropertyUnitID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",

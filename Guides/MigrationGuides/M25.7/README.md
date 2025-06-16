@@ -4,6 +4,14 @@
 
 # Milestone M25.7 Migration
 
+## abstract Group Type
+
+* [Migration from osdu:wks:AbstractReferencePropertyType:1.2.1 &rarr; osdu:wks:AbstractReferencePropertyType:1.2.2](abstract--AbstractReferencePropertyType.1.2.1.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)

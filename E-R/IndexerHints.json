@@ -155,6 +155,9 @@
   "osdu:wks:AbstractReferencePropertyType:1.2.1": {
     "FacetIDs[]": "object"
   },
+  "osdu:wks:AbstractReferencePropertyType:1.2.2": {
+    "FacetIDs[]": "object"
+  },
   "osdu:wks:AbstractReferenceType:1.0.0": {
     "NameAlias[]": "nested"
   },

@@ -105,6 +105,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.2.0](abstract/AbstractReferencePropertyType.1.2.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.2.1](abstract/AbstractReferencePropertyType.1.2.1.md)|FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractReferencePropertyType:1.2.2](abstract/AbstractReferencePropertyType.1.2.2.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|nested|-|
 |&rarr; [osdu:wks:AbstractRepresentation:1.0.0](abstract/AbstractRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractTechnicalAssurance:1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md)|Reviewers[]|object (default)|-|

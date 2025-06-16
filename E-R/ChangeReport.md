@@ -2461,4 +2461,5 @@ Detailed report of changes _after_ [2025-06-09](./_ChangeReports/ChangeReport-20
 
 1. **Subsurface**
    1. **Reservoir**
-      1. [GenericProperty](../E-R/work-product-component/GenericProperty.1.3.0.md) ia updated to new semantic version **1.3.0**. This update extends the typed `PropertyTopologyID` relationship to include `SeismicTraceData`, to accommodate **geophysical-related properties**. The updated `GenericProperty` work product component also inherits an updated relationship to [AbstractReferencePropertyType.1.2.1](../E-R/abstract/AbstractReferencePropertyType.1.2.1.md).   
+      1. [GenericProperty](../E-R/work-product-component/GenericProperty.1.3.0.md) ia updated to new semantic version **1.3.0**. This update extends the typed `PropertyTopologyID` relationship to include `SeismicTraceData`, to accommodate **geophysical-related properties**. The updated `GenericProperty` work product component also inherits an updated relationship to [AbstractReferencePropertyType.1.2.2](../E-R/abstract/AbstractReferencePropertyType.1.2.2.md).   
+      2. Updated [AbstractReferencePropertyType.1.2.2](../E-R/abstract/AbstractReferencePropertyType.1.2.2.md) property descriptions, adding  additional clarity for both the `QualityType` and `PropertyType` property types and fixing a typo, resulting in a patch update. 

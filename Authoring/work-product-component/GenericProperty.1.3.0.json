@@ -35,7 +35,7 @@
       "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
     },
     {
-      "$ref": "../abstract/AbstractReferencePropertyType.1.2.1.json"
+      "$ref": "../abstract/AbstractReferencePropertyType.1.2.2.json"
     },
     {
       "type": "object",
@@ -43,7 +43,7 @@
         "PropertyTopologyID": {
           "type": "string",
           "title": "PropertyTopologyID",
-          "description": "The srn of the topology the property refers to (WPC srn)",
+          "description": "Relationship to the topology that the property refers to. These are typed relationships to particular objects, typically work product components",
           "format": "json-pointer",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -94,7 +94,7 @@
         "PropertyUnitID": {
           "type": "string",
           "title": "PropertyUnit",
-          "description": "Unit of Measure of the property",
+          "description": "DEPRECATED: Please use the `AbstractReferencePropertyType.UnitOfMeasureID` instead. Unit of Measure of the property",
           "example": "namespace:reference-data--UnitOfMeasure:Mpsi:",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -104,7 +104,7 @@
         "ClassificationTableID": {
           "type": "string",
           "title": "ClassificationTableID",
-          "description": "The srn of the Column Based Table associated to a categorical property. Can be based on a defined dictionary of rock types",
+          "description": "The relationship to the Column Based Table associated to a categorical property. Can be based on a defined dictionary of rock types",
           "format": "json-pointer",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -140,7 +140,7 @@
         "TimeSeriesID": {
           "type": "string",
           "title": "TimeSeriesID",
-          "description": "Time series the property is associated to (srn)",
+          "description": "Relationship to the time series that the property refers to",
           "format": "json-pointer",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",

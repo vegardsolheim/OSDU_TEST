@@ -97,7 +97,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.PropertyType.PropertyTypeID" → PropertyType
 ==
-"data.PropertyUnitID" → UnitOfMeasure
 "data.UnitOfMeasureID" → UnitOfMeasure
 "data.UnitQuantityID" → UnitQuantity
 }
