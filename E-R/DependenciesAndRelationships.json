@@ -54603,6 +54603,13 @@
       },
       {
         "cardinality": "1",
+        "name": "PropertyTopologyID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "IndexableElementID",
         "targetEntity": "IndexableElement",
         "targetGroup": "reference-data",

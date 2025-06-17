@@ -47,7 +47,7 @@
           "format": "json-pointer",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-GenericRepresentation|work-product-component\\-\\-GpGridRepresentation|work-product-component\\-\\-GridConnectionSetRepresentation|work-product-component\\-\\-IjkGridRepresentation|work-product-component\\-\\-SubRepresentation|work-product-component\\-\\-UnstructuredColumnLayerGridRepresentation|work-product-component\\-\\-UnstructuredGridRepresentation|work-product-component\\-\\-SeismicHorizon|work-product-component\\-\\-SeismicFault|work-product-component\\-\\-SeismicTraceData):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-GenericRepresentation|work-product-component\\-\\-GpGridRepresentation|work-product-component\\-\\-GridConnectionSetRepresentation|work-product-component\\-\\-IjkGridRepresentation|work-product-component\\-\\-SubRepresentation|work-product-component\\-\\-UnstructuredColumnLayerGridRepresentation|work-product-component\\-\\-UnstructuredGridRepresentation|work-product-component\\-\\-SeismicHorizon|work-product-component\\-\\-SeismicFault|work-product-component\\-\\-SeismicTraceData|work-product-component\\-\\-WellLog):[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "IndexableElementID": {
           "type": "string",

@@ -335,7 +335,7 @@
       }
     ],
     "ColumnName": "Dip",
-    "PropertyTopologyID": "namespace:work-product-component--SeismicTraceData:SeismicTraceData-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "PropertyTopologyID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "IndexableElementID": "namespace:reference-data--IndexableElement:Node:",
     "MaxValue": 50.0,
     "MeanValue": 25.0,

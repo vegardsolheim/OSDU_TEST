@@ -88,6 +88,8 @@ class "UnstructuredColumnLayerGridRepresentation" <<work-product-component>>
 "GenericProperty" --> "1" "UnstructuredColumnLayerGridRepresentation" : "PropertyTopologyID"
 class "UnstructuredGridRepresentation" <<work-product-component>>
 "GenericProperty" --> "1" "UnstructuredGridRepresentation" : "PropertyTopologyID"
+class "WellLog" <<work-product-component>>
+"GenericProperty" --> "1" "WellLog" : "PropertyTopologyID"
 
 class "Reference Data Relationships" <<reference-data>> {
 "data.FacetIDs[].FacetRoleID" → FacetRole
