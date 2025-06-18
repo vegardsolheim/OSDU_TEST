@@ -34,7 +34,7 @@
     "UnitQuantityID": {
       "type": "string",
       "title": "Unit Quantity ID",
-      "description": "Only populated of the ValueType is \"number\". It holds the UnitQuantity associated with this reference property type. It is a relationship to UnitQuantity record. If `UnitQuantityID` is provided, `PropertyType` is expected to be omitted.",
+      "description": "Only populated if the ValueType is \"number\". It holds the UnitQuantity associated with this reference property type. It is a relationship to UnitQuantity record. If `UnitQuantityID` is provided, `PropertyType` is expected to be omitted.",
       "example": "namespace:reference-data--UnitQuantity:plane%20angle:",
       "x-osdu-existing-standard": "Energistics Unit of Measure V1.0",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitQuantity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
