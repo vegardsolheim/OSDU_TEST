@@ -20950,11 +20950,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:work-product-component--GenericProperty:1\".",
         "Code": "osdu:wks:work-product-component--GenericProperty:1",
         "MinimumKindVersion": "osdu:wks:work-product-component--GenericProperty:1.0.0",
-        "PreferredKindVersion": "osdu:wks:work-product-component--GenericProperty:1.2.0",
-        "MaximumKindVersion": "osdu:wks:work-product-component--GenericProperty:1.2.0",
+        "PreferredKindVersion": "osdu:wks:work-product-component--GenericProperty:1.3.0",
+        "MaximumKindVersion": "osdu:wks:work-product-component--GenericProperty:1.3.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
-        "CommitDate": "2024-11-15T12:51:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 9467bacb.",
+        "CommitDate": "2025-06-11T10:21:51+00:00"
       }
     },
     {

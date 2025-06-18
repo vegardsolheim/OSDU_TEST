@@ -189,6 +189,7 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 | Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | IndexableElementID | one |  |
 | Referred to by | [GenericProperty.1.1.0](../work-product-component/GenericProperty.1.1.0.md) | IndexableElementID | one |  |
 | Referred to by | [GenericProperty.1.2.0](../work-product-component/GenericProperty.1.2.0.md) | IndexableElementID | one |  |
+| Referred to by | [GenericProperty.1.3.0](../work-product-component/GenericProperty.1.3.0.md) | IndexableElementID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | IndexableElementID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | NestedIndexableElementID | one |  |
 | Referred to by | [SubRepresentation.1.1.0](../work-product-component/SubRepresentation.1.1.0.md) | IndexableElementID | one |  |

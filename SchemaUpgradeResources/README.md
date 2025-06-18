@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 439 configurations defined.
+There are 440 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -300,6 +300,7 @@ There are 439 configurations defined.
 |[osdu:wks:work-product-component--GenericImage:1.2.0](work-product-component/GenericImage.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericProperty:1.1.0](work-product-component/GenericProperty.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericProperty:1.2.0](work-product-component/GenericProperty.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--GenericProperty:1.3.0](work-product-component/GenericProperty.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--GenericRepresentation:1.2.0](work-product-component/GenericRepresentation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.1.0](work-product-component/GeobodyBoundaryInterpretation.1.1.0.json)|_Default_|

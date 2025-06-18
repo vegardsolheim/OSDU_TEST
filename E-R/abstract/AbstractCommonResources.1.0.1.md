@@ -98,6 +98,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [GasIsotopeComponents.1.0.0](../reference-data/GasIsotopeComponents.1.0.0.md) | allOf | one |  |
 | Included by | [GCMSCompoundsRatios.1.0.0](../reference-data/GCMSCompoundsRatios.1.0.0.md) | allOf | one |  |
 | Included by | [GCMSMSCompounds.1.0.0](../reference-data/GCMSMSCompounds.1.0.0.md) | allOf | one |  |
+| Included by | [GenericProperty.1.3.0](../work-product-component/GenericProperty.1.3.0.md) | allOf | one |  |
 | Included by | [GeoLabelType.1.0.1](../reference-data/GeoLabelType.1.0.1.md) | allOf | one |  |
 | Included by | [IsotopeRatioElements.1.0.0](../reference-data/IsotopeRatioElements.1.0.0.md) | allOf | one |  |
 | Included by | [Minerals.1.0.0](../reference-data/Minerals.1.0.0.md) | allOf | one |  |

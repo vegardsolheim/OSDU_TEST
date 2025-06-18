@@ -339,6 +339,7 @@ A single logical dataset containing seismic samples.
 | Referred to by | [FaultSystem.1.3.0](FaultSystem.1.3.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [FaultSystem.1.4.0](FaultSystem.1.4.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [FaultSystem.1.4.1](FaultSystem.1.4.1.md) | SeismicTraceDataIDs[] | many (as array) | Deprecated |
+| Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [SeismicFault.1.0.0](SeismicFault.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.1.0](SeismicFault.1.1.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.2.0](SeismicFault.1.2.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
