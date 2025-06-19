@@ -36,6 +36,7 @@ BHARun  →  VerticalMeasurement.VerticalMeasurementTypeID
 BlowoutPreventer  →  VerticalMeasurement.VerticalMeasurementTypeID
 CementJob  →  VerticalMeasurement.VerticalMeasurementTypeID
 Coring  →  VerticalMeasurement.VerticalMeasurementTypeID
+DistributedFibreOpticSystem  →  VerticalMeasurement.VerticalMeasurementTypeID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementTypeID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementTypeID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementTypeID

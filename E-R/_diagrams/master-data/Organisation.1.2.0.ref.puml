@@ -55,6 +55,10 @@ BusinessDecision  →  DecisionOwners[].OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
+DistributedFibreOpticSystem  →  CurrentOperatorID
+DistributedFibreOpticSystem  →  DataSourceOrganisationID
+DistributedFibreOpticSystem  →  FacilityOperators[].FacilityOperatorOrganisationID
+DistributedFibreOpticSystem  →  InitialOperatorID
 GenericFacility  →  CurrentOperatorID
 GenericFacility  →  DataSourceOrganisationID
 GenericFacility  →  FacilityOperators[].FacilityOperatorOrganisationID
@@ -136,6 +140,9 @@ SourceOrganisationID
 }
 class "Coring" <<master-data>> {
 ServiceCompanyID
+}
+class "DistributedFibreOpticSystem" <<master-data>> {
+ManufacturerID
 }
 class "FluidsProgram" <<master-data>> {
 FluidsSupplierID

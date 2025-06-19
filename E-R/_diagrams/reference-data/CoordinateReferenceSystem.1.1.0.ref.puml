@@ -42,6 +42,7 @@ BHARun  →  VerticalMeasurement.VerticalCRSID
 BlowoutPreventer  →  VerticalMeasurement.VerticalCRSID
 CementJob  →  VerticalMeasurement.VerticalCRSID
 Coring  →  VerticalMeasurement.VerticalCRSID
+DistributedFibreOpticSystem  →  VerticalMeasurement.VerticalCRSID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalCRSID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
 HoleSection  →  VerticalMeasurement.VerticalCRSID

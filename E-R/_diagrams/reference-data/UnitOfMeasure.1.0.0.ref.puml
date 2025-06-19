@@ -51,6 +51,7 @@ WellboreMarkerSet  →  MarkerProperties.Columns[].UnitOfMeasureID
 WellboreMarkerSet  →  MarkerProperties.KeyColumns[].UnitOfMeasureID
 }
 abstract "AbstractFacility" <<abstract>> {
+DistributedFibreOpticSystem  →  FacilitySpecifications[].UnitOfMeasureID
 GenericFacility  →  FacilitySpecifications[].UnitOfMeasureID
 IsolatedInterval  →  FacilitySpecifications[].UnitOfMeasureID
 Rig  →  FacilitySpecifications[].UnitOfMeasureID
@@ -64,6 +65,7 @@ BHARun  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 BlowoutPreventer  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 CementJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+DistributedFibreOpticSystem  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID

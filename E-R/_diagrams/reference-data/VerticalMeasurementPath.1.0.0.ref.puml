@@ -36,6 +36,7 @@ BHARun  →  VerticalMeasurement.VerticalMeasurementPathID
 BlowoutPreventer  →  VerticalMeasurement.VerticalMeasurementPathID
 CementJob  →  VerticalMeasurement.VerticalMeasurementPathID
 Coring  →  VerticalMeasurement.VerticalMeasurementPathID
+DistributedFibreOpticSystem  →  VerticalMeasurement.VerticalMeasurementPathID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementPathID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementPathID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementPathID

@@ -32,6 +32,7 @@ class "ParameterType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacility" <<abstract>> {
+DistributedFibreOpticSystem  →  FacilitySpecifications[].ParameterTypeID
 GenericFacility  →  FacilitySpecifications[].ParameterTypeID
 IsolatedInterval  →  FacilitySpecifications[].ParameterTypeID
 Rig  →  FacilitySpecifications[].ParameterTypeID

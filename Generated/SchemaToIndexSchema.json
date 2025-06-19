@@ -103,6 +103,7 @@
   "osdu:wks:master-data--Coring:1.0.0": "osdu:wks:master-data--Coring:1.1.1",
   "osdu:wks:master-data--Coring:1.1.0": "osdu:wks:master-data--Coring:1.1.1",
   "osdu:wks:master-data--Coring:1.1.1": "osdu:wks:master-data--Coring:1.1.1",
+  "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",
   "osdu:wks:master-data--EvaluationPlan:1.0.0": "osdu:wks:master-data--EvaluationPlan:1.1.0",
   "osdu:wks:master-data--EvaluationPlan:1.1.0": "osdu:wks:master-data--EvaluationPlan:1.1.0",
   "osdu:wks:master-data--Field:1.0.0": "osdu:wks:master-data--Field:1.1.0",

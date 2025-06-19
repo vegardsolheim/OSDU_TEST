@@ -212,6 +212,15 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# TubularUmbilical.2.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [DistributedFibreOpticSystem.1.0.0](DistributedFibreOpticSystem.1.0.0.md) | TubularUmbilicalID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # TubularUmbilical.2.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

@@ -36,6 +36,7 @@ BHARun  →  VerticalMeasurement.VerticalReferenceEntityID
 BlowoutPreventer  →  VerticalMeasurement.VerticalReferenceEntityID
 CementJob  →  VerticalMeasurement.VerticalReferenceEntityID
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
+DistributedFibreOpticSystem  →  VerticalMeasurement.VerticalReferenceEntityID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
 HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID

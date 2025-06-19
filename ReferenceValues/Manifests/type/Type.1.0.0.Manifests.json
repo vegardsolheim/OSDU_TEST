@@ -3609,6 +3609,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:DistributedFibreOpticSystem",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DistributedFibreOpticSystem",
+        "Description": "A Distributed Fibre Optic System is a\u2026. \nThis is object is modelled as a master-data facility",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DistributedFibreOpticSystem.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DistributedFibreOpticSystem.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DistributedFibreOpticSystem.1",
+        "Description": "A Distributed Fibre Optic System is a\u2026. \nThis is object is modelled as a master-data facility",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DistributedFibreOpticSystem.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:EvaluationPlan",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

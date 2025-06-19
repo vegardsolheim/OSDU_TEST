@@ -36,6 +36,7 @@ BHARun  →  VerticalMeasurement.WellboreTVDTrajectoryID
 BlowoutPreventer  →  VerticalMeasurement.WellboreTVDTrajectoryID
 CementJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
 Coring  →  VerticalMeasurement.WellboreTVDTrajectoryID
+DistributedFibreOpticSystem  →  VerticalMeasurement.WellboreTVDTrajectoryID
 FormationIntegrityTest  →  VerticalMeasurement.WellboreTVDTrajectoryID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID
 HoleSection  →  VerticalMeasurement.WellboreTVDTrajectoryID

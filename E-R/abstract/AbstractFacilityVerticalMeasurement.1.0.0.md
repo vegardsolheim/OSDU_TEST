@@ -83,6 +83,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [Coring.1.1.1](../master-data/Coring.1.1.1.md) | VerticalMeasurement | one | Deprecated |
+| Included by | [DistributedFibreOpticSystem.1.0.0](../master-data/DistributedFibreOpticSystem.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | VerticalMeasurement | one |  |
