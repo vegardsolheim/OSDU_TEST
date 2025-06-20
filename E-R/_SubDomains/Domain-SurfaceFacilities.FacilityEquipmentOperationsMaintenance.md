@@ -13,6 +13,7 @@
 ## Types Consumed by the "Facility & Equipment Operations & Maintenance" Data Domain
 
 * **master-data--CollaborationProject** &mdash; [osdu:wks:master-data--CollaborationProject:1.0.0](../master-data/CollaborationProject.1.0.0.md)<br>_The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._
+* **master-data--DistributedFibreOpticSystem** &mdash; [osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0](../master-data/DistributedFibreOpticSystem.1.0.0.md)<br>_A Distributed Fibre Optic System is a…. This is object is modelled as a master-data facility_
 * **master-data--RigUtilization** &mdash; [osdu:wks:master-data--RigUtilization:1.1.0](../master-data/RigUtilization.1.1.0.md)<br>_The utilization of a rig during the drilling phase of a section_
 * **master-data--Risk** &mdash; [osdu:wks:master-data--Risk:1.2.0](../master-data/Risk.1.2.0.md)<br>_The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._
 * **master-data--Well** &mdash; [osdu:wks:master-data--Well:1.4.0](../master-data/Well.1.4.0.md)<br>_The origin of a set of wellbores._

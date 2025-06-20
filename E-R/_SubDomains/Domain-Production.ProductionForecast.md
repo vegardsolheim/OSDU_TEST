@@ -13,6 +13,7 @@
 ## Types Consumed by the "Production Forecast" Data Domain
 
 * **master-data--CollaborationProject** &mdash; [osdu:wks:master-data--CollaborationProject:1.0.0](../master-data/CollaborationProject.1.0.0.md)<br>_The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._
+* **master-data--DistributedFibreOpticSystem** &mdash; [osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0](../master-data/DistributedFibreOpticSystem.1.0.0.md)<br>_A Distributed Fibre Optic System is a…. This is object is modelled as a master-data facility_
 * **master-data--GeoPoliticalEntity** &mdash; [osdu:wks:master-data--GeoPoliticalEntity:1.1.0](../master-data/GeoPoliticalEntity.1.1.0.md)<br>_A named geographical area which is defined and administered by an official entity._
 * **master-data--IsolatedInterval** &mdash; [osdu:wks:master-data--IsolatedInterval:1.2.0](../master-data/IsolatedInterval.1.2.0.md)<br>_A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
 * **master-data--Organisation** &mdash; [osdu:wks:master-data--Organisation:1.2.0](../master-data/Organisation.1.2.0.md)<br>_A legal or administrative body, institution, or company, or any of its divisions._

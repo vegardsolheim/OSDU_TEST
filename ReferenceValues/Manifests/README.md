@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-06-11T10:21:51+00:00 UTC**
+**Youngest commit date for all manifests: 2025-06-20T08:05:56+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -330,7 +330,7 @@ There are some interdependencies between different reference value types, which 
 |QuantitativeAccuracyBand:1.0.0|OPEN|-|37|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band)|&rarr; [QuantitativeAccuracyBand.1.json](reference-data/OPEN/QuantitativeAccuracyBand.1.json) [316]|<tt>2023&#8209;11&#8209;09T16:21:37</tt>|
 |QuantityMethod:1.0.1|OPEN|-|9|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantification_Method)|&rarr; [QuantityMethod.1.json](reference-data/OPEN/QuantityMethod.1.json) [317]|<tt>2025&#8209;05&#8209;02T18:51:19</tt>|
 |ReasonTripType:1.0.0|OPEN|Published|20|`56f7c736`|Committed|&rarr; [ReasonTripType.1.xlsx](../Published/ReasonTripType.1.xlsx)|&rarr; [ReasonTripType.1.json](reference-data/OPEN/ReasonTripType.1.json) [318]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
-|ReferenceValueUpgradeLookUp:2.0.0|LOCAL|Authoring|59|`68db7fb4`|Committed|&rarr; [ReferenceValueUpgradeLookUp.2.xlsx](../Authoring/ReferenceValueUpgradeLookUp.2.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.2.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json) [530]|<tt>2025&#8209;06&#8209;11T10:03:08</tt>|
+|ReferenceValueUpgradeLookUp:2.0.0|LOCAL|Authoring|59|`efe108fc`|Committed|&rarr; [ReferenceValueUpgradeLookUp.2.xlsx](../Authoring/ReferenceValueUpgradeLookUp.2.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.2.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json) [530]|<tt>2025&#8209;06&#8209;20T08:05:56</tt>|
 |ReportingPeriod:1.0.1|OPEN|-|23|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reporting_Period_Type)|&rarr; [ReportingPeriod.1.json](reference-data/OPEN/ReportingPeriod.1.json) [319]|<tt>2025&#8209;03&#8209;03T21:33:08</tt>|
 |RepresentationRole:1.0.0|OPEN|Published|12|`56f7c736`|Committed|&rarr; [RepresentationRole.1.xlsx](../Published/RepresentationRole.1.xlsx)|&rarr; [RepresentationRole.1.json](reference-data/OPEN/RepresentationRole.1.json) [320]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |RepresentationType:1.0.0|OPEN|Published|11|`56f7c736`|Committed|&rarr; [RepresentationType.1.xlsx](../Published/RepresentationType.1.xlsx)|&rarr; [RepresentationType.1.json](reference-data/OPEN/RepresentationType.1.json) [321]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|

@@ -20,6 +20,25 @@ This is object is modelled as a master-data facility
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--DistributedFibreOpticSystem
+
+* Governing Domain: &rarr; [Well](../_SubDomains/Domain-Well.md)
+* Consuming Domains:
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+  * &rarr; [Subsurface Geophysics](../_SubDomains/Domain-Subsurface.Geophysics.md)
+  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+  * &rarr; [SurfaceFacilities Facility](../_SubDomains/Domain-SurfaceFacilities.Facility.md)
+  * &rarr; [SurfaceFacilities ProcessEquipment](../_SubDomains/Domain-SurfaceFacilities.ProcessEquipment.md)
+  * &rarr; [SurfaceFacilities FacilityEquipmentOperationsMaintenance](../_SubDomains/Domain-SurfaceFacilities.FacilityEquipmentOperationsMaintenance.md)
+  * &rarr; [Production ProductionAccounting](../_SubDomains/Domain-Production.ProductionAccounting.md)
+  * &rarr; [Production ProductionOptimization](../_SubDomains/Domain-Production.ProductionOptimization.md)
+  * &rarr; [Production ProductionForecast](../_SubDomains/Domain-Production.ProductionForecast.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams DistributedFibreOpticSystem
 
 

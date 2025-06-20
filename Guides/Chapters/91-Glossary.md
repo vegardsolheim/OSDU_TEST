@@ -831,6 +831,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Disposition Type**<br>
   (OSDU entity type **DispositionType** in group-type reference-data) Description: _The result of a stage of movement, or use, of a product within the value stream of a well or facility._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DispositionType](../../E-R/reference-data/DispositionType.1.0.1.md)
+<a name="Distributed-Fibre-Optic-System"></a>
+* **Distributed Fibre Optic System**<br>
+  (OSDU entity type **DistributedFibreOpticSystem** in group-type master-data) Description: _A Distributed Fibre Optic System is a…. <br>
+  This is object is modelled as a master-data facility_<br>
+    &rarr; _OSDU types/schemas:_ [master-data--DistributedFibreOpticSystem](../../E-R/master-data/DistributedFibreOpticSystem.1.0.0.md)
 <a name="District"></a>
 * **District**<br>
   (GeoPoliticalEntityType) Area governed by a District-like related system. District is represented as GeoPoliticalEntityType in OSDU.<br>

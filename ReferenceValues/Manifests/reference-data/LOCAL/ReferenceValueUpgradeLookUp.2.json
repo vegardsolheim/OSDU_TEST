@@ -1683,8 +1683,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 68db7fb4.",
-        "CommitDate": "2025-06-11T10:03:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -2507,6 +2507,14 @@
             }
           ],
           "osdu:wks:master-data--Coring:1.1.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -5895,8 +5903,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 68db7fb4.",
-        "CommitDate": "2025-06-11T10:03:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -6532,6 +6540,14 @@
             }
           ],
           "osdu:wks:master-data--Coring:1.1.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -9928,8 +9944,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 68db7fb4.",
-        "CommitDate": "2025-06-11T10:03:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -10310,6 +10326,14 @@
             }
           ],
           "osdu:wks:master-data--Coring:1.1.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -13698,8 +13722,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 68db7fb4.",
-        "CommitDate": "2025-06-11T10:03:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -14298,6 +14322,14 @@
             }
           ],
           "osdu:wks:master-data--Coring:1.1.1": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -19586,8 +19618,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 68db7fb4.",
-        "CommitDate": "2025-06-11T10:03:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -20740,6 +20772,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--EvaluationPlan:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -29189,8 +29229,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 68db7fb4.",
-        "CommitDate": "2025-06-11T10:03:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -30067,6 +30107,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--EvaluationPlan:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -38516,8 +38564,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 68db7fb4.",
-        "CommitDate": "2025-06-11T10:03:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -39385,6 +39433,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--EvaluationPlan:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -47834,8 +47890,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 68db7fb4.",
-        "CommitDate": "2025-06-11T10:03:08+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -50173,6 +50229,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -51044,8 +51108,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2a87e520.",
-        "CommitDate": "2025-04-09T12:06:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {
@@ -51183,6 +51247,14 @@
             }
           ],
           "osdu:wks:master-data--Coring:1.1.1": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeIDs": [
@@ -52285,8 +52357,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2a87e520.",
-        "CommitDate": "2025-04-09T12:06:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA efe108fc.",
+        "CommitDate": "2025-06-20T08:05:56+00:00"
       }
     },
     {

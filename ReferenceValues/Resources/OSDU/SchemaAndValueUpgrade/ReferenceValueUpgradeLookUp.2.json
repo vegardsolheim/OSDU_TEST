@@ -2287,6 +2287,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--EvaluationPlan:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6272,6 +6280,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--EvaluationPlan:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -10021,6 +10037,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -13965,6 +13989,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.1": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -20348,6 +20380,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -29660,6 +29700,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--EvaluationPlan:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -38949,6 +38997,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -49380,6 +49436,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -50368,6 +50432,14 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.1": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeIDs": [
