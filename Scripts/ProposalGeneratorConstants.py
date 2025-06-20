@@ -1,7 +1,11 @@
 class ProposalGeneratorConstants(object):
     DEFAULT_SHEET = '1.0.0'
+
+    # UPDATE THIS LINE: Add 'Schema Namespace' to the HDR_NAMES list
     HDR_NAMES = ['Version', 'Object Name', 'Title', 'Description', 'Group Type',
-                 'Governance Model', 'Governance Authorities', 'Supported File Formats', 'Superseding Kind']
+                 'Governance Model', 'Governance Authorities', 'Supported File Formats',
+                 'Superseding Kind', 'Schema Namespace']  # <-- ADD 'Schema Namespace' HERE
+
     HDR_ROW = 1
     HDR_VER = HDR_NAMES[0]
     HDR_NAM = HDR_NAMES[1]
@@ -12,6 +16,9 @@ class ProposalGeneratorConstants(object):
     HDR_AUT = HDR_NAMES[6]
     HDR_SFT = HDR_NAMES[7]
     HDR_SSK = HDR_NAMES[8]
+    HDR_SCH_NS = HDR_NAMES[9]  # <-- ADD THIS NEW LINE
+
+    # ... rest of your existing code stays the same ...
     REC_NAMES = ['Name', 'Title', 'Description', 'Type', 'Format', 'Frame of Reference', 'Constant', 'Example',
                  'Authority', 'Publication', 'Revision', 'Referenced Object', 'RO Version', 'RO Group Type',
                  'Existing Standard', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'Action', 'State',
@@ -38,6 +45,7 @@ class ProposalGeneratorConstants(object):
     REC_ACT = REC_NAMES[18]
     REC_STS = REC_NAMES[19]
     REC_ACM = REC_NAMES[20]
+
     ABSTRACTIONS = ['abstract/AbstractFacility.', 'abstract/AbstractProject.', 'abstract/AbstractWorkProductComponent.',
                     'abstract/AbstractWPCGroupType.', 'abstract/AbstractWPCActivity.', 'abstract/AbstractMaster.',
                     'abstract/AbstractReferenceType.', 'abstract/AbstractCommonResources.']

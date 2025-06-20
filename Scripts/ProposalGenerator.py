@@ -530,7 +530,8 @@ class ProposalGenerator(object):
             Pgc.HDR_TIT: en,
             Pgc.HDR_DSC: description,
             Pgc.HDR_GTY: group_type,
-            Pgc.HDR_SSK: ''
+            Pgc.HDR_SSK: '',
+            Pgc.HDR_SCH_NS: Constants.DEFAULT_SCHEMA_NAMESPACE
         }
 
         if group_type == 'reference-data':
@@ -548,12 +549,20 @@ class ProposalGenerator(object):
         default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
         side_car = self.generated.get(Constants.X_SIDE_CAR)
+
+        # Extract namespace from existing kind or use default
+        if kind != default_kind:
+            existing_namespace = kind.split(':')[0]
+        else:
+            existing_namespace = Constants.DEFAULT_SCHEMA_NAMESPACE
+
         result = {Pgc.HDR_VER: self.__get_sem_version_number(kind),
                   Pgc.HDR_TIT: self.generated.get(Constants.TITLE, title),
                   Pgc.HDR_DSC: self.generated.get(Constants.DESCRIPTION, 'No Description'),
                   Pgc.HDR_GOV: self.generated.get(Constants.X_GOVERNANCE_MODEL, ''),
                   Pgc.HDR_AUT: self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, ''),
-                  Pgc.HDR_SFT: '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))}
+                  Pgc.HDR_SFT: '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, [])),
+                  Pgc.HDR_SCH_NS: existing_namespace}
         if kind == default_kind:
             result[Pgc.HDR_GTY] = self.folder
             result[Pgc.HDR_NAM] = result[Pgc.HDR_TIT]
@@ -746,7 +755,13 @@ class ProposalGenerator(object):
                         elif result[col] != cell.value:
                             print('Overridden value?')
             else:
+                # Set default namespace if not specified
+                if Pgc.HDR_SCH_NS not in result:
+                    result[Pgc.HDR_SCH_NS] = Constants.DEFAULT_SCHEMA_NAMESPACE
                 return result
+        # Set default namespace if not specified
+        if Pgc.HDR_SCH_NS not in result:
+            result[Pgc.HDR_SCH_NS] = Constants.DEFAULT_SCHEMA_NAMESPACE
         return result
 
     def __extract_properties_from_sheet(self, sheet: Worksheet) -> Tuple[dict, list, bool]:

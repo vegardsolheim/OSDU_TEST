@@ -223,6 +223,7 @@ class Constants(object):
     OSDU_WKS = f'{MANIFEST_NAMESPACE}:{WKS}:'
     MANIFEST_SRN_NAMESPACE = '{{NAMESPACE}}'  # same as in reference-values repository (ManifestGenerator.py)
     DEFAULT_AUTHORITY = ['OSDU']
+    DEFAULT_SCHEMA_NAMESPACE = 'osdu'
     DEFAULT_SRN_NAMESPACE = 'namespace'
     DEFAULT_KIND_AUTHORITY = 'osdu'
     SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'  # exception, acting as a pseudo kind
@@ -726,3 +727,15 @@ class Constants(object):
     def camel_case_split_title(text: str) -> str:
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
         return words.title()
+@staticmethod
+def get_kind_authority(namespace=None):
+    """Get the kind authority with configurable namespace"""
+    if namespace and namespace.strip():
+        return namespace.strip().lower()
+    return Constants.DEFAULT_SCHEMA_NAMESPACE
+
+@staticmethod
+def make_configurable_kind(namespace, group_type, entity_type, major, minor, patch):
+    """Create a kind with configurable namespace"""
+    authority = Constants.get_kind_authority(namespace)
+    return f'{authority}:wks:{group_type}--{entity_type}:{major}.{minor}.{patch}'
