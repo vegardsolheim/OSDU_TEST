@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 44
+Total number of schemas in this group-type: 45
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -68,6 +68,7 @@ Total number of schemas in this group-type: 44
 * [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
 * [AbstractReferencePropertyType.1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
 * [AbstractReferencePropertyType.1.2.0](abstract/AbstractReferencePropertyType.1.2.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
+* [AbstractReferencePropertyType.1.2.1](abstract/AbstractReferencePropertyType.1.2.1.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
 * [AbstractReferenceValueUpgrade.1.0.0](abstract/AbstractReferenceValueUpgrade.1.0.0.md) &mdash; _Schema for reference-value upgrade usages and value look-up tables._
 * [AbstractSampleProperties.1.0.0](abstract/AbstractSampleProperties.1.0.0.md) &mdash; _Enter a meaningful description for AbstractSampleProperties._
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md) &mdash; _A geographic object which can be described by a set of points._
@@ -371,7 +372,7 @@ Total number of schemas in this group-type: 92
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 190
+Total number of schemas in this group-type: 191
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -413,6 +414,7 @@ Total number of schemas in this group-type: 190
 * [GenericImage.1.1.0](work-product-component/GenericImage.1.1.0.md) &mdash; _A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types._
 * [GenericProperty.1.0.0](work-product-component/GenericProperty.1.0.0.md) &mdash; _The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement)._
 * [GenericProperty.1.1.0](work-product-component/GenericProperty.1.1.0.md) &mdash; _The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement)._
+* [GenericProperty.1.2.0](work-product-component/GenericProperty.1.2.0.md) &mdash; _The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement)._
 * [GenericRepresentation.1.0.0](work-product-component/GenericRepresentation.1.0.0.md) &mdash; _1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc._
 * [GenericRepresentation.1.1.0](work-product-component/GenericRepresentation.1.1.0.md) &mdash; _1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc._
 * [GeobodyBoundaryInterpretation.1.0.0](work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) &mdash; _Geologic information associated to geobody boundary-related objects  (marker, seismic picks, modeled objects like triangulated surface)_

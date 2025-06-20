@@ -12,6 +12,7 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [PreferredSchemaVersion.1.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx)
+* **Migration Guide (M25.7)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M25.7/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M25.6)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M25.6/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M25.5)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M25.4)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M25.4/reference-data--PreferredSchemaVersion.1.0.0.md)

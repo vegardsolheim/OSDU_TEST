@@ -269,6 +269,7 @@
 | Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [SealedSurfaceFramework.1.0.0](SealedSurfaceFramework.1.0.0.md) | GenericRepresentationIDs[] | many (as array) |  |
 | Referred to by | [SealedSurfaceFramework.1.1.0](SealedSurfaceFramework.1.1.0.md) | GenericRepresentationIDs[] | many (as array) |  |
 | Referred to by | [SealedSurfaceFramework.1.2.0](SealedSurfaceFramework.1.2.0.md) | GenericRepresentationIDs[] | many (as array) |  |

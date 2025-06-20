@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 802-biostratigraphy-wpc-generation</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2025-04-11T13:10:38+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
-|Commit SHA|f95579ecb3db34ad42020ea528c6c9723bb0cdf9|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2025-04-11T13:10:38+00:00|2025-06-05T08:04:15+00:00|
+|Last changed by|Chris Hough|Chris Hough|
+|Commit SHA|f95579ecb3db34ad42020ea528c6c9723bb0cdf9|8a299a40ae714dbc2710a2b9c63adcfdc4dec6b0|
 
 
 # `abstract` Schemas

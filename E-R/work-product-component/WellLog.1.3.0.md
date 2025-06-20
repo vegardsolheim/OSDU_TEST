@@ -325,6 +325,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [Coring.1.1.1](../master-data/Coring.1.1.1.md) | PreferredDepthShiftsID | one | Deprecated |
+| Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | ReferenceLogID | one |  |
 | Referred to by | [PerforationJob.1.1.0](../master-data/PerforationJob.1.1.0.md) | ReferenceLogID | one |  |
 | Referred to by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | ReferenceLogID | one |  |

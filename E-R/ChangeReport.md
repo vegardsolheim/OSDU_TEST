@@ -2452,4 +2452,14 @@ Detailed report of changes _after_ [2025-04-11](./_ChangeReports/ChangeReport-20
        1. Added new [BiostratigraphicStudy.1.0.0](../E-R/work-product-component/BiostratigraphicStudy.1.0.0.md) WPC schema, along with [BiostratigraphicInterpretationType](../E-R/reference-data/BiostratigraphicInterpretationType.1.0.0.md) and [BiostratigraphicDiscipline](../E-R/reference-data/BiostratigraphicDiscipline.1.0.0.md) reference value lists
 2. **Generic**
    1.  **Documents**<BR>
-       1. Updated DocumentTaxonomy reference values to include additional GEOPHYSICS domain document types required by the revised [SeismicAcquisitionDocuments.2.0.0](../E-R/work-product-component/SeismicAcquisitionDocuments.2.0.0.md) schema 
+       1. Updated DocumentTaxonomy reference values to include additional GEOPHYSICS domain document types required by the revised [SeismicAcquisitionDocuments.2.0.0](../E-R/work-product-component/SeismicAcquisitionDocuments.2.0.0.md) schema
+
+
+# Milestone M25.7 Tag v0.28.7
+
+Detailed report of changes _after_ [2025-06-09](./_ChangeReports/ChangeReport-2025-06-09.md).
+
+1. **Subsurface**
+   1. **Reservoir**
+      1. [GenericProperty](../E-R/work-product-component/GenericProperty.1.3.0.md) is updated to the new semantic version **1.3.0**. This update extends the typed `PropertyTopologyID` relationships to include both `SeismicTraceData`, to accommodate **geophysical-related properties** and `WellLog`, to accommodate potential and future use and integration of a Well log within the GenericProperty and RESQML knowledge hierarchy. Refer to the [Earth Modelling Guide](../Guides/Chapters/13-EarthModelling.md) for detailed information. The updated `GenericProperty` work product component also inherits an updated relationship to [AbstractReferencePropertyType.1.2.2](../E-R/abstract/AbstractReferencePropertyType.1.2.2.md).   
+      2. Updated [AbstractReferencePropertyType.1.2.2](../E-R/abstract/AbstractReferencePropertyType.1.2.2.md) property descriptions, adding  additional clarity for both the `QualityType` and `PropertyType` property types and fixing a typo, resulting in a patch update. 

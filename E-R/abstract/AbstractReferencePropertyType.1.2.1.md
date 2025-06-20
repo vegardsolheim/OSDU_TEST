@@ -9,6 +9,8 @@ The purpose of this schema is best understood in the context of a columnar datas
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferencePropertyType:1.2.1`
 * Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
+* **Superseded by** &rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.2`](AbstractReferencePropertyType.1.2.2.md)
+* **Migration Guide (M25.7)** [`osdu:wks:AbstractReferencePropertyType:1.2.1` &rarr; `osdu:wks:AbstractReferencePropertyType:1.2.2`](../../Guides/MigrationGuides/M25.7/abstract--AbstractReferencePropertyType.1.2.1.md)
 * **Migration Guide (M25.5)** [`osdu:wks:AbstractReferencePropertyType:1.2.0` &rarr; `osdu:wks:AbstractReferencePropertyType:1.2.1`](../../Guides/MigrationGuides/M25.5/abstract--AbstractReferencePropertyType.1.2.0.md)
 * Link to &rarr; Proposal workbook [AbstractReferencePropertyType.1.2.1.xlsx](../../Proposals/abstract/AbstractReferencePropertyType.1.2.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferencePropertyType.1.2.1.json](../../Authoring/abstract/AbstractReferencePropertyType.1.2.1.json)
