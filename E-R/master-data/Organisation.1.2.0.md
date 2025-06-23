@@ -264,6 +264,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Coring.1.1.0](Coring.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Coring.1.1.1](Coring.1.1.1.md) | ServiceCompanyID | one | Deprecated |
+| Referred to by | [DrillholeSurvey.1.0.0](../work-product-component/DrillholeSurvey.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | TestedByID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | FluidsSupplierID | one |  |

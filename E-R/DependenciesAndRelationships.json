@@ -12651,7 +12651,7 @@
     "entity_name": "DrillholeCollar",
     "group": "master-data",
     "inherited_from": [],
-    "kind": "osdu:wks:master-data--DrillholeCollar:1.0.0",
+    "kind": "mining:wks:master-data--DrillholeCollar:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -12712,7 +12712,7 @@
     "entity_name": "DrillholePlanningDrillholeCollar",
     "group": "master-data",
     "inherited_from": [],
-    "kind": "osdu:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0",
+    "kind": "mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -51692,7 +51692,7 @@
         "name": "WorkProductComponent"
       }
     ],
-    "kind": "osdu:wks:work-product-component--DrillholeLithology:1.0.0",
+    "kind": "mining:wks:work-product-component--DrillholeLithology:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -51739,7 +51739,7 @@
         "name": "WorkProductComponent"
       }
     ],
-    "kind": "osdu:wks:work-product-component--DrillholeSurvey:1.0.0",
+    "kind": "mining:wks:work-product-component--DrillholeSurvey:1.0.0",
     "relations": [
       {
         "cardinality": "1",

@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--DrillholeSurvey:5da8d2aa-e3b8-5528-8073-ade2c525cde6",
-  "kind": "osdu:wks:work-product-component--DrillholeSurvey:1.0.0",
+  "kind": "mining:wks:work-product-component--DrillholeSurvey:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

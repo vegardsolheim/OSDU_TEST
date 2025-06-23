@@ -121,6 +121,12 @@ All Entities including AbstractWPCGroupType  →  NameAliases[].DefinitionOrgani
 All Entities including AbstractWPCGroupType  →  TechnicalAssurances[].Reviewers[].OrganisationID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DrillholeSurvey" <<work-product-component>> {
+ServiceCompanyID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "Agreement" <<master-data>> {
@@ -213,9 +219,6 @@ CementStages[].CementingFluid[].FluidSupplier
 CementStages[].PlugManufacturer
 ContractorID
 }
-class "DrillholeSurvey" <<work-product-component>> {
-ServiceCompanyID
-}
 class "FlowTest" <<work-product-component>> {
 TestedByID
 }
@@ -274,6 +277,7 @@ ServiceCompanyID
 }
 }
 "Abstract" -->  "Organisation"
+"WorkProductComponent" -->  "Organisation"
 "MasterData" -->  "Organisation"
 "WorkProductComponent" -->  "Organisation"
 abstract "AbstractCommonResources" <<Abstraction>>

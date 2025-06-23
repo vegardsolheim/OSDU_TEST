@@ -158,6 +158,12 @@ All Entities including AbstractWorkProductComponent  →  SpatialArea.AsIngested
 All Entities including AbstractWorkProductComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DrillholeSurvey" <<work-product-component>> {
+AvailableTrajectoryStationProperties[].StationPropertyUnitID
+}
+}
 package "content Entities" as Content <<frame>>
 {
 class "SeismicHistogram" <<content>> {
@@ -269,9 +275,6 @@ Configurations[].PreferredUnitIDs[]
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "DrillholeSurvey" <<work-product-component>> {
-AvailableTrajectoryStationProperties[].StationPropertyUnitID
-}
 class "FaultSystem" <<work-product-component>> {
 Faults[].FaultHeaveNumberUOM
 Faults[].FaultNetSlipNumberUOM
@@ -320,6 +323,7 @@ AvailableTrajectoryStationProperties[].StationPropertyUnitID
 }
 }
 "Abstract" -->  "UnitOfMeasure"
+"WorkProductComponent" -->  "UnitOfMeasure"
 "Content" -->  "UnitOfMeasure"
 "MasterData" -->  "UnitOfMeasure"
 "ReferenceData" -->  "UnitOfMeasure"

@@ -1,4 +1,8 @@
 {
+  "mining:wks:master-data--DrillholeCollar:1.0.0": "DEVELOPMENT",
+  "mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0": "DEVELOPMENT",
+  "mining:wks:work-product-component--DrillholeLithology:1.0.0": "DEVELOPMENT",
+  "mining:wks:work-product-component--DrillholeSurvey:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractAccessControlList:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractActivityParameter:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractActivityParameter:1.1.0": "PUBLISHED",

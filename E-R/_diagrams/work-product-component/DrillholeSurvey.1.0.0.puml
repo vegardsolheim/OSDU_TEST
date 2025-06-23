@@ -27,6 +27,8 @@ skinparam class {
 package "DrillholeSurvey Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>DrillholeSurvey</size>" as DrillholeSurvey <<work-product-component>>
+class "DrillholeCollar" <<master-data>>
+"DrillholeSurvey" --> "1" "DrillholeCollar" : "DrillholeCollarID"
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "LineageAssertions[]" <<nested array>>
 "DrillholeSurvey" *-- "*" "LineageAssertions[]"
@@ -40,8 +42,6 @@ class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "DrillholeSurvey" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
-class "DrillholeCollar" <<master-data>>
-"DrillholeSurvey" --> "1" "DrillholeCollar" : "DrillholeCollarID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
 class "GeoPoliticalEntity" <<master-data>>

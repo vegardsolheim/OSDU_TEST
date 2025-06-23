@@ -27,12 +27,12 @@ skinparam class {
 package "DrillholePlanningDrillholeCollar Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>DrillholePlanningDrillholeCollar</size>" as DrillholePlanningDrillholeCollar <<master-data>>
+class "DrillholeCollar" <<master-data>>
+"DrillholePlanningDrillholeCollar" --> "1" "DrillholeCollar" : "DrillholeCollarID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "DrillholePlanningDrillholeCollar" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
-class "DrillholeCollar" <<master-data>>
-"DrillholePlanningDrillholeCollar" --> "1" "DrillholeCollar" : "DrillholeCollarID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
 class "GeoPoliticalEntity" <<master-data>>

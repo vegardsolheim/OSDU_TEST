@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--DrillholeLithology:23a74ea8-fe75-5cdb-95b3-db0f03f6e993",
-  "kind": "osdu:wks:work-product-component--DrillholeLithology:1.0.0",
+  "kind": "mining:wks:work-product-component--DrillholeLithology:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

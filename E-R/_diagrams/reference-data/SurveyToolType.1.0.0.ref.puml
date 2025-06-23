@@ -29,6 +29,12 @@ package "SurveyToolType Referenced-by View" <<rectangle>>
 class "<size:16>SurveyToolType</size>" as SurveyToolType <<reference-data>>
 left to right direction
 class "SurveyToolType" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DrillholeSurvey" <<work-product-component>> {
+SurveyToolTypeID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "SurveyProgram" <<master-data>> {
@@ -37,13 +43,11 @@ SurveySections[].SurveyToolTypeID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "DrillholeSurvey" <<work-product-component>> {
-SurveyToolTypeID
-}
 class "WellboreTrajectory" <<work-product-component>> {
 SurveyToolTypeID
 }
 }
+"WorkProductComponent" -->  "SurveyToolType"
 "MasterData" -->  "SurveyToolType"
 "WorkProductComponent" -->  "SurveyToolType"
 abstract "AbstractCommonResources" <<Abstraction>>

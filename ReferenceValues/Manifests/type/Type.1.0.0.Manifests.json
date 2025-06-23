@@ -3632,7 +3632,7 @@
         "Description": "This is an example drill hole collar schema for the mining industry.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DrillholeCollar.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--DrillholeCollar:1.0.0",
+        "SchemaKind": "mining:wks:master-data--DrillholeCollar:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3664,7 +3664,7 @@
         "Description": "This is an example drill hole collar schema for the mining industry.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DrillholeCollar.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--DrillholeCollar:1.0.0",
+        "SchemaKind": "mining:wks:master-data--DrillholeCollar:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3696,7 +3696,7 @@
         "Description": "A planning or planned drillhole, location, targets, etc",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DrillholePlanningDrillholeCollar.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0",
+        "SchemaKind": "mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3728,7 +3728,7 @@
         "Description": "A planning or planned drillhole, location, targets, etc",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DrillholePlanningDrillholeCollar.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0",
+        "SchemaKind": "mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48541,7 +48541,7 @@
         "Description": "A Proposed Schema for drillhole lithology. Enter a meaningful description for DrillholeLithology.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DrillholeLithology.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--DrillholeLithology:1.0.0",
+        "SchemaKind": "mining:wks:work-product-component--DrillholeLithology:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48573,7 +48573,7 @@
         "Description": "A Proposed Schema for drillhole lithology. Enter a meaningful description for DrillholeLithology.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DrillholeLithology.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--DrillholeLithology:1.0.0",
+        "SchemaKind": "mining:wks:work-product-component--DrillholeLithology:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48605,7 +48605,7 @@
         "Description": "A placeholder schema for a proposed Drillhole Survey for the mining industry",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DrillholeSurvey.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--DrillholeSurvey:1.0.0",
+        "SchemaKind": "mining:wks:work-product-component--DrillholeSurvey:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -48637,7 +48637,7 @@
         "Description": "A placeholder schema for a proposed Drillhole Survey for the mining industry",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DrillholeSurvey.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--DrillholeSurvey:1.0.0",
+        "SchemaKind": "mining:wks:work-product-component--DrillholeSurvey:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

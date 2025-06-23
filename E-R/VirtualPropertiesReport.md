@@ -10,6 +10,22 @@ The tables below list entity types with spatial location information and/or name
 
 [Back to TOC](#TOC)
 
+## master-data
+|Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
+|----|----|----|----|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
+|&rarr; [mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md) |  data.SpatialLocation |  | No name found|
+
+[Back to TOC](#TOC)
+
+## work-product-component
+|Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
+|----|----|----|----|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+
+[Back to TOC](#TOC)
+
 ## dataset
 |Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
 |----|----|----|----|

@@ -1,4 +1,8 @@
 {
+  "mining:wks:master-data--DrillholeCollar:1.0.0": "mining:wks:master-data--DrillholeCollar:1.0.0",
+  "mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0": "mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0",
+  "mining:wks:work-product-component--DrillholeLithology:1.0.0": "mining:wks:work-product-component--DrillholeLithology:1.0.0",
+  "mining:wks:work-product-component--DrillholeSurvey:1.0.0": "mining:wks:work-product-component--DrillholeSurvey:1.0.0",
   "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": "osdu:wks:dataset--ConnectedSource.Generic:1.0.1",
   "osdu:wks:dataset--ConnectedSource.Generic:1.0.1": "osdu:wks:dataset--ConnectedSource.Generic:1.0.1",
   "osdu:wks:dataset--ETPDataspace:1.0.0": "osdu:wks:dataset--ETPDataspace:1.0.1",

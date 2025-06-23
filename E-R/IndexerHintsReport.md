@@ -15,6 +15,60 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 
 [Back to TOC](#TOC)
 
+## Group-Type master-data
+
+|Kind|Cumulative Name|Indexer Hint|Comment|
+|----|----|----|----|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.FacilityOperators[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.FacilityStates[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.FacilityEvents[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.DrillTypeIntervals[]|flattened|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.DrillTypeIntervals[].Remarks[]|flattened|-|
+|&rarr; [mining:wks:master-data--DrillholeCollar:1.0.0](master-data/DrillholeCollar.1.0.0.md)|data.Remarks[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0](master-data/DrillholePlanningDrillholeCollar.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+
+[Back to TOC](#TOC)
+
+## Group-Type work-product-component
+
+|Kind|Cumulative Name|Indexer Hint|Comment|
+|----|----|----|----|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [mining:wks:work-product-component--DrillholeLithology:1.0.0](work-product-component/DrillholeLithology.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.AvailableTrajectoryStationProperties[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.AppliedOperations[]|flattened|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.AppliedOperations[].Remarks[]|object (default)|-|
+|&rarr; [mining:wks:work-product-component--DrillholeSurvey:1.0.0](work-product-component/DrillholeSurvey.1.0.0.md)|data.AcquisitionRemark[]|flattened|-|
+
+[Back to TOC](#TOC)
+
 ## Pseudo-Group-Type abstract
 
 |Kind|Cumulative Name|Indexer Hint|Comment|

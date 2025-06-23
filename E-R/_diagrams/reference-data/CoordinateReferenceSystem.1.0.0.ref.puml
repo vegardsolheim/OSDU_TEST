@@ -157,6 +157,13 @@ All Entities including AbstractWorkProductComponent  →  SpatialPoint.AsIngeste
 All Entities including AbstractWorkProductComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DrillholeSurvey" <<work-product-component>> {
+GeographicCRSID
+ProjectedCRSID
+}
+}
 package "dataset Entities" as Dataset <<frame>>
 {
 class "File·OGC·GeoTIFF" <<dataset>> {
@@ -192,10 +199,6 @@ TargetCRS.TargetCRSID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "DrillholeSurvey" <<work-product-component>> {
-GeographicCRSID
-ProjectedCRSID
-}
 class "FaultSystem" <<work-product-component>> {
 HorizontalCRSID
 }
@@ -217,6 +220,7 @@ ProjectedCRSID
 }
 }
 "Abstract" -->  "CoordinateReferenceSystem"
+"WorkProductComponent" -->  "CoordinateReferenceSystem"
 "Dataset" -->  "CoordinateReferenceSystem"
 "MasterData" -->  "CoordinateReferenceSystem"
 "ReferenceData" -->  "CoordinateReferenceSystem"
