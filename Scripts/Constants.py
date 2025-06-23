@@ -143,8 +143,8 @@ class Constants(object):
     ABSTRACT = 'abstract'
     MANIFEST = 'manifest'
     EXCEPTIONAL_GROUP_TYPES = [CONTENT, INDEX]
-    NO_SYSTEM_PROPERTIES_GROUP_TYPES = [ABSTRACT, MANIFEST, DATA_COLLECTION,
-                                        CONTENT, INDEX]  # they are NOT group-types having system properties!
+    NO_SYSTEM_PROPERTIES_GROUP_TYPES = [ABSTRACT, MANIFEST, DATA_COLLECTION, CONTENT, INDEX]  # they are NOT group-types having system properties!
+    NO_SEPARATOR_GROUP_TYPES = [ABSTRACT, MANIFEST, DATA_COLLECTION]  # Group types that don't use group-type-- separator
     REF_DATA_SCHEMA_WORKBOOK_PREFIX = 'schema-'
     SIDE_CAR = 'SideCar'
     GENERIC = 'Generic'

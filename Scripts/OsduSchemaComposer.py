@@ -252,17 +252,21 @@ class OsduSchemaComposer(object):
 
     def __create_configurable_kind(self) -> str:
         """Create kind with configurable namespace"""
-        # Extract just the namespace prefix (e.g., "opf" from "ofp:wks")
+        # Extract just the namespace prefix (e.g., "opf" from "opf:wks")
         if ':' in self.schema_namespace:
-            namespace_prefix = self.schema_namespace.split(':')[0]  # Get "ofp" from "ofp:wks"
+            namespace_prefix = self.schema_namespace.split(':')[0]
         else:
-            namespace_prefix = self.schema_namespace  # Fallback if no colon
+            namespace_prefix = self.schema_namespace
 
         group_type = self.entity_info.group_type
         entity_type = self.entity_info.entity_type
         version = self.entity_info.version()
 
-        return f'{namespace_prefix}:wks:{group_type}--{entity_type}:{version}'
+        # Use existing OSDU convention for special group-types
+        if group_type in Constants.NO_SEPARATOR_GROUP_TYPES:
+            return f'{namespace_prefix}:wks:{entity_type}:{version}'
+        else:
+            return f'{namespace_prefix}:wks:{group_type}--{entity_type}:{version}'
 
     def __set_license_text(self):
         license_txt = Utility.get_template_path(Constants.LICENSE_TEXT, True, ignore_extension=True)
@@ -294,8 +298,19 @@ class OsduSchemaComposer(object):
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
             Constants.JSON_EXTENSION, '')
 
-        # Use configurable namespace for record kind
-        record_kind = f"{self.schema_namespace}:wks:type.{type_version.replace('.', ':', 1)}"
+        # Extract namespace from the Type schema itself, not current branch
+        type_schema_path = self.type_repo.get('Type', '')
+        if type_schema_path:
+            type_schema = Utility.load_json(type_schema_path)
+            type_schema_kind = type_schema.get(Constants.X_SCHEMA_SOURCE, '')
+            if ':' in type_schema_kind:
+                type_namespace_prefix = type_schema_kind.split(':')[0]  # Get "osdu" from "osdu:wks:type:1.0.0"
+            else:
+                type_namespace_prefix = "osdu"  # fallback
+        else:
+            type_namespace_prefix = "osdu"  # fallback
+
+        record_kind = f"{type_namespace_prefix}:wks:type.{type_version.replace('.', ':', 1)}"
 
         print(f'\nGenerating {Constants.TYPE_MANIFESTS.format(type_version)}')
         if len(type_version) == 0:
@@ -335,7 +350,20 @@ class OsduSchemaComposer(object):
                                          'Name'])
 
         # Use configurable namespace for manifest kind
-        manifest_kind = f'{self.schema_namespace}:wks:Manifest:1.0.0'
+        # Extract namespace from Manifest schema itself, not current branch
+        manifest_schema_path = self.type_repo.get('Manifest', '')
+        if manifest_schema_path:
+            manifest_schema = Utility.load_json(manifest_schema_path)
+            manifest_schema_kind = manifest_schema.get(Constants.X_SCHEMA_SOURCE, '')
+            if ':' in manifest_schema_kind:
+                manifest_namespace_prefix = manifest_schema_kind.split(':')[
+                    0]  # Get "osdu" from "osdu:wks:Manifest:1.0.0"
+            else:
+                manifest_namespace_prefix = "osdu"  # fallback
+        else:
+            manifest_namespace_prefix = "osdu"  # fallback
+
+        manifest_kind = f'{manifest_namespace_prefix}:wks:Manifest:1.0.0'
         manifest = {Constants.SYS_KIND: manifest_kind, Constants.MANIFEST_REF_DATA: self.type_manifests}
         if Utility.save_json(manifest, path):
             TypeCatalog.reset()  # make sure it is re-loaded
