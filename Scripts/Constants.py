@@ -727,15 +727,21 @@ class Constants(object):
     def camel_case_split_title(text: str) -> str:
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
         return words.title()
-@staticmethod
-def get_kind_authority(namespace=None):
-    """Get the kind authority with configurable namespace"""
-    if namespace and namespace.strip():
-        return namespace.strip().lower()
-    return Constants.DEFAULT_SCHEMA_NAMESPACE
 
-@staticmethod
-def make_configurable_kind(namespace, group_type, entity_type, major, minor, patch):
-    """Create a kind with configurable namespace"""
-    authority = Constants.get_kind_authority(namespace)
-    return f'{authority}:wks:{group_type}--{entity_type}:{major}.{minor}.{patch}'
+    @staticmethod
+    def get_kind_authority(namespace=None):
+        """Get the kind authority with configurable namespace"""
+        if namespace and namespace.strip():
+            return namespace.strip().lower()
+        return Constants.DEFAULT_SCHEMA_NAMESPACE
+
+    @staticmethod
+    def make_configurable_kind(namespace, group_type, entity_type, major, minor, patch):
+        """Create a kind with configurable namespace"""
+        authority = Constants.get_kind_authority(namespace)
+
+        # Use existing OSDU convention for special group-types
+        if group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+            return f'{authority}:wks:{entity_type}:{major}.{minor}.{patch}'
+        else:
+            return f'{authority}:wks:{group_type}--{entity_type}:{major}.{minor}.{patch}'

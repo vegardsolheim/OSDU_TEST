@@ -1,10 +1,10 @@
 class ProposalGeneratorConstants(object):
     DEFAULT_SHEET = '1.0.0'
 
-    # UPDATE THIS LINE: Add 'Schema Namespace' to the HDR_NAMES list
+    # Header names including Schema Namespace
     HDR_NAMES = ['Version', 'Object Name', 'Title', 'Description', 'Group Type',
                  'Governance Model', 'Governance Authorities', 'Supported File Formats',
-                 'Superseding Kind', 'Schema Namespace']  # <-- ADD 'Schema Namespace' HERE
+                 'Superseding Kind', 'Schema Namespace']
 
     HDR_ROW = 1
     HDR_VER = HDR_NAMES[0]
@@ -16,9 +16,9 @@ class ProposalGeneratorConstants(object):
     HDR_AUT = HDR_NAMES[6]
     HDR_SFT = HDR_NAMES[7]
     HDR_SSK = HDR_NAMES[8]
-    HDR_SCH_NS = HDR_NAMES[9]  # <-- ADD THIS NEW LINE
+    HDR_SNS = HDR_NAMES[9]  # Schema Namespace
 
-    # ... rest of your existing code stays the same ...
+    # Record names for properties
     REC_NAMES = ['Name', 'Title', 'Description', 'Type', 'Format', 'Frame of Reference', 'Constant', 'Example',
                  'Authority', 'Publication', 'Revision', 'Referenced Object', 'RO Version', 'RO Group Type',
                  'Existing Standard', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'Action', 'State',
@@ -54,3 +54,10 @@ class ProposalGeneratorConstants(object):
                    'work-product-component', 'work-product-component/Activity', 'work-product-component/SideCar',
                    'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection', 'content',
                    'type', 'nested', 'nested-allOf', '<Group Type>']
+
+    # Schema Namespace constants
+    DEFAULT_NAMESPACE = 'osdu:wks'
+    SUPPORTED_NAMESPACES = ['osdu:wks', 'mining:wks', 'energistics:wks', 'opf:wks', 'custom:wks']
+
+    # Namespace validation pattern (company:wks format)
+    NAMESPACE_PATTERN = r'^[a-z0-9-]+:wks$'

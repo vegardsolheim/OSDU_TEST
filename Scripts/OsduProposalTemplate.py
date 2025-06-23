@@ -102,6 +102,17 @@ class OsduProposalTemplate(object):
                                                    'separated by a vertical line |. Only relevant '
                                                    'for work-product-component group-types.'})
 
+        # Add validation for Schema Namespace
+        col = self.__look_up_header_column_no('Schema Namespace')
+        cell = xls_utility.xl_rowcol_to_cell(row, col)
+        ws.data_validation(cell, {'validate': 'list',
+                                  'input_title': 'Schema Namespace:',
+                                  'source': '=SchemaNamespace',
+                                  'error_type': 'warning',
+                                  'error_title': 'Custom Schema Namespace',
+                                  'error_message': 'You are using a custom namespace not in the predefined list. This is allowed but please ensure it follows the correct format (e.g., company:wks).',
+                                  'input_message': 'Select from predefined namespaces or enter a custom one (e.g., osdu:wks, mining:wks, company:wks, etc.)'})
+
         col = self.__look_up_record_column_no('Action')
         cell = xls_utility.xl_rowcol_to_cell(row, col)
         ws.data_validation(cell, {'validate': 'list',
@@ -312,13 +323,15 @@ class OsduProposalTemplate(object):
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
             'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17},
+            'SchemaNamespace': {'options': ['osdu:wks', 'mining:wks', 'energistics:wks', 'opf:wks', 'custom:wks'],
+                                'column': 19},
             'IndexerHints': {'options': ['Y', '{"type":"object"}', '{"type":"nested"}', '{"type":"flattened"}'],
-                             'column': 19},
-            'YesNo': {'options': ['Y'], 'column': 21},
+                             'column': 21},
+            'YesNo': {'options': ['Y'], 'column': 23},
             'ArrayTypeInFormat': {
                 'options': ['boolean', 'integer', 'number', 'object', 'string', 'None',
                             'array(integer)', 'array(number)', 'array(string)'],
-                'column': 23}
+                'column': 25}
         }
         for name, definition in named_ranges.items():
             col = definition.get('column', 0)
@@ -419,12 +432,12 @@ class OsduProposalTemplate(object):
             },
             "J": {
                 "no": 9,
-                self.T_HDR_NAM: "",
+                self.T_HDR_NAM: "Schema Namespace",
                 self.T_HDR_FMT: self.ty_hdr_fmt,
                 self.R_HDR_TIT: "Attribution",
                 self.R_HDR_NAM: "Authority",
                 self.R_HDR_FMT: self.r_hdr_grn,
-                self.T_XPR: None,
+                self.T_XPR: "osdu:wks",  # Default namespace
             },
             "K": {
                 "no": 10,
@@ -629,11 +642,11 @@ class OsduProposalTemplate(object):
             },
             "AG": {
                 "no": 32,
-                self.T_HDR_NAM: "",
+                self.T_HDR_NAM: "Schema Namespace",
                 self.T_HDR_FMT: self.ty_hdr_fmt,
                 self.R_HDR_NAM: "Example",
                 self.R_HDR_FMT: self.ty_hdr_fmt,
-                self.T_XPR: None,
+                self.T_XPR: '=IF(ISBLANK(J2),"",J2)',
                 self.R_XPR: '=IF(ISBLANK(I{}),"",I{})',
                 self.R_REC_FMT: self.r_row_gry,
             },

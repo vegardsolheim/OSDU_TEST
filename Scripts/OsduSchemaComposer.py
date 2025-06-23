@@ -181,7 +181,6 @@ class OsduSchemaComposer(object):
                                 f'{base_name}{Constants.EXCEL_EXTENSION}')
         self.current_schema_source = xls_path if os.path.isfile(xls_path) else self.current_authoring_path
 
-    @staticmethod
     def __extract_schema_namespace_from_proposal(self, schema_path: str) -> str:
         """Extract schema namespace from the corresponding proposal workbook"""
         try:
@@ -206,28 +205,33 @@ class OsduSchemaComposer(object):
                 import openpyxl
                 wb = openpyxl.load_workbook(filename=proposal_path, data_only=True)
 
-                # Look for the schema namespace in the first sheet
+                # Look for the schema namespace in the first sheet (skip Validation sheet)
                 sheet_names = [name for name in wb.sheetnames if name != 'Validation']
                 if sheet_names:
                     sheet = wb[sheet_names[0]]
 
-                    # Look for "Schema Namespace" header and its value
-                    # Assuming it's in row 1-2 like other metadata
-                    for row in sheet.iter_rows(min_row=1, max_row=2):
-                        for i, cell in enumerate(row):
-                            if cell.value and str(cell.value).strip() == 'Schema Namespace':
-                                # Get the value from the next row, same column
-                                value_cell = sheet.cell(row=2, column=cell.column)
-                                if value_cell.value and str(value_cell.value).strip():
-                                    namespace = str(value_cell.value).strip().lower()
-                                    print(f'Found schema namespace: {namespace} for {base_name}')
-                                    wb.close()
-                                    return namespace
+                    # Look for "Schema Namespace" header in row 1 and its value in row 2
+                    for col_idx in range(1, sheet.max_column + 1):
+                        header_cell = sheet.cell(row=1, column=col_idx)
+                        if header_cell.value and str(header_cell.value).strip() == 'Schema Namespace':
+                            # Get the value from row 2, same column
+                            value_cell = sheet.cell(row=2, column=col_idx)
+                            if value_cell.value and str(value_cell.value).strip():
+                                namespace = str(value_cell.value).strip()
+                                print(f'Found schema namespace: {namespace} for {base_name}')
+                                wb.close()
+                                return namespace
+
                 wb.close()
+                print(f'Schema Namespace not found in proposal {proposal_path}, using default')
+            else:
+                print(f'Proposal file not found: {proposal_path}, using default namespace')
+
         except Exception as e:
             print(f'Warning: Could not read schema namespace from proposal: {e}')
 
         # Return default if not found or error occurred
+        print(f'Using default namespace: {Constants.DEFAULT_SCHEMA_NAMESPACE}')
         return Constants.DEFAULT_SCHEMA_NAMESPACE
 
     def __must_treat_as_abstract(self) -> bool:
@@ -248,12 +252,17 @@ class OsduSchemaComposer(object):
 
     def __create_configurable_kind(self) -> str:
         """Create kind with configurable namespace"""
-        authority = self.schema_namespace
+        # Extract just the namespace prefix (e.g., "opf" from "ofp:wks")
+        if ':' in self.schema_namespace:
+            namespace_prefix = self.schema_namespace.split(':')[0]  # Get "ofp" from "ofp:wks"
+        else:
+            namespace_prefix = self.schema_namespace  # Fallback if no colon
+
         group_type = self.entity_info.group_type
         entity_type = self.entity_info.entity_type
         version = self.entity_info.version()
 
-        return f'{authority}:wks:{group_type}--{entity_type}:{version}'
+        return f'{namespace_prefix}:wks:{group_type}--{entity_type}:{version}'
 
     def __set_license_text(self):
         license_txt = Utility.get_template_path(Constants.LICENSE_TEXT, True, ignore_extension=True)
@@ -477,8 +486,7 @@ class OsduSchemaComposer(object):
                         items.insert(0, entity_version)  # happens with group-type migration
                     names[old_name] = items
                 else:
-                    Logger.log_error_or_warning(
-                        f'Error: incorrect superseding kind format: "{superseding}" with "{new_name}"; please use an exact, existing kind.')
+                    Logger.log_error_or_warning(f'Error: incorrect superseding kind format: "{superseding}" with "{new_name}"; please use an exact, existing kind.')
 
     @staticmethod
     def __get_group_from_entity(entity: str):
@@ -537,12 +545,11 @@ class OsduSchemaComposer(object):
 
     def __customize(self):
         # Try to extract schema namespace from proposal workbook
-        self.schema_namespace = OsduSchemaComposer.__extract_schema_namespace_from_proposal(self.current_authoring_path)
+        self.schema_namespace = self.__extract_schema_namespace_from_proposal(self.current_authoring_path)
 
         # Use the extracted namespace instead of hardcoded values
         kind = self.__create_configurable_kind()
         self.schema[Constants.X_SCHEMA_SOURCE] = kind
-
         schema_as_string = json.dumps(self.schema)
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
@@ -631,9 +638,9 @@ class OsduSchemaComposer(object):
         else:
             e_name = self.entity_info.entity_type
 
-        # Use configurable namespace instead of hardcoded
-        namespace_pattern = f'{self.schema_namespace}|{Constants.DEFAULT_SCHEMA_NAMESPACE}'
-        return (f'({namespace_pattern}):wks:'
+        # Create flexible pattern that accepts ANY namespace (not hardcoded)
+        flexible_namespace_pattern = '[\\w\\-\\.]+'  # Accepts any valid namespace
+        return (f'^{flexible_namespace_pattern}:'
                 f'{self.entity_info.group_type}{Constants.SLASH_SEPARATOR}{e_name}:{Constants.ANY_PATTERN}$')
 
     def __set_id_example(self):
@@ -641,7 +648,8 @@ class OsduSchemaComposer(object):
         guid = uuid.uuid5(uuid.NAMESPACE_URL, f'Unique{self.entity_info.group_type}{Constants.SEPARATOR_UNESCAPED}'
                                               f'{self.entity_info.entity_type}')
 
-        return f'{self.schema_namespace}:wks:{self.entity_info.group_type}{Constants.SEPARATOR_UNESCAPED}' \
+        # Use generic "namespace" placeholder instead of specific namespace
+        return f'namespace:{self.entity_info.group_type}{Constants.SEPARATOR_UNESCAPED}' \
                f'{self.entity_info.entity_type}:{guid}'
 
     def __test_patterns(self):
@@ -1110,5 +1118,249 @@ class OsduSchemaComposer(object):
             for fn, dep in self.entity_dependencies.items()
             if (dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and
                 self.__is_reference_data_type(dep) and
-                self.__is_highest_version_in_major(dep, fn))
+                self.__is_highest_version_in_major(dep, fn))  # only use the latest major semantic version
         ]
+        increment = self.__nof_schemas / (5 * len(ref_value_types))
+        ref_value_types = sorted(ref_value_types)  # deterministic start sequence
+        n_done = []
+        recursive_types = []
+        give_up = 0
+        swap = True
+        nof_tries = 5
+        cumulative = 0
+        last_count = 0
+        while swap and give_up < nof_tries:
+            recursive_types.clear()
+            swap = False
+            give_up += 1
+            for i, key in enumerate(ref_value_types):
+                cumulative = cumulative + increment
+                if last_count != int(cumulative):
+                    last_count = int(cumulative)
+                    Progress.increment_schemas()
+                related_types = self.__get_reference_value_relations(key)
+                if key in self.depend_on_all_reference_data and key not in n_done:
+                    continue  # we add this later at the end
+                for dep in related_types:
+                    if (
+                            dep not in ref_value_types[:i]
+                            and dep not in n_done
+                            and key != dep
+                    ):
+                        n_done.append(dep)
+                        recursive_types.append([key, dep])
+                        swap = True
+                if key not in n_done:
+                    n_done.append(key)
+            ref_value_types = n_done
+            n_done = []
+        if give_up >= nof_tries:
+            msg = ''.join(f"\n  {' - '.join(rt)}" for rt in recursive_types)
+            print(f'Information: There are cyclic dependencies for there following reference value types: {msg}')
+
+        if self.depend_on_all_reference_data:
+            ref_value_types.extend(self.depend_on_all_reference_data)
+        for _ in range(last_count, self.__nof_schemas):
+            Progress.increment_schemas()
+        self.__save_reference_value_sequence(ref_value_types, recursive_types)
+        Logger.stage_info_pop()
+
+    @staticmethod
+    def __is_highest_version_in_major(dep: dict, fn: str) -> bool:
+        superseded = dep.get(Constants.SUPERSEDED_BY, fn)
+        current_kind = EntityDependencies.kind_by_entity_key(fn)
+        superseded_kind = EntityDependencies.kind_by_entity_key(superseded)
+        if current_kind == superseded_kind:
+            return True  # simple case
+        _, _, _, c_mj, _, _ = Constants.kind_to_parts(current_kind)
+        _, _, _, s_mj, _, _ = Constants.kind_to_parts(superseded_kind)
+        if c_mj != s_mj:
+            return True  # the next version is a new major version; this is the highest
+        return superseded == fn  # am I the superseded version?
+
+    def __get_reference_value_relations(self, key: str) -> list:
+        self.__current_ref_type = key
+        rel_info = self.entity_dependencies.get(key).get(EntityDependencies.RELATIONS, [])
+        related_types = []
+        self.__related_types(rel_info, related_types, [])
+        self.__current_ref_type = None
+        return related_types
+
+    def __related_types(self, rel_info: list, related_types: list, visited: list):
+        self.recursion_level += 1
+        for rel in rel_info:
+            gt = rel.get(EntityDependencies.TARGET_GROUP)
+            et = rel.get(EntityDependencies.TARGET_ENTITY)
+            et = f'{gt}{Constants.SEPARATOR_UNESCAPED}{et}' if gt == Constants.ABSTRACT else et
+            self.__search_related_types(et, related_types, visited)
+        self.recursion_level -= 1
+
+    def __search_related_types(self, target: str, related_ones: list, visited: list):
+        if target in visited:
+            return  # no recursion, please
+        visited.append(target)
+        if target in self.entity_dependencies:
+            grp = self.entity_dependencies.get(target).get('group', '')
+            dep = self.entity_dependencies.get(target).get(EntityDependencies.RELATIONS, [])
+            if (
+                    grp == Constants.REFERENCE_DATA_GROUP_TYPE
+                    and target in related_ones
+            ):
+                return
+            self.__related_types(dep, related_ones, visited)
+        else:
+            if (self.__current_ref_type and
+                    Constants.ANY_OBJECT in target and
+                    self.__current_ref_type not in self.depend_on_all_reference_data):
+                self.depend_on_all_reference_data.append(self.__current_ref_type)
+                return
+            for fn, dep in self.entity_dependencies.items():
+                en = Constants.entity_name_from_entity_version(fn)
+                if en == target and dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        self.__is_highest_version_in_major(dep, fn):  # only use the latest semantic version
+                    if fn not in related_ones:
+                        related_ones.insert(0, fn)
+                    else:
+                        break
+                    self.__related_types(dep.get(EntityDependencies.RELATIONS, []), related_ones, visited)
+
+    @staticmethod
+    def __merged_manifest_name(components: list) -> str:
+        elements = []
+        for gt_name in sorted(components):
+            name = gt_name.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            words = re.sub('([A-Z][a-z]+)', r' \1', re.sub('([A-Z]+)', r' \1', name)).split()
+            n = ''.join(word[0] for word in words if len(word) > 1)
+            elements.append(n)
+        return '_'.join(elements)
+
+    def __save_reference_value_sequence(self, ref_value_types: list, recursive_types: list):
+        merge = self.__create_dictionary_to_merge_recursive_manifests(recursive_types)
+        merged_manifests = {}
+        in_sequence = {}
+        merged_types = []
+        must_be_ordered = []
+        for key, values in merge.items():
+            name = self.__merged_manifest_name(values)
+            ets = [value.split(Constants.SEPARATOR_UNESCAPED)[-1] for value in values]
+            merged_manifests[key.split(Constants.SEPARATOR_UNESCAPED)[-1]] = {Constants.COMPONENTS: sorted(ets),
+                                                                              Constants.MERGED_MANIFEST: name}
+            for val in values:
+                if val not in merged_types:
+                    merged_types.append(val)
+            in_sequence[name] = False
+        sequence = []
+        for vt in ref_value_types:
+            et = OsduSchemaComposer.__versioned_entity_to_major_versioned_entity(vt)
+            et = et.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            if et in merged_manifests:
+                mm = merged_manifests[et][Constants.MERGED_MANIFEST]
+                if not in_sequence[mm]:
+                    sequence.append(mm)
+                    if mm not in must_be_ordered:
+                        must_be_ordered.append(mm)
+                    in_sequence[mm] = True
+            else:
+                if self.__must_be_sorted_for_internal_references(vt):
+                    must_be_ordered.append(et)
+                sequence.append(et)
+        dsc = 'This ManifestSequence template is generated by the schema repo\'s OsduSchemaComposer script.'
+        final = {'Description': dsc, Constants.MERGED_MANIFESTS: merged_manifests,
+                 'IngestionSequence': self.__versioned_entity_type_to_manifest_majors(sequence),
+                 'ManifestsToBeInternallyOrdered': self.__versioned_entity_type_to_manifest_majors(must_be_ordered)}
+        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
+                            Constants.REFERENCE_DATA_GROUP_TYPE, Constants.REF_VALUE_INGESTION_SEQUENCE)
+        Utility.save_json(final, path)
+        print(f'Generated {path}')
+
+    @staticmethod
+    def __versioned_entity_type_to_manifest_majors(sequence: list[str]) -> list[str]:
+        result = []
+        for item in sequence:
+            result.append(OsduSchemaComposer.__versioned_entity_to_major_versioned_entity(item))
+        return result
+
+    def __must_be_sorted_for_internal_references(self, vt: str) -> bool:
+        related_ones = []
+        self.__search_related_types(vt, related_ones, [])
+        #  we are interested in self-references, external relationships are taken care of by the ingestion sequence.
+        return vt in related_ones
+
+    @staticmethod
+    def __create_dictionary_to_merge_recursive_manifests(recursive_types: list) -> dict:
+        merge = {}
+        for rt in recursive_types:  # recursive_types are semantically versioned
+            t0 = OsduSchemaComposer.__versioned_entity_to_major_versioned_entity(rt[0])
+            t1 = OsduSchemaComposer.__versioned_entity_to_major_versioned_entity(rt[1])
+            cyc = merge.get(t1, [])
+            if t0 not in cyc:
+                cyc.append(t0)
+            if t1 not in cyc:
+                cyc.append(t1)
+            merge[t1] = cyc
+            cyc = merge.get(t0, [])
+            if t1 not in cyc:
+                cyc.append(t1)
+            if t0 not in cyc:
+                cyc.append(t0)
+            merge[t0] = cyc
+        initial_merge = merge
+        for key, recursions in initial_merge.items():
+            cyc = recursions
+            for other_values in initial_merge.values():
+                if key in other_values:
+                    for other in other_values:
+                        if other not in cyc:
+                            cyc.append(other)
+        return merge
+
+    @staticmethod
+    def __versioned_entity_to_major_versioned_entity(versioned_entity: str) -> str:
+        matches = SemanticVersionComparison.PATTERN_RE.findall(versioned_entity)
+        if matches and len(matches[0]) > 2:
+            en = matches[0][0].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            return f'{en}.{matches[0][2]}'
+        return versioned_entity
+
+    @staticmethod
+    def __check_for_orphans():
+        EntityDependencies.report_orphans()
+
+    def __augment_raw_schema(self, path: str):
+        """Check for special types, which need on-demand, on-the-fly extensions like GeoJSON with OSDU properties"""
+        if Constants.GEO_JSON_OSDU_PROPERTIES in path or Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES in path:
+            properties_block = self.raw_schema.get(Constants.PROPERTIES, {}). \
+                get(Constants.GEO_JSON_FEATURES, {}). \
+                get(Constants.ITEMS, {}). \
+                get(Constants.PROPERTIES, {}). \
+                get(Constants.PROPERTIES, {}). \
+                get(Constants.ONE_OF, [])[-1]. \
+                get(Constants.ITEMS, {}).get(Constants.ANY_OF)
+            if properties_block is not None:
+                fragments = self.__find_geo_json_fragments(os.path.dirname(path))
+                self.raw_schema[Constants.PROPERTIES][Constants.GEO_JSON_FEATURES][Constants.ITEMS][
+                    Constants.PROPERTIES][Constants.PROPERTIES][Constants.ONE_OF][-1][Constants.ITEMS][
+                    Constants.ANY_OF] = fragments
+
+    @staticmethod
+    def __find_geo_json_fragments(target_path: str) -> list:
+        search = 'AbstractGeoJson.*.json'
+        files = Utility.find_files([*Constants.AUTHORING_FOLDER, Constants.ABSTRACT], Constants.SCHEMA_ROOT,
+                                   search_expression=search)
+        latest_versions = {}
+        dir_name = ''
+        for file in files:
+            dir_name = os.path.dirname(file)
+            base_name = os.path.basename(file)
+            entity_name = '.'.join(os.path.basename(file).split('.')[:-4])
+            if latest_version := latest_versions.get(entity_name):
+                if SemanticVersionComparison.compare(base_name, latest_version) > 0:
+                    latest_versions[entity_name] = base_name
+            else:
+                latest_versions[entity_name] = base_name
+        result = []
+        for file in sorted(latest_versions.keys()):
+            fragment = os.path.join(dir_name, latest_versions[file])
+            ref_path = Utility.get_relative_path(fragment, target_path)
+            result.append({Constants.D_REF: ref_path})
+        return result

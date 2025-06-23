@@ -531,7 +531,7 @@ class ProposalGenerator(object):
             Pgc.HDR_DSC: description,
             Pgc.HDR_GTY: group_type,
             Pgc.HDR_SSK: '',
-            Pgc.HDR_SCH_NS: Constants.DEFAULT_SCHEMA_NAMESPACE
+            Pgc.HDR_SNS: Pgc.DEFAULT_NAMESPACE  # Use new constant from the ProposalGeneratorConstants "osdu:wks"
         }
 
         if group_type == 'reference-data':
@@ -554,7 +554,7 @@ class ProposalGenerator(object):
         if kind != default_kind:
             existing_namespace = kind.split(':')[0]
         else:
-            existing_namespace = Constants.DEFAULT_SCHEMA_NAMESPACE
+            existing_namespace = Pgc.DEFAULT_NAMESPACE
 
         result = {Pgc.HDR_VER: self.__get_sem_version_number(kind),
                   Pgc.HDR_TIT: self.generated.get(Constants.TITLE, title),
