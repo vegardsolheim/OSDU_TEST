@@ -21,7 +21,7 @@ This is an example drill hole collar schema for the mining industry.
 
 ## Data Domain for master-data--DrillholeCollar
 
-* Governing Domain: &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
+* Governing Domain: &rarr; [Mining MineralExploration](../_SubDomains/Domain-Mining.MineralExploration.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 

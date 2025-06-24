@@ -21,7 +21,7 @@ A Proposed Schema for drillhole lithology. Enter a meaningful description for Dr
 
 ## Data Domain for work-product-component--DrillholeLithology
 
-* Governing Domain: &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
+* Governing Domain: &rarr; [Mining MineralExploration](../_SubDomains/Domain-Mining.MineralExploration.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
