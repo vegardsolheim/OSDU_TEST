@@ -171,7 +171,8 @@
         "Code": "Mining",
         "AttributionAuthority": "OSDU",
         "Level": "L1",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 1e897dd9.",
+        "CommitDate": "2025-06-23T14:31:41+00:00"
       }
     },
     {
@@ -936,7 +937,8 @@
         "Code": "Mining.MineralExploration",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Mining:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 1e897dd9.",
+        "CommitDate": "2025-06-23T14:31:41+00:00"
       }
     },
     {
@@ -964,7 +966,8 @@
         "Code": "Mining.MinePlanningDesign",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Mining:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 1e897dd9.",
+        "CommitDate": "2025-06-23T14:31:41+00:00"
       }
     },
     {
@@ -992,7 +995,8 @@
         "Code": "Mining.MiningOperations",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Mining:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 1e897dd9.",
+        "CommitDate": "2025-06-23T14:31:41+00:00"
       }
     },
     {
@@ -1020,7 +1024,8 @@
         "Code": "Mining.MineralProcessing",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Mining:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 1e897dd9.",
+        "CommitDate": "2025-06-23T14:31:41+00:00"
       }
     },
     {
@@ -1048,7 +1053,8 @@
         "Code": "Mining.MineEnvironmentalManagement",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Mining:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 1e897dd9.",
+        "CommitDate": "2025-06-23T14:31:41+00:00"
       }
     },
     {
@@ -1076,7 +1082,8 @@
         "Code": "Mining.MiningSupplyChainLogistics",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Mining:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 1e897dd9.",
+        "CommitDate": "2025-06-23T14:31:41+00:00"
       }
     }
   ]

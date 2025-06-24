@@ -19,6 +19,15 @@ This is an example drill hole collar schema for the mining industry.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--DrillholeCollar
+
+* Governing Domain: &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams DrillholeCollar
 
 
