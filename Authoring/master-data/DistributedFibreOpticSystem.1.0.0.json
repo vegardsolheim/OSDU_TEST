@@ -79,8 +79,7 @@
             "SupportedMeasurementTypeIDs": {
               "type": "array",
               "title": "Supported Measurement Types",
-              "description": "The types of physical measurements and phenomena that this sensing configuration can detect and quantify. This array specifies the measurments that can be captured by the configured sensing modalities. For example, acoustic, temperature, vibration.",
-              "example": "Acoustic, Temperature, Vibration",
+              "description": "The types of physical measurements and phenomena that this sensing configuration can detect and quantify. This array specifies the measurements that can be captured by the configured sensing modalities. For example, acoustic, temperature, vibration.",
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "PRODML InstrumentBox.Type",
               "x-osdu-attribution-revision": "v2.3",
@@ -106,7 +105,7 @@
                   "title": "Temperature Range",
                   "description": "The operational temperature measurement range for DTS (Distributed Temperature Sensing) applications, including minimum and maximum detectable temperatures and measurement resolution capability.",
                   "properties": {
-                    "Minmum": {
+                    "Minimum": {
                       "type": "number",
                       "title": "Minimum Temperature",
                       "description": "The lowest temperature that can be reliably measured by the DTS system",
@@ -159,22 +158,19 @@
                       "type": "number",
                       "title": "Minimum Strain",
                       "description": "The smallest tensile or compressive strain that can be detected",
-                      "example": -0.01,
-                      "x-osdu-frame-of-reference": "UOM:unitless"
+                      "example": -0.01
                     },
                     "Maximum": {
                       "type": "number",
                       "title": "Maximum Strain",
                       "description": "The largest strain that can be measured before system saturation",
-                      "example": 0.01,
-                      "x-osdu-frame-of-reference": "UOM:unitless"
+                      "example": 0.01
                     },
                     "Resolution": {
                       "type": "number",
                       "title": "Strain Resolution",
                       "description": "The smallest strain difference that can be distinguished",
-                      "example": 1e-06,
-                      "x-osdu-frame-of-reference": "UOM:unitless"
+                      "example": 1e-06
                     }
                   }
                 },

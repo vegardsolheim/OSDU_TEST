@@ -50,7 +50,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
-        "SensingCapabilities.MeasurementRange.TemperatureRange.Minmum",
+        "SensingCapabilities.MeasurementRange.TemperatureRange.Minimum",
         "SensingCapabilities.MeasurementRange.TemperatureRange.Maximum",
         "SensingCapabilities.MeasurementRange.TemperatureRange.Resolution"
       ]
@@ -63,17 +63,6 @@
       "propertyNames": [
         "SensingCapabilities.MeasurementRange.AcousticFrequencyRange.Minimum",
         "SensingCapabilities.MeasurementRange.AcousticFrequencyRange.Maximum"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
-      "propertyNames": [
-        "SensingCapabilities.MeasurementRange.StrainRange.Minimum",
-        "SensingCapabilities.MeasurementRange.StrainRange.Maximum",
-        "SensingCapabilities.MeasurementRange.StrainRange.Resolution"
       ]
     },
     {
@@ -379,11 +368,13 @@
       "PrimarySensingModalitiesIDs": [
         "namespace:reference-data--NEW:SomeUniqueNEWID:"
       ],
-      "SupportedMeasurementTypeIDs": "Acoustic, Temperature, Vibration",
+      "SupportedMeasurementTypeIDs": [
+        "namespace:reference-data--NEW:SomeUniqueNEWID:"
+      ],
       "SimultaneousOperation": true,
       "MeasurementRange": {
         "TemperatureRange": {
-          "Minmum": 233.15,
+          "Minimum": 233.15,
           "Maximum": 573.15,
           "Resolution": 0.1
         },
