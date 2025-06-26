@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",
   "title": "DistributedFibreOpticSystem",
-  "description": "A Distributed Fibre Optic System is a\u2026. \nThis is object is modelled as a master-data facility",
+  "description": "A Distributed Fibre Optic System represents a complete fibre optic sensing installation that enables distributed measurement capabilities along optical fibres. This system supports multiple sensing modalities including DAS (Distributed Acoustic Sensing) for vibration and acoustic monitoring, DTS (Distributed Temperature Sensing) for temperature profiling, DSS (Distributed Strain Sensing) for mechanical deformation measurement, and other emerging distributed sensing technologies. The system captures the physical properties of the optical fibre, sensing configuration and capabilities, installation context within facilities such as wellbores or pipelines, and operational characteristics. This master data facility enables unified management and correlation of distributed sensing data across various applications including wellbore monitoring, pipeline integrity assessment, subsurface characterisation, and infrastructure surveillance",
   "type": "object",
   "properties": {
     "id": {
@@ -126,9 +126,8 @@
               "title": "Fibre Type ID",
               "description": "The type of optical fibre used in the system, which determines how light travels through it and affects system performance. Reference values include SM (Single-mode, used in 95% of DFOS installations because it enables long-distance transmission with low signal loss), MM (Multi-mode, primarily used for shorter distances), and specialty types like PM (polarization-maintaining) or PCF (photonic crystal fibre) used in applications with specific installation constraints or advanced sensing requirements.",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:Type` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:Type`",
+              "x-osdu-attribution-publication": "PRODML Fiber.Type",
+              "x-osdu-attribution-revision": "v2.3",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]*[\\w\\-\\.]*NEW[\\w\\-\\.]*[\\w\\-\\.]*:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -137,69 +136,214 @@
                 }
               ]
             },
-            "SensingModalitiesIDs": {
-              "type": "array",
-              "title": "Sensing Modalities IDs",
-              "description": "The sensing modalities implemented on this fibre system. Indicates whether the fibre is configured for acoustic sensing (DAS), temperature sensing (DTS), or multiple measurement types. DFOS installations can combine multiple sensing modalities on a single fibre to maximize operational value. This can be an array when multiple sensing types are implemented.",
-              "x-osdu-existing-standard": "Inferred from presence of `/prodml:DasInstrumentBox` and/or `/prodml:DtsInstrumentBox` elements",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]*[\\w\\-\\.]*NEW[\\w\\-\\.]*[\\w\\-\\.]*:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "**NEW**"
+            "SensingCapabilities": {
+              "type": "object",
+              "title": "SensingCapabilities",
+              "description": "Specification of the sensing technologies, measurement capabilities, and operational configuration of the distributed fibre optic system. This object defines what types of distributed measurements the system can perform, how multiple sensing modalities interact, and the overall sensing configuration deployed on the fibre installation.",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML InstrumentBox.Configuration",
+              "x-osdu-attribution-revision": "v2.3",
+              "properties": {
+                "PrimarySensingModalitiesIDs": {
+                  "type": "array",
+                  "title": "Primary Sensing Modalities",
+                  "description": "The primary distributed sensing technologies implemented on this fibre optic system. Each modality represents a distinct sensing capability that can measure specific physical parameters along the length of the fibre. For example DAS & DTS.",
+                  "x-osdu-attribution-authority": "Energistics",
+                  "x-osdu-attribution-publication": "PRODML Instrument.Type",
+                  "x-osdu-attribution-revision": "v2.3",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-NEW:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "NEW"
+                      }
+                    ]
                   }
-                ]
+                },
+                "SupportedMeasurementTypeIDs": {
+                  "type": "array",
+                  "title": "Supported Measurement Types",
+                  "description": "The types of physical measurements and phenomena that this sensing configuration can detect and quantify. This array specifies the measurments that can be captured by the configured sensing modalities. For example, acoustic, temperature, vibration.",
+                  "example": "Acoustic, Temperature, Vibration",
+                  "x-osdu-attribution-authority": "Energistics",
+                  "x-osdu-attribution-publication": "PRODML InstrumentBox.Type",
+                  "x-osdu-attribution-revision": "v2.3",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-NEW:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "NEW"
+                      }
+                    ]
+                  }
+                },
+                "SimultaneousOperation": {
+                  "type": "boolean",
+                  "title": "Simultaneous Operation",
+                  "description": "Indicates whether multiple sensing modalities can operate simultaneously on the same fibre installation without interference. When true, the system can perform concurrent measurements of different physical parameters. When false, sensing modalities must operate in sequence or on separate fibres.",
+                  "example": true,
+                  "x-osdu-attribution-authority": "OSDU"
+                },
+                "MeasurementRange": {
+                  "type": "object",
+                  "title": "Measurement Range",
+                  "description": "The physical measurement ranges and sensitivities for each supported measurement type, defining the operational envelope of the sensing system.",
+                  "properties": {
+                    "TemperatureRange": {
+                      "type": "object",
+                      "title": "Temperature Range",
+                      "description": "The operational temperature measurement range for DTS (Distributed Temperature Sensing) applications, including minimum and maximum detectable temperatures and measurement resolution capability.",
+                      "properties": {
+                        "Minmum": {
+                          "type": "number",
+                          "title": "Minimum Temperature",
+                          "description": "The lowest temperature that can be reliably measured by the DTS system",
+                          "example": "233.15 K",
+                          "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
+                        },
+                        "Maximum": {
+                          "type": "number",
+                          "title": "Maximum Temperature",
+                          "description": "The highest temperature that can be reliably measured by the DTS system",
+                          "example": "573.15 K",
+                          "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
+                        },
+                        "Resolution": {
+                          "type": "number",
+                          "title": "Temperature Resolution",
+                          "description": "The smallest temperature difference that can be distinguished by the DTS system",
+                          "example": "0.1 K",
+                          "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
+                        }
+                      }
+                    },
+                    "AcousticFrequencyRange": {
+                      "type": "object",
+                      "title": "Acoustic Frequency Range",
+                      "description": "Detectable acoustic frequency range",
+                      "properties": {
+                        "Minimum": {
+                          "type": "number",
+                          "title": "Minimum Frequency",
+                          "description": "The lowest acoustic frequency that can be detected by the DAS system",
+                          "example": "0.1 Hz",
+                          "x-osdu-frame-of-reference": "UOM:frequency"
+                        },
+                        "Maximum": {
+                          "type": "number",
+                          "title": "Maximum Frequency",
+                          "description": "The highest acoustic frequency that can be detected by the DAS system",
+                          "example": "10000 Hz",
+                          "x-osdu-frame-of-reference": "UOM:frequency"
+                        }
+                      }
+                    },
+                    "StrainRange": {
+                      "type": "object",
+                      "title": "Strain Range",
+                      "description": "The measurable strain range for DSS (Distributed Strain Sensing) applications, defining the mechanical deformation detection capabilities.",
+                      "properties": {
+                        "Minimum": {
+                          "type": "number",
+                          "title": "Minimum Strain",
+                          "description": "The smallest tensile or compressive strain that can be detected",
+                          "example": -0.01,
+                          "x-osdu-frame-of-reference": "UOM:unitless"
+                        },
+                        "Maximum": {
+                          "type": "number",
+                          "title": "Maximum Strain",
+                          "description": "The largest strain that can be measured before system saturation",
+                          "example": 0.01,
+                          "x-osdu-frame-of-reference": "UOM:unitless"
+                        },
+                        "Resolution": {
+                          "type": "number",
+                          "title": "Strain Resolution",
+                          "description": "The smallest strain difference that can be distinguished",
+                          "example": 1e-06,
+                          "x-osdu-frame-of-reference": "UOM:unitless"
+                        }
+                      }
+                    },
+                    "PressureRange": {
+                      "type": "object",
+                      "title": "Pressure Range",
+                      "description": "The detectable pressure range for distributed pressure sensing applications, typically achieved through strain-based measurements.",
+                      "properties": {
+                        "Minimum": {
+                          "type": "number",
+                          "title": "Minimum Pressure",
+                          "description": "The lowest pressure that can be reliably detected",
+                          "example": "101325.0 Pa",
+                          "x-osdu-frame-of-reference": "UOM:pressure"
+                        },
+                        "Maximum": {
+                          "type": "number",
+                          "title": "Maximum Pressure",
+                          "description": "The highest pressure that can be measured",
+                          "example": "69000000.0 Pa",
+                          "x-osdu-frame-of-reference": "UOM:pressure"
+                        },
+                        "Resolution": {
+                          "type": "number",
+                          "title": "Pressure Resolution",
+                          "description": "The smallest pressure difference that can be distinguished",
+                          "example": "10000.0 Pa",
+                          "x-osdu-frame-of-reference": "UOM:pressure"
+                        }
+                      }
+                    }
+                  }
+                }
               }
             },
             "ModeFieldDiameter": {
               "type": "number",
               "title": "Mode Field Diameter",
-              "description": "The mode field diameter of the single-mode optical fibre, measured in micrometres. This parameter affects how efficiently light couples into and out of the fibre, and influences the fibre's sensitivity to bending and mechanical stress.",
-              "example": 10.4,
+              "description": "The mode field diameter of the single-mode optical fibre, typically measured in micrometres. This parameter affects how efficiently light couples into and out of the fibre, and influences the fibre's sensitivity to bending and mechanical stress.",
+              "example": "10.4 um",
               "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:ModeFieldDiameter` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:ModeFieldDiameter`"
+              "x-osdu-attribution-publication": "PRODML Fiber.ModeFieldDiameter",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "CoreDiameter": {
               "type": "number",
-              "description": "The diameter of the optical fibre core region, measured in micrometres. In single-mode fibres, this is typically 8-9 \u03bcm and determines the fundamental optical properties. In multi-mode fibres, larger cores (50-62.5 \u03bcm) allow multiple light paths.",
-              "example": 9,
+              "description": "The diameter of the optical fibre core region, typically measured in micrometres. In single-mode fibres, this is typically 8-9 \u03bcm and determines the fundamental optical properties. In multi-mode fibres, larger cores (50-62.5 \u03bcm) allow multiple light paths.",
+              "example": "9 um",
               "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:CoreDiameter` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:CoreDiameter`"
+              "x-osdu-attribution-publication": "PRODML Fiber.CoreDiameter",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "CladdingDiameter": {
               "type": "number",
-              "description": "The diameter of the optical fibre cladding region, measured in micrometres. Standard telecommunications fibres use 125 \u03bcm cladding diameter to ensure compatibility with standard connectors and splicing equipment.",
-              "example": 125,
+              "description": "The diameter of the optical fibre cladding region, typically measured in micrometres. Standard telecommunications fibres use 125 \u03bcm cladding diameter to ensure compatibility with standard connectors and splicing equipment.",
+              "example": "12 um5",
               "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:CladdingDiameter` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:CladdingDiameter`"
+              "x-osdu-attribution-publication": "PRODML Fiber.CladdingDiameter",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "CoatingType": {
               "type": "string",
               "description": "The type of protective coating applied to the optical fibre cladding. This protective material provides mechanical protection and environmental isolation. Different coating materials are designed for different temperature ranges and environmental conditions encountered in DFOS installations. This is free text string.",
               "example": "Poly",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:Coating/prodml:Type` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:Coating/prodml:Type`"
+              "x-osdu-attribution-publication": "PRODML FiberCoating.Type",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "ManufacturerID": {
               "type": "string",
               "description": "The company that manufactured the optical fibre. This information is essential for sourcing replacement components, verifying compatibility with existing systems, and accessing technical support and documentation",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:Manufacturer/prodml:Name` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:Manufacturer/prodml:Name`",
+              "x-osdu-attribution-publication": "PRODML Instrument.Manufacturer",
+              "x-osdu-attribution-revision": "v2.3",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -213,56 +357,75 @@
               "description": "The manufacturer's part number or model designation for the optical fibre",
               "example": "SMF-28e+",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:PartNumber` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:PartNumber`"
+              "x-osdu-attribution-publication": "PRODML Instrument.SupplierPartNumber",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "SerialNumber": {
               "type": "string",
               "description": "The unique serial number assigned to the optical fibre cable or assembly",
               "example": "FO-2023-56789",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:SerialNumber` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:SerialNumber`"
+              "x-osdu-attribution-publication": "PRODML InstrumentBox.SerialNumber",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "AttenuationCoefficient": {
               "type": "number",
-              "description": "The optical attenuation coefficient of the fibre core at the operating wavelength, measured in decibels per kilometre. Lower values indicate better light transmission and enable longer sensing distances. This parameter directly affects the maximum usable length of the DFOS system.",
-              "example": 0.35,
+              "description": "The optical attenuation coefficient of the fibre core at the operating wavelength, typically measured in decibels per kilometre. Lower values indicate better light transmission and enable longer sensing distances. This parameter directly affects the maximum usable length of the DFOS system.",
+              "example": "0.35 dB/km",
               "x-osdu-frame-of-reference": "UOM:logarithmic power ratio per length",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:CoreAttenuation` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:CoreAttenuation`"
+              "x-osdu-attribution-publication": "PRODML Fiber.CoreAttenuation",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "TotalLength": {
               "type": "number",
               "description": "The nominal physical length of the optical fibre cable as manufactured, measured in meters. This is the physical length of the fibre optic cable and may differ from wellbore depth due to fibre coiling, loops, or installation slack. Critical for optical signal calculations, distance calibration, and determining the maximum sensing range.",
-              "example": 3250.5,
+              "example": "3250.5 m",
               "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:NominalLength` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:NominalLength`"
+              "x-osdu-attribution-publication": "PRODML Fiber.NominalLength",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "PatchCordLength": {
+              "type": "number",
+              "description": "The optical distance between the sensing instrument and the end of the patch cord that connects to the main fibre installation. This length is critical for accurate distance-to-measurement calculations and must be accounted for when correlating acoustic or temperature measurements to physical locations along the facility. The patch cord represents the final connection segment between the instrument box and the primary sensing fibre.",
+              "example": "2.5 m",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DtsPatchCord.FiberLength",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "PatchCordDescription": {
+              "type": "string",
+              "description": "A descriptive specification of the patch cord connecting the sensing instrument to the main fibre installation. This includes connector types, fibre specifications, and any relevant technical characteristics that may affect optical performance or installation requirements.",
+              "example": "Single-mode FC/UPC to FC/APC patch cord, 2.5m length, low-bend-radius design",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DtsPatchCord.Description",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "CoreRefractionIndex": {
               "type": "number",
               "description": "The refractive index of the optical fibre core material at the specified wavelength. This dimensionless value affects the fibre's numerical aperture, acceptance angle, and overall optical performance characteristics.",
               "example": 1.468,
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:CoreRefractionIndex` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:CoreRefractionIndex`"
+              "x-osdu-attribution-publication": "PRODML Fiber.CoreRefractionIndex",
+              "x-osdu-attribution-revision": "v2.3"
             },
             "ManufacturingDate": {
               "type": "string",
               "description": "The date when the fibre was manufactured by the supplier. Important for lifecycle management, warranty considerations, and correlating performance with manufacturing batches for quality control purposes.",
               "format": "date",
               "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "PRODML",
-              "x-osdu-attribution-revision": "v2.1",
-              "x-osdu-existing-standard": "`/prodml:DasInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:ManufacturingDate` or `/prodml:DtsInstrumentBox/prodml:Instrument/prodml:fibreLine/prodml:fibre/prodml:ManufacturingDate`"
+              "x-osdu-attribution-publication": "PRODML Instrument.ManufacturingDate",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "FirmwareVersion": {
+              "type": "string",
+              "description": "Version of firmware or software running in associated sensing instruments. Critical for system compatibility, feature availability, and troubleshooting.",
+              "example": "2.1.3-build.456",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "InstrumentBox.FirmwareVersion",
+              "x-osdu-attribution-revision": "v2.3"
             }
           },
           "title": "IndividualProperties"

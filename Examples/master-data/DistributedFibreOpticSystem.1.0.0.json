@@ -39,17 +39,69 @@
         "FacilitySpecifications[0].FacilitySpecificationQuantity",
         "Parameters[0].DataQuantityParameter",
         "VerticalMeasurement.VerticalMeasurement",
-        "ModeFieldDiameter",
-        "CoreDiameter",
         "CladdingDiameter",
-        "TotalLength"
+        "TotalLength",
+        "PatchCordLength"
       ]
     },
     {
       "kind": "Unit",
-      "name": "B/m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"B/m\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:B%2Fm:",
+      "name": "K",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
+      "propertyNames": [
+        "SensingCapabilities.MeasurementRange.TemperatureRange.Minmum",
+        "SensingCapabilities.MeasurementRange.TemperatureRange.Maximum",
+        "SensingCapabilities.MeasurementRange.TemperatureRange.Resolution"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Hz",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Hz\",\"baseMeasurement\":{\"ancestry\":\"1/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Hz:",
+      "propertyNames": [
+        "SensingCapabilities.MeasurementRange.AcousticFrequencyRange.Minimum",
+        "SensingCapabilities.MeasurementRange.AcousticFrequencyRange.Maximum"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Euc",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "propertyNames": [
+        "SensingCapabilities.MeasurementRange.StrainRange.Minimum",
+        "SensingCapabilities.MeasurementRange.StrainRange.Maximum",
+        "SensingCapabilities.MeasurementRange.StrainRange.Resolution"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Pa",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
+      "propertyNames": [
+        "SensingCapabilities.MeasurementRange.PressureRange.Minimum",
+        "SensingCapabilities.MeasurementRange.PressureRange.Maximum",
+        "SensingCapabilities.MeasurementRange.PressureRange.Resolution"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "um",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-06,\"c\":1.0,\"d\":0.0},\"symbol\":\"um\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:um:",
+      "propertyNames": [
+        "ModeFieldDiameter",
+        "CoreDiameter"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "dB/km",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0001,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB/km\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:dB%2Fkm:",
       "propertyNames": [
         "AttenuationCoefficient"
       ]
@@ -323,20 +375,48 @@
     },
     "TubularUmbilicalID": "namespace:master-data--TubularUmbilical:SomeUniqueTubularUmbilicalID:",
     "FibreTypeID": "namespace:reference-data--AnyAnyNEWAny:SomeUniqueAnyAnyNEWAnyID:",
-    "SensingModalitiesIDs": [
-      "namespace:reference-data--AnyAnyNEWAny:SomeUniqueAnyAnyNEWAnyID:"
-    ],
+    "SensingCapabilities": {
+      "PrimarySensingModalitiesIDs": [
+        "namespace:reference-data--NEW:SomeUniqueNEWID:"
+      ],
+      "SupportedMeasurementTypeIDs": "Acoustic, Temperature, Vibration",
+      "SimultaneousOperation": true,
+      "MeasurementRange": {
+        "TemperatureRange": {
+          "Minmum": 233.15,
+          "Maximum": 573.15,
+          "Resolution": 0.1
+        },
+        "AcousticFrequencyRange": {
+          "Minimum": 0.1,
+          "Maximum": 10000.0
+        },
+        "StrainRange": {
+          "Minimum": -0.01,
+          "Maximum": 0.01,
+          "Resolution": 1e-06
+        },
+        "PressureRange": {
+          "Minimum": 101325.0,
+          "Maximum": 69000000.0,
+          "Resolution": 10000.0
+        }
+      }
+    },
     "ModeFieldDiameter": 10.4,
     "CoreDiameter": 9.0,
-    "CladdingDiameter": 125.0,
+    "CladdingDiameter": 12.0,
     "CoatingType": "Poly",
     "ManufacturerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "PartNumber": "SMF-28e+",
     "SerialNumber": "FO-2023-56789",
     "AttenuationCoefficient": 0.35,
     "TotalLength": 3250.5,
+    "PatchCordLength": 2.5,
+    "PatchCordDescription": "Single-mode FC/UPC to FC/APC patch cord, 2.5m length, low-bend-radius design",
     "CoreRefractionIndex": 1.468,
     "ManufacturingDate": "2020-02-13",
+    "FirmwareVersion": "2.1.3-build.456",
     "ExtensionProperties": {}
   }
 }

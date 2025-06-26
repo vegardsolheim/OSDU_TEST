@@ -3629,7 +3629,7 @@
       },
       "data": {
         "Name": "DistributedFibreOpticSystem",
-        "Description": "A Distributed Fibre Optic System is a\u2026. \nThis is object is modelled as a master-data facility",
+        "Description": "A Distributed Fibre Optic System represents a complete fibre optic sensing installation that enables distributed measurement capabilities along optical fibres. This system supports multiple sensing modalities including DAS (Distributed Acoustic Sensing) for vibration and acoustic monitoring, DTS (Distributed Temperature Sensing) for temperature profiling, DSS (Distributed Strain Sensing) for mechanical deformation measurement, and other emerging distributed sensing technologies. The system captures the physical properties of the optical fibre, sensing configuration and capabilities, installation context within facilities such as wellbores or pipelines, and operational characteristics. This master data facility enables unified management and correlation of distributed sensing data across various applications including wellbore monitoring, pipeline integrity assessment, subsurface characterisation, and infrastructure surveillance",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DistributedFibreOpticSystem.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",
@@ -3661,7 +3661,7 @@
       },
       "data": {
         "Name": "DistributedFibreOpticSystem.1",
-        "Description": "A Distributed Fibre Optic System is a\u2026. \nThis is object is modelled as a master-data facility",
+        "Description": "A Distributed Fibre Optic System represents a complete fibre optic sensing installation that enables distributed measurement capabilities along optical fibres. This system supports multiple sensing modalities including DAS (Distributed Acoustic Sensing) for vibration and acoustic monitoring, DTS (Distributed Temperature Sensing) for temperature profiling, DSS (Distributed Strain Sensing) for mechanical deformation measurement, and other emerging distributed sensing technologies. The system captures the physical properties of the optical fibre, sensing configuration and capabilities, installation context within facilities such as wellbores or pipelines, and operational characteristics. This master data facility enables unified management and correlation of distributed sensing data across various applications including wellbore monitoring, pipeline integrity assessment, subsurface characterisation, and infrastructure surveillance",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/DistributedFibreOpticSystem.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",

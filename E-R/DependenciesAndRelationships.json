@@ -12710,8 +12710,15 @@
       },
       {
         "cardinality": "*",
-        "name": "SensingModalitiesIDs[]",
-        "targetEntity": "**NEW**",
+        "name": "SensingCapabilities.PrimarySensingModalitiesIDs[]",
+        "targetEntity": "NEW",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SensingCapabilities.SupportedMeasurementTypeIDs[]",
+        "targetEntity": "NEW",
         "targetGroup": "reference-data",
         "type": "relation"
       },
