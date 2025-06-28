@@ -726,3 +726,28 @@ class Constants(object):
     def camel_case_split_title(text: str) -> str:
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
         return words.title()
+
+    # ADDING ACTIVITY TEMPLATE CONSTANTS
+    @staticmethod
+    def get_activity_template_proposal_path(template_name: str) -> str:
+        """Proposal path (new kebab-case folder)."""
+        filename = f"ActivityTemplate_Proposal_{template_name}.xlsx"
+        return os.path.join(
+            Constants.SCHEMA_ROOT,
+            'Proposals',
+            'activity-templates',  # NEW: kebab-case for proposals
+            filename
+        )
+
+    @staticmethod
+    def get_activity_template_record_path(domain_l1: str, domain_l2: str, template_name: str) -> str:
+        """Record path (keep existing for dependencies)."""
+        domain_folder = f"{domain_l1}.{domain_l2}"
+        filename = f"{template_name}.1.json"
+        return os.path.join(
+            Constants.SCHEMA_ROOT,
+            'OsduStandardRecords',
+            'activity-templates',  # KEEP: existing for dependencies
+            domain_folder,
+            filename
+        )

@@ -1,0 +1,76 @@
+{
+  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:Test.Hybrid--TestHybrid.1",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
+  "version": 1,
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "meta": [],
+  "data": {
+    "Name": "TestHybrid",
+    "Description": "Test that hybrid naming works",
+    "Source": "OSDU Forum",
+    "VersionCreationReason": "Initial ActivityTemplate",
+    "Parameters": [
+      {
+        "Title": "TestStringInput",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "Test",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:"
+      },
+      {
+        "Title": "DataReference",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "Test",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "DataObjectContentType": [
+          "work-product-component--WellLog"
+        ]
+      },
+      {
+        "Title": "TestOutputNumber",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "a double number",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:"
+      },
+      {
+        "Title": "TestDefaultString",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "a test default string",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "DefaultValue": {
+          "Title": "TestDefaultString",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+          "Selection": "This is the default unless changed for the user",
+          "StringParameter": "Standard"
+        }
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
