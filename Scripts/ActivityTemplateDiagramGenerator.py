@@ -99,11 +99,7 @@ class ActivityTemplateDiagramGenerator:
         else:
             # Use OSDU directory structure for diagrams
             domain_folder = f"{self.domain_l1}.{self.domain_l2}"
-            output_dir = os.path.join(
-                Constants.SCHEMA_ROOT,
-                "_diagrams",
-                domain_folder
-            )
+            output_dir = os.path.join(Constants.SCHEMA_ROOT, "OsduStandardRecords", "ActivityTemplates", "_diagrams", domain_folder)
 
         os.makedirs(output_dir, exist_ok=True)
 
@@ -142,19 +138,21 @@ class ActivityTemplateDiagramGenerator:
 
             # Choose shape and style based on parameter type
             if param_kind == "DataObject":
-                shape = f"{node_id}[(\"{clean_name}<br/>({param_kind})\")]"
+                # Use string concatenation to avoid f-string quoting issues in Python 3.6
+                shape = node_id + '[(\"' + clean_name + '<br/>(' + param_kind + ')\")]'
                 style = "fill:#e1f5fe,stroke:#01579b,stroke-width:2px"
             elif param_kind in ["Double", "Integer"]:
-                shape = f"{node_id}[\"{clean_name}<br/>({param_kind})\"]"
+                shape = f'{node_id}["{clean_name}<br/>({param_kind})"]'
                 style = "fill:#f3e5f5,stroke:#4a148c,stroke-width:2px"
             elif param_kind == "String":
-                shape = f"{node_id}[\"{clean_name}<br/>({param_kind})\"]"
+                shape = f'{node_id}["{clean_name}<br/>({param_kind})"]'
                 style = "fill:#e8f5e8,stroke:#2e7d32,stroke-width:2px"
             elif param_kind == "Boolean":
-                shape = f"{node_id}{{{\"{clean_name}<br/>({param_kind})\"}}}}"
+                # Use string concatenation to avoid f-string issues in Python 3.6
+                shape = node_id + '{{"' + clean_name + '<br/>(' + param_kind + ')"}}'
                 style = "fill:#fff3e0,stroke:#ef6c00,stroke-width:2px"
-                else :
-                shape = f"{node_id}[\"{clean_name}<br/>({param_kind})\"]"
+            else:
+                shape = f'{node_id}["{clean_name}<br/>({param_kind})"]'
                 style = "fill:#fafafa,stroke:#424242,stroke-width:2px"
 
             lines.append(f"    {shape}")
@@ -163,10 +161,12 @@ class ActivityTemplateDiagramGenerator:
         # Add the central activity template
         activity_node = "ACTIVITY"
         clean_template_name = self.template_name.replace("-", " ")
+        # Use string concatenation to avoid f-string quoting issues in Python 3.6
+        activity_shape = activity_node + '{{"' + clean_template_name + '<br/>Activity Template"}}'
         lines.extend([
             "",
             "    %% Activity Template",
-            f"    {activity_node}{{{\"{clean_template_name}<br/>Activity Template\"}}}}",
+            "    " + activity_shape,
             f"    style {activity_node} fill:#fff3e0,stroke:#e65100,stroke-width:4px,color:#000"
         ])
 
@@ -178,26 +178,27 @@ class ActivityTemplateDiagramGenerator:
 
         for i, param in enumerate(self.output_params):
             node_id = f"OUT{i + 1}"
-        param_name = param.get("Title", "Output")
-        param_kind = self._extract_param_kind(param.get("AllowedParameterKind", ""))
+            param_name = param.get("Title", "Output")
+            param_kind = self._extract_param_kind(param.get("AllowedParameterKind", ""))
 
-        clean_name = param_name.replace(" ", "<br/>") if len(param_name) > 15 else param_name
+            clean_name = param_name.replace(" ", "<br/>") if len(param_name) > 15 else param_name
 
-        if param_kind == "DataObject":
-            shape = f"{node_id}[(\"{clean_name}<br/>({param_kind})\")]"
-        style = "fill:#e8f5e8,stroke:#1b5e20,stroke-width:2px"
-        elif param_kind in ["Double", "Integer"]:
-        shape = f"{node_id}[\"{clean_name}<br/>({param_kind})\"]"
-        style = "fill:#fff8e1,stroke:#e65100,stroke-width:2px"
-        elif param_kind == "String":
-        shape = f"{node_id}[\"{clean_name}<br/>({param_kind})\"]"
-        style = "fill:#f1f8e9,stroke:#33691e,stroke-width:2px"
-        else:
-        shape = f"{node_id}[\"{clean_name}<br/>({param_kind})\"]"
-        style = "fill:#fafafa,stroke:#424242,stroke-width:2px"
+            if param_kind == "DataObject":
+                # Use string concatenation to avoid f-string quoting issues in Python 3.6
+                shape = node_id + '[(\"' + clean_name + '<br/>(' + param_kind + ')\")]'
+                style = "fill:#e8f5e8,stroke:#1b5e20,stroke-width:2px"
+            elif param_kind in ["Double", "Integer"]:
+                shape = f'{node_id}["{clean_name}<br/>({param_kind})"]'
+                style = "fill:#fff8e1,stroke:#e65100,stroke-width:2px"
+            elif param_kind == "String":
+                shape = f'{node_id}["{clean_name}<br/>({param_kind})"]'
+                style = "fill:#f1f8e9,stroke:#33691e,stroke-width:2px"
+            else:
+                shape = f'{node_id}["{clean_name}<br/>({param_kind})"]'
+                style = "fill:#fafafa,stroke:#424242,stroke-width:2px"
 
-        lines.append(f"    {shape}")
-        lines.append(f"    style {node_id} {style}")
+            lines.append(f"    {shape}")
+            lines.append(f"    style {node_id} {style}")
 
         # Add connections
         lines.extend([
@@ -217,7 +218,7 @@ class ActivityTemplateDiagramGenerator:
         lines.extend([
             "",
             "    %% Interactive Elements",
-            f"    click {activity_node} \"#activity-template-usage\" \"Go to Activity Template Usage\"",
+            f'    click {activity_node} "#activity-template-usage" "Go to Activity Template Usage"',
         ])
 
         return "\n".join(lines)
