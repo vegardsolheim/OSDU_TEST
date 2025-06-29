@@ -229,9 +229,23 @@ def main():
 
             json_path = workflow.parse_proposal(excel_path, args.namespace)
 
-            # Auto-generate documentation
-            print(f"\n🔄 Auto-generating documentation...")
-            workflow.generate_documentation(json_path)
+            # Auto-validate the generated JSON
+            print(f"\n🔄 Auto-validating generated template...")
+            is_valid = workflow.validate_template(json_path)
+
+            if is_valid:
+                print(f"✅ Validation passed!")
+
+                # Auto-generate documentation only if validation passes
+                print(f"\n🔄 Auto-generating documentation...")
+                workflow.generate_documentation(json_path)
+
+                print(f"\n🎉 Complete! Generated files:")
+                print(f"  📄 JSON: {json_path}")
+                print(f"  📖 Documentation: {json_path.replace('.json', '.md')}")
+            else:
+                print(f"❌ Validation failed! Please fix the issues and try again.")
+                print(f"💡 Check the error messages above for specific problems.")
 
         elif args.command == 'validate':
             workflow.validate_template(args.json_path)
