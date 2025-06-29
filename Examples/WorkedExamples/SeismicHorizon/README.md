@@ -13,9 +13,9 @@
 - Primary handling of “Horizon” data is in Reservoir DDMS. However there is one possibility of “Manifest generation” that can leave footprint in Core OSDU DP by way of creating suitable catalog records.
 - Keep in mind that there are no common Industry standard formats applicable for “Horizon” data. Some users find Horizon data in CPS-3 format, else in Operator’s own proprietary format. Consider using fesapi/fetapi from F2FConsulting – which has been used by TotalEnergies, DGI and other member companies.
   - Unlike SegY-to-oVDS converter, there is no ready loader of Horizon data from CSV format. Even if initially only one known format (ex: CPS3) is considered for building such solution.
-- Need To consider three types of information: 
-  - Business Meta Data ; 
-  - Meta data to describe data, 
+- Need to consider three types of information: 
+  - Business Meta Data 
+  - Meta data to describe data
   - Data Values
   - For “shared Entities between DDMS (eg: Seismic Horizon, Well logs) Business meta data should be delivered in the Catalog, MetaData to describe data in the catalog and DataValues in “Core datasets” or “DDMS Datasets”.
 
