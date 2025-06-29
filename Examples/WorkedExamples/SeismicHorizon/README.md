@@ -4,17 +4,15 @@
 
 # Introduction
 
-- “Horizon” is only one example. We see similar cases of apparently “repeated representations” for Bingrid, Fault and likely some more. 
-We may make a “stand” and clear statement – yes it is needed, and for so and so reason(s).
+- “Horizon” is only one example. We see similar cases of apparently “repeated representations” for Bingrid, Fault and likely some more.
 - For anything like this, learning curve is steep.
-  - Start learning what is covered by with Data Definition Geophysics (SeismicHorizon)
-  - Start with Data Definition Reservoir (HorizonInterpretation – need as umbrella record “catch all”)
-  - Start with RESQML
-- More importantly, which catalog record should be created? –  
-Multiple types of Horizon are possible, not all are coming from Seismic source (w/o Seismic, ex: only well markers). 
-“data.InterpretationID” which is the link between SeismicHorizon and HorizonInterpretation.
-- Question – what purpose will SeismicHorizon serve? Seismic DDMS does not have any special use/handling of Horizon data. 
-(Unlike Wellbore DDMS – log data in Apache Parquet). Need to check both V3 and V4 versions of Seismic DDMS.
+  - Start with learning what is covered by with dd Geophysics (SeismicHorizon)
+  - Then understand dd Reservoir (HorizonInterpretation – need as umbrella record “catch all”)
+  - Also understand RESQML Data Model
+  - Beyond REST API (which is common for OSDU DP), understand ETP and set up your own ETP client (may even be local ETP server)
+- Primary handling of “Horizon” data is in Reservoir DDMS. However there is one possibility of “Manifest generation” that can leave footprint in Core OSDU DP by way of creating suitable catalog records.
+- Keep in mind that there are no common Industry standard formats applicable for “Horizon” data. Some users find Horizon data in CPS-3 format, else in Operator’s own proprietary format. Consider using fesapi/fetapi from F2FConsulting – which has been used by TotalEnergies, DGI and other member companies.
+  - Unlike SegY-to-oVDS converter, there is no ready loader of Horizon data from CSV format. Even if initially only one known format (ex: CPS3) is considered for building such solution.
 - Need To consider three type of information: 
 1. Business Meta Data ; 
 2. Meta data to describe data, 
@@ -22,94 +20,15 @@ Multiple types of Horizon are possible, not all are coming from Seismic source (
 - FOR “shared Entities between DDMS (eg:SeismicHorizon, Welllogs) Business meta data should be delivered in the Catalog, 
 MetaData to describe data in the catalog and DataValues in “Core datasets” or “DDMS Datasets”.
 
-# Ingestion, Data Preparation
-
-## Seismic Trace Data in SegY format
-
-For context setting, we remind reader about data flow involving Seismic Trace data (commonly in SegY format).
-
-![Illustrations/Horizon-slide03.png](Illustrations/Horizon-slide03.png)
-
-## Seismic Bingrid data in Seg P6 format
-
-For context setting, we remind reader about data flow involving Seismic Bingrid data (commonly in Seg P6 format).
-
-![Illustrations/Horizon-slide04.png](Illustrations/Horizon-slide04.png)
-
-# System of engagement – Scenario-1 (Reservoir DDMS first) 
-
-## Step-1
-
-See part-1 of data flow in this diagram.
-
-![Illustrations/Horizon-slide06.png](Illustrations/Horizon-slide06.png)
-
-## Step-2
-
-See part-2 of data flow in this diagram.
-
-![Illustrations/Horizon-slide07.png](Illustrations/Horizon-slide07.png)
-
-## Summary
-
-- No need to enhance the SeismicHorizon WPC schema definition
-- TotalEnergies have already implemented this solution in the cap_interoperabilty_workgroup.
-- The Geophysical Applications must use a RESQML API and generate RESQML Entities and MUST follow a strict policy.
-- The Geophysical applications must use the ETP Web Socket or HTTP REST API to transfer information to the Reservoir DDMS of the OSDU platform.
-- Seismic Horizon wpc record must be created for final version and ingested after the R DDMS storage completion and 
-include Reservoir DDMS dataset reference (using DDMSDatasets Grid2DRepresentation)
-  - Current gap1 – SeismicHorizon record has not been created in this workflow and does not point to HorizonInterpretation record using 
-InterpretationID field
-  - Current gap2 – SeismicBingrid record has not been created in this workflow and cannot point to Lattice of Res DDMS because it does 
-not have OSDU DD schema
-- The interoperability between the Geophysical Applications and the Reservoir Modeling Applications will be ensured in both directions. 
-It is actually the solution to promote but may be heavy now for Geophysical Applications.
-
-# System of engagement – Scenario-2 (Catalog first, then Reservoir DDMS)
-
-## Step-1
-
-See part-1 of data flow in this diagram.
-
-![Illustrations/Horizon-slide10.png](Illustrations/Horizon-slide10.png)
-
-## Step-2
-
-See part-2 of data flow in this diagram.
-
-![Illustrations/Horizon-slide11.png](Illustrations/Horizon-slide11.png)
-
-## Summary
-
-- The Geophysical Applications can continue to use only the OSDU Core SDK to create seismicHorizons, compatible with seismicTrace Data 
-and seismicBinGrid .
-- Geophysical Applications can store on the data lake : dataset—TabularData containing column of Values easy to describe in a ColumnBasedTable 
-structure. Easier to implement than ETP and RESQML exports. We need in this case to improve the usage of  the SeismicHorizon WPC schema 
-definition usage by adding to the manifest during Ingestion a columnBasedTable linked to this SeismicHorizonID and use the Dataset—TabularData 
-to refer the recordID of the csv or other raw data file . This is not breaking change, at all.
-(The same mechanism could be used as well in the future for SeismicFault)
-- A specific Service called by a Earth Modeling Application could be used to create all necessary RESQML json entities and refer in the RESQML 
-Representations and Properties the URI of the dataset—TabularData structure (to do not replicate the Data values)
-- Then, this service will allow to store this information in the R DDMS and ensure, by this way a perfect interaction between 
-the catalog items generated by the geophysical information and the Earth modeling entities managed by the R DDMS.
-- The interoperability between Geophysical applications will be ensured (useful for time to depth conversion).
-- The interoperability from the Geophysical Applications to the Reservoir Modeling Applications will be ensured . This will be a first step.
-- We need in this case to improve the SeismicHorizon WPC schema definition by adding an optional reference to a columnBasedTable and 
-use the Dataset—TubularData. This is not breaking change, at all.
-
-Actually, this is already possible with the Data model of the WPC ColumnBasedTable / Dataset -TabularData  provided in the M25.3 release.
-The ColumnBasedTable 1.4.0 contains already a link to a Master Data (MasterDataID) or a WorkproductComponent (WorkProductComponentID). 
-
-see https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/ea77b1579d2bfad6347ef820509dccbc605b8b16/Proposals/work-product-component/ColumnBasedTable.1.4.0.xlsx
-
-In this case the ColumnBasedTable could be linked to a WPC : SeismicHorizonID, and contain the RECORD_ID of the dataset Tabular-Data.
- 
-- GEOSIRIS prototyped this solution on the « shetland.dat » example. See subsequent slides later.
 
 # System of Record
 
-The flow describes two separate alternatives – RESQML input and the other is Json input.
+- ETP client can be used for both read and write. This is more common in Reservoir community.
+- Free library (fesapi/fetapi) from F2F Solutions can be used from programs, if desired, as an alternative.
+- Res DDMS now offers Domain (REST) API - Json approach for write and read of input - can be considered as alternative, only for light weight data. “Read” option is easy. “Write” option requires good understanding of RESQML data model and is not trivial.
+- Shell workflow example – used own RESQML builder (python code) to convert Horizon data from ASCII into Json structure, then Jupyter Notebook (Python code) to ingest data into Res DDMS, later use Jupyter Notebook (Python code) to retrieve Horizon data. For both Res DDMS Domain (REST) API was used.
+- TotalEnergies workflow example – used ETP client for both write and read.
 
 See diagram
 
-![Illustrations/Horizon-slide14.png](Illustrations/Horizon-slide14.png)
+![Illustrations/Horizon-slide01.png](Illustrations/Horizon-slide01.png)
