@@ -1,281 +1,386 @@
 import os
-import json
-import argparse
-from typing import Dict, List, Any
-
-# Handle import paths for both direct execution and wrapper execution
-try:
-    from Scripts.Constants import Constants
-    from Scripts.Utility import Utility
-    from Scripts.Logger import Logger
-    from Scripts.OsduProposalTemplate import OsduProposalTemplate
-except ImportError:
-    # Direct execution from Scripts directory
-    from Constants import Constants
-    from Utility import Utility
-    from Logger import Logger
-    from OsduProposalTemplate import OsduProposalTemplate
-
-
-class ActivityTemplateProposalConstants:
-    """Constants specific to ActivityTemplate proposals"""
-
-    # Header constants for ActivityTemplate metadata
-    HDR_TEMPLATE_NAME = "Template Name"
-    HDR_DESCRIPTION = "Description"
-    HDR_SOURCE = "Source"
-    HDR_VERSION_REASON = "Version Creation Reason"
-    HDR_DOMAIN_L1 = "Domain Level 1"
-    HDR_DOMAIN_L2 = "Domain Level 2"
-    HDR_NAMESPACE = "Namespace"
-
-    # Parameter property constants
-    PARAM_TITLE = "Title"
-    PARAM_KIND = "Parameter Kind"
-    PARAM_DESCRIPTION = "Description"
-    PARAM_IS_INPUT = "Is Input"
-    PARAM_IS_OUTPUT = "Is Output"
-    PARAM_MIN_OCCURS = "Min Occurs"
-    PARAM_MAX_OCCURS = "Max Occurs"
-    PARAM_DATA_OBJECT_TYPE = "Data Object Content Type"
-    PARAM_UNIT_QUANTITY = "Unit Quantity ID"
-    PARAM_PROPERTY_TYPE = "Property Type ID"
-    PARAM_PROPERTY_NAME = "Property Type Name"
-    PARAM_KEY_CONSTRAINTS = "Key Constraints"
-    PARAM_CONSTRAINT = "Constraint"
-    PARAM_DEFAULT_VALUE_TYPE = "Default Value Type"
-    PARAM_DEFAULT_VALUE = "Default Value"
-    PARAM_DEFAULT_SELECTION = "Default Selection"
-
-    # Parameter kinds available
-    PARAMETER_KINDS = [
-        "DataObject",
-        "String",
-        "Double",
-        "Integer",
-        "Boolean",
-        "TimeIndex"
-    ]
-
-    # Default value types
-    DEFAULT_VALUE_TYPES = [
-        "None",
-        "StringParameter",
-        "DataQuantityParameter",
-        "IntegerQuantityParameter",
-        "BooleanParameter",
-        "TimeIndexParameter",
-        "DataObjectParameter"
-    ]
-
-
-class ActivityTemplateProposalTemplate(OsduProposalTemplate):
-    """Specialized proposal template for ActivityTemplate records"""
-
-    def __init__(self, path: str, status='Pending'):
-        super().__init__(path, status)
-
-    def add_activity_template_main_sheet(self, template_info: Dict) -> Any:
-        """Add the main ActivityTemplate information sheet"""
-        sheet_name = "ActivityTemplate"
-        ws = self.wb.add_worksheet(name=sheet_name)
-
-        # Set up the main template information section
-        self._setup_template_header_section(ws, template_info)
-
-        # Set column widths
-        ws.set_column('A:A', 25)
-        ws.set_column('B:B', 50)
-        ws.set_column('C:Z', 20)
-
-        ws.activate()
-        return ws
-
-    def add_parameters_sheet(self) -> Any:
-        """Add the Parameters definition sheet"""
-        sheet_name = "Parameters"
-        ws = self.wb.add_worksheet(name=sheet_name)
-
-        # Set up parameter headers
-        self._setup_parameter_headers(ws)
-
-        # Set column widths for parameters
-        ws.set_column('A:A', 20)  # Title
-        ws.set_column('B:B', 15)  # Parameter Kind
-        ws.set_column('C:C', 40)  # Description
-        ws.set_column('D:E', 12)  # Is Input/Output
-        ws.set_column('F:G', 15)  # Min/Max Occurs
-        ws.set_column('H:H', 30)  # Data Object Content Type
-        ws.set_column('I:I', 35)  # Unit Quantity ID
-        ws.set_column('J:J', 35)  # Property Type ID
-        ws.set_column('K:K', 25)  # Property Type Name
-        ws.set_column('L:M', 25)  # Key Constraints, Constraint
-        ws.set_column('N:N', 20)  # Default Value Type
-        ws.set_column('O:O', 30)  # Default Value
-        ws.set_column('P:P', 30)  # Default Selection
-
-        # Add validation
-        self._setup_parameter_validations(ws)
-
-        ws.freeze_panes(1, 0)
-        return ws
-
-    def _setup_template_header_section(self, ws, template_info: Dict):
-        """Set up the template metadata section"""
-        headers = [
-            ActivityTemplateProposalConstants.HDR_TEMPLATE_NAME,
-            ActivityTemplateProposalConstants.HDR_DESCRIPTION,
-            ActivityTemplateProposalConstants.HDR_SOURCE,
-            ActivityTemplateProposalConstants.HDR_VERSION_REASON,
-            ActivityTemplateProposalConstants.HDR_DOMAIN_L1,
-            ActivityTemplateProposalConstants.HDR_DOMAIN_L2,
-            ActivityTemplateProposalConstants.HDR_NAMESPACE
-        ]
-
-        for i, header in enumerate(headers):
-            ws.write(i, 0, header, self.r_hdr_blu)
-            value = template_info.get(header, "")
-            ws.write(i, 1, value, self.r_row_std)
-
-    def _setup_parameter_headers(self, ws):
-        """Set up the parameter definition headers"""
-        headers = [
-            ActivityTemplateProposalConstants.PARAM_TITLE,
-            ActivityTemplateProposalConstants.PARAM_KIND,
-            ActivityTemplateProposalConstants.PARAM_DESCRIPTION,
-            ActivityTemplateProposalConstants.PARAM_IS_INPUT,
-            ActivityTemplateProposalConstants.PARAM_IS_OUTPUT,
-            ActivityTemplateProposalConstants.PARAM_MIN_OCCURS,
-            ActivityTemplateProposalConstants.PARAM_MAX_OCCURS,
-            ActivityTemplateProposalConstants.PARAM_DATA_OBJECT_TYPE,
-            ActivityTemplateProposalConstants.PARAM_UNIT_QUANTITY,
-            ActivityTemplateProposalConstants.PARAM_PROPERTY_TYPE,
-            ActivityTemplateProposalConstants.PARAM_PROPERTY_NAME,
-            ActivityTemplateProposalConstants.PARAM_KEY_CONSTRAINTS,
-            ActivityTemplateProposalConstants.PARAM_CONSTRAINT,
-            ActivityTemplateProposalConstants.PARAM_DEFAULT_VALUE_TYPE,
-            ActivityTemplateProposalConstants.PARAM_DEFAULT_VALUE,
-            ActivityTemplateProposalConstants.PARAM_DEFAULT_SELECTION
-        ]
-
-        for i, header in enumerate(headers):
-            ws.write(0, i, header, self.r_hdr_blu)
-
-    def _setup_parameter_validations(self, ws):
-        """Set up validation for parameter fields"""
-        # Parameter Kind validation
-        ws.data_validation('B2:B1000', {
-            'validate': 'list',
-            'source': ActivityTemplateProposalConstants.PARAMETER_KINDS,
-            'error_title': 'Invalid Parameter Kind',
-            'error_message': 'Please select a valid parameter kind'
-        })
-
-        # Is Input/Output validation (Y/N)
-        for col in ['D', 'E']:
-            ws.data_validation(f'{col}2:{col}1000', {
-                'validate': 'list',
-                'source': ['Y', 'N'],
-                'error_title': 'Invalid Input',
-                'error_message': 'Please enter Y or N'
-            })
-
-        # Default Value Type validation
-        ws.data_validation('N2:N1000', {
-            'validate': 'list',
-            'source': ActivityTemplateProposalConstants.DEFAULT_VALUE_TYPES,
-            'error_title': 'Invalid Default Value Type',
-            'error_message': 'Please select a valid default value type'
-        })
+import xlsxwriter
+from datetime import datetime
 
 
 class ActivityTemplateProposalGenerator:
-    """Generator for ActivityTemplate proposal workbooks"""
+    """Enhanced ActivityTemplate proposal generator with full complexity support"""
 
-    def __init__(self, arguments=None):
-        if arguments is None:
-            arguments = self._parse_arguments()
+    def __init__(self):
+        self.workbook = None
+        self.formats = {}
 
-        self.arguments = arguments
-        self.template_name = arguments.template_name
-        self.domain_l1 = arguments.domain_l1
-        self.domain_l2 = arguments.domain_l2
-        self.namespace = arguments.namespace or "osdu:wks"
-        self.description = arguments.description
-        self.source = arguments.source or "OSDU Forum"
-        self.version_reason = arguments.version_reason or "Initial ActivityTemplate"
-
-        self._create_proposal_workbook()
-
-    def _parse_arguments(self):
-        """Parse command line arguments"""
-        parser = argparse.ArgumentParser(
-            description="Create an ActivityTemplate proposal workbook.")
-
-        parser.add_argument('-template_name', type=str, required=True,
-                            help='The name of the ActivityTemplate (e.g., VolumeOfShaleCalculation-GR)')
-        parser.add_argument('-domain_l1', type=str, required=True,
-                            help='Domain Level 1 (e.g., Subsurface)')
-        parser.add_argument('-domain_l2', type=str, required=True,
-                            help='Domain Level 2 (e.g., GeologyPetrophysics)')
-        parser.add_argument('-description', type=str, required=True,
-                            help='Description of the ActivityTemplate')
-        parser.add_argument('-namespace', type=str, default="osdu:wks",
-                            help='Schema namespace (default: osdu:wks)')
-        parser.add_argument('-source', type=str, default="OSDU Forum",
-                            help='Source organization (default: OSDU Forum)')
-        parser.add_argument('-version_reason', type=str,
-                            default="Initial ActivityTemplate creation",
-                            help='Reason for version creation')
-        parser.add_argument('-overwrite', action='store_true', default=False,
-                            help='Overwrite existing proposal file')
-
-        return parser.parse_args()
-
-    def _create_proposal_workbook(self):
-        """Create the ActivityTemplate proposal workbook"""
-
-        # Create workbook path
-        filename = f"ActivityTemplate_Proposal_{self.template_name}.xlsx"
-        proposals_dir = os.path.join(Constants.SCHEMA_ROOT, "Proposals", "activity-templates")
-        os.makedirs(proposals_dir, exist_ok=True)
-        workbook_path = os.path.join(proposals_dir, filename)
-
-        # Check if file exists
-        if os.path.exists(workbook_path) and not self.arguments.overwrite:
-            Logger.error_abort(f"Proposal file already exists: {workbook_path}")
-
-        # Create the proposal template
-        proposal = ActivityTemplateProposalTemplate(workbook_path)
-
-        # Template information
-        template_info = {
-            ActivityTemplateProposalConstants.HDR_TEMPLATE_NAME: self.template_name,
-            ActivityTemplateProposalConstants.HDR_DESCRIPTION: self.description,
-            ActivityTemplateProposalConstants.HDR_SOURCE: self.source,
-            ActivityTemplateProposalConstants.HDR_VERSION_REASON: self.version_reason,
-            ActivityTemplateProposalConstants.HDR_DOMAIN_L1: self.domain_l1,
-            ActivityTemplateProposalConstants.HDR_DOMAIN_L2: self.domain_l2,
-            ActivityTemplateProposalConstants.HDR_NAMESPACE: self.namespace
+        # Enhanced parameter kind mapping (simple dropdown -> full OSDU reference)
+        self.parameter_kind_mapping = {
+            'DataObject': '{NAMESPACE}:reference-data--ParameterKind:DataObject:',
+            'String': '{NAMESPACE}:reference-data--ParameterKind:String:',
+            'Double': '{NAMESPACE}:reference-data--ParameterKind:Double:',
+            'Integer': '{NAMESPACE}:reference-data--ParameterKind:Integer:',
+            'Boolean': '{NAMESPACE}:reference-data--ParameterKind:Boolean:',
+            'TimeIndex': '{NAMESPACE}:reference-data--ParameterKind:TimeIndex:'
         }
 
-        # Add sheets
-        proposal.add_activity_template_main_sheet(template_info)
-        proposal.add_parameters_sheet()
+        # Enhanced validation lists
+        self.max_occurs_options = ['1', '2', '3', '4', '5', '10', '-1 (Infinity)']
+        self.default_value_types = [
+            'None', 'StringParameter', 'DataQuantityParameter',
+            'IntegerQuantityParameter', 'BooleanParameter',
+            'DataObjectParameter', 'TimeIndexParameter'
+        ]
 
-        # Save the workbook
-        proposal.save()
+        # Enhanced 24-column parameter structure
+        self.parameter_columns = [
+            'Title', 'Allowed Parameter Kind', 'Description', 'Is Input', 'Is Output',
+            'Min Occurs', 'Max Occurs', 'Key Constraints', 'Constraint',
+            'Data Object Content Type', 'Unit Quantity ID',
+            'Property Type ID', 'Property Type Name',
+            'Default Title', 'Default Selection', 'Default Value Type',
+            'Default String Parameter', 'Default Data Quantity Parameter',
+            'Default Integer Parameter', 'Default Boolean Parameter',
+            'Default Data Object Parameter', 'Default Time Index Parameter',
+            'Default Parameter Kind', 'Default UoM ID'
+        ]
 
-        print(f"\nActivityTemplate proposal workbook created: {workbook_path}")
-        print(f"Template Name: {self.template_name}")
-        print(f"Domain: {self.domain_l1}.{self.domain_l2}")
-        print(f"Namespace: {self.namespace}")
-        print("\nNext steps:")
-        print("1. Open the workbook in Excel")
-        print("2. Fill in the Parameters sheet with your parameter definitions")
-        print("3. Save the workbook")
-        print("4. Run the ActivityTemplate parser to generate the JSON record")
+    def create_proposal(self, template_name, domain_l1, domain_l2, description,
+                        namespace="osdu:wks", source="OSDU Forum"):
+        """Create enhanced proposal workbook with full complexity support"""
+
+        # Use OSDU Proposals folder structure
+        schema_root = self.find_schema_root()
+        proposals_dir = os.path.join(schema_root, "Proposals", "activity-templates")
+        os.makedirs(proposals_dir, exist_ok=True)
+
+        workbook_path = os.path.join(proposals_dir, f"ActivityTemplate_Proposal_{template_name}.xlsx")
+        self.workbook = xlsxwriter.Workbook(workbook_path)
+
+        # Create enhanced formats
+        self.create_enhanced_formats()
+
+        # Create enhanced validation data
+        self.create_validation_sheet()
+
+        # Create ActivityTemplate sheet
+        self.create_activity_template_sheet(template_name, domain_l1, domain_l2,
+                                            description, namespace, source)
+
+        # Create enhanced 24-column Parameters sheet
+        self.create_enhanced_parameters_sheet()
+
+        # Create help/documentation sheet
+        self.create_help_sheet()
+
+        self.workbook.close()
+        print(f"✅ Created enhanced proposal: {os.path.relpath(workbook_path, schema_root)}")
+        return workbook_path
+
+    def find_schema_root(self):
+        """Find schema root directory"""
+        current = os.getcwd()
+        while current != os.path.dirname(current):
+            if os.path.exists(os.path.join(current, "Scripts")):
+                return current
+            current = os.path.dirname(current)
+        return os.getcwd()
+
+    def create_enhanced_formats(self):
+        """Create comprehensive Excel formatting styles"""
+        self.formats = {
+            'header': self.workbook.add_format({
+                'bold': True,
+                'bg_color': '#4F81BD',
+                'font_color': 'white',
+                'border': 1,
+                'text_wrap': True,
+                'align': 'center',
+                'valign': 'vcenter'
+            }),
+            'subheader': self.workbook.add_format({
+                'bold': True,
+                'bg_color': '#B8CCE4',
+                'border': 1,
+                'text_wrap': True,
+                'align': 'center'
+            }),
+            'data': self.workbook.add_format({
+                'border': 1,
+                'text_wrap': True,
+                'valign': 'top'
+            }),
+            'required': self.workbook.add_format({
+                'border': 1,
+                'bg_color': '#FFE6E6',
+                'text_wrap': True,
+                'valign': 'top'
+            }),
+            'help': self.workbook.add_format({
+                'border': 1,
+                'bg_color': '#E6F3FF',
+                'text_wrap': True,
+                'valign': 'top',
+                'font_size': 9
+            }),
+            'example': self.workbook.add_format({
+                'border': 1,
+                'bg_color': '#F0F8F0',
+                'text_wrap': True,
+                'italic': True,
+                'font_size': 9
+            })
+        }
+
+    def create_validation_sheet(self):
+        """Create hidden validation sheet with dropdown lists"""
+
+        validation_sheet = self.workbook.add_worksheet('Validation')
+        validation_sheet.hide()
+
+        # Parameter Kind dropdown
+        parameter_kinds = list(self.parameter_kind_mapping.keys())
+        for i, kind in enumerate(parameter_kinds):
+            validation_sheet.write(i, 0, kind)
+
+        # Max Occurs dropdown
+        for i, max_occurs in enumerate(self.max_occurs_options):
+            validation_sheet.write(i, 1, max_occurs)
+
+        # Default Value Types dropdown
+        for i, default_type in enumerate(self.default_value_types):
+            validation_sheet.write(i, 2, default_type)
+
+        # Yes/No dropdown
+        yes_no = ['Y', 'N']
+        for i, yn in enumerate(yes_no):
+            validation_sheet.write(i, 3, yn)
+
+        # Define named ranges for validation
+        self.workbook.define_name('ParameterKinds', f'=Validation!$A$1:$A${len(parameter_kinds)}')
+        self.workbook.define_name('MaxOccursOptions', f'=Validation!$B$1:$B${len(self.max_occurs_options)}')
+        self.workbook.define_name('DefaultValueTypes', f'=Validation!$C$1:$C${len(self.default_value_types)}')
+        self.workbook.define_name('YesNo', f'=Validation!$D$1:$D$2')
+
+    def create_activity_template_sheet(self, template_name, domain_l1, domain_l2,
+                                       description, namespace, source):
+        """Create enhanced ActivityTemplate definition sheet"""
+
+        sheet = self.workbook.add_worksheet('ActivityTemplate')
+
+        # Enhanced header information
+        headers = [
+            ['Template Name', template_name],
+            ['Domain L1', domain_l1],
+            ['Domain L2', domain_l2],
+            ['Full Domain', f'{domain_l1}.{domain_l2}'],
+            ['Description', description],
+            ['Namespace', namespace],
+            ['Source', source],
+            ['Creation Date', datetime.now().strftime('%Y-%m-%d')],
+            ['OSDU Version', 'ActivityTemplate.1.1.0'],
+            ['Version Creation Reason', 'Initial creation']
+        ]
+
+        for i, (key, value) in enumerate(headers):
+            sheet.write(i, 0, key, self.formats['header'])
+            # Use required format for editable placeholder fields
+            format_to_use = self.formats['required'] if value in ['YourDomain', 'YourSubDomain',
+                                                                  '[Fill in template description]'] else self.formats[
+                'data']
+            sheet.write(i, 1, value, format_to_use)
+
+        # Add help text
+        sheet.write(len(headers) + 1, 0, 'INSTRUCTIONS:', self.formats['subheader'])
+        help_text = """1. Fill in the template metadata above
+2. Update Domain L1 and L2 to match your use case
+3. Provide a meaningful description
+4. Go to Parameters sheet to define template parameters
+5. Save and run: python ActivityTemplateWorkflow.py parse -name YourTemplateName"""
+        sheet.write(len(headers) + 1, 1, help_text, self.formats['help'])
+
+        # Set column widths
+        sheet.set_column(0, 0, 25)
+        sheet.set_column(1, 1, 50)
+
+    def create_enhanced_parameters_sheet(self):
+        """Create enhanced 24-column parameters sheet with validation and examples"""
+
+        sheet = self.workbook.add_worksheet('Parameters')
+
+        # Write enhanced column headers
+        for col, header in enumerate(self.parameter_columns):
+            sheet.write(0, col, header, self.formats['header'])
+
+        # Add help row explaining each column
+        help_texts = [
+            'Parameter display name',
+            'Simple dropdown: DataObject, String, Double, etc.',
+            'Detailed parameter description',
+            'Y if parameter is input to activity',
+            'Y if parameter is output from activity',
+            'Minimum required occurrences (usually 1)',
+            'Maximum allowed occurrences (use -1 for infinity)',
+            'Comma-separated list of constraining parameters',
+            'Additional constraint description',
+            'Pipe-separated content types: type1|type2|type3',
+            'Unit quantity reference (either this OR Property Type)',
+            'Property type ID (either this OR Unit Quantity)',
+            'Property type display name',
+            'Default value title/name',
+            'Default value selection criteria',
+            'Type: StringParameter, DataQuantityParameter, etc.',
+            'Default string value',
+            'Default data quantity with UoM',
+            'Default integer value',
+            'Default boolean (true/false)',
+            'Default data object reference',
+            'Default time index value',
+            'Parameter kind for default value',
+            'Unit of measure for default value'
+        ]
+
+        for col, help_text in enumerate(help_texts):
+            sheet.write(1, col, help_text, self.formats['help'])
+
+        # Add example parameter rows
+        examples = [
+            # Example 1: Simple string parameter
+            [
+                'Well Name', 'String', 'Name of the well being processed', 'Y', 'N',
+                '1', '1', '', '', 'application/json',
+                '', '', '', 'Default Well Name', 'User Selection',
+                'StringParameter', 'WELL-001', '', '', '', '', '', 'String', ''
+            ],
+            # Example 2: Complex data quantity parameter with infinity
+            [
+                'Gamma Ray Values', 'DataObject', 'Gamma ray log measurements', 'Y', 'N',
+                '0', '-1', '', '', 'work-product-component--WellLog|dataset--LogData',
+                'energistics:eml21:UnitQuantity:gamma ray API unit', '', '', 'Default GR Selection', 'Highest Quality',
+                'DataQuantityParameter', '', '150.0 gAPI', '', '', '', '', 'DataQuantity', 'gAPI'
+            ],
+            # Example 3: Property type reference parameter
+            [
+                'Porosity Type', 'String', 'Type of porosity measurement', 'Y', 'N',
+                '1', '1', 'Gamma Ray Values', 'Must specify measurement type',
+                'application/json', '', 'energistics:eml21:PropertyType:porosity', 'porosity',
+                'Default Porosity Type', 'Most Common', 'StringParameter', 'effective',
+                '', '', '', '', '', 'String', ''
+            ]
+        ]
+
+        for row_idx, example in enumerate(examples, start=2):
+            for col_idx, value in enumerate(example):
+                sheet.write(row_idx, col_idx, value, self.formats['example'])
+
+        # Add validation to dropdown columns
+        # Parameter Kind validation (column B, index 1)
+        sheet.data_validation(f'B6:B1000', {
+            'validate': 'list',
+            'source': '=ParameterKinds'
+        })
+
+        # Is Input validation (column D, index 3)
+        sheet.data_validation(f'D6:D1000', {
+            'validate': 'list',
+            'source': '=YesNo'
+        })
+
+        # Is Output validation (column E, index 4)
+        sheet.data_validation(f'E6:E1000', {
+            'validate': 'list',
+            'source': '=YesNo'
+        })
+
+        # Max Occurs validation (column G, index 6)
+        sheet.data_validation(f'G6:G1000', {
+            'validate': 'list',
+            'source': '=MaxOccursOptions'
+        })
+
+        # Default Value Type validation (column P, index 15)
+        sheet.data_validation(f'P6:P1000', {
+            'validate': 'list',
+            'source': '=DefaultValueTypes'
+        })
+
+        # Set optimal column widths
+        widths = [15, 20, 30, 8, 8, 8, 8, 15, 20, 25, 25, 25, 15, 15, 15, 15, 15, 15, 10, 10, 20, 15, 15, 10]
+        for col, width in enumerate(widths):
+            sheet.set_column(col, col, width)
+
+        # Freeze header rows
+        sheet.freeze_panes(2, 0)
+
+    def create_help_sheet(self):
+        """Create comprehensive help and documentation sheet"""
+
+        sheet = self.workbook.add_worksheet('Help & Examples')
+
+        help_content = [
+            ['ENHANCED ACTIVITYTEMPLATE EXCEL WORKFLOW', ''],
+            ['', ''],
+            ['Key Features:', ''],
+            ['✅ Simple dropdown values → Full OSDU references', ''],
+            ['✅ MaxOccurs infinity support (-1)', ''],
+            ['✅ Pipe-separated content types', ''],
+            ['✅ Either/or Unit vs Property validation', ''],
+            ['✅ Complex default value support', ''],
+            ['✅ 24 enhanced columns with validation', ''],
+            ['', ''],
+            ['Important Rules:', ''],
+            ['', ''],
+            ['1. Parameter Kind Conversion:', ''],
+            ['   DataObject → {NAMESPACE}:reference-data--ParameterKind:DataObject:', ''],
+            ['   String → {NAMESPACE}:reference-data--ParameterKind:String:', ''],
+            ['   Double → {NAMESPACE}:reference-data--ParameterKind:Double:', ''],
+            ['', ''],
+            ['2. MaxOccurs Infinity:', ''],
+            ['   Use -1 to represent unlimited occurrences', ''],
+            ['   Example: -1 = infinite parameters allowed', ''],
+            ['', ''],
+            ['3. Content Types (Pipe-Separated):', ''],
+            ['   Single: work-product-component--WellLog', ''],
+            ['   Multiple: work-product-component--WellLog|dataset--Seismic', ''],
+            ['', ''],
+            ['4. Either/Or Unit References:', ''],
+            ['   Option A - Unit Quantity ID: Fill UnitQuantityID, leave PropertyType empty', ''],
+            ['   Option B - Property Type: Fill PropertyTypeID + Name, leave UnitQuantity empty', ''],
+            ['   NEVER fill both!', ''],
+            ['', ''],
+            ['5. Complex Default Values:', ''],
+            ['   Specify Default Value Type + corresponding default parameter', ''],
+            ['   Example: StringParameter + Default String Parameter = "GR"', ''],
+            ['', ''],
+            ['6. Parameter Constraints:', ''],
+            ['   Key Constraints: Comma-separated list of parameters this depends on', ''],
+            ['   Constraint: Text description of the constraint', ''],
+            ['', ''],
+            ['Need Help?', ''],
+            ['Check the Examples in the Parameters sheet (rows 2-4)', ''],
+            ['Each example demonstrates different complexity features', '']
+        ]
+
+        for row, (col1, col2) in enumerate(help_content):
+            if col1.startswith('✅') or col1.startswith('ENHANCED'):
+                sheet.write(row, 0, col1, self.formats['header'])
+            elif col1 and not col1.startswith(' '):
+                sheet.write(row, 0, col1, self.formats['subheader'])
+            else:
+                sheet.write(row, 0, col1, self.formats['data'])
+            sheet.write(row, 1, col2, self.formats['data'])
+
+        # Set column widths
+        sheet.set_column(0, 0, 60)
+        sheet.set_column(1, 1, 20)
 
 
-if __name__ == '__main__':
-    ActivityTemplateProposalGenerator()
+if __name__ == "__main__":
+    import sys
+
+    generator = ActivityTemplateProposalGenerator()
+    if len(sys.argv) >= 4:
+        # Command line usage
+        template_name = sys.argv[1]
+        domain_l1 = sys.argv[2]
+        domain_l2 = sys.argv[3]
+        description = sys.argv[4] if len(sys.argv) > 4 else f"ActivityTemplate for {domain_l1} {domain_l2}"
+        generator.create_proposal(template_name, domain_l1, domain_l2, description)
+    else:
+        print("Usage: python ActivityTemplateProposalGenerator.py <name> <domain_l1> <domain_l2> [description]")
