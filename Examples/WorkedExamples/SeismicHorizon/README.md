@@ -11,7 +11,7 @@
   - Also understand RESQML Data Model
   - Beyond REST API (which is common for OSDU DP), understand ETP and set up your own ETP client (may even be local ETP server)
 - Primary handling of “Horizon” data is offered from Reservoir DDMS. However there is one possibility of “Manifest generation” that can leave footprint in Core OSDU DP by way of creating suitable catalog records.
-- Keep in mind that there are no common Industry standard formats applicable for “Horizon” data. Some users find Horizon data in CPS-3 format, else in Operator’s own proprietary format. Consider using fesapi/fetapi from F2FConsulting – which has been used by TotalEnergies, DGI and other member companies.
+- While there isn't a common Industry standard exchange format for “Seismic Horizon” data, there are several prevalent ones such as CPS3, Charisma, EarthVision, GeoQuest/IESX and others. When building your own converter, consider using fesapi/fetapi from F2FConsulting – which has been used by TotalEnergies, DGI and other member companies.
   - Unlike SegY-to-oVDS converter, there is no ready loader of Horizon data from CSV format. The users will benefit even if initially only one known format (ex: CPS3) is considered for building such solution.
 - Need to consider three types of information: 
   - Business Meta Data 
