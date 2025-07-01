@@ -6,8 +6,8 @@
 
 - “Horizon” is one of many Seismic domain data types ex. Trace data, Bin grid, Fault and likely some more.  Some of these are derived, from Seismic Interpretation.
 - For handling data types such as this, learning curve is steep.
-  - Start with learning what is covered by with dd Geophysics (SeismicHorizon)
-  - Then understand dd Reservoir (HorizonInterpretation – need as umbrella record “catch all”)
+  - Start with learning what is covered by Geophysics Data Definition ([SeismicHorizon](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/E-R/work-product-component/SeismicHorizon.2.0.0.md))
+  - Then understand Reservoir Data Definition ([HorizonInterpretation](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/E-R/work-product-component/HorizonInterpretation.1.2.0.md))
   - Also understand RESQML Data Model
   - Beyond REST API (which is common for OSDU DP), understand ETP and set up your own ETP client (may even be local ETP server)
 - Primary handling of “Horizon” data is offered from Reservoir DDMS. However there is one possibility of “Manifest generation” that can leave footprint in Core OSDU DP by way of creating suitable catalog records.
@@ -18,6 +18,8 @@
   - Meta data to describe data
   - Data Values
   - For “shared Entities between DDMS (eg: Seismic Horizon, Well logs) Business meta data should be delivered in the Catalog, MetaData to describe data in the catalog and DataValues in “Core datasets” or “DDMS Datasets”.
+- At point of ingestion, there should be a functionality to generate an ingestion manifest to index individual horizon files.
+- Once loaded, the horizon(s) needs to be discoverable by OSDU-aware 3rd party app(s) via a catalogue search
 
 
 # System of Record
