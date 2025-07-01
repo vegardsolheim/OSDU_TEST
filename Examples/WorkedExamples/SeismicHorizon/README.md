@@ -4,13 +4,13 @@
 
 # Introduction
 
-- “Horizon” is one of many cases of Seismic domain data types. We see similar cases of apparently “repeated representations” for Bingrid, Fault and likely some more. Some of these are derived, from Seismic Interpretation.
+- “Horizon” is one of many Seismic domain data types ex. Trace data, Bin grid, Fault and likely some more.  Some of these are derived, from Seismic Interpretation.
 - For handling data types such as this, learning curve is steep.
   - Start with learning what is covered by with dd Geophysics (SeismicHorizon)
   - Then understand dd Reservoir (HorizonInterpretation – need as umbrella record “catch all”)
   - Also understand RESQML Data Model
   - Beyond REST API (which is common for OSDU DP), understand ETP and set up your own ETP client (may even be local ETP server)
-- Primary handling of “Horizon” data is in Reservoir DDMS. However there is one possibility of “Manifest generation” that can leave footprint in Core OSDU DP by way of creating suitable catalog records.
+- Primary handling of “Horizon” data is offered from Reservoir DDMS. However there is one possibility of “Manifest generation” that can leave footprint in Core OSDU DP by way of creating suitable catalog records.
 - Keep in mind that there are no common Industry standard formats applicable for “Horizon” data. Some users find Horizon data in CPS-3 format, else in Operator’s own proprietary format. Consider using fesapi/fetapi from F2FConsulting – which has been used by TotalEnergies, DGI and other member companies.
   - Unlike SegY-to-oVDS converter, there is no ready loader of Horizon data from CSV format. The users will benefit even if initially only one known format (ex: CPS3) is considered for building such solution.
 - Need to consider three types of information: 
