@@ -27,7 +27,7 @@
 - ETP client can be used for both read and write. This is more common in Reservoir community.
 - Free library (fesapi/fetapi) from F2F Solutions can be used from programs, if desired, as an alternative.
 - Res DDMS now offers Domain (REST) API - Json approach for write and read of input - can be considered as alternative, only for light weight data. “Read” option is easy. “Write” option requires good understanding of RESQML data model and is not trivial.
-- Shell workflow example – used own RESQML builder (python code) to convert Horizon data from ASCII into Json structure, then Jupyter Notebook (Python code) to ingest data into Res DDMS, later use Jupyter Notebook (Python code) to retrieve Horizon data. For both Res DDMS Domain (REST) API was used.
+- Shell workflow example – used own RESQML builder (python code) to convert Horizon data from ASCII into Json structure, then Jupyter Notebook (Python code) to ingest data into Reservoir DDMS, later use Jupyter Notebook (Python code) to retrieve Horizon data. For both steps, Reservoir DDMS Domain (REST) API was used.
 - TotalEnergies workflow example – used ETP client for both write and read.
 
 See diagram
