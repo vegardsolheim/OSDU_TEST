@@ -22,7 +22,7 @@
 - Once loaded, the horizon(s) needs to be discoverable by OSDU-aware 3rd party app(s) via a catalogue search
 
 
-# System of Record
+# System of Record (SOR)
 
 - ETP client can be used for both read and write. This is more common in Reservoir community.
 - Free library (fesapi/fetapi) from F2F Solutions can be used from programs, if desired, as an alternative.
@@ -40,13 +40,13 @@ See diagram. Steps have prefix of "R" (for Reservoir DDMS).
 # Discussions in "Capability Portfolio" group
 
 - How do the Applications communicate the Horizon information? 
- - Files *.dat Formats ( CPS3, others)
- - RESQML V2.0.1 XML.Epc+Hdf5
- - RESQML V2.0.1 AND V2.2  JSON Format
- - Inside OPenVDS or OpenZgy files
+  - Files *.dat Formats ( CPS3, others)
+  - RESQML V2.0.1 XML.Epc+Hdf5
+  - RESQML V2.0.1 AND V2.2  JSON Format
+  - Inside OPenVDS or OpenZgy files
 - How to ingest Horizon data?
- - By ETP API. Transfer of RESQML V2.* objects
- - By Reservoir DDMS HTTP REST API. Transfer of RESQML V2.* objects
+  - By ETP API. Transfer of RESQML V2.* objects
+  - By Reservoir DDMS HTTP REST API. Transfer of RESQML V2.* objects
 
 
 ![Illustrations/Horizon-slide01.png](Illustrations/Horizon-from-CP.png)
