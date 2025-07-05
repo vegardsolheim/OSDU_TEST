@@ -19,7 +19,7 @@
   - Data Values
   - For “shared Entities between DDMS (eg: Seismic Horizon, Well logs) Business meta data should be delivered in the Catalog, MetaData to describe data in the catalog and DataValues in “Core datasets” or “DDMS Datasets”.
 - At point of ingestion, there should be a functionality to generate an ingestion manifest to index individual horizon files.
-- Once loaded, the horizon(s) needs to be discoverable by OSDU-aware 3rd party app(s) via a catalogue search
+- Once loaded, the horizon(s) needs to be **discoverable** by OSDU-aware 3rd party app(s) **via a catalogue search**
 
 
 # System of Record (SOR)
@@ -43,7 +43,7 @@ See diagram. Steps have prefix of "R" (for Reservoir DDMS).
   - Files *.dat Formats ( CPS3, others)
   - RESQML V2.0.1 XML.Epc+Hdf5
   - RESQML V2.0.1 AND V2.2  JSON Format
-  - Inside OPenVDS or OpenZgy files
+  - Inside OpenVDS or OpenZgy files
 - How to ingest Horizon data?
   - By ETP API. Transfer of RESQML V2.* objects
   - By Reservoir DDMS HTTP REST API. Transfer of RESQML V2.* objects
