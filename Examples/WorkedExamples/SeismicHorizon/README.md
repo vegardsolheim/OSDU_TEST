@@ -29,7 +29,24 @@
 - Res DDMS now offers Domain (REST) API - Json approach for write and read of input - can be considered as alternative, only for light weight data. “Read” option is easy. “Write” option requires good understanding of RESQML data model and is not trivial.
 - Shell workflow example – used own RESQML builder (python code) to convert Horizon data from ASCII into Json structure, then Jupyter Notebook (Python code) to ingest data into Reservoir DDMS, later use Jupyter Notebook (Python code) to retrieve Horizon data. For both steps, Reservoir DDMS Domain (REST) API was used.
 - TotalEnergies workflow example – used ETP client for both write and read.
+- Geosiris workflow example – Use demo data (Volve dataset), then created catalog records (SeismicHorizon, ColumnBasedTable, Dataset tabular) using python code. Then used (a) Core services to discover data from catalog and actual data file and/or (b) use Python code to convert Horizon data into RESQML V2.2 entities in Json, then ingest into Reservoir DDMS using Domain ETP API. Finally read from Reservoir DDMS using Geosiris GitHub code.
 
-See diagram
+
+# Typical workflow (SOR)
+See diagram. Steps have prefix of "R" (for Reservoir DDMS).
 
 ![Illustrations/Horizon-slide01.png](Illustrations/Horizon-slide01.png)
+
+# Discussions in "Capability Portfolio" group
+
+- How do the Applications communicate the Horizon information? 
+ - Files *.dat Formats ( CPS3, others)
+ - RESQML V2.0.1 XML.Epc+Hdf5
+ - RESQML V2.0.1 AND V2.2  JSON Format
+ - Inside OPenVDS or OpenZgy files
+- How to ingest Horizon data?
+ - By ETP API. Transfer of RESQML V2.* objects
+ - By Reservoir DDMS HTTP REST API. Transfer of RESQML V2.* objects
+
+
+![Illustrations/Horizon-slide01.png](Illustrations/Horizon-from-CP.png)
