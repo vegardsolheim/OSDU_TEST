@@ -49,8 +49,8 @@ See diagram. Steps have prefix of "R" (for Reservoir DDMS).
   - Alternatively, by using specific service to read file.Dat Format (or OpenVDS/OpenZgy file) and create Catalog records in OSDU DP.
 - How do the Geomodeling applications intend to retrieve actual Horizon information from OSDU DP?
   - First search using Catalog objects. Then retrieval of detailed Horizon data will depend on how it was ingested and persisted into OSDU DP.
-  - If Reservoir DDMS was used, then use ETP API or HTTP REST API.
-  - If OpenVDS or OpenZgy was used, then use suitable library.
-  - If ColumnBasedTable and Tabular Dataset were used, then use own program to retrieve data from *.dat files.
+    - If Reservoir DDMS was used, then use ETP API or HTTP REST API.
+    - If OpenVDS or OpenZgy was used, then use suitable library.
+    - If ColumnBasedTable and Tabular Dataset were used, then use own program to retrieve data from *.dat files.
 
 ![Illustrations/Horizon-slide01.png](Illustrations/Horizon-from-CP.png)
