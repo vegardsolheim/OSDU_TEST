@@ -39,15 +39,15 @@ See diagram. Steps have prefix of "R" (for Reservoir DDMS).
 
 # Discussions in "Capability Portfolio" group
 
-- It is important to find out from "Seismic Interpretation" SMEs as to how they envisage passing the Horizon information to OSDU Data Platform? 
+- It is important to find out from "Seismic Interpretation" SMEs as to how they envisage **passing the Horizon information** to OSDU Data Platform? 
   - Files *.dat Formats ( CPS3, others)
   - RESQML V2.0.1 XML.Epc+Hdf5
   - RESQML V2.0.1 AND V2.2  JSON Format
   - Inside OpenVDS or OpenZgy files
-- How do applications ingest Horizon data into OSDU Data Platform?
+- How do applications **ingest Horizon data** into OSDU Data Platform?
   - Common usage pattern - Reservoir DDMS approach - transfer of RESQML V2.* objects (using ETP API or HTTP REST API) and then create Catalog objects by use of "Manifest generation" step.
   - Alternatively, by using specific service to read file.Dat Format (or OpenVDS/OpenZgy file) and create Catalog records in OSDU DP.
-- How do the Geomodeling applications intend to retrieve actual Horizon information from OSDU DP?
+- How do the Geomodeling applications intend to **retrieve actual Horizon information** from OSDU DP?
   - First search using Catalog objects. Then retrieval of detailed Horizon data will depend on how it was ingested and persisted into OSDU DP.
     - If Reservoir DDMS was used, then use ETP API or HTTP REST API.
     - If OpenVDS or OpenZgy was used, then use suitable library.
