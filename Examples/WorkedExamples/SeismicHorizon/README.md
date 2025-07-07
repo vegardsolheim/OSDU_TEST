@@ -72,7 +72,7 @@ Finally you can link this RESQML bin grid to your RESQML horizon by means of UUI
         <resqml20:SupportingGeometry xsi:type="resqml20:Point3dFromRepresentationLatticeArray">
           ...
           <resqml20:SupportingRepresentation>application/x-resqml+xml;version=2.0;type=obj_Grid2dRepresentation</eml20:ContentType>
-            <eml20:Title>my horizon</eml20:Title>
+            <eml20:Title>my bin grid</eml20:Title>
             <eml20:UUID>a0c3c7a3-7ef9-40ca-b3f3-47be928c0df8</eml20:UUID>
           </resqml20:SupportingRepresentation>
   ...
