@@ -56,7 +56,7 @@ Then, the corresponding RESQML bin grid should include the corresponding alias
     <eml20:Identifier>398541-583448</eml20:Identifier>
   </eml20:Aliases>
   ...
-</resqml2:Grid2dRepresentation
+</resqml2:Grid2dRepresentation>
 ```
 
 Finally you can link this RESQML bin grid to your RESQML horizon by means of UUID
