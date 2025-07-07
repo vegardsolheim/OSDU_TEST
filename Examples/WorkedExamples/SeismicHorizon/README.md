@@ -41,11 +41,43 @@ See diagram. Steps have prefix of "R" (for Reservoir DDMS).
 
 When you create a seismic horizon on a bin grid in the RDDMS, it is possible to link this bin grid to an existing one in the OSDU catalog. In order to perform that, just give the OSDU Seismic Bin Grid identifier as an alias of the corresponding RESQML bin grid.
 
-For instance, consider this existing OSDU Seismic bin grid
-![Illustrations/osduBinGrid.png](Illustrations/osduBinGrid.png)
+For instance, consider this existing OSDU Seismic bin grid with
+```json
+...
+"id": "opendes:work-product-component--SeismicBinGrid:398541-583448"
+...
+```
 
-Then, the corresponding RESQML bin grid should be
-![Illustrations/resqmlBinGrid.png](Illustrations/resqmlBinGrid.png)
+Then, the corresponding RESQML bin grid should include the corresponding alias
+```xml
+<resqml2:Grid2dRepresentation uuid="a0c3c7a3-7ef9-40ca-b3f3-47be928c0df8">
+  ...
+  <eml20:Aliases authority="osdu">
+    <eml20:Identifier>398541-583448</eml20:Identifier>
+  </eml20:Aliases>
+  ...
+</resqml2:Grid2dRepresentation
+```
+
+Finally you can link this RESQML bin grid to your RESQML horizon by means of UUID
+```xml
+<resqml2:Grid2dRepresentation uuid="4dd14a2a-6e25-4a81-a96c-0272e9df7050">
+  ...
+  <resqml20:Grid2dPatch>
+    ...
+    <resqml20:Geometry xsi:type="resqml20:PointGeometry">
+      ...
+      <resqml20:Points xsi:type="resqml20:Point3dZValueArray">
+        ...
+        <resqml20:SupportingGeometry xsi:type="resqml20:Point3dFromRepresentationLatticeArray">
+          ...
+          <resqml20:SupportingRepresentation>application/x-resqml+xml;version=2.0;type=obj_Grid2dRepresentation</eml20:ContentType>
+            <eml20:Title>my horizon</eml20:Title>
+            <eml20:UUID>a0c3c7a3-7ef9-40ca-b3f3-47be928c0df8</eml20:UUID>
+          </resqml20:SupportingRepresentation>
+  ...
+</resqml2:Grid2dRepresentation
+```
 
 # Discussions in "Capability Portfolio" group
 
