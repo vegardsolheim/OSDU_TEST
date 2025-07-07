@@ -37,6 +37,16 @@ See diagram. Steps have prefix of "R" (for Reservoir DDMS).
 
 ![Illustrations/Horizon-slide01.png](Illustrations/Horizon-slide01.png)
 
+# Linking an existing bin grid to a RDDMS seismic horizon 
+
+When you create a seismic horizon on a bin grid in the RDDMS, it is possible to link this bin grid to an existing one in the OSDU catalog. In order to perform that, just give the OSDU Seismic Bin Grid identifier as an alias of the corresponding RESQML bin grid.
+
+For instance, consider this existing OSDU Seismic bin grid
+![Illustrations/osduBinGrid.png](Illustrations/osduBinGrid.png)
+
+Then, the corresponding RESQML bin grid should be
+![Illustrations/resqmlBinGrid.png](Illustrations/resqmlBinGrid.png)
+
 # Discussions in "Capability Portfolio" group
 
 - It is important to find out from "Seismic Interpretation" SMEs as to how they envisage **passing the Horizon information** to OSDU Data Platform? 
