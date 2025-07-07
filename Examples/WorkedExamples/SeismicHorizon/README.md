@@ -76,7 +76,7 @@ Finally you can link this RESQML bin grid to your RESQML horizon by means of UUI
             <eml20:UUID>a0c3c7a3-7ef9-40ca-b3f3-47be928c0df8</eml20:UUID>
           </resqml20:SupportingRepresentation>
   ...
-</resqml2:Grid2dRepresentation
+</resqml2:Grid2dRepresentation>
 ```
 
 # Discussions in "Capability Portfolio" group
