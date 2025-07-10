@@ -4,8 +4,8 @@
 # PyCharm/IntellIJ
 .idea
 
-# cache
-/__pycache__/
+# cache - Removed the starting '/' to include all levels, not just root level
+__pycache__/
 
 # helper utility and experimental scripts using official scripts and baseline contents
 GitChecker.py
