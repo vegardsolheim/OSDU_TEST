@@ -19,7 +19,7 @@
   - Data Values
   - For “shared Entities between DDMS (eg: Seismic Horizon, Well logs) Business meta data should be delivered in the Catalog, MetaData to describe data in the catalog and DataValues in “Core datasets” or “DDMS Datasets”.
 - At point of ingestion, there should be a functionality to generate an ingestion manifest to index individual horizon files.
-- Once loaded, the horizon(s) needs to be **discoverable** by OSDU-aware 3rd party app(s) **via a catalogue search**
+- Once loaded, the Seismic horizon(s) needs to be **discoverable** by OSDU-aware 3rd party app(s) **via a catalogue search**
 
 
 # System of Record (SOR)
