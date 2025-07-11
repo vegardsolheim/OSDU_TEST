@@ -520,8 +520,11 @@ class Report(object):
 
     def __is_worth_it(self, schema: dict) -> bool:
         title = schema.get(Constants.TITLE)
-        if isinstance(title, str) and title == Constants.EXTENSION_PROPERTIES:
-            title = None  # ignore ExtensionProperties
+        ext_prp_split = Constants.camel_case_split_title(Constants.EXTENSION_PROPERTIES)
+        if isinstance(title, str) and title in [Constants.EXTENSION_PROPERTIES, ext_prp_split]:
+            title = None  # ignore "ExtensionProperties" or "Extension Properties"
+            if schema.get(Constants.TYPE, '') == Constants.OBJECT:
+                return False
         description = schema.get(Constants.DESCRIPTION, '')
         #  -------description not empty----- title not empty ------------- description in context not empty
         return len(description) > 0 or title is not None or len(self.__description_in_context_cleaned()) > 0
