@@ -78,6 +78,11 @@ Finally you can link this RESQML bin grid to your RESQML horizon by means of UUI
   ...
 </resqml2:Grid2dRepresentation>
 ```
+# Data Models (OSDU and RESQML)
+
+Enclosed here is a high level overview of how Horizon (and related data types) are stored in OSDU and RESQML Data Models. This should help reader understand schema.entities in two Data Model. This is helpful to follow how OSDU records are created by "Manifest Ingestion" process of Reservoir DDMS.
+
+![Illustrations/Horizon-Bingrid-in-OSDU-and-in-RESQML.png](Illustrations/Horizon-Bingrid-in-OSDU-and-in-RESQML.png)
 
 # Discussions in "Capability Portfolio" group
 
