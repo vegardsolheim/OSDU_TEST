@@ -282,7 +282,7 @@ There are 441 configurations defined.
 |[osdu:wks:work-product-component--Document:1.1.0](work-product-component/Document.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--Document:1.2.0](work-product-component/Document.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--Document:1.3.0](work-product-component/Document.1.3.0.json)|_Default_|
-|[osdu:wks:work-product-component--Document:2.0.0](work-product-component/Document.2.0.0.json)|_Default_|
+|[osdu:wks:work-product-component--Document:2.0.0](work-product-component/Document.2.0.0.json)|**Customized**|
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.1.0](work-product-component/EarthModelInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.2.0](work-product-component/EarthModelInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultInterpretation:1.1.0](work-product-component/FaultInterpretation.1.1.0.json)|_Default_|
