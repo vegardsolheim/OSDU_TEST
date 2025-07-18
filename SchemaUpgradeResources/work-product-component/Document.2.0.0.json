@@ -17,6 +17,18 @@
         "*": "&",
         "#osdu:wks:work-product-component--Document:2\\.0\\.0": "kind"
       }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "data": {
+          "*": "data.&",
+          "DocumentTaxonomy": "data.TaxonomyIDs[0]",
+          "DocumentSubject": "data.Subject",
+          "DocumentLanguage": "data.Languages[0]"
+        }
+      }
     }
   ],
   "ExpectedResults": {

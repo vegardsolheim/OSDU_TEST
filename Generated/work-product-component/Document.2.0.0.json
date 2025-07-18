@@ -104,8 +104,8 @@
           "properties": {
             "TaxonomyIDs": {
               "type": "array",
-              "title": "Taxonomy  IDs",
-              "description": "The Document Taxonomy provides a structured taxonomy for categorising document types. This taxonomy adheres to a consistent naming convention of a DISCIPLINE followed by a relevant DocumentType. In the practical implementation it uses a dot-based nomenclature e.g., <DISCIPLINE>.<DocumentType>, allowing for a two level hierarchy of the document type to support classification and search. This a recommended property. There can be one or more TaxonomyIDs applied to any one document",
+              "title": "Taxonomy IDs",
+              "description": "The Document Taxonomy provides a structured taxonomy for categorising document types. This taxonomy adheres to a consistent naming convention of a DISCIPLINE followed by a document type, using a dot-based nomenclature e.g., <DISCIPLINE>.<Document Type>. This creates a two level hierarchy of the document type to support classification and search. This a recommended property. A Document may have one or more document types (for example, End of Well Reports may contain petrophysical information).",
               "x-osdu-indexing": {
                 "type": "flattened"
               },
@@ -149,10 +149,7 @@
                 "type": "flattened"
               },
               "items": {
-                "type": "array",
-                "items": {
-                  "type": "string"
-                }
+                "type": "string"
               }
             },
             "DateReviewDue": {
