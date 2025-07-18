@@ -82,7 +82,7 @@ Finally you can link this RESQML bin grid to your RESQML horizon by means of UUI
 
 Enclosed here is a high level overview of how Horizon (and related data types) are stored in OSDU and RESQML Data Models. This should help reader understand schema/entities in two Data Models. With such context, one can follow how OSDU records are created by "Manifest Generation" process of Reservoir DDMS (Step - R6 in SOR workflow, described earlier in this document).
 
-![Illustrations/Horizon-Bingrid-in-OSDU-and-in-RESQML.png width="400" height="300"](Illustrations/Horizon-Bingrid-in-OSDU-and-in-RESQML.png)
+![Illustrations/Horizon-Bingrid-in-OSDU-and-in-RESQML.png](Illustrations/Horizon-Bingrid-in-OSDU-and-in-RESQML.png)
 
 # Discussions in "Capability Portfolio" group
 
