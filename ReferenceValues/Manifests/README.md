@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-07-15T14:49:33+00:00 UTC**
+**Youngest commit date for all manifests: 2025-06-11T10:21:51+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -273,7 +273,7 @@ There are some interdependencies between different reference value types, which 
 |OperatingEnvironment:1.0.0|OPEN|-|12|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating_Environment)|&rarr; [OperatingEnvironment.1.json](reference-data/OPEN/OperatingEnvironment.1.json) [260]|<tt>2023&#8209;10&#8209;19T17:16:56</tt>|
 |OrderingCriteriaType:1.0.0|FIXED|Published|3|`56f7c736`|Committed|&rarr; [OrderingCriteriaType.1.xlsx](../Published/OrderingCriteriaType.1.xlsx)|&rarr; [OrderingCriteriaType.1.json](reference-data/FIXED/OrderingCriteriaType.1.json) [261]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |OrganisationType:1.0.0|OPEN|-|13|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type)|&rarr; [OrganisationType.1.json](reference-data/OPEN/OrganisationType.1.json) [262]|<tt>2023&#8209;10&#8209;24T21:54:21</tt>|
-|OsduDomain:1.0.0|FIXED|Published|37|`e9562bfc`|Committed|&rarr; [OsduDomain.1.xlsx](../Published/OsduDomain.1.xlsx)|&rarr; [OsduDomain.1.json](reference-data/FIXED/OsduDomain.1.json) [263]|<tt>2025&#8209;07&#8209;15T14:49:33</tt>|
+|OsduDomain:1.0.0|FIXED|Published|31|`No SHA yet`|Uncommitted changes|&rarr; [OsduDomain.1.xlsx](../Published/OsduDomain.1.xlsx)|&rarr; [OsduDomain.1.json](reference-data/FIXED/OsduDomain.1.json) [263]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |PHMeasurementMethod:1.0.0|OPEN|Published|5|`08e1c4c5`|Committed|&rarr; [PHMeasurementMethod.1.xlsx](../Published/PHMeasurementMethod.1.xlsx)|&rarr; [PHMeasurementMethod.1.json](reference-data/OPEN/PHMeasurementMethod.1.json) [264]|<tt>2025&#8209;02&#8209;09T17:44:00</tt>|
 |PPFGContextType:1.0.0|LOCAL|Published|8|`56f7c736`|Committed|&rarr; [PPFGContextType.1.xlsx](../Published/PPFGContextType.1.xlsx)|&rarr; [PPFGContextType.1.json](reference-data/LOCAL/PPFGContextType.1.json) [265]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |PPFGCurveFamily:1.0.0|LOCAL|Published|97|`56f7c736`|Committed|&rarr; [PPFGCurveFamily.1.xlsx](../Published/PPFGCurveFamily.1.xlsx)|&rarr; [PPFGCurveFamily.1.json](reference-data/LOCAL/PPFGCurveFamily.1.json) [266]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
