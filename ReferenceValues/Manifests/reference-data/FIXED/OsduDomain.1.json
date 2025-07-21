@@ -171,7 +171,8 @@
         "Code": "Mining",
         "AttributionAuthority": "OSDU",
         "Level": "L1",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 307787c7.",
+        "CommitDate": "2025-07-21T05:58:58+00:00"
       }
     },
     {
