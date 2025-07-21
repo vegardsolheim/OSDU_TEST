@@ -12,6 +12,7 @@ A multi-level domain hierarchy with a domain definition in description.
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [OsduDomain.1.xlsx](../../ReferenceValues/Published/OsduDomain.1.xlsx)
+* **Migration Guide (M25.7)** [`osdu:wks:reference-data--OsduDomain:1.0.0`](../../Guides/MigrationGuides/M25.7/reference-data--OsduDomain.1.0.0.md)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--OsduDomain:1.0.0`](../../Guides/MigrationGuides/M21/reference-data--OsduDomain.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-OsduDomain.1.0.0.xlsx](../../Proposals/reference-data/schema-OsduDomain.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema OsduDomain.1.0.0.json](../../Authoring/reference-data/OsduDomain.1.0.0.json)
@@ -145,7 +146,7 @@ A multi-level domain hierarchy with a domain definition in description.
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 30 values in the reference-values repository's manifest.
+* The table below shows all 31 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [OsduDomain](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.json).
 * Link to the reference value workbook for &rarr; [OsduDomain.1.xlsx](../../ReferenceValues/Published/OsduDomain.1.xlsx).
 
@@ -161,6 +162,7 @@ A multi-level domain hierarchy with a domain definition in description.
 |Generic.ProcessSafety|Generic.ProcessSafety|Process Safety|-|A disciplined framework for managing the integrity of operating systems and processes handling hazardous substances by applying good design principles, engineering, and operating practices. (AiCHE)|OSDU|L2|Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|OsduDomain:Generic:|
 |Generic.ProjectActivityStudyLifecycle|Generic.ProjectActivityStudyLifecycle|Project/Activity/Study Lifecycle|-|Represents generic activities, projects, studies including involvements with data, physical facilities, business associates, etc.|OSDU|L2|Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|OsduDomain:Generic:|
 |Generic|Generic|Generic|-|This subject area includes all the data categories which are transverse to the whole specialized data domains. This holds all the entities which have a lifecycle independent of any business domain – as being related to the platform operations, to the &quot;supports&quot; of the business (finance, human resources, etc.) or as being inherited from the routine (countries, unit of measure, etc.)|OSDU|L1|Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|Mining|Mining|Mining|-|This domain encompasses all data related to the extraction, processing, and production of solid mineral resources from the earth, covering the complete lifecycle from exploration through closure.|OSDU|L1|Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 307787c7.|2025-07-21T05:58:58+00:00|-|
 |Production.ProductionAccounting|Production.ProductionAccounting|Production Accounting|-|Production accounting involves the allocated reporting of all forms of material or energy production or generation, such as volumetric, mass, and energy data.|-|L2|Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|OsduDomain:Production:|
 |Production.ProductionForecast|Production.ProductionForecast|Production Forecast|-|It is an estimate of expected material or energy production based on past production history. The objective of this process is to build, assess, and communicate a technically defensible projection of future production|-|L2|Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|OsduDomain:Production:|
 |Production.ProductionOptimization|Production.ProductionOptimization|Production Optimization|-|Production optimization focuses on arranging of all forms of material or energy production in a manner that balances efficiency, cost &amp; profits through proper planning and scheduling and operations.|-|L2|Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|OsduDomain:Production:|
