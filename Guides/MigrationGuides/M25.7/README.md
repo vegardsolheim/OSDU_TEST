@@ -14,6 +14,7 @@
 
 ## reference-data Group Type
 
+* [Content change in osdu:wks:reference-data--OsduDomain:1.0.0](reference-data--OsduDomain.1.0.0.md)
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
