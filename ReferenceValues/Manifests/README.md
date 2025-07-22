@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-07-21T05:58:58+00:00 UTC**
+**Youngest commit date for all manifests: 2025-07-22T13:01:39+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -456,7 +456,7 @@ There are some interdependencies between different reference value types, which 
 |TestApprovalStatus:1.0.0|OPEN|Authoring|3|`56f7c736`|Committed|&rarr; [TestApprovalStatus.1.xlsx](../Authoring/TestApprovalStatus.1.xlsx)|&rarr; [TestApprovalStatus.1.json](reference-data/OPEN/TestApprovalStatus.1.json) [435]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |TestSubType:1.0.1|OPEN|Published|102|`9bb91209`|Committed|&rarr; [TestSubType.1.xlsx](../Published/TestSubType.1.xlsx)|&rarr; [TestSubType.1.json](reference-data/OPEN/TestSubType.1.json) [436]|<tt>2024&#8209;10&#8209;24T15:32:09</tt>|
 |TestType:1.0.1|OPEN|Published|41|`9bb91209`|Committed|&rarr; [TestType.1.xlsx](../Published/TestType.1.xlsx)|&rarr; [TestType.1.json](reference-data/OPEN/TestType.1.json) [437]|<tt>2024&#8209;10&#8209;24T15:32:09</tt>|
-|TrajectoryStationPropertyType:1.0.0|OPEN|Published|50|`No SHA yet`|Uncommitted changes|&rarr; [TrajectoryStationPropertyType.1.xlsx](../Published/TrajectoryStationPropertyType.1.xlsx)|&rarr; [TrajectoryStationPropertyType.1.json](reference-data/OPEN/TrajectoryStationPropertyType.1.json) [438]|<tt>2024&#8209;07&#8209;04T12:33:51</tt>|
+|TrajectoryStationPropertyType:1.0.0|OPEN|Published|50|`d7e41595`|Committed|&rarr; [TrajectoryStationPropertyType.1.xlsx](../Published/TrajectoryStationPropertyType.1.xlsx)|&rarr; [TrajectoryStationPropertyType.1.json](reference-data/OPEN/TrajectoryStationPropertyType.1.json) [438]|<tt>2025&#8209;07&#8209;22T13:01:39</tt>|
 |TubularAssemblyActivityType:1.0.0|OPEN|Published|2|`56f7c736`|Committed|&rarr; [TubularAssemblyActivityType.1.xlsx](../Published/TubularAssemblyActivityType.1.xlsx)|&rarr; [TubularAssemblyActivityType.1.json](reference-data/OPEN/TubularAssemblyActivityType.1.json) [439]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |TubularAssemblyStatusType:1.0.0|LOCAL|Published|4|`56f7c736`|Committed|&rarr; [TubularAssemblyStatusType.1.xlsx](../Published/TubularAssemblyStatusType.1.xlsx)|&rarr; [TubularAssemblyStatusType.1.json](reference-data/LOCAL/TubularAssemblyStatusType.1.json) [440]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |TubularAssemblyType:1.0.0|LOCAL|Published|58|`56f7c736`|Committed|&rarr; [TubularAssemblyType.1.xlsx](../Published/TubularAssemblyType.1.xlsx)|&rarr; [TubularAssemblyType.1.json](reference-data/LOCAL/TubularAssemblyType.1.json) [441]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
