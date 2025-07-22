@@ -16,6 +16,7 @@ The Hierarchical Data Format version 5 (HDF5), is an open source file format tha
 * Link to &rarr; [Generated Schema File.HDF5.1.1.0.json](../../Generated/dataset/File.HDF5.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource File.HDF5.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.HDF5.1.1.0.json)
 * Link to &rarr; [Example Record File.HDF5.1.1.0.json](../../Examples/dataset/File.HDF5.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -193,6 +194,11 @@ The Hierarchical Data Format version 5 (HDF5), is an open source file format tha
 | Referred to by | [SeismicAcquisitionDocuments.1.1.0](../work-product-component/SeismicAcquisitionDocuments.1.1.0.md) | SourceInformationTableIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicAcquisitionDocuments.1.1.0](../work-product-component/SeismicAcquisitionDocuments.1.1.0.md) | RecorderResponseIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicAcquisitionDocuments.1.1.0](../work-product-component/SeismicAcquisitionDocuments.1.1.0.md) | SeismicAcquisitionReport | one | Untyped relationship |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | HeaderDescriptionIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | ReceiverSignatureIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | SeismicNavigationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | SourceSignatureIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | RecorderResponseIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |

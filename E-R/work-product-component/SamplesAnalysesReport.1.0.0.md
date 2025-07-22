@@ -249,6 +249,12 @@ Attributes needed to find and retrieve a delivered report containing rock and/or
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
+# SamplesAnalysesReport.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/README.md), Version: v0.28<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
@@ -271,6 +277,7 @@ Attributes needed to find and retrieve a delivered report containing rock and/or
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

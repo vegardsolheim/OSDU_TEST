@@ -37,8 +37,14 @@
   "DataRuleDimensionType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set"
   ],
+  "DispositionType.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Disposition_Type"
+  ],
   "DocumentType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type"
+  ],
+  "DurationContext.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Duration_Context_Type"
   ],
   "FacilityStateType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle"
@@ -95,6 +101,12 @@
   ],
   "QuantitativeAccuracyBand.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band"
+  ],
+  "QuantityMethod.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantification_Method"
+  ],
+  "ReportingPeriod.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reporting_Period_Type"
   ],
   "ReservoirType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reservoir_Type"

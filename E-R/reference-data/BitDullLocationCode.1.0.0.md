@@ -165,6 +165,8 @@ IADC Dull Grade Location Codes for Roller Cone and Fixed Cutter Bit Types.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | InitialConditionLocationID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | FinalConditionLocationID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].InitialConditionLocation | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].FinalConditionLocation | one |  |
 

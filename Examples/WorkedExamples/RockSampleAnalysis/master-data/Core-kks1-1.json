@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Coring:KKS1-Core-1",
-  "kind": "osdu:wks:master-data--Coring:1.1.0",
+  "kind": "osdu:wks:master-data--Coring:1.1.1",
   "meta": [
     {
       "kind": "Unit",

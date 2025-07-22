@@ -9,6 +9,7 @@
   "title": "BoundaryRelationType",
   "description": "Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

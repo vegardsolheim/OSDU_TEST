@@ -11,8 +11,8 @@ The explicit duration of activity within a nominal reporting period.
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DurationContext.1.xlsx](../../ReferenceValues/Authoring/DurationContext.1.xlsx)
-* **Migration Guide (M25.2)** [`osdu:wks:reference-data--DurationContext:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--DurationContext.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--DurationContext:1.0.1`](DurationContext.1.0.1.md)
+* **Migration Guide (M25.5)** [`osdu:wks:reference-data--DurationContext:1.0.0` &rarr; `osdu:wks:reference-data--DurationContext:1.0.1`](../../Guides/MigrationGuides/M25.5/reference-data--DurationContext.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DurationContext.1.0.0.xlsx](../../Proposals/reference-data/schema-DurationContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DurationContext.1.0.0.json](../../Authoring/reference-data/DurationContext.1.0.0.json)
 * Link to &rarr; [Generated Schema DurationContext.1.0.0.json](../../Generated/reference-data/DurationContext.1.0.0.json)
@@ -141,19 +141,21 @@ The explicit duration of activity within a nominal reporting period.
 
 # Reference Values for DurationContext
 
-* Status: Authoring
-* Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--DurationContext:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Duration Context Type**"
+* The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DurationContext](../../ReferenceValues/Manifests/reference-data/OPEN/DurationContext.1.json).
-* Link to the reference value workbook for &rarr; [DurationContext.1.xlsx](../../ReferenceValues/Authoring/DurationContext.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DurationContext:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Calendar%20Days|Calendar Days|Calendar Days|-|The number of days within a specified calendar month|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|DowntimeDays|DowntimeDays|Downtime Days|-|The amount of time in days that the entity has been unable to perform its intended function due to disruption of operations|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|DowntimeHours|DowntimeHours|Downtime Hours|-|The amount of time in hours that the entity has been unable to perform its intended function due to disruption of operations|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|UptimeDays|UptimeDays|Uptime Days|-|The amount of time in days that the entity has remained in continuous operation|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|UptimeHours|UptimeHours|Uptime Hours|-|The amount of time in hours that the entity has remained in continuous operation|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|`id` with prefix `namespace:reference-data--DurationContext:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Calendar%20Days|~~Calendar Days~~|~~Calendar days~~|~~-~~|~~DEPRECATED: Please use Code=&quot;CalendarDays&quot; with Name=&quot;Calendar days&quot; instead. The number of days within a specified calendar month~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-03-03T16:51:43+00:00~~|~~True~~|
+|CalendarDays|CalendarDays|Calendar days|-|The number of days in a specified calendar month.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-03-03T16:51:43+00:00|-|
+|DowntimeDays|DowntimeDays|Downtime days|-|The amount of time in days that the entity has been unable to perform its intended function due to disruption of operations|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-03-03T16:51:43+00:00|-|
+|DowntimeHours|DowntimeHours|Downtime hours|-|The amount of time in hours that the entity has been unable to perform its intended function due to disruption of operations|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-03-03T16:51:43+00:00|-|
+|UptimeDays|UptimeDays|Uptime days|-|The amount of time in days that the entity has remained in continuous operation|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-03-03T16:51:43+00:00|-|
+|UptimeHours|UptimeHours|Uptime hours|-|The amount of time in hours that the entity has remained in continuous operation|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-03-03T16:51:43+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -165,6 +167,7 @@ The explicit duration of activity within a nominal reporting period.
 |-----|-----|-----|-----|-----|
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | DurationContextIDs[] | many (as array) |  |
 | Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | DurationContextIDs[] | many (as array) |  |
+| Referred to by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | DurationContextIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

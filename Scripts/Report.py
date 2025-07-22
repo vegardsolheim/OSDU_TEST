@@ -29,6 +29,7 @@ from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
 from Scripts.CommunityRepo import CommunityRepo
 from Scripts.PPDMLists import PPDMLists
 from Scripts.TypeCatalog import TypeCatalog
+from Scripts.DdmsFootprint import DdmsFootprintInventory
 
 
 class Report(object):
@@ -342,6 +343,8 @@ class Report(object):
             lines.extend(self.workbook_reader.create_markdown())
 
     def __used_by_table(self, lines: list):
+        if ddms_lines := DdmsFootprintInventory.wks_covered_by_ddms_report(self.kind):
+            lines.extend(['', f'# {self.entity_wo_group} DDMS Coverage', '', *ddms_lines])
         entity_version = self.entity
         entity = entity_version.split('.')[0]
         usage = {}
@@ -507,6 +510,7 @@ class Report(object):
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
         typ = schema.get(Constants.TYPE, 'None')
+        self.__patch_property_info(cumulative_name, schema)  # patch the schema we cannot patch in reality as it is published
         description = schema.get(Constants.DESCRIPTION, '')
         self.__description_in_context_push(description)
         worth_it = self.__is_worth_it(schema)
@@ -516,8 +520,11 @@ class Report(object):
 
     def __is_worth_it(self, schema: dict) -> bool:
         title = schema.get(Constants.TITLE)
-        if isinstance(title, str) and title == Constants.EXTENSION_PROPERTIES:
-            title = None  # ignore ExtensionProperties
+        ext_prp_split = Constants.camel_case_split_title(Constants.EXTENSION_PROPERTIES)
+        if isinstance(title, str) and title in [Constants.EXTENSION_PROPERTIES, ext_prp_split]:
+            title = None  # ignore "ExtensionProperties" or "Extension Properties"
+            if schema.get(Constants.TYPE, '') == Constants.OBJECT:
+                return False
         description = schema.get(Constants.DESCRIPTION, '')
         #  -------description not empty----- title not empty ------------- description in context not empty
         return len(description) > 0 or title is not None or len(self.__description_in_context_cleaned()) > 0
@@ -583,6 +590,7 @@ class Report(object):
 
     def __add_property_info(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                             is_italic=False):
+        self.__patch_property_info(cumulative_name, schema)
         info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
         fmt = '_{}_' if is_italic else '{}'
         if self.is_deprecated:
@@ -592,6 +600,14 @@ class Report(object):
                 if info[key] != ' ':
                     info[key] = fmt.format(info[key])
         all_properties.append(info)
+
+    def __patch_property_info(self, cumulative_name: str, schema: dict):
+        if doc_ex := Constants.DOCUMENTATION_EXCEPTIONS.get(self.entity_wo_group):
+            if prp_ex := doc_ex.get(cumulative_name):
+                for key, value in prp_ex.items():
+                    schema[key] = value
+                    if isinstance(value, str) and value.startswith(Constants.DEPRECATED):
+                        self.is_deprecated = True
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
@@ -614,7 +630,6 @@ class Report(object):
             if is_required
             else 'optional',
         }
-
         self.__set_indexing_info(info, cumulative_name)
         for i in range(2, len(Report.COLUMNS)):
             pp = Report.COLUMNS[i]

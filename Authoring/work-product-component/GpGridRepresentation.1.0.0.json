@@ -5,6 +5,7 @@
   "title": "GpGridRepresentation",
   "description": "General Purpose Grid. This Grid is the only one to be able to mix different grid representations (ijk, unstructured column layer, unstructured) into a single one without having to use grid refinement.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

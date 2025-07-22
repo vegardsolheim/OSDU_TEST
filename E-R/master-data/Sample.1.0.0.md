@@ -206,10 +206,12 @@ DEPRECATED: Empty placeholder schema superseded by osdu:wks:master-data--Sample:
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | SampleIDs[] | many (as array) |  |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | ParentSampleIDs[] | many (as array) |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | ParentSampleIDs[] | many (as array) |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | SampleID | one |  |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | SampleIDs[] | many (as array) |  |
+| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | SampleIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | SampleIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | SampleIDs[] | many (as array) |  |
 
@@ -225,6 +227,7 @@ DEPRECATED: Empty placeholder schema superseded by osdu:wks:master-data--Sample:
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

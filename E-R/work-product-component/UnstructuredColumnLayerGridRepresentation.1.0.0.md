@@ -308,6 +308,7 @@ Definition of a collection of polyhedra which are only organized by column.
 | Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | GridRepresentationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | GridRepresentationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | GridRepresentationIDs[] | many (as array) |  |
@@ -325,6 +326,7 @@ Definition of a collection of polyhedra which are only organized by column.
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

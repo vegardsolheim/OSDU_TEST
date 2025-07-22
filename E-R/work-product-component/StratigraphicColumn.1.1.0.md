@@ -232,6 +232,12 @@ Representation describing the vertical location of rock units in a particular ar
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
+# StratigraphicColumn.1.1.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md), Version: DDMS Version 1.1<br>Description: _The data footprint declared by the Reservoir DDMS as capability._ | [Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_StratigraphicColumn](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-109-0-R-sv2010.html)<br>Energistics RESQML _RESQML 2.2_: resqml22.StratigraphicColumn |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
@@ -240,6 +246,7 @@ Representation describing the vertical location of rock units in a particular ar
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWellLicenseCondition.1.0.0](../abstract/AbstractWellLicenseCondition.1.0.0.md) | StratigraphicColumnID | one |  |
+| Referred to by | [BiostratigraphicStudy.1.0.0](BiostratigraphicStudy.1.0.0.md) | StratigraphicColumnIDs[] | many (as array) |  |
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | StratigraphicColumnID | one |  |
@@ -247,11 +254,13 @@ Representation describing the vertical location of rock units in a particular ar
 | Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | StratigraphicColumnID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.4.0](WellboreMarkerSet.1.4.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.5.0](WellboreMarkerSet.1.5.0.md) | StratigraphicColumnID | one |  |
+| Referred to by | [WellboreMarkerSet.1.5.1](WellboreMarkerSet.1.5.1.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | StratigraphicColumnID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -267,6 +276,7 @@ Representation describing the vertical location of rock units in a particular ar
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

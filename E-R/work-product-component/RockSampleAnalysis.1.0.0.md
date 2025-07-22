@@ -10,22 +10,13 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 * Schema status: PUBLISHED
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](RockSampleAnalysis.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.0`](RockSampleAnalysis.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](RockSampleAnalysis.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.1`](RockSampleAnalysis.1.3.1.md)
 * **Migration Guide (M14)** [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0` &rarr; `osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../../Guides/MigrationGuides/M14/RockSampleAnalysis.1.0.0.md)
 * Link to &rarr; Proposal workbook [RockSampleAnalysis.1.0.0.xlsx](../../Proposals/work-product-component/RockSampleAnalysis.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockSampleAnalysis.1.0.0.json](../../Authoring/work-product-component/RockSampleAnalysis.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSampleAnalysis.1.0.0.json](../../Generated/work-product-component/RockSampleAnalysis.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockSampleAnalysis.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/RockSampleAnalysis.1.0.0.json)
 * Link to &rarr; [Example Record RockSampleAnalysis.1.0.0.json](../../Examples/work-product-component/RockSampleAnalysis.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## Data Domain for work-product-component--RockSampleAnalysis
-
-* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -238,7 +229,7 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID<br> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)| |string|optional|Wellbore ID|Unique wellbore identifier. Required when RockSampleAnalysis does not have relationship with master-data Core.  E.g. analysis for sidewall core.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CoringID<br> &rarr; [Coring](../master-data/Coring.1.1.0.md)| |string|optional|Coring ID|Identifies the Core on which this batch of analysis was performed.|<code>^[\w\-\.]+:master-data\-\-Coring:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Coring](../master-data/Coring.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CoringID<br> &rarr; [Coring](../master-data/Coring.1.1.1.md)| |string|optional|Coring ID|Identifies the Core on which this batch of analysis was performed.|<code>^[\w\-\.]+:master-data\-\-Coring:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Coring](../master-data/Coring.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RockSampleID<br> &rarr; [RockSample](../master-data/RockSample.1.1.0.md)| |string|optional|Rock Sample ID|Identifies the RockSample on which this batch of analysis was performed.|<code>^[\w\-\.]+:master-data\-\-RockSample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockSample](../master-data/RockSample.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.VerticalMeasurement_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the RockSample record. If this is not populated, the VerticalMeasurement is derived from the Coring. Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalMeasurement.EffectiveDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -321,6 +312,7 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

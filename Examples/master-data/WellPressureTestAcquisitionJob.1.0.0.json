@@ -50,7 +50,6 @@
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "NameAliases": [
@@ -307,7 +306,7 @@
         "RunIdentifier": 2,
         "RunName": "Example Run Name",
         "InstalledProbeTypeIDs": [
-          "namespace:reference-data--WellPressureTestProbeType:SCConventional:"
+          "namespace:reference-data--WellPressureTestProbeType:chdt:"
         ],
         "InstalledGaugeTypeIDs": [
           "namespace:reference-data--WellPressureTestGaugeType:StandardQuartz:"
@@ -334,7 +333,7 @@
             ]
           }
         ],
-        "ToolNameID": "namespace:reference-data--WellPressureTestToolName:SomeUniqueWellPressureTestToolNameID:",
+        "ToolNameID": "namespace:reference-data--WellPressureTestToolName:chdt:",
         "DepthReferenceSystem": {
           "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
           "VerticalMeasurement": 12345.6,

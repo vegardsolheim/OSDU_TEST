@@ -24,7 +24,6 @@
     ]
   },
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "8816.completed.csv",
     "Description": "Wellbore Trajectory completed.",
     "LineageAssertions": [

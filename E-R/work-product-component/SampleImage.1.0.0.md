@@ -10,6 +10,8 @@ An image captured of rock or fluid samples or specimens, such as core, sidewall 
 * Schema status: DEVELOPMENT
 * First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SampleImage:1.1.0`](SampleImage.1.1.0.md)
+* **Migration Guide (M25.4)** [`osdu:wks:work-product-component--SampleImage:1.0.0` &rarr; `osdu:wks:work-product-component--SampleImage:1.1.0`](../../Guides/MigrationGuides/M25.4/work-product-component--SampleImage.1.0.0.md)
 * Link to &rarr; Proposal workbook [SampleImage.1.0.0.xlsx](../../Proposals/work-product-component/SampleImage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImage.1.0.0.json](../../Authoring/work-product-component/SampleImage.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImage.1.0.0.json](../../Generated/work-product-component/SampleImage.1.0.0.json)
@@ -271,6 +273,7 @@ An image captured of rock or fluid samples or specimens, such as core, sidewall 
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

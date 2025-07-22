@@ -10,6 +10,8 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 * Schema status: PUBLISHED
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--GenericProperty:1.3.0`](GenericProperty.1.3.0.md)
+* **Migration Guide (M25.7)** [`osdu:wks:work-product-component--GenericProperty:1.2.0` &rarr; `osdu:wks:work-product-component--GenericProperty:1.3.0`](../../Guides/MigrationGuides/M25.7/work-product-component--GenericProperty.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--GenericProperty:1.1.0` &rarr; `osdu:wks:work-product-component--GenericProperty:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--GenericProperty.1.1.0.md)
 * Link to &rarr; Proposal workbook [GenericProperty.1.2.0.xlsx](../../Proposals/work-product-component/GenericProperty.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericProperty.1.2.0.json](../../Authoring/work-product-component/GenericProperty.1.2.0.json)
@@ -248,7 +250,7 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 |data.MinValue| |number|optional|MinValue|Minimum value of the Property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|0|
 |data.StdDeviation| |number|optional|StdDeviation|Standard deviation value of the Property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
 |data.PropertyUnitID<br> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|PropertyUnit|Unit of Measure of the property|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--UnitOfMeasure:Mpsi:|
-|data.ClassificationTableID<br> &rarr; [ColumnBasedTable](ColumnBasedTable.1.3.0.md)| |string|optional|ClassificationTableID|The srn of the Column Based Table associated to a categorical property. Can be based on a defined dictionary of rock types|<code>^[\w\-\.]+:work-product-component\-\-ColumnBasedTable:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTable](ColumnBasedTable.1.3.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ClassificationTableID<br> &rarr; [ColumnBasedTable](ColumnBasedTable.1.4.0.md)| |string|optional|ClassificationTableID|The srn of the Column Based Table associated to a categorical property. Can be based on a defined dictionary of rock types|<code>^[\w\-\.]+:work-product-component\-\-ColumnBasedTable:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTable](ColumnBasedTable.1.4.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RealizationIndices[]| |number|optional|RealizationIndices|Optional element indicating the realization index (metadata). Used if the property is the result of a multi-realization process.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TimeValues[]| |string|optional|TimeValues|Always present when attached to time values, even when time values defined through time series (array of date-times). If the property is attached to a time-series object, denormalized array of time to ease search|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TimeIndices| |number|optional|TimeIndices|When using time series, allow to associate a single stamp to the property, if not present the property contains all time stamps of the time series.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -263,6 +265,12 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
+# GenericProperty.1.2.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md), Version: DDMS Version 1.1<br>Description: _The data footprint declared by the Reservoir DDMS as capability._ | [Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_CategoricalProperty](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-134-0-R-sv2010.html)<br>[Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_ContinuousProperty](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-136-0-R-sv2010.html)<br>[Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_DiscreteProperty](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-137-0-R-sv2010.html)<br>Energistics RESQML _RESQML 2.2_: resqml22.CategoricalProperty<br>Energistics RESQML _RESQML 2.2_: resqml22.ContinuousProperty<br>Energistics RESQML _RESQML 2.2_: resqml22.DiscreteProperty |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
@@ -276,6 +284,7 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

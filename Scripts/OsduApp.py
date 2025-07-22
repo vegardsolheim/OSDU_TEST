@@ -38,6 +38,7 @@ from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.CommunityRepo import CommunityRepo, MilestoneSyncRepo, LocalRepoSetup
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.RelationshipCompositionChaser import AllEntitiesProperties
+from Scripts.DdmsFootprint import DdmsFootprintInventory
 
 
 class PairedRepos(object):
@@ -402,7 +403,7 @@ class NewMilestone(wx.Dialog):
 
 
 class ProposalSelector(wx.Dialog):
-    PATTERN = "^[\w\-\.]+.[0-9]+.[0-9]+.[0-9]+$"
+    PATTERN = "^[\\w\\-\\.]+.[0-9]+.[0-9]+.[0-9]+$"
     VERSION_PATTERN = "^[0-9]+.[0-9]+.[0-9]+$"
     NEW_TYPE = 'NewType'
     UPD_TYPE = 'UpdateType'
@@ -1221,6 +1222,7 @@ class OsduApp(wx.Frame):
             Logger.stage_info_pop()
         if self.documentation_to_run.GetValue():
             Logger.stage_info_push('Documentation')
+            DdmsFootprintInventory.reset()  # force refresh
             er_arguments = self.__er_analyzer_arguments()
             if not er_arguments.drop_diagrams and not er_arguments.only_milestone:
                 ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.DOCUMENTATION_MDS)
@@ -1297,6 +1299,7 @@ class OsduApp(wx.Frame):
     @staticmethod
     def __report_active_entities_preferred(mid):
         PreferredSchemaVersion()
+        DomainDescriptions().report()  # also update the report by linking the to the latest schema versions
 
     @staticmethod
     def __make_all_reference_value_workbook(mid, write_file=True) -> bool:

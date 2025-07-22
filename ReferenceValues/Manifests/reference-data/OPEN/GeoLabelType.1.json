@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Area",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -42,7 +42,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -87,7 +87,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pyrolysis.Bulk.HydrogenIndex.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -136,7 +136,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pyrolysis.Bulk.OxygenIndex.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -181,7 +181,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:AquiferStrengthTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -216,7 +216,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pyrolysis.Bulk.ProductivityIndex.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -265,7 +265,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pyrolysis.Bulk.Temperature.Average.Maximum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -318,7 +318,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DipAngle.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -363,7 +363,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Effective.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -412,7 +412,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueStratigraphic.Average.Gross",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -465,7 +465,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Horizontal.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -514,7 +514,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Water.Saturation.Initial.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -567,7 +567,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Gas.Maturity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -616,7 +616,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Maturity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -665,7 +665,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.TrueVertical.Average.Net",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -722,7 +722,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueVertical.Average.Net",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -775,7 +775,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:OilRim.Thickness.TrueVertical.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -828,7 +828,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Viscosity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -877,7 +877,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Permeability.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -926,7 +926,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Reservoir.Permeability.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -975,7 +975,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Permeability.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1024,7 +1024,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1069,7 +1069,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Porosity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1118,7 +1118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Reservoir.Porosity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1167,7 +1167,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Porosity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1216,7 +1216,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Compressibility.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1265,7 +1265,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Maturity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1314,7 +1314,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueVertical.Average.Gross",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1367,7 +1367,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Vertical.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1416,7 +1416,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Vitrinite.VitriniteReflectance.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1465,7 +1465,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Bubblepoint.Pressure",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1510,7 +1510,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Bubblepoint.Temperature",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1555,7 +1555,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:CarbonDioxideContent",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1590,7 +1590,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Dewpoint.Pressure",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1635,7 +1635,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Water.Saturation.Effective",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1684,7 +1684,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TotalOrganicCarbon.Estimated.Maximum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1733,7 +1733,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicColumnRankUnitTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1768,7 +1768,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:IsolatedIntervalTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1803,7 +1803,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DepositionModeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1838,7 +1838,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DevelopmentStageID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1873,7 +1873,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Salinity",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1912,7 +1912,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimaryEnvironmentOfDepositionID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1947,7 +1947,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:FaciesType",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1986,7 +1986,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantGeologicalFormationName",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2020,7 +2020,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantGeologicalFormationID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2055,7 +2055,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantLithologyID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2090,7 +2090,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantSealLithologyID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2125,7 +2125,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantSourceRockLithologyID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2160,7 +2160,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DriveMechanismTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2195,7 +2195,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Gas.Height",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2240,7 +2240,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Gas.FormationVolumeFactor",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2285,7 +2285,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:FaultCompartmentalizationID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2320,7 +2320,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SampleAcquisitionTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2355,7 +2355,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalDuration",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2390,7 +2390,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:FractureDensityID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2425,7 +2425,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueVertical.Gross",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2474,7 +2474,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HydrogenSulphideContent",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2509,7 +2509,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantGasSourceType",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2544,7 +2544,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeName",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2578,7 +2578,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2613,7 +2613,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:CondensateGas.Ratio.Initial.SurfaceCondition",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2666,7 +2666,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeobodyInterpretationID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2701,7 +2701,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalStructureTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2736,7 +2736,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicConfidenceID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2771,7 +2771,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GasOil.Ratio.Initial.SurfaceCondition",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2824,7 +2824,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HCSubTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2859,7 +2859,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HCTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2894,7 +2894,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HorizontalHeterogeneityID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2929,7 +2929,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:IsFractured",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2963,7 +2963,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:IsOverpressured",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2997,7 +2997,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:MercuryInjectionCapillary.Pressure.Entry.Maximum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3050,7 +3050,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:MethaneContent",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3085,7 +3085,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:LateralContinuity",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3120,7 +3120,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:LithoStratigraphicHierarchyID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3155,7 +3155,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Source.TrueStratigraphic.Net",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3212,7 +3212,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:NetToGrossRatio",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3247,7 +3247,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:NitrogenContent",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3282,7 +3282,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:NonReservoir.Thickness.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3331,7 +3331,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.ApiGravity",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3376,7 +3376,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Height",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3421,7 +3421,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.FormationVolumeFactor",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3466,7 +3466,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:IsOrganicOilfieldScale",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3500,7 +3500,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Mobility",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3545,7 +3545,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GasOilContact.Depth.Initial.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3598,7 +3598,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:OilWaterContact.Depth.Initial.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3651,7 +3651,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Overburden.Pressure",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3696,7 +3696,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:PoreVolume",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3735,7 +3735,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pressure.Current",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3780,7 +3780,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pressure.Initial",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3825,7 +3825,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:RecoveryFactor",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3860,7 +3860,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Reservoir.Thickness.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3909,7 +3909,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirPlayTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3944,7 +3944,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirQualityID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3979,7 +3979,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicSettingTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4014,7 +4014,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicStressRegimeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4049,7 +4049,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Thickness.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4098,7 +4098,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Saturation.Pressure",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4143,7 +4143,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Seal.Thickness.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4192,7 +4192,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealDepositionalTectonicSettingTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4227,7 +4227,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealGeologicalAgeName",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4261,7 +4261,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealGeologicalAgeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4296,7 +4296,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SedimentationRate",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4331,7 +4331,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4366,7 +4366,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondaryEnvironmentOfDepositionID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4401,7 +4401,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Seismic.Velocity.Average",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4450,7 +4450,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Shale.Thickness.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4499,7 +4499,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SequenceStratigraphicScaleID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4534,7 +4534,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Source.TrueStratigraphic",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4587,7 +4587,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockDepositionalTectonicSettingTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4622,7 +4622,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockGeologicalAgeName",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4656,7 +4656,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockGeologicalAgeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4691,7 +4691,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimarySourceRockKerogenTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4726,7 +4726,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondarySourceRockKerogenTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4761,7 +4761,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SulphurContent",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4796,7 +4796,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicUnitID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4831,7 +4831,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Temperature.Maximum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4876,7 +4876,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Temperature.Initial",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4921,7 +4921,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TertiaryEnvironmentOfDepositionID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4956,7 +4956,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Tight.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5009,7 +5009,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Volume.Total.Bulk",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5058,7 +5058,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Hydrocarbon.Height.Total",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5107,7 +5107,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:PoreVolume.Total.Initial",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5156,7 +5156,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanismTypeID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5191,7 +5191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TotalOrganicCarbon.Maximum",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5236,7 +5236,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicUnit.Depth.Bottom.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5289,7 +5289,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:VerticalConnectivityID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5324,7 +5324,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:VerticalHeterogeneityID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5359,7 +5359,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicUnit.Depth.Top.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5412,7 +5412,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:WaxContent",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5447,7 +5447,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Reservoir.Thickness.Wet.TrueVertical",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5500,7 +5500,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--GeoLabelType:OperatingEnvironmentID",
-      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

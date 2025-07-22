@@ -11,7 +11,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockImage:1.2.0`](RockImage.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockImage:1.3.0`](RockImage.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockImage:1.2.0`](RockImage.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockImage:1.3.1`](RockImage.1.3.1.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--RockImage:1.1.0` &rarr; `osdu:wks:work-product-component--RockImage:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--RockImage.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--RockImage:1.0.0` &rarr; `osdu:wks:work-product-component--RockImage:1.1.0`](../../Guides/MigrationGuides/M17/RockImage.1.0.0.md)
 * Link to &rarr; Proposal workbook [RockImage.1.1.0.xlsx](../../Proposals/work-product-component/RockImage.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -19,15 +19,6 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * Link to &rarr; [Generated Schema RockImage.1.1.0.json](../../Generated/work-product-component/RockImage.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockImage.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/RockImage.1.1.0.json)
 * Link to &rarr; [Example Record RockImage.1.1.0.json](../../Examples/work-product-component/RockImage.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## Data Domain for work-product-component--RockImage
-
-* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -219,7 +210,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RockSampleIDs[]<br> &rarr; [RockSample](../master-data/RockSample.1.1.0.md)| |string|optional|RockSampleID|The rock sample that this image relates to. One or many RockSample are permitted. Preferred relationship|<code>^[\w\-\.]+:master-data\-\-RockSample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockSample](../master-data/RockSample.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreID<br> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)| |string|optional|WellboreID|The associated wellbore. Optional relationship if RockSampleID is populated and WellboreID is populated|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CoringID<br> &rarr; [Coring](../master-data/Coring.1.1.0.md)| |string|optional|CoringID|The associated coring activity. Optional relationship if RockSampleID is populated and CoringID is populated|<code>^[\w\-\.]+:master-data\-\-Coring:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Coring](../master-data/Coring.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CoringID<br> &rarr; [Coring](../master-data/Coring.1.1.1.md)| |string|optional|CoringID|The associated coring activity. Optional relationship if RockSampleID is populated and CoringID is populated|<code>^[\w\-\.]+:master-data\-\-Coring:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Coring](../master-data/Coring.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RockImageTypeID<br> &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)| |string|optional|Rock Image Type ID|The type of rock image. Examples include Photograph, Computed Tomography (CT), Thin Section, etc|<code>^[\w\-\.]+:reference-data\-\-RockImageType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopDepthMeasuredDepth| |number|optional|Top Depth Measured Depth|The measured top depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
 |data.BaseDepthMeasuredDepth| |number|optional|Base Depth Measured Depth|The measured base depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
@@ -255,6 +246,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

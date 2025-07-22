@@ -1,0 +1,22 @@
+{
+  "SourceKind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+  "TargetKind": "osdu:wks:reference-data--QuantityMethod:1.0.1",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:reference-data--QuantityMethod:1\\.0\\.1": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:reference-data--QuantityMethod:1.0.1"
+  }
+}

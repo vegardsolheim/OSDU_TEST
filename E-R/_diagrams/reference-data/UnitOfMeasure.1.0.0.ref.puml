@@ -43,6 +43,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitOfMe
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].UnitOfMeasureID
+WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitOfMeasureID
 WellboreMarkerSet  →  MarkerProperties.Columns[].UnitOfMeasureID
@@ -58,6 +60,7 @@ WellSiteStructure  →  FacilitySpecifications[].UnitOfMeasureID
 Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BHARun  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 BlowoutPreventer  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 CementJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -82,6 +85,7 @@ WellLicense  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellOpsNonProductiveTime  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementUnitOfMeasureID
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalMeasurementUnitOfMeasureID
@@ -120,6 +124,9 @@ ColumnBasedTableTemplate  →  Columns[].UnitOfMeasureID
 ColumnBasedTableTemplate  →  KeyColumns[].UnitOfMeasureID
 ColumnBasedTableType  →  Columns[].UnitOfMeasureID
 ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
+File.TabularData  →  Columns[].UnitOfMeasureID
+File.TabularData  →  KeyColumns[].UnitOfMeasureID
+GenericProperty  →  UnitOfMeasureID
 GeoLabelType  →  UnitOfMeasureID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {
@@ -161,20 +168,38 @@ package "master-data Entities" as MasterData <<frame>>
 class "BHARun" <<master-data>> {
 RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumROP.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumROP.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumROP.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumROP.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMaximumRPM.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMaximumRPM.Point[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMinimumRPM.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMinimumRPM.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MaximumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MaximumParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MinimumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MinimumParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.RecommendedParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.RecommendedParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRecommendedRPM.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRecommendedRPM.Point[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].PointsSources[].ValueUnitID
@@ -183,14 +208,38 @@ RunParameterPlans[].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].PointsSou
 RunParameterPlans[].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MaximumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MaximumParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MinimumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MinimumParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.RecommendedParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.RecommendedParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MaximumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MaximumParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MinimumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MinimumParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.RecommendedParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.RecommendedParameter[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[].PointsSources[].ValueUnitID
+RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].ValueUnitID
 }

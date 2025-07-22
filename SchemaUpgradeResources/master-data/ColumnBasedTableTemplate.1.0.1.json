@@ -1,0 +1,22 @@
+{
+  "SourceKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0",
+  "TargetKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:master-data--ColumnBasedTableTemplate:1\\.0\\.1": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.1"
+  }
+}

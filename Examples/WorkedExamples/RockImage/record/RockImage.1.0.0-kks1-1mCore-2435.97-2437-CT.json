@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--RockImage:b92f5747-63a5-54e7-b994-313e0b01caf1",
-  "kind": "osdu:wks:work-product-component--RockImage:1.3.0",
+  "kind": "osdu:wks:work-product-component--RockImage:1.3.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -49,7 +49,6 @@
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [

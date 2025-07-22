@@ -156,6 +156,8 @@ class TypeCatalog(object):
                     return f'{matching[0][0]}.{matching[0][2]}.{matching[0][3]}'
                 else:
                     return f'{matching[0][0]}.{matching[0][2]}'
+        if manifest_file.endswith(Constants.JSON_EXTENSION):  # for merged manifests, strip extension
+            manifest_file = manifest_file[:-5]
         return os.path.basename(manifest_file)
 
     def reference_entity_description(self, kind: str) -> str:

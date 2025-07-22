@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--WellPressureTestAcquisitionJob:586a50bb-c5fb-5498-82fa-1ea1b2af9907",
-  "kind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0",
+  "kind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "viewers": [
@@ -41,7 +41,6 @@
     }
   ],
   "data": {
-    "ResourceSecurityClassification": "osduprod-opendes:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "TotalEnergiesHQ-MDM",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
     "GeoContexts": [
@@ -61,7 +60,7 @@
         "FieldID": "osduprod-opendes:master-data--Field:100000031400:",
         "GeoTypeID": "Field"
       }
-    ],    
+    ],
     "SpatialLocation": {
       "QuantitativeAccuracyBandID": "osduprod-opendes:reference-data--QuantitativeAccuracyBand:TOPO-I:",
       "QualitativeSpatialAccuracyTypeID": "osduprod-opendes:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
@@ -118,39 +117,39 @@
         "PressureTestsAcquisitionStations": [
           {
             "StationIdentifier": 1,
-            "PressurePointMeasuredDepth": 3462.6      
+            "PressurePointMeasuredDepth": 3462.6
           },
           {
             "StationIdentifier": 2,
-            "PressurePointMeasuredDepth": 3451.9      
+            "PressurePointMeasuredDepth": 3451.9
           },
           {
             "StationIdentifier": 3,
-            "PressurePointMeasuredDepth": 3360.8      
+            "PressurePointMeasuredDepth": 3360.8
           },
           {
             "StationIdentifier": 4,
-            "PressurePointMeasuredDepth": 3337.2      
+            "PressurePointMeasuredDepth": 3337.2
           },
           {
             "StationIdentifier": 5,
-            "PressurePointMeasuredDepth": 3332.4      
+            "PressurePointMeasuredDepth": 3332.4
           },
-          {            
+          {
             "StationIdentifier": 6,
-            "PressurePointMeasuredDepth": 3320.8      
+            "PressurePointMeasuredDepth": 3320.8
           }
         ],
         "ToolNameID": "namespace:reference-data--WellPressureTestToolName:SomeUniqueWellPressureTestToolNameID:",
         "DepthReferenceSystem": {
-        "VerticalMeasurement": 866.2,
-        "VerticalMeasurementPathID": "osduprod-opendes:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementTypeID": "osduprod-opendes:reference-data--VerticalMeasurementType:RT:",
-        "VerticalMeasurementDescription": "RT",
-        "VerticalCRSID": "osduprod-opendes:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::3855:",
-        "VerticalMeasurementUnitOfMeasureID": "osduprod-opendes:reference-data--UnitOfMeasure:m:"
-      }
+          "VerticalMeasurement": 866.2,
+          "VerticalMeasurementPathID": "osduprod-opendes:reference-data--VerticalMeasurementPath:ELEV:",
+          "VerticalMeasurementTypeID": "osduprod-opendes:reference-data--VerticalMeasurementType:RT:",
+          "VerticalMeasurementDescription": "RT",
+          "VerticalCRSID": "osduprod-opendes:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::3855:",
+          "VerticalMeasurementUnitOfMeasureID": "osduprod-opendes:reference-data--UnitOfMeasure:m:"
         }
+      }
     ],
     "WellboreID": "namespace:master-data--Wellbore:WB15-9-F-1:",
     "ExtensionProperties": {}

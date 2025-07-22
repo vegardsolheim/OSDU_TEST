@@ -297,7 +297,7 @@ marked relationships (1), (2), (3).
        work-product-components have a searchable property that exposes which column names are populated within the CSV.
        When present, this property uses a respective reference value list which should match the CSV column names.
        For example, [MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md) for the CSV columns
-       in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md)
+       in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.5.1.md)
        in [TrajectoryStationPropertyType](../../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
        for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.4.0.md). The
        work-product-component records hold then a searchable inventory of the available CSV columns.
@@ -463,6 +463,39 @@ More examples of work-product-component usages can be found in
 * in the [WorkedExamples](../../Examples/WorkedExamples) area, specifically:
   * [Wellbore and WellboreTrajectory](../../Examples/WorkedExamples/WellboreTrajectory/README.md#main-entities)
   * [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-wellboremarkerset-using-dataset)
+
+### 2.4.3 Relationships to DDMS Capabilities
+
+As explained in the previous chapters [2.4.1 Content References](#241-content-references)
+and [2.4.2 Content and Content Transformations](#242-content-and-content-transformations), Domain Data Management
+Services (DDMS) play an increasingly important role in providing efficient, and domain driven access to content, which
+is beyond the governance of OSDU Data Definition. DDMSs should keep their autonomy in provided data access capabilities,
+yet describe and publish the capabilities independently of the published OSDU 'catalog' schemas.
+
+For this purpose a content schema [content--DdmsFootprint](../../E-R/content/DdmsFootprint.1.0.0.md) has been created,
+which is used as contract for the definition of DDMS capabilities related to OSDU 'content' schemas. The possible
+relationships and associations are demonstrated in the illustration below:
+
+|       ![DdmsFootprint](./Illustrations/02/DdmsFootprint.drawio.png)      |
+|:------------------------------------------------------------------------:|
+| **DdmsFootprint as contract linking 'catalog' schemas to DDMS content**  |
+
+Similar to the API specification, DDMSs publish their DdmsFootprint at a well-defined location in GitLab. The
+capabilities are described via the [DdmsFootprint](../../E-R/content/DdmsFootprint.1.0.0.md) schema. Name, description
+and version are part of the record.
+
+The core information is captured in the array of `CoveredItems[]`, where the well-known schema `WKS` is linked to one or
+more DDMS internal content types.
+
+DDMS internal types can be based on
+1. Standards external to OSDU, e.g., Energistics
+2. Internal standards, e.g., OSDU Bluware.OpenVDS or SLB.OpenZGY
+3. Internally defined types, only known to the DDMS itself
+4. Back-published content schemas, available via OSDU content schemas
+
+This optional documentation is provided in the array `AuthorityToContentTypes[]`.
+
+Please refer to a [worked example as well](../../Examples/WorkedExamples/Capabilities/README.md).
 
 ## 2.5 Work Product
 
@@ -731,7 +764,6 @@ necessarily drawn from the OSDU Forum-approved value lists.
       "meta": [],
       "data": {
         "Source": "Equinor",
-        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
         "Components": [
           "surrogate-key:wpc-1"
@@ -782,7 +814,6 @@ necessarily drawn from the OSDU Forum-approved value lists.
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5709:",
       "VerticalMeasurementDescription": "Example for an absolute reference at Normaal Amsterdams Peil, EPSG 5709."
     },
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "TopMeasuredDepth": 2182.0,
     "BottomMeasuredDepth": 2481.0088,
     "FrameIdentifier": "0",
@@ -886,7 +917,6 @@ Please note that OSDU has not yet published a schema kind `osdu:wks:dataset--Fil
 ```json
 {
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset Trajectory 8816 completed",
     "Description": "As computed.",
     "TotalSize": "51793",

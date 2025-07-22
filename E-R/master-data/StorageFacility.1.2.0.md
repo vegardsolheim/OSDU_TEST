@@ -16,7 +16,7 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 * Link to &rarr; [Generated Schema StorageFacility.1.2.0.json](../../Generated/master-data/StorageFacility.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource StorageFacility.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/StorageFacility.1.2.0.json)
 * Link to &rarr; [Example Record StorageFacility.1.2.0.json](../../Examples/master-data/StorageFacility.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: A Note about Deprecated Sample-related Schemas](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -277,6 +277,7 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

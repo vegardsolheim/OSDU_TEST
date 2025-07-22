@@ -209,6 +209,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageOrganisationID | one |  |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [Agreement.1.1.0](Agreement.1.1.0.md) | Counterparties[] | many (as array) |  |
+| Referred to by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [BlowoutPreventer.1.0.0](BlowoutPreventer.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [BlowoutPreventerComponent.1.0.0](BlowoutPreventerComponent.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | OrganisationID | one |  |
@@ -232,6 +233,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [ConnectedSourceRegistryEntry.1.4.0](ConnectedSourceRegistryEntry.1.4.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Coring.1.1.0](Coring.1.1.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [Coring.1.1.1](Coring.1.1.1.md) | ServiceCompanyID | one | Deprecated |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | TestedByID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | FluidsSupplierID | one |  |
@@ -315,12 +317,14 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | ServiceCompanyID | one | Deprecated |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | SampleOwnerID | one |  |
 | Referred to by | [RockSample.1.1.0](RockSample.1.1.0.md) | SampleOwnerID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | AnalysisOrganisationID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | AnalysisOrganisationID | one | Deprecated |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.CollectionServiceCompanyID | one |  |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.HandlingServiceCompanyID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.CollectionServiceCompanyID | one |  |
@@ -329,6 +333,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | OwnerID | one |  |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | ContractorID | one |  |
@@ -352,6 +357,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [TubularComponent.2.1.0](TubularComponent.2.1.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.2.2.0](TubularComponent.2.2.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.2.2.0](TubularComponent.2.2.0.md) | SupplierID | one |  |
+| Referred to by | [TubularComponent.2.3.0](TubularComponent.2.3.0.md) | ManufacturerID | one |  |
+| Referred to by | [TubularComponent.2.3.0](TubularComponent.2.3.0.md) | SupplierID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserCompanyID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserDataGovernanceRoles[].OrganisationID | one |  |
@@ -385,6 +392,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].ServiceProviderID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | Personnel[].OrganizationID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | Incident[].OrganisationID | one |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](../work-product-component/WellOpsNonProductiveTime.1.0.0.md) | ResponsibleCompanyID | one |  |
+| Referred to by | [WellOpsNonProductiveTime.1.0.0](../work-product-component/WellOpsNonProductiveTime.1.0.0.md) | EquipmentManufacturerID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -398,6 +407,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

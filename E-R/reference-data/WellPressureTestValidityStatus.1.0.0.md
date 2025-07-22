@@ -12,6 +12,7 @@ List of Validity Status for any kind of Well Pressure Test (basically Failed or 
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellPressureTestValidityStatus.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx)
+* **Migration Guide (M25.5)** [`osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--WellPressureTestValidityStatus.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellPressureTestValidityStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureTestValidityStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestValidityStatus.1.0.0.json](../../Authoring/reference-data/WellPressureTestValidityStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestValidityStatus.1.0.0.json](../../Generated/reference-data/WellPressureTestValidityStatus.1.0.0.json)
@@ -142,14 +143,19 @@ List of Validity Status for any kind of Well Pressure Test (basically Failed or 
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 2 values in the reference-values repository's manifest.
+* The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellPressureTestValidityStatus](../../ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestValidityStatus.1.json).
 * Link to the reference value workbook for &rarr; [WellPressureTestValidityStatus.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellPressureTestValidityStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Failed|Failed|Failed|-|Used to flag a failed test - not to be used for processing and interpretation. Can result from many causes - such as unsuccessful, non-complete, non-cohesive joint between the acquisition string and the borehole or completion|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 6277fe89.|2024-11-15T07:57:13+00:00|
-|Valid|Valid|Valid|-|Flag a valid test - usable for processing, interpretation.|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 6277fe89.|2024-11-15T07:57:13+00:00|
+|`id` with prefix `namespace:reference-data--WellPressureTestValidityStatus:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Dry|Dry|Dry|-|Flag a test which does not give valid formation pressure. Test with large drawdown and slow build up.|Dry|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 5d3fdbc8.|2025-03-28T17:10:00+00:00|
+|Failed|Failed|Failed|-|Used to flag a failed test - not to be used for processing and interpretation. Can result from many causes - such as unsuccessful, non-complete, non-cohesive joint between the acquisition string and the borehole or completion|Failed|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 5d3fdbc8.|2025-03-28T17:10:00+00:00|
+|LostSeal|Lost seal|Lost seal|-|Flag a test which does not give valid formation pressure. Packer seal fails – pressure builds back to hydrostatic|LostSeal|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 5d3fdbc8.|2025-03-28T17:10:00+00:00|
+|ProbePlugging|Probe Plugging|Probe Plugging|-|Probe OR Flow-Line plugging. Flag a test which does not give valid formation pressure. By fine grain material from the mud solids or from the formation being sampled.|ProbePlugging|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 5d3fdbc8.|2025-03-28T17:10:00+00:00|
+|Supercharged|Supercharged|Supercharged|-|Flag a test which does not give valid formation pressure. When the overbalance of mud pressure into the formation has not dissipated from the region sampled by the formation pressure test by the time that the formation pressure test takes its pressure.|Supercharged|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 5d3fdbc8.|2025-03-28T17:10:00+00:00|
+|Tight|Tight|Tight|-|Flag a test which does not give valid formation pressure. Big drawdown, little or no build up (extreme version of the Dry Test).|Tight|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 5d3fdbc8.|2025-03-28T17:10:00+00:00|
+|Valid|Valid|Valid|-|Flag a valid test - usable for processing, interpretation.|Valid|OSDU|Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA 5d3fdbc8.|2025-03-28T17:10:00+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -160,6 +166,7 @@ List of Validity Status for any kind of Well Pressure Test (basically Failed or 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Measurements[].TestReliabilityID | one |  |
+| Referred to by | [WellPressureTestRawMeasurement.1.1.0](../work-product-component/WellPressureTestRawMeasurement.1.1.0.md) | Measurements[].TestReliabilityID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

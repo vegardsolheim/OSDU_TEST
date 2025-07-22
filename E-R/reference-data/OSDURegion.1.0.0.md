@@ -12,6 +12,7 @@ Used to describe the OSDU regions.
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [OSDURegion.1.xlsx](../../ReferenceValues/Published/OSDURegion.1.xlsx)
+* **Migration Guide (M25.5)** [`osdu:wks:reference-data--OSDURegion:1.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--OSDURegion.1.0.0.md)
 * Link to &rarr; [Authoring Schema OSDURegion.1.0.0.json](../../Authoring/reference-data/OSDURegion.1.0.0.json)
 * Link to &rarr; [Generated Schema OSDURegion.1.0.0.json](../../Generated/reference-data/OSDURegion.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource OSDURegion.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/OSDURegion.1.0.0.json)
@@ -132,7 +133,7 @@ Used to describe the OSDU regions.
 
 * Status: Published
 * Governance: LOCAL
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [OSDURegion](../../ReferenceValues/Manifests/reference-data/LOCAL/OSDURegion.1.json).
 * Link to the reference value workbook for &rarr; [OSDURegion.1.xlsx](../../ReferenceValues/Published/OSDURegion.1.xlsx).
 
@@ -142,6 +143,7 @@ Used to describe the OSDU regions.
 |AWSEuropeMilano|AWSEuropeMilano|AWSEuropeMilano|-|Amazon Web Services - European Region for Milano area|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 |AzureAustralia|AzureAustralia|AzureAustralia|-|Microsoft Azure region for Australia|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 |AzureNorthEurope|AzureNorthEurope|AzureNorthEurope|-|Microsoft Azure region for Northern Europe|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|IBMQatar|IBMQatar|IBMOcpQatar|-|IBM region for Qatar|Workbook ReferenceValues/Published/OSDURegion.1.xlsx; commit SHA 4df70b7c.|2025-02-18T08:27:24+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

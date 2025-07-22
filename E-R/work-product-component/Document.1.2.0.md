@@ -267,6 +267,12 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleDisposalInstructionID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleDisposalInstructionID | one |  |
 | Referred to by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | ContainerCertifications[].TransportCertificateDocumentID | one |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ObserverLogIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | LineLogIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ReceiverLogIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ReceiverInformationTableIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | SourceInformationTableIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | SeismicAcquisitionReport | one |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].SchematicID | one |  |
@@ -288,6 +294,7 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

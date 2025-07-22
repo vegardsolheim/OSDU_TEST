@@ -238,6 +238,12 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
+# FaultInterpretation.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md), Version: DDMS Version 1.1<br>Description: _The data footprint declared by the Reservoir DDMS as capability._ | [Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_FaultInterpretation](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-096-0-R-sv2010.html)<br>Energistics RESQML _RESQML 2.2_: resqml22.FaultInterpretation |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
@@ -269,11 +275,14 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StopBoundaryInterpretationID | one |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].StartBoundaryInterpretationID | one |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].StopBoundaryInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].StartBoundaryInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].StopBoundaryInterpretationID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | Markers[].InterpretationID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | Markers[].InterpretationID | one |  |
 | Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | Markers[].InterpretationID | one |  |
 | Referred to by | [WellboreMarkerSet.1.4.0](WellboreMarkerSet.1.4.0.md) | Markers[].InterpretationID | one |  |
 | Referred to by | [WellboreMarkerSet.1.5.0](WellboreMarkerSet.1.5.0.md) | Markers[].InterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.5.1](WellboreMarkerSet.1.5.1.md) | Markers[].InterpretationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -288,6 +297,7 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

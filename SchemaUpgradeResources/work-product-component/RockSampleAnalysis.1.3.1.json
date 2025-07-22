@@ -1,0 +1,22 @@
+{
+  "SourceKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0",
+  "TargetKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:work-product-component--RockSampleAnalysis:1\\.3\\.1": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.1"
+  }
+}

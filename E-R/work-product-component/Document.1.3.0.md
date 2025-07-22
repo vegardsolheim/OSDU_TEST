@@ -17,8 +17,8 @@ A document can be any document that is required to be stored in an electronic fo
 * Link to &rarr; [Generated Schema Document.1.3.0.json](../../Generated/work-product-component/Document.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource Document.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/Document.1.3.0.json)
 * Link to &rarr; [Example Record Document.1.3.0.json](../../Examples/work-product-component/Document.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: A Note about Deprecated Sample-related Schemas](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 * Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -274,6 +274,12 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleDisposalInstructionID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleDisposalInstructionID | one |  |
 | Referred to by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | ContainerCertifications[].TransportCertificateDocumentID | one |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ObserverLogIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | LineLogIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ReceiverLogIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ReceiverInformationTableIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | SourceInformationTableIDs[] | many (as array) |  |
+| Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | SeismicAcquisitionReport | one |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].SchematicID | one |  |
@@ -295,6 +301,7 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

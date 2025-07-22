@@ -52,6 +52,9 @@ WellActivityID
 class "WellOperationsReport" <<work-product-component>> {
 WellActivityID
 }
+class "WellOpsNonProductiveTime" <<work-product-component>> {
+WellActivityID
+}
 }
 "MasterData" -->  "WellActivity"
 "WorkProductComponent" -->  "WellActivity"

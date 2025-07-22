@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--ReservoirEstimatedVolumes:ChampionSand-1bc4f584-fa89-5587-bfe0-4e986f017527-h",
-  "kind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0",
+  "kind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -37,7 +37,6 @@
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [

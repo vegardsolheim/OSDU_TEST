@@ -10,13 +10,14 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 * Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](ColumnBasedTable.1.4.0.md)
+* **Migration Guide (M25.5)** [`osdu:wks:work-product-component--ColumnBasedTable:1.3.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](../../Guides/MigrationGuides/M25.5/work-product-component--ColumnBasedTable.1.3.0.md)
 * **Migration Guide (M24.2)** [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](../../Guides/MigrationGuides/M24.2/work-product-component--ColumnBasedTable.1.2.0.md)
 * Link to &rarr; Proposal workbook [ColumnBasedTable.1.3.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.3.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.3.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTable.1.3.0.json](../../Generated/work-product-component/ColumnBasedTable.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ColumnBasedTable.1.3.0.json)
 * Link to &rarr; [Example Record ColumnBasedTable.1.3.0.json](../../Examples/work-product-component/ColumnBasedTable.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--ColumnBasedTable:1.*`](../../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -256,8 +257,8 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 |data.ColumnValues[].NumberColumn[]| |number|optional|Number Column|A column of only number values|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[0.1, 2.3, 4.5, 6.7, 8.9]|
 |data.ColumnValues[].StringColumn[]| |string|optional|String Column|A column of only string values|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["foo", "bar", "foo again", "bar again", "foo bar"]|
 |data.ColumnValues[].UndefinedValueRows[]| |integer|optional|Undefined value rows|The row indexes for which the values are flagged as undefined. The first element has index 0.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[3, 4]|
-|data.ColumnBasedTableType<br> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.0.md)| |string|optional|The type of the column based table|Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.|<code>^[\w\-\.]+:reference-data\-\-ColumnBasedTableType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ColumnBasedTableType:Facies:|
-|data.ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.0.md)| |string|optional|ID of the column based table template used|Optional relationship to a ColumnBasedTableTemplate record, which defines the KeyColumn and Column definitions. Some columns defined in the template may be omitted if not contained in the ColumnValues, but the ones used must be exactly identical to the template's column definitions. If the ColumnBasedTableTemplateID is populated, the ColumnBasedTableType is expected to be ColumnBasedTableTemplateControlled.|<code>^[\w\-\.]+:master-data\-\-ColumnBasedTableTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ColumnBasedTableType<br> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.1.md)| |string|optional|The type of the column based table|Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.|<code>^[\w\-\.]+:reference-data\-\-ColumnBasedTableType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.1.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ColumnBasedTableType:Facies:|
+|data.ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.1.md)| |string|optional|ID of the column based table template used|Optional relationship to a ColumnBasedTableTemplate record, which defines the KeyColumn and Column definitions. Some columns defined in the template may be omitted if not contained in the ColumnValues, but the ones used must be exactly identical to the template's column definitions. If the ColumnBasedTableTemplateID is populated, the ColumnBasedTableType is expected to be ColumnBasedTableTemplateControlled.|<code>^[\w\-\.]+:master-data\-\-ColumnBasedTableTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -267,6 +268,12 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+# ColumnBasedTable.1.3.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md), Version: DDMS Version 1.1<br>Description: _The data footprint declared by the Reservoir DDMS as capability._ | [Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_StringTableLookup](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-158-0-R-sv2010.html) |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -278,6 +285,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 | Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | ClassificationTableID | one |  |
 | Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | ClassificationTableID | one |  |
 | Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | ClassificationTableID | one |  |
+| Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | ClassificationTableID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -292,6 +300,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](ColumnBasedTable.1.4.0.md) | WorkProductComponentID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

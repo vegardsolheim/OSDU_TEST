@@ -1,0 +1,14 @@
+{
+  "{{NAMESPACE}}:reference-data--DispositionType:Disposal:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:Disposed:"
+  },
+  "{{NAMESPACE}}:reference-data--DispositionType:Gas%20Lift:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:GasLift:"
+  },
+  "{{NAMESPACE}}:reference-data--DispositionType:Lost%20or%20Stolen:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:LostOrStolen:"
+  },
+  "{{NAMESPACE}}:reference-data--DispositionType:Used-on-site:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--DispositionType:Fuel:"
+  }
+}

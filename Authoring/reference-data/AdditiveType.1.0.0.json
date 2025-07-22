@@ -9,6 +9,7 @@
   "title": "AdditiveType",
   "description": "Items added to cement slurry or cement spacers, washes and fluids",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

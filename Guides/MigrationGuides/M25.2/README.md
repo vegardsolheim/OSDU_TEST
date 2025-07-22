@@ -19,14 +19,12 @@
 ## reference-data Group Type
 
 * [Content change in osdu:wks:reference-data--ActivityLevel:1.0.0](reference-data--ActivityLevel.1.0.0.md)
-* [Content change in osdu:wks:reference-data--AliasNameType:1.0.0](reference-data--AliasNameType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ArtificialLiftType:1.0.0](reference-data--ArtificialLiftType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--BhaStatus:1.0.0](reference-data--BhaStatus.1.0.0.md)
 * [Migration from osdu:wks:reference-data--BitDullCode:1.0.0 &rarr; osdu:wks:reference-data--BitDullCode:1.0.1](reference-data--BitDullCode.1.0.0.md)
 * [Content change in osdu:wks:reference-data--CellShapeType:1.0.0](reference-data--CellShapeType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ColumnShapeType:1.0.0](reference-data--ColumnShapeType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0](reference-data--DiscoverabilityBySearch.1.0.0.md)
-* [Content change in osdu:wks:reference-data--DurationContext:1.0.0](reference-data--DurationContext.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ExistenceKind:1.0.0](reference-data--ExistenceKind.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0](reference-data--ExternalUnitOfMeasure.1.0.0.md)
 * [Content change in osdu:wks:reference-data--FluidPropertyName:1.0.0](reference-data--FluidPropertyName.1.0.0.md)

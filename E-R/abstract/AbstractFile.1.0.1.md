@@ -86,6 +86,7 @@ The schema fragment representing single files
 | Included by | [File.PRODML.1.1.0](../dataset/File.PRODML.1.1.0.md) | allOf | one |  |
 | Included by | [File.SeismicHistogram.1.1.0](../dataset/File.SeismicHistogram.1.1.0.md) | allOf | one |  |
 | Included by | [File.SeismicLineGeometry.1.1.0](../dataset/File.SeismicLineGeometry.1.1.0.md) | allOf | one |  |
+| Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | allOf | one |  |
 | Included by | [File.WITSML.1.1.0](../dataset/File.WITSML.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

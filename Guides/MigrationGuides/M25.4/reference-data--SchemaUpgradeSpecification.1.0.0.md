@@ -19,7 +19,9 @@ Content changes (schema unchanged) [osdu:wks:reference-data--SchemaUpgradeSpecif
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--SeismicProcessingProject:1.4.0 | osdu:wks:master-data--SeismicProcessingProject:1.4.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--SeismicProcessingProject:1.3.0 to osdu:wks:master-data--SeismicProcessingProject:1.4.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--DataQualityRule:1.1.0 | osdu:wks:reference-data--DataQualityRule:1.1.0 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--DataQualityRule:1.0.0 to osdu:wks:reference-data--DataQualityRule:1.1.0 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SampleImage:1.1.0 | osdu:wks:work-product-component--SampleImage:1.1.0 | Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--SampleImage:1.0.0 to osdu:wks:work-product-component--SampleImage:1.1.0 | Value added. |
 
 # Value Spreadsheet and Manifest
 

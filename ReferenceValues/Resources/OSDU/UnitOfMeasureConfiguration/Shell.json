@@ -918,8 +918,8 @@
             "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fbbl:",
             "Name": "Gas-Liquid Ratio",
             "PropertyType": {
-              "Name": "co2 concentration",
-              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53309a7e-0a76-4dfd-8a68-47d52a9e870f:"
+              "Name": "volume per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:"
             },
             "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:"
           },
@@ -931,8 +931,8 @@
             "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fbbl:",
             "Name": "Gas-Oil Ratio",
             "PropertyType": {
-              "Name": "co2 concentration",
-              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53309a7e-0a76-4dfd-8a68-47d52a9e870f:"
+              "Name": "volume per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:"
             },
             "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:"
           },
@@ -1164,8 +1164,8 @@
             "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fbbl:",
             "Name": "Liquid Concentration (vol/vol)",
             "PropertyType": {
-              "Name": "co2 concentration",
-              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53309a7e-0a76-4dfd-8a68-47d52a9e870f:"
+              "Name": "volume per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:"
             },
             "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:"
           },
@@ -2362,8 +2362,8 @@
             "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fft3:",
             "Name": "Volume Ratio",
             "PropertyType": {
-              "Name": "co2 concentration",
-              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53309a7e-0a76-4dfd-8a68-47d52a9e870f:"
+              "Name": "volume per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:"
             },
             "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:"
           },

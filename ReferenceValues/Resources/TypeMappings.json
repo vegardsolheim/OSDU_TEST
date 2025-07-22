@@ -91,6 +91,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "CalculationMethodType"
   },
+  "Disposition Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "DispositionType"
+  },
   "Document Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "DocumentType"
@@ -102,6 +106,10 @@
   "Drilling Reason Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "DrillingReasonType"
+  },
+  "Duration Context Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "DurationContext"
   },
   "Encoding Type": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -211,9 +219,21 @@
     "AliasName": "PPDM List Name",
     "OSDU": "DataRuleDimensionType"
   },
+  "Quantification Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "QuantityMethod"
+  },
   "Quantitative Accuracy Band": {
     "AliasName": "PPDM List Name",
     "OSDU": "QuantitativeAccuracyBand"
+  },
+  "Quantity Method": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "QuantityMethod"
+  },
+  "R_ACTIVITY_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "DispositionType"
   },
   "R_ADDITIVE_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -275,6 +295,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "WellboreOpeningType"
   },
+  "R_PERIOD_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ReportingPeriod"
+  },
   "R_PICK_LOCATION": {
     "AliasName": "PPDM Table Name",
     "OSDU": "SeismicHorizonType"
@@ -323,6 +347,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "VerticalMeasurementType"
   },
+  "R_VOLUME_METHOD": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "QuantityMethod"
+  },
   "R_Velocity_Type": {
     "AliasName": "PPDM Table Name",
     "OSDU": "VelocityType"
@@ -342,6 +370,10 @@
   "Reference North": {
     "AliasName": "PPDM List Name",
     "OSDU": "AzimuthReferenceType"
+  },
+  "Reporting Period Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ReportingPeriod"
   },
   "Reservoir Contact Type": {
     "AliasName": "PPDM List Name",

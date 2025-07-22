@@ -62,7 +62,9 @@ Defines the link between a work-product-component (likely a representation in th
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [WellboreIntervalSet.1.3.0](../work-product-component/WellboreIntervalSet.1.3.0.md) | TimeSeries | one |  |
+| Included by | [WellboreIntervalSet.1.3.1](../work-product-component/WellboreIntervalSet.1.3.1.md) | TimeSeries | one |  |
 | Included by | [WellboreMarkerSet.1.5.0](../work-product-component/WellboreMarkerSet.1.5.0.md) | TimeSeries | one |  |
+| Included by | [WellboreMarkerSet.1.5.1](../work-product-component/WellboreMarkerSet.1.5.1.md) | TimeSeries | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

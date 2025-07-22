@@ -11,6 +11,7 @@ Type of Sensor installed in TubularComponent
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [TubularComponentSensorType.1.xlsx](../../ReferenceValues/Authoring/TubularComponentSensorType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-TubularComponentSensorType.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularComponentSensorType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponentSensorType.1.0.0.json](../../Authoring/reference-data/TubularComponentSensorType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentSensorType.1.0.0.json](../../Generated/reference-data/TubularComponentSensorType.1.0.0.json)
@@ -142,6 +143,7 @@ Type of Sensor installed in TubularComponent
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | Sensors[].SensorTypeID | one |  |
+| Referred to by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | Sensors[].SensorTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

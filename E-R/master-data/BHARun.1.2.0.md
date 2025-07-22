@@ -10,6 +10,8 @@ A single bottom hole assembly run. This represents the period beginning when the
 * Schema status: PUBLISHED
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--BHARun:2.0.0`](BHARun.2.0.0.md)
+* **Migration Guide (M25.5)** [`osdu:wks:master-data--BHARun:1.2.0` &rarr; `osdu:wks:master-data--BHARun:2.0.0`](../../Guides/MigrationGuides/M25.5/master-data--BHARun.1.2.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--BHARun:1.1.0` &rarr; `osdu:wks:master-data--BHARun:1.2.0`](../../Guides/MigrationGuides/M22/master-data--BHARun.1.1.0.md)
 * Link to &rarr; Proposal workbook [BHARun.1.2.0.xlsx](../../Proposals/master-data/BHARun.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BHARun.1.2.0.json](../../Authoring/master-data/BHARun.1.2.0.json)
@@ -530,6 +532,7 @@ A single bottom hole assembly run. This represents the period beginning when the
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

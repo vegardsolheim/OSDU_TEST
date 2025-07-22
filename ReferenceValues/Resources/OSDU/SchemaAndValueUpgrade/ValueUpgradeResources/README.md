@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 47 reference-value lists provide migration configurations:
+In total 52 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -12,7 +12,9 @@ In total 47 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--CompressionMethodType](Configurations/CompressionMethodType.json) | 3 |
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
 | [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
+| [osdu:wks:reference-data--DispositionType](Configurations/DispositionType.json) | 4 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
+| [osdu:wks:reference-data--DurationContext](Configurations/DurationContext.json) | 1 |
 | [osdu:wks:reference-data--FacetRole](Configurations/FacetRole.json) | 16 |
 | [osdu:wks:reference-data--FluidContactType](Configurations/FluidContactType.json) | 1 |
 | [osdu:wks:reference-data--FluidRole](Configurations/FluidRole.json) | 11 |
@@ -25,11 +27,13 @@ In total 47 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ProspectType](Configurations/ProspectType.json) | 2 |
 | [osdu:wks:reference-data--QualityDataRule](Configurations/QualityDataRule.json) | 23 |
 | [osdu:wks:reference-data--QuantitativeAccuracyBand](Configurations/QuantitativeAccuracyBand.json) | 12 |
+| [osdu:wks:reference-data--ReportingPeriod](Configurations/ReportingPeriod.json) | 9 |
 | [osdu:wks:reference-data--ReservoirStatusType](Configurations/ReservoirStatusType.json) | 4 |
 | [osdu:wks:reference-data--ReservoirType](Configurations/ReservoirType.json) | 1 |
 | [osdu:wks:reference-data--ResourceCurationStatus](Configurations/ResourceCurationStatus.json) | 3 |
 | [osdu:wks:reference-data--ResourceLifecycleStatus](Configurations/ResourceLifecycleStatus.json) | 5 |
 | [osdu:wks:reference-data--ResourceSecurityClassification](Configurations/ResourceSecurityClassification.json) | 2 |
+| [osdu:wks:reference-data--RockImageType](Configurations/RockImageType.json) | 4 |
 | [osdu:wks:reference-data--SampleAnalysisSubFamily](Configurations/SampleAnalysisSubFamily.json) | 4 |
 | [osdu:wks:reference-data--SampleAnalysisType](Configurations/SampleAnalysisType.json) | 5 |
 | [osdu:wks:reference-data--SampleOrientationType](Configurations/SampleOrientationType.json) | 1 |
@@ -50,4 +54,5 @@ In total 47 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--VerticalMeasurementType](Configurations/VerticalMeasurementType.json) | 25 |
 | [osdu:wks:reference-data--WellboreOpeningType](Configurations/WellboreOpeningType.json) | 3 |
 | [osdu:wks:reference-data--WellboreTrajectoryType](Configurations/WellboreTrajectoryType.json) | 1 |
+| [osdu:wks:reference-data--WellPressureTestGaugeType](Configurations/WellPressureTestGaugeType.json) | 2 |
 | [osdu:wks:reference-data--WellProductType](Configurations/WellProductType.json) | 7 |

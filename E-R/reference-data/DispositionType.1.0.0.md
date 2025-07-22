@@ -11,7 +11,8 @@ Describes the interim or final stages of movement, or use, of product within the
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DispositionType.1.xlsx](../../ReferenceValues/Authoring/DispositionType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--DispositionType:1.0.1`](DispositionType.1.0.1.md)
+* **Migration Guide (M25.6)** [`osdu:wks:reference-data--DispositionType:1.0.0` &rarr; `osdu:wks:reference-data--DispositionType:1.0.1`](../../Guides/MigrationGuides/M25.6/reference-data--DispositionType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DispositionType.1.0.0.xlsx](../../Proposals/reference-data/schema-DispositionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DispositionType.1.0.0.json](../../Authoring/reference-data/DispositionType.1.0.0.json)
 * Link to &rarr; [Generated Schema DispositionType.1.0.0.json](../../Generated/reference-data/DispositionType.1.0.0.json)
@@ -140,27 +141,32 @@ Describes the interim or final stages of movement, or use, of product within the
 
 # Reference Values for DispositionType
 
-* Status: Authoring
-* Governance: OPEN
-* The table below shows all 13 values in the reference-values repository's manifest.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--DispositionType:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Disposition Type**", PPDM Table Name "**R_ACTIVITY_TYPE**"
+* The table below shows all 17 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DispositionType](../../ReferenceValues/Manifests/reference-data/OPEN/DispositionType.1.json).
-* Link to the reference value workbook for &rarr; [DispositionType.1.xlsx](../../ReferenceValues/Authoring/DispositionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DispositionType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Buyback|Buyback|Buyback|-|Buyback is the purchase/transfer of hydrocarbon from off-lease facilities to the lease for the purpose of using it in the lease for operation purposes.|Buyback|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Deferred|Deferred|Deferred|-|Describes production values associated to a planned, or unplanned downtime event|Deferred|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Disposal|Disposal|Disposal|-|Disposed of.|Disposal|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Flared|Flared|Flared|-|Burned in a flare.|Flared|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Flowback|Flowback|Flowback|-|Describes product used in hydraulic fracturing subsequently recovered at the surface.|Flowback|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Fuel|Fuel|Fuel|-|Consumed by processing equipment.|Fuel|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Gas%20Lift|Gas Lift|Gas Lift|-|Injected into a producing well for artificial lift.|Gas Lift|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Lost%20or%20Stolen|Lost or Stolen|Lost or Stolen|-|Lost or stolen.|Lost or Stolen|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Reinjected|Reinjected|Reinjected|-|Describes product subsequently injected into the same or another well for the purpose of storage, or enhanced recovery.|Reinjected|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Sold|Sold|Sold|-|Sold and transported to a buyer by pipeline.|Sold|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Transferred|Transferred|Transferred|-|Describes product transported from one physical location to another, either by tanker, truck, railroad, or pipeline.|Transferred|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Used-on-site|Used-on-site|Used-on-site|-|Used for entity operations.|Used-on-site|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Vented|Vented|Vented|-|Released into the atmosphere.|Vented|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|`id` with prefix `namespace:reference-data--DispositionType:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Buyback|Buyback|Buyback|-|The product was purchased or transferred from an external facility for use in lease or well operations.|PRODML 2.2|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Deferred|Deferred|Deferred|-|Production values are associated to a planned or unplanned downtime event|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Disposal|~~Disposal~~|~~Disposal~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Disposed&quot; with Name=&quot;Disposed&quot; instead. The product was disposed by an unspecific method or transaction.~~|~~PRODML 2.2~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-04-25T16:35:30+00:00~~|~~True~~|
+|Disposed|Disposed|Disposed|-|The product was disposed by an unspecific method or transaction.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Flared|Flared|Flared|-|The product was burned at the lease or well.|PRODML 2.2|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Flowback|Flowback|Flowback|-|The product was used in a downhole operation, especially hydraulic fracturing, and subsequently recovered at the surface during clean up of the well for production.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Fuel|Fuel|Fuel|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Field&nbsp;gas",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Used&nbsp;on&nbsp;site",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|The product was consumed as fuel at the lease or well.|PRODML 2.2|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Gas%20Lift|~~Gas Lift~~|~~Gas Lift~~|~~-~~|~~DEPRECATED: Please use Code=&quot;GasLift&quot; with Name=&quot;Gas lift&quot; instead.~~|~~PRODML 2.3~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-04-25T16:35:30+00:00~~|~~True~~|
+|GasLift|GasLift|Gas lift|-|The product was injected into a producing well for artificial lift.|PRODML 2.2|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|LineFill|LineFill|Line fill|-|The product was used to fill a pipeline.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Lost%20or%20Stolen|~~Lost or Stolen~~|~~Lost or Stolen~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LostOrStolen&quot; with Name=&quot;Lost or stolen&quot; instead.~~|~~PRODML 2.4~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-04-25T16:35:30+00:00~~|~~True~~|
+|LostOrStolen|LostOrStolen|Lost or stolen|-|The product was lost or stolen.|PRODML 2.2|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Reinjected|Reinjected|Reinjected|-|The product was subsequently injected into the same or another well for storage, disposal, or enhanced recovery.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Sold|Sold|Sold|-|The product was sold and transported to the buyer.|PRODML 2.2|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Transferred|Transferred|Transferred|-|The product was moved, but not sold, from one physical location to another.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
+|Used-on-site|~~Used-on-site~~|~~Used-on-site~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Fuel&quot; with Name=&quot;Fuel&quot; instead. The product was consumed for an operational purpose at the lease or well.~~|~~PRODML 2.2~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-04-25T16:35:30+00:00~~|~~True~~|
+|Vented|Vented|Vented|-|The product was released into the atmosphere.|PRODML 2.2|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-04-25T16:35:30+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -173,6 +179,7 @@ Describes the interim or final stages of movement, or use, of product within the
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | Disposition | one |  |
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | DispositionIDs[] | many (as array) |  |
 | Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | DispositionIDs[] | many (as array) |  |
+| Referred to by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | DispositionIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

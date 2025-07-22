@@ -9,6 +9,7 @@
   "title": "CollectionPurpose",
   "description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

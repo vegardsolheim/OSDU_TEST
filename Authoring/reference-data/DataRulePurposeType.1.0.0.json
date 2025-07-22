@@ -9,6 +9,7 @@
   "title": "DataRulePurposeType",
   "description": "Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
