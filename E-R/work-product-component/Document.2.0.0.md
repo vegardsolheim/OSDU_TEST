@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# Document [Status: Pending]
+# Document [Status: Accepted]
 A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Document:2.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.7, tag v0.28.7
 * Governance Authorities: OSDU
 * Supported formats: `pdf`, `csv`, `txt`, `docx`, `xlsx`

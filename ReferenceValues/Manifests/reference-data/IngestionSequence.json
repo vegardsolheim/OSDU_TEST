@@ -1809,7 +1809,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-06-11T10:21:51+00:00"
+    "LastCommitDate": "2025-07-17T11:01:58+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -2289,7 +2289,7 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-07-17T09:03:33+00:00"
+    "LastCommitDate": "2025-07-22T01:40:34+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
