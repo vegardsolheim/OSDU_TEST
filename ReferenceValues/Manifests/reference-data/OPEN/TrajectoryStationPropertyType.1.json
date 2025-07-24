@@ -1385,6 +1385,699 @@
         "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA e3ae7f79.",
         "CommitDate": "2024-07-04T12:33:51+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:GravityToolFace",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravity Tool Face",
+        "NameAlias": [
+          {
+            "AliasName": "Gtf"
+          }
+        ],
+        "ID": "GravityToolFace",
+        "Description": "The angle of the borehole survey instrument within the wellbore measured clockwise relative to up and in the plane perpendicular to the wellbore axis. The high side is the top of the hole perpendicular to the wellbore axis, and the low side is the bottom of the hole.",
+        "Code": "GravityToolFace",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "gravity tool face",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c10"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:MagneticToolFace",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Magnetic Tool Face ",
+        "NameAlias": [
+          {
+            "AliasName": "Mtf"
+          }
+        ],
+        "ID": "MagneticToolFace ",
+        "Description": "The magnetic tool face is the direction, in the horizontal plane, that indicates the orientation of the drilling tool face of a deflection tool as an angular measurement from magnetic north.\n",
+        "Code": "MagneticToolFace ",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML ",
+        "AttributionRevision": "Version 2.0 ",
+        "PropertyType": {
+          "Name": "magnetic tool face ",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c11"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:TurnRate",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Turn Rate",
+        "NameAlias": [
+          {
+            "AliasName": "RateTurn"
+          }
+        ],
+        "ID": "TurnRate",
+        "Description": "The turn rate refers to the rate at which the direction (azimuth) of the wellbore changes horizontally, typically expressed in degrees per 100 feet (\u00b0/100 ft) or degrees per 30 meters (\u00b0/30 m).",
+        "Code": "TurnRate",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "turn rate",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c11"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:BuildRate",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Build Rate",
+        "NameAlias": [
+          {
+            "AliasName": "BuildRate"
+          }
+        ],
+        "ID": "BuildRate",
+        "Description": "The build rate refers to the rate at which the inclination of the wellbore increases over a specified length, typically expressed in degrees per 100 feet (\u00b0/100 ft) or degrees per 30 meters (\u00b0/30 m).",
+        "Code": "BuildRate",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "build rate",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c12"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:TrajectoryStationType",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TrajectoryStationType",
+        "ID": "TrajectoryStationType",
+        "Description": "Trajectory station type specific to the station, it can be a notable position in the wellbore.",
+        "Code": "TrajectoryStationType",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "trajectory station description",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c13"
+        },
+        "ValueCount": 1,
+        "ValueType": "string",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:HighSideUncertainty",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "High Side Uncertainty",
+        "ID": "HighSideUncertainty",
+        "Description": "Projection of ellipsoid of uncertainty on high side axis.",
+        "Code": "HighSideUncertainty",
+        "PropertyType": {
+          "Name": "high side uncertainty",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c30"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:LateralUncertainty",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lateral Uncertainty",
+        "ID": "LateralUncertainty",
+        "Description": "Projection of ellipsoid of uncertainty on lateral axis.",
+        "Code": "LateralUncertainty",
+        "PropertyType": {
+          "Name": "lateral uncertainty",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c29"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:AlongHoleUncertainty",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Along Hole Uncertainty",
+        "ID": "AlongHoleUncertainty",
+        "Description": "Projection of ellipsoid of uncertainty on along hole axis.",
+        "Code": "AlongHoleUncertainty",
+        "PropertyType": {
+          "Name": "along hole uncertainty ",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c32"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VerticalUncertainty",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical Uncertainty",
+        "ID": "VerticalUncertainty",
+        "Description": "Projection of ellipsoid of uncertainty on vertical axis",
+        "Code": "VerticalUncertainty",
+        "PropertyType": {
+          "Name": "vertical uncertainty",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c31"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VarianceNorthNorth",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Variance North North",
+        "NameAlias": [
+          {
+            "AliasName": "VarianceNN"
+          }
+        ],
+        "ID": "VarianceNorthNorth",
+        "Description": "Covariance north north (aka Covariance YY). ",
+        "Code": "VarianceNorthNorth",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "variance north north",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c33"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VarianceNorthEast",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Variance North East ",
+        "NameAlias": [
+          {
+            "AliasName": "VarianceNE"
+          }
+        ],
+        "ID": "VarianceNorthEast",
+        "Description": "Crossvariance north east (aka Crossvariance YX). ",
+        "Code": "VarianceNorthEast",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "variance north east",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c36"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VarianceEastEast",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Variance East East",
+        "NameAlias": [
+          {
+            "AliasName": "VarianceEE"
+          }
+        ],
+        "ID": "VarianceEastEast",
+        "Description": "Covariance east east (aka Covariance XX). ",
+        "Code": "VarianceEastEast",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "variance east east",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c34"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VarianceNorthVertical",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Variance North Vertical",
+        "NameAlias": [
+          {
+            "AliasName": "VarianceNVert"
+          }
+        ],
+        "ID": "VarianceNorthVertical",
+        "Description": "Crossvariance north vertical (aka Crossvariance XZ) . ",
+        "Code": "VarianceNorthVertical",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "variance north vertical",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c37"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VarianceVerticalVertical",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Variance Vertical Vertical",
+        "NameAlias": [
+          {
+            "AliasName": "VarianceVertVert"
+          }
+        ],
+        "ID": "VarianceVerticalVertical",
+        "Description": "Covariance vertical vertical (aka Covariance ZZ). ",
+        "Code": "VarianceVerticalvertical",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "varicance vertical",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c35"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VarianceEastVertical",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Variance East Vertical",
+        "NameAlias": [
+          {
+            "AliasName": "VarianceEVert"
+          }
+        ],
+        "ID": "VarianceEastVertical",
+        "Description": "Covariance East Vertical (aka Covariance YZ). ",
+        "Code": "VarianceEastVertical",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "WITSML",
+        "AttributionRevision": "Version 2.0",
+        "PropertyType": {
+          "Name": "variance east vertical",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c38"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:Tortuosity",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tortuosity",
+        "ID": "Tortuosity",
+        "Description": "Tortuosity refers to the degree of deviation or undulation from the planned well trajectory. It represents the irregularities or oscillations in the wellbore path, which can take various forms such as spiraling, rippling, and hour-glassing. Tortuosity is an important factor because it affects the friction levels, torque, drag, and overall drilling performance.",
+        "Code": "Tortuosity",
+        "PropertyType": {
+          "Name": "tortuosity",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c39"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angle%20per%20length:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:IsEstimated",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Is Estimated",
+        "ID": "IsEstimated",
+        "Description": "This property indicates if a trajectory station found in the dataset  is estimated (interpolated/extrapolated) and is neither measured nor defined by the user.",
+        "Code": "IsEstimated",
+        "PropertyType": {
+          "Name": "is estimated",
+          "PropertyTypeID": "46943a75-5fa3-4acf-8d9f-d9c4c748b1c40"
+        },
+        "ValueCount": 1,
+        "ValueType": "boolean",
+        "(COMPANY: insert comment)": "Total, Equinor, Chevron",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA d7e41595.",
+        "CommitDate": "2025-07-22T13:01:39+00:00"
+      }
     }
   ]
 }

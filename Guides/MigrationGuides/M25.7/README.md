@@ -19,6 +19,7 @@
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
+* [Content change in osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0](reference-data--TrajectoryStationPropertyType.1.0.0.md)
 
 ---
 
