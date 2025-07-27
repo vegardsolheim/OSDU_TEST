@@ -958,6 +958,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--Document:1.1.0](work-product-component/Document.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--Document:1.2.0](work-product-component/Document.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--Document:1.3.0](work-product-component/Document.1.3.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--Document:2.0.0](work-product-component/Document.2.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--DowntimeEvent:1.0.0](work-product-component/DowntimeEvent.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--EarthModelInterpretation:1.0.0](work-product-component/EarthModelInterpretation.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--EarthModelInterpretation:1.1.0](work-product-component/EarthModelInterpretation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

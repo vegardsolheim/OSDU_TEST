@@ -11,7 +11,7 @@ A document can be any document that is required to be stored in an electronic fo
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Supported formats: `pdf`, `csv`, `txt`, `docx`, `xlsx`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--Document:1.1.0`](Document.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--Document:1.3.0`](Document.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--Document:1.1.0`](Document.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--Document:2.0.0`](Document.2.0.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--Document:1.0.0` &rarr; `osdu:wks:work-product-component--Document:1.1.0`](../../Guides/MigrationGuides/M17/Document.1.0.0.md)
 * Link to &rarr; [Authoring Schema Document.1.0.0.json](../../Authoring/work-product-component/Document.1.0.0.json)
 * Link to &rarr; [Generated Schema Document.1.0.0.json](../../Generated/work-product-component/Document.1.0.0.json)

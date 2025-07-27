@@ -120,6 +120,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [DataQualitySummary.1.0.0](../work-product-component/DataQualitySummary.1.0.0.md) | allOf | one |  |
 | Included by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | allOf | one |  |
 | Included by | [Document.1.3.0](../work-product-component/Document.1.3.0.md) | allOf | one |  |
+| Included by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | allOf | one |  |
 | Included by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.2.0](../work-product-component/EarthModelInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | allOf | one |  |

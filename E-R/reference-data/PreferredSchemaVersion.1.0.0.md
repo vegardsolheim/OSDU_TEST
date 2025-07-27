@@ -162,7 +162,7 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 746 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 747 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PreferredSchemaVersion](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json).
 * Link to the reference value workbook for &rarr; [PreferredSchemaVersion.1.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx).
 
