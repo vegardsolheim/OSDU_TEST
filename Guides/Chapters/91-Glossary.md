@@ -846,7 +846,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Document"></a>
 * **Document**<br>
   (OSDU entity type **Document** in group-type work-product-component) Description: _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--Document](../../E-R/work-product-component/Document.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--Document](../../E-R/work-product-component/Document.2.0.0.md)
 <a name="Document-Store"></a>
 * **Document Store**<br>
   A Document Store is a document-oriented database is designed for storing, retrieving, and managing semi-structured data.

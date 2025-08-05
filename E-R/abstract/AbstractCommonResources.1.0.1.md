@@ -82,7 +82,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [DataQualityRule.1.1.0](../reference-data/DataQualityRule.1.1.0.md) | allOf | one |  |
 | Included by | [DesaturationMethod.1.0.0](../reference-data/DesaturationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [DisplacedFluidType.1.0.0](../reference-data/DisplacedFluidType.1.0.0.md) | allOf | one |  |
-| Included by | [DistributedFibreOpticSystem.1.0.0](../master-data/DistributedFibreOpticSystem.1.0.0.md) | allOf | one |  |
+| Included by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | allOf | one |  |
 | Included by | [DrainageCondition.1.0.0](../reference-data/DrainageCondition.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.1](../reference-data/DurationContext.1.0.1.md) | allOf | one |  |
 | Included by | [ElementalAnalysisMethod.1.0.0](../reference-data/ElementalAnalysisMethod.1.0.0.md) | allOf | one |  |

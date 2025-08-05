@@ -1521,37 +1521,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:master-data--DistributedFibreOpticSystem:1",
-      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "master-data--DistributedFibreOpticSystem major version 1",
-        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:master-data--DistributedFibreOpticSystem:1\".",
-        "Code": "osdu:wks:master-data--DistributedFibreOpticSystem:1",
-        "MinimumKindVersion": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",
-        "PreferredKindVersion": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",
-        "MaximumKindVersion": "osdu:wks:master-data--DistributedFibreOpticSystem:1.0.0",
-        "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 795444c8.",
-        "CommitDate": "2025-06-26T09:42:40+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:master-data--EvaluationPlan:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -20704,9 +20673,40 @@
         "MinimumKindVersion": "osdu:wks:work-product-component--Document:1.0.0",
         "PreferredKindVersion": "osdu:wks:work-product-component--Document:1.3.0",
         "MaximumKindVersion": "osdu:wks:work-product-component--Document:1.3.0",
+        "IsPreferredMajorVersion": false,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 94f2ac77.",
+        "CommitDate": "2025-07-17T11:01:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--Document:2",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "work-product-component--Document major version 2",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:work-product-component--Document:2\".",
+        "Code": "osdu:wks:work-product-component--Document:2",
+        "MinimumKindVersion": "osdu:wks:work-product-component--Document:2.0.0",
+        "PreferredKindVersion": "osdu:wks:work-product-component--Document:2.0.0",
+        "MaximumKindVersion": "osdu:wks:work-product-component--Document:2.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
-        "CommitDate": "2024-11-15T12:51:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 94f2ac77.",
+        "CommitDate": "2025-07-17T11:01:58+00:00"
       }
     },
     {
@@ -20984,8 +20984,8 @@
         "PreferredKindVersion": "osdu:wks:work-product-component--GenericProperty:1.3.0",
         "MaximumKindVersion": "osdu:wks:work-product-component--GenericProperty:1.3.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 795444c8.",
-        "CommitDate": "2025-06-26T09:42:40+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 94f2ac77.",
+        "CommitDate": "2025-07-17T11:01:58+00:00"
       }
     },
     {

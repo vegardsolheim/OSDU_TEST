@@ -147,6 +147,35 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--OsduDomain:Mining",
+      "kind": "osdu:wks:reference-data--OsduDomain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mining",
+        "Description": "This domain encompasses all data related to the extraction, processing, and production of solid mineral resources from the earth, covering the complete lifecycle from exploration through closure.",
+        "Code": "Mining",
+        "AttributionAuthority": "OSDU",
+        "Level": "L1",
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 307787c7.",
+        "CommitDate": "2025-07-21T05:58:58+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--OsduDomain:Generic.LegalAgreement",
       "kind": "osdu:wks:reference-data--OsduDomain:1.0.0",
       "acl": {

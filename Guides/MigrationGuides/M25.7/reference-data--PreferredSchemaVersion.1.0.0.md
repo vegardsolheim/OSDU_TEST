@@ -19,7 +19,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--DistributedFibreOpticSystem:1 | master-data--DistributedFibreOpticSystem major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--DistributedFibreOpticSystem:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--Document:1 | work-product-component--Document major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--Document:1". | Changes in IsPreferredMajorVersion |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--Document:2 | work-product-component--Document major version 2 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--Document:2". | Value added. |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--GenericProperty:1 | work-product-component--GenericProperty major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--GenericProperty:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 
 # Value Spreadsheet and Manifest
