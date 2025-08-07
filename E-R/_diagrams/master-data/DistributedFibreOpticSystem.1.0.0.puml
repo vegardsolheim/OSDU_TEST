@@ -47,7 +47,10 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
-"DistributedFibreOpticSystem" --> "1" "Organisation" : "CurrentOperatorID\nDataSourceOrganisationID\nInitialOperatorID\nManufacturerID"
+abstract "CalibrationHistory[]" <<nested array>>
+"DistributedFibreOpticSystem" *-- "*" "CalibrationHistory[]"
+"CalibrationHistory[]" --> "1" "Organisation" : "CalibratedByOrganisation"
+"DistributedFibreOpticSystem" --> "1" "Organisation" : "CurrentOperatorID\nDataSourceOrganisationID\nFiberManufacturerID\nInitialOperatorID\nInstrumentVendorID\nServiceCompanyID"
 abstract "FacilityOperators[]" <<nested array>>
 "DistributedFibreOpticSystem" *-- "*" "FacilityOperators[]"
 "FacilityOperators[]" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
@@ -84,6 +87,8 @@ class "WellboreTrajectory" <<work-product-component>>
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 
 class "Reference Data Relationships" <<reference-data>> {
+"data.CalibrationHistory[].CalibrationParameters[].ParameterUoMID" → UnitOfMeasure
+==
 "data.FacilityEvents[].FacilityEventTypeID" → FacilityEventType
 ==
 "data.FacilitySpecifications[].ParameterTypeID" → ParameterType

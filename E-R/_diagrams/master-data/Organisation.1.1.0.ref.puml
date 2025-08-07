@@ -142,7 +142,10 @@ class "Coring" <<master-data>> {
 ServiceCompanyID
 }
 class "DistributedFibreOpticSystem" <<master-data>> {
-ManufacturerID
+CalibrationHistory[].CalibratedByOrganisation
+FiberManufacturerID
+InstrumentVendorID
+ServiceCompanyID
 }
 class "FluidsProgram" <<master-data>> {
 FluidsSupplierID

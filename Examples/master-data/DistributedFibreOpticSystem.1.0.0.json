@@ -39,9 +39,53 @@
         "FacilitySpecifications[0].FacilitySpecificationQuantity",
         "Parameters[0].DataQuantityParameter",
         "VerticalMeasurement.VerticalMeasurement",
-        "CladdingDiameter",
+        "OpticalPathLength",
+        "InterrogatorConfiguration.SpatialSamplingInterval",
+        "InterrogatorConfiguration.MaximumRange",
+        "InterrogatorConfiguration.SpatialResolution",
+        "InterrogatorConfiguration.GaugeLength",
         "TotalLength",
         "PatchCordLength"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "nm",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-09,\"c\":1.0,\"d\":0.0},\"symbol\":\"nm\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:nm:",
+      "propertyNames": [
+        "InterrogatorConfiguration.LaserWavelength"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "mW",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"mW\",\"baseMeasurement\":{\"ancestry\":\"L2M/T3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mW:",
+      "propertyNames": [
+        "InterrogatorConfiguration.LaserPower"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Hz",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Hz\",\"baseMeasurement\":{\"ancestry\":\"1/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Hz:",
+      "propertyNames": [
+        "InterrogatorConfiguration.SamplingFrequency",
+        "InterrogatorConfiguration.PulseRate",
+        "InterrogatorConfiguration.MinimumFrequency",
+        "SensingCapabilities.MeasurementRange.AcousticFrequencyRange.Minimum",
+        "SensingCapabilities.MeasurementRange.AcousticFrequencyRange.Maximum"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "ns",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-09,\"c\":1.0,\"d\":0.0},\"symbol\":\"ns\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ns:",
+      "propertyNames": [
+        "InterrogatorConfiguration.PulseWidth"
       ]
     },
     {
@@ -57,16 +101,6 @@
     },
     {
       "kind": "Unit",
-      "name": "Hz",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Hz\",\"baseMeasurement\":{\"ancestry\":\"1/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Hz:",
-      "propertyNames": [
-        "SensingCapabilities.MeasurementRange.AcousticFrequencyRange.Minimum",
-        "SensingCapabilities.MeasurementRange.AcousticFrequencyRange.Maximum"
-      ]
-    },
-    {
-      "kind": "Unit",
       "name": "Pa",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
@@ -78,12 +112,22 @@
     },
     {
       "kind": "Unit",
+      "name": "dB",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.1,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:dB:",
+      "propertyNames": [
+        "OpticalBudget"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "um",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-06,\"c\":1.0,\"d\":0.0},\"symbol\":\"um\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:um:",
       "propertyNames": [
         "ModeFieldDiameter",
-        "CoreDiameter"
+        "CoreDiameter",
+        "CladdingDiameter"
       ]
     },
     {
@@ -363,7 +407,23 @@
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
     "TubularUmbilicalID": "namespace:master-data--TubularUmbilical:SomeUniqueTubularUmbilicalID:",
+    "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "OpticalPathLength": 3180.0,
     "FibreTypeID": "namespace:reference-data--AnyAnyNEWAny:SomeUniqueAnyAnyNEWAnyID:",
+    "InterrogatorConfiguration": {
+      "LaserWavelength": 1550.0,
+      "LaserPower": 10.0,
+      "SamplingFrequency": 20000.0,
+      "SpatialSamplingInterval": 0.5,
+      "MaximumRange": 50000.0,
+      "SpatialResolution": 1.0,
+      "GaugeLength": 10.0,
+      "PulseRate": 1000.0,
+      "PulseWidth": 100.0,
+      "MinimumFrequency": 0.1,
+      "NumberOfLoci": 5000.0,
+      "StartLocusIndex": 0.0
+    },
     "SensingCapabilities": {
       "PrimarySensingModalitiesIDs": [
         "namespace:reference-data--NEW:SomeUniqueNEWID:"
@@ -394,11 +454,21 @@
         }
       }
     },
+    "OpticalBudget": 15.0,
     "ModeFieldDiameter": 10.4,
     "CoreDiameter": 9.0,
-    "CladdingDiameter": 12.0,
+    "CladdingDiameter": 125.0,
     "CoatingType": "Poly",
-    "ManufacturerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "InstallationDate": "2020-02-13T09:13:15.55Z",
+    "OpticalPathConfigurationID": "namespace:reference-data--NEW:SomeUniqueNEWID:",
+    "OperationalDateRange": [
+      {
+        "StartDate": "2020-02-13T09:13:15.55Z",
+        "EndDate": "2020-02-13T09:13:15.55Z",
+        "PeriodReason": "Example Period Reason"
+      }
+    ],
+    "FiberManufacturerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "PartNumber": "SMF-28e+",
     "SerialNumber": "FO-2023-56789",
     "AttenuationCoefficient": 0.35,
@@ -407,7 +477,35 @@
     "PatchCordDescription": "Single-mode FC/UPC to FC/APC patch cord, 2.5m length, low-bend-radius design",
     "CoreRefractionIndex": 1.468,
     "ManufacturingDate": "2020-02-13",
+    "OperationalStatus": "Example OperationalStatus",
     "FirmwareVersion": "2.1.3-build.456",
+    "InstrumentVendorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "CalibrationHistory": [
+      {
+        "CalibrationEventIdentifier": "CAL-2024-001-DFOS-12345",
+        "CalibrationDate": "2020-02-13T09:13:15.55Z",
+        "CalibratedByOrganisation": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "CalibrationProtocol": "API RP 60 DTS Calibration Protocol v3.2",
+        "CalibrationParameters": [
+          {
+            "ParameterName": "LaserPowerCalibration",
+            "ParameterValue": 12345.6,
+            "ParameterUoMID": "namespace:reference-data--UnitOfMeasure:m:",
+            "ParameterToleranceMin": 0.0,
+            "ParameterToleranceMax": 10.0,
+            "ParameterStatus": "failed"
+          }
+        ],
+        "CalibrationRemark": {
+          "RemarkSequenceNumber": 1,
+          "Remark": "Example Remark",
+          "RemarkSource": "Example Remark Source",
+          "RemarkDate": "2020-02-13"
+        },
+        "CalibrationStatusID": "namespace:reference-data--NEW:SomeUniqueNEWID:",
+        "NextCalibrationDueDate": "2020-02-13"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

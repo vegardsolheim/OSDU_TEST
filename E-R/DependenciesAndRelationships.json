@@ -12647,7 +12647,8 @@
       "AbstractMaster.1.2.0",
       "AbstractFacility.1.1.0",
       "AbstractProjectActivity.1.2.0",
-      "AbstractFacilityVerticalMeasurement.1.0.0"
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractRemark.1.0.0"
     ],
     "entity_name": "DistributedFibreOpticSystem",
     "group": "master-data",
@@ -12703,6 +12704,13 @@
       },
       {
         "cardinality": "1",
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "FibreTypeID",
         "targetEntity": "**NEW**",
         "targetGroup": "reference-data",
@@ -12724,9 +12732,51 @@
       },
       {
         "cardinality": "1",
-        "name": "ManufacturerID",
+        "name": "OpticalPathConfigurationID",
+        "targetEntity": "NEW",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FiberManufacturerID",
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InstrumentVendorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CalibrationHistory[].CalibratedByOrganisation",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CalibrationHistory[].CalibrationParameters[].ParameterUoMID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CalibrationHistory[].CalibrationRemark",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CalibrationHistory[].CalibrationStatusID",
+        "targetEntity": "NEW",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]

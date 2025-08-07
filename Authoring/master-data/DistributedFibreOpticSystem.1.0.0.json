@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/DistributedFibreOpticSystem.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DistributedFibreOpticSystem",
-  "description": "A Distributed Fibre Optic System represents a complete fibre optic sensing installation that enables distributed measurement capabilities along optical fibres. This system supports multiple sensing modalities including DAS (Distributed Acoustic Sensing) for vibration and acoustic monitoring, DTS (Distributed Temperature Sensing) for temperature profiling, DSS (Distributed Strain Sensing) for mechanical deformation measurement, and other emerging distributed sensing technologies. The system captures the physical properties of the optical fibre, sensing configuration and capabilities, installation context within facilities such as wellbores or pipelines, and operational characteristics. This master data facility enables unified management and correlation of distributed sensing data across various applications including wellbore monitoring, pipeline integrity assessment, subsurface characterisation, and infrastructure surveillance",
+  "description": "A Distributed Fibre Optic System represents a complete fibre optic sensing installation that enables distributed measurement capabilities along optical fibres. This system supports multiple sensing modalities including DAS (Distributed Acoustic Sensing) for vibration and acoustic monitoring, DTS (Distributed Temperature Sensing) for temperature profiling, DSS (Distributed Strain Sensing) for mechanical deformation measurement, and other emerging distributed sensing technologies. The system captures the physical properties of the optical fibre, sensing configuration and capabilities, installation context within facilities such as wellbores and operational characteristics. This master data facility enables unified management and correlation of distributed sensing data across various applications including wellbore and facility monitoring and subsurface characterisation.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -47,6 +47,25 @@
           "description": "Reference identifier to the TubularUmbilical record that contains this distributed fibre optic system. The TubularUmbilical provides the wellbore context through its ParentWellboreID and umbilical-level installation details, while this DFOS system defines the fibre-specific installation properties, sensing capabilities, and general processing parameters.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularUmbilical:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "ServiceCompanyID": {
+          "type": "string",
+          "title": "Service Company ID",
+          "description": "Reference to organization providing DFOS data acquisition services",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "PRODML DasAcquisition.ServiceCompanyDetails",
+          "x-osdu-attribution-revision": "v2.3",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "OpticalPathLength": {
+          "type": "number",
+          "title": "Optical Path Length",
+          "description": "The length of the fiber installed in the wellbore or facility, which may differ from TotalLength due to installation routing., The `VerticalMeasurement`should capture the zero depth point for this length of fiber.",
+          "example": "3180.0 m",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "PRODML DtsInstalledSystem.OpticalPathLength",
+          "x-osdu-attribution-revision": "v2.3"
+        },
         "FibreTypeID": {
           "type": "string",
           "title": "Fibre Type ID",
@@ -56,10 +75,138 @@
           "x-osdu-attribution-revision": "v2.3",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]*[\\w\\-\\.]*NEW[\\w\\-\\.]*[\\w\\-\\.]*:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "InterrogatorConfiguration": {
+          "type": "object",
+          "title": "Interrogator Configuration",
+          "description": "Configuration parameters of the optical interrogator unit that generates and analyzes the optical signals for distributed sensing",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "PRODML InstrumentBox.Configuration",
+          "x-osdu-attribution-revision": "v2.3",
+          "properties": {
+            "LaserWavelength": {
+              "type": "number",
+              "title": "Laser Wavelength",
+              "description": "Operating wavelength of the interrogating laser, typically 1550nm for telecommunications-grade fiber",
+              "example": "1550.0 nm",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML InstrumentBox.LaserWavelength",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "LaserPower": {
+              "type": "number",
+              "title": "Laser Power",
+              "description": "Output power of the interrogating laser, affecting measurement range and signal quality",
+              "example": "10.0 mW",
+              "x-osdu-frame-of-reference": "UOM:power",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML InstrumentBox.LaserPower",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "SamplingFrequency": {
+              "type": "number",
+              "title": "Sampling Frequency",
+              "description": "Frequency at which the interrogator samples the optical signals for processing",
+              "example": "20000.0 Hz",
+              "x-osdu-frame-of-reference": "UOM:frequency",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML InstrumentBox.Configuration.SamplingFrequency",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "SpatialSamplingInterval": {
+              "type": "number",
+              "title": "Spatial Sampling Interval",
+              "description": "Separation between consecutive spatial sample points. This is different from spatial resolution",
+              "example": "0.5 m",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DasAcquisition.SpatialSamplingInterval",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "MaximumRange": {
+              "type": "number",
+              "title": "Maximum Range",
+              "description": "Maximum sensing distance capability of the interrogator system",
+              "example": "50000.0 m",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML InstrumentBox.Configuration.MaximumRange",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "SpatialResolution": {
+              "type": "number",
+              "title": "Spatial Resolution",
+              "description": "Minimum spatial distance between distinguishable measurement points along the fiber",
+              "example": "1.0 m",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML InstrumentBox.Configuration.SpatialResolution",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "GaugeLength": {
+              "type": "number",
+              "title": "Gauge Length",
+              "description": "Distance between pair of pulses in dual-pulse systems, affecting spatial resolution",
+              "example": "10 m",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DasAcquisition.GaugeLength",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "PulseRate": {
+              "type": "number",
+              "title": "Pulse Rate",
+              "description": "Rate at which the interrogator interrogates the fiber sensor",
+              "example": "1000.0 Hz",
+              "x-osdu-frame-of-reference": "UOM:frequency",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DasAcquisition.PulseRate",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "PulseWidth": {
+              "type": "number",
+              "title": "Pulse Width",
+              "description": "Width of the pulse sent down the fiber",
+              "example": "100.0 ns",
+              "x-osdu-frame-of-reference": "UOM:time",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DasAcquisition.PulseWidth",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "MinimumFrequency": {
+              "type": "number",
+              "title": "Minimum Frequency",
+              "description": "Minimum signal frequency the instrument can provide",
+              "example": "0.1 Hz",
+              "x-osdu-frame-of-reference": "UOM:frequency",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DasAcquisition.MinimumFrequency",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "NumberOfLoci": {
+              "type": "number",
+              "title": "Number of Loci",
+              "description": "Total number of acoustic sample points acquired in a single scan",
+              "example": 5000,
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DasAcquisition.NumberOfLoci",
+              "x-osdu-attribution-revision": "v2.3"
+            },
+            "StartLocusIndex": {
+              "type": "number",
+              "title": "Start Locus Index",
+              "description": "First measurement point index. Locus 0 = connector of instrument",
+              "example": 0,
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "PRODML DasAcquisition.StartLocusIndex",
+              "x-osdu-attribution-revision": "v2.3"
+            }
+          }
+        },
         "SensingCapabilities": {
           "type": "object",
           "title": "SensingCapabilities",
-          "description": "Specification of the sensing technologies, measurement capabilities, and operational configuration of the distributed fibre optic system. This object defines what types of distributed measurements the system can perform, how multiple sensing modalities interact, and the overall sensing configuration deployed on the fibre installation.",
+          "description": "Specification of the fundamental sensing technologies and measurement capabilities that this distributed fiber optic system can support. This defines the theoretical limits and ranges of what the system is capable of measuring, independent of current operational configuration.",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "PRODML InstrumentBox.Configuration",
           "x-osdu-attribution-revision": "v2.3",
@@ -206,6 +353,16 @@
             }
           }
         },
+        "OpticalBudget": {
+          "type": "number",
+          "title": "Optical Budget",
+          "description": "Total light budget available for the installation, measured in decibels, indicating total power loss for two-way travel of light in the installed fiber",
+          "example": "15.0 dB",
+          "x-osdu-frame-of-reference": "UOM:logarithmic power ratio",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "PRODML DtsInstalledSystem.OpticalBudget",
+          "x-osdu-attribution-revision": "v2.3"
+        },
         "ModeFieldDiameter": {
           "type": "number",
           "title": "Mode Field Diameter",
@@ -228,7 +385,7 @@
         "CladdingDiameter": {
           "type": "number",
           "description": "The diameter of the optical fibre cladding region, typically measured in micrometres. Standard telecommunications fibres use 125 \u03bcm cladding diameter to ensure compatibility with standard connectors and splicing equipment.",
-          "example": "12 um5",
+          "example": "125 um",
           "x-osdu-frame-of-reference": "UOM:length",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "PRODML Fiber.CladdingDiameter",
@@ -242,8 +399,63 @@
           "x-osdu-attribution-publication": "PRODML FiberCoating.Type",
           "x-osdu-attribution-revision": "v2.3"
         },
-        "ManufacturerID": {
+        "InstallationDate": {
           "type": "string",
+          "title": "Installation Date",
+          "description": "Date and time when the distributed fiber optic system was physically installed and deployed in the facility (e.g., when the fiber cable was run in the wellbore, connected to surface equipment, and the installation was mechanically complete). This is a one-time event marking the completion of physical deployment, regardless of whether the system was immediately operational or required additional commissioning.",
+          "format": "date-time",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "PRODML DtsInstalledSystem.DateMin",
+          "x-osdu-attribution-revision": "v2.3"
+        },
+        "OpticalPathConfigurationID": {
+          "type": "string",
+          "title": "Optical Path Configuration ID",
+          "description": "Configuration of the optical path defining how measurements are taken along the fiber installation. Example reference values include: Single-ended uses one interrogator at one end, Double-ended uses interrogators at both ends for improved accuracy. Differential configurations provide enhanced measurement precision through calibrated loss calculations",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "PRODML OpticalPathConfiguration",
+          "x-osdu-attribution-revision": "v2.3",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-NEW:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "OperationalDateRange": {
+          "type": "array",
+          "title": "OperationalDateRange",
+          "description": "Array of operational periods during which this DFOS system was actively collecting measurement data. Multiple ranges accommodate scenarios such as maintenance shutdowns, system upgrades, temporary operational suspensions, and restarts. Each range represents a continuous period of data collection.",
+          "items": {
+            "type": "object",
+            "title": "OperationalDateRange",
+            "description": "The active and operational period of the DFOS system",
+            "properties": {
+              "StartDate": {
+                "type": "string",
+                "title": "Start Date",
+                "description": "Date and time when the DFOS system first began collecting measurement data after installation and commissioning. This marks the beginning of the first operational data collection period.",
+                "format": "date-time",
+                "x-osdu-attribution-authority": "Energistics",
+                "x-osdu-attribution-publication": "PRODML DtsInstalledSystem.DateMin",
+                "x-osdu-attribution-revision": "v2.3"
+              },
+              "EndDate": {
+                "type": "string",
+                "title": "End Date",
+                "description": "Date and time when the DFOS system stopped collecting measurement data, either due to decommissioning, system failure, or planned shutdown. If the system is currently operational, this field should be null or omitted.",
+                "format": "date-time",
+                "x-osdu-attribution-authority": "Energistics",
+                "x-osdu-attribution-publication": "PRODML DtsInstalledSystem.DateMax",
+                "x-osdu-attribution-revision": "v2.3"
+              },
+              "PeriodReason": {
+                "type": "string",
+                "title": "Period Reason",
+                "description": "Reason for this operational period or its termination",
+                "x-osdu-attribution-authority": "OSDU"
+              }
+            }
+          }
+        },
+        "FiberManufacturerID": {
+          "type": "string",
+          "title": "FiberManufacturerID",
           "description": "The company that manufactured the optical fibre. This information is essential for sourcing replacement components, verifying compatibility with existing systems, and accessing technical support and documentation",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "PRODML Instrument.Manufacturer",
@@ -317,6 +529,13 @@
           "x-osdu-attribution-publication": "PRODML Instrument.ManufacturingDate",
           "x-osdu-attribution-revision": "v2.3"
         },
+        "OperationalStatus": {
+          "type": "string",
+          "description": "The operational status of the fibre optic system",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "InstrumentBox.Existence",
+          "x-osdu-attribution-revision": "v2.3"
+        },
         "FirmwareVersion": {
           "type": "string",
           "description": "Version of firmware or software running in associated sensing instruments. Critical for system compatibility, feature availability, and troubleshooting.",
@@ -324,6 +543,125 @@
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "InstrumentBox.FirmwareVersion",
           "x-osdu-attribution-revision": "v2.3"
+        },
+        "InstrumentVendorID": {
+          "type": "string",
+          "title": "InstrumentVendorID",
+          "description": "Reference to organization that provided the interrogator equipment. This may differ from fiber manufacturer",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "PRODML Instrument.InstrumentVendor",
+          "x-osdu-attribution-revision": "v2.3",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "CalibrationHistory": {
+          "type": "array",
+          "title": "Calibration History",
+          "description": "Complete history of calibration events performed on this DFOS system, ordered chronologically",
+          "x-osdu-attribution-authority": "Energistics",
+          "items": {
+            "type": "object",
+            "title": "Calibration History",
+            "description": "Complete history of calibration events performed on this DFOS system, ordered chronologically",
+            "properties": {
+              "CalibrationEventIdentifier": {
+                "type": "string",
+                "title": "Calibration Event Identifier",
+                "description": "Unique identifier for this calibration event",
+                "example": "CAL-2024-001-DFOS-12345"
+              },
+              "CalibrationDate": {
+                "type": "string",
+                "title": "Calibration Date",
+                "description": "Date and time when calibration was performed",
+                "format": "date-time",
+                "x-osdu-attribution-authority": "Energistics",
+                "x-osdu-attribution-publication": "PRODML DtsCalibration.DTimCalibration",
+                "x-osdu-attribution-revision": "v2.3"
+              },
+              "CalibratedByOrganisation": {
+                "type": "string",
+                "title": "Calibrated By Organisation",
+                "description": "Reference to the Organisation who performed the calibration",
+                "x-osdu-attribution-authority": "Energistics",
+                "x-osdu-attribution-publication": "PRODML DtsCalibration.CalibratedBy",
+                "x-osdu-attribution-revision": "v2.3",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "CalibrationProtocol": {
+                "type": "string",
+                "title": "Calibration Protocol",
+                "description": "Standard protocol, procedure, or software application used for calibration",
+                "example": "API RP 60 DTS Calibration Protocol v3.2",
+                "x-osdu-attribution-authority": "Energistics",
+                "x-osdu-attribution-publication": "PRODML DtsCalibration.CalibrationProtocol",
+                "x-osdu-attribution-revision": "v2.3"
+              },
+              "CalibrationParameters": {
+                "type": "array",
+                "title": "Calibration Parameters",
+                "description": "Specific parameters measured or adjusted during this calibration event",
+                "items": {
+                  "type": "object",
+                  "title": "Calibration Parameters",
+                  "description": "The Calibration parameters applied to a calibration event",
+                  "properties": {
+                    "ParameterName": {
+                      "type": "string",
+                      "description": "Name of the calibration parameter",
+                      "example": "LaserPowerCalibration",
+                      "x-osdu-attribution-authority": "Energistics",
+                      "x-osdu-attribution-publication": "PRODML CalibrationParameter.Name",
+                      "x-osdu-attribution-revision": "v2.3"
+                    },
+                    "ParameterValue": {
+                      "type": "number",
+                      "description": "Measured or adjusted number value of the parameter"
+                    },
+                    "ParameterUoMID": {
+                      "type": "string",
+                      "description": "Unit of measure for the parameter value",
+                      "x-osdu-attribution-authority": "Energistics",
+                      "x-osdu-attribution-publication": "PRODML CalibrationParameter.Uom",
+                      "x-osdu-attribution-revision": "v2.3",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "ParameterToleranceMin": {
+                      "type": "number",
+                      "description": "Minimum acceptable value for this parameter",
+                      "example": 0
+                    },
+                    "ParameterToleranceMax": {
+                      "type": "number",
+                      "description": "Maximum acceptable value for this parameter",
+                      "example": 10
+                    },
+                    "ParameterStatus": {
+                      "type": "string",
+                      "description": "Status of this individual parameter calibration. This is free text string",
+                      "example": "failed"
+                    }
+                  }
+                }
+              },
+              "CalibrationRemark": {
+                "$ref": "../abstract/AbstractRemark.1.0.0.json",
+                "title": "CalibrationRemark",
+                "description": "Additional notes, observations, or remarks about this calibration event"
+              },
+              "CalibrationStatusID": {
+                "type": "string",
+                "title": "CalibrationStatusID",
+                "description": "Status of the calibration event",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-NEW:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "NextCalibrationDueDate": {
+                "type": "string",
+                "title": "NextCalibrationDueDate",
+                "description": "Date when the next calibration is scheduled or recommended",
+                "format": "date"
+              }
+            }
+          }
         }
       }
     }
