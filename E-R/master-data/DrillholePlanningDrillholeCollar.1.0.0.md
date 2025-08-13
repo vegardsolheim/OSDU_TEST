@@ -10,22 +10,13 @@ A planning or planned drillhole, location, targets, etc
    * `osdu:wks:master-data--DrillholeCollar:*.*.*` &rarr; [DrillholeCollar](DrillholeCollar.1.0.0.md) via relationship property `DrillholeCollarID`
 * Source `kind` (`x-osdu-schema-source`): `mining:wks:master-data--DrillholePlanningDrillholeCollar:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.7, tag v0.28.7
+* First deployed with milestone M25.8, tag v0.28.8
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [DrillholePlanningDrillholeCollar.1.0.0.xlsx](../../Proposals/master-data/DrillholePlanningDrillholeCollar.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DrillholePlanningDrillholeCollar.1.0.0.json](../../Authoring/master-data/DrillholePlanningDrillholeCollar.1.0.0.json)
 * Link to &rarr; [Generated Schema DrillholePlanningDrillholeCollar.1.0.0.json](../../Generated/master-data/DrillholePlanningDrillholeCollar.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DrillholePlanningDrillholeCollar.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/DrillholePlanningDrillholeCollar.1.0.0.json)
 * Link to &rarr; [Example Record DrillholePlanningDrillholeCollar.1.0.0.json](../../Examples/master-data/DrillholePlanningDrillholeCollar.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## Data Domain for master-data--DrillholePlanningDrillholeCollar
-
-* Governing Domain: &rarr; [Mining MineralExploration](../_SubDomains/Domain-Mining.MineralExploration.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

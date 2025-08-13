@@ -8,22 +8,13 @@
 A Proposed Schema for drillhole lithology. Enter a meaningful description for DrillholeLithology.
 * Source `kind` (`x-osdu-schema-source`): `mining:wks:work-product-component--DrillholeLithology:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.7, tag v0.28.7
+* First deployed with milestone M25.8, tag v0.28.8
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [DrillholeLithology.1.0.0.xlsx](../../Proposals/work-product-component/DrillholeLithology.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DrillholeLithology.1.0.0.json](../../Authoring/work-product-component/DrillholeLithology.1.0.0.json)
 * Link to &rarr; [Generated Schema DrillholeLithology.1.0.0.json](../../Generated/work-product-component/DrillholeLithology.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DrillholeLithology.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DrillholeLithology.1.0.0.json)
 * Link to &rarr; [Example Record DrillholeLithology.1.0.0.json](../../Examples/work-product-component/DrillholeLithology.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## Data Domain for work-product-component--DrillholeLithology
-
-* Governing Domain: &rarr; [Mining MineralExploration](../_SubDomains/Domain-Mining.MineralExploration.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
