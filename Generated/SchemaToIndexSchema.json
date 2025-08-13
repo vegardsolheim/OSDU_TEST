@@ -924,6 +924,7 @@
   "osdu:wks:work-product-component--Document:1.1.0": "osdu:wks:work-product-component--Document:1.3.0",
   "osdu:wks:work-product-component--Document:1.2.0": "osdu:wks:work-product-component--Document:1.3.0",
   "osdu:wks:work-product-component--Document:1.3.0": "osdu:wks:work-product-component--Document:1.3.0",
+  "osdu:wks:work-product-component--Document:2.0.0": "osdu:wks:work-product-component--Document:2.0.0",
   "osdu:wks:work-product-component--DowntimeEvent:1.0.0": "osdu:wks:work-product-component--DowntimeEvent:1.0.0",
   "osdu:wks:work-product-component--EarthModelInterpretation:1.0.0": "osdu:wks:work-product-component--EarthModelInterpretation:1.2.0",
   "osdu:wks:work-product-component--EarthModelInterpretation:1.1.0": "osdu:wks:work-product-component--EarthModelInterpretation:1.2.0",

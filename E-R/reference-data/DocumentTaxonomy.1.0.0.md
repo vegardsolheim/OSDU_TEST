@@ -261,6 +261,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [Document.1.3.0](../work-product-component/Document.1.3.0.md) | DocumentTaxonomyID | one |  |
+| Referred to by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | TaxonomyIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
