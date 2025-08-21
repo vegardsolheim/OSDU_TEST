@@ -1147,7 +1147,7 @@ In both cases it is expected that the object is defined as [nested object](#appe
 
 In order to achieve strict validation, it is necessary to add restrictions by defining `"additionalProperties": false`
 (the default is true). This setting can be added via the Example column in the representation as JSON, see the next
-chapter [Appendix C.12 Special Cases, Tricks](#appendix-c12-special-cases-tricks).
+chapter [Appendix C.13 Special Cases, Tricks](#appendix-c13-special-cases-tricks).
 
 ---
 
@@ -1191,16 +1191,437 @@ array element.
 
 </details>
 
+---
+
+## Appendix C.12 Example Values
+
+OSDU schemas employ the keyword `"example"` for this purpose.
+
+> **Important Note:** The [https://json-schema.org/draft-07/schema](https://json-schema.org/draft-07/schema) has
+> `"examples"`defined as array of items, which is inconvenient as OSDU wants to provide the correct cardinality, i.e.
+> single values for simple properties and arrays of objects for schema properties defined as arrays.
+
+OSDU uses therefore consistently the singular `"example"` keyword associated with values of the correct cardinality as
+defined for the schema property.
+
+The following subsections show Proposal workbook screen captures for a variety of value types in expandable blocks,
+followed by the generated schema fragment for the property in question. Please click the triangle to expand the relevant
+subsections.
+
+### Appendix C.12.1 Boolean Example
+
+<details>
+
+<summary markdown="span">Example definition in the Proposal.</summary>
+
+![Proposal.Example.Boolean](Illustrations/92/Proposal.Example.Boolean.png)
+
+</details>
+
+<details>
+
+<summary markdown="span">An example of a boolean example value definition.</summary>
+
+<OsduImportJSON>[full generated schema](../../Generated/work-product-component/CementJob.1.3.0.json#only.properties.data.allOf[3].properties.IsReciprocating)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "IsReciprocating": {
+            "type": "boolean",
+            "title": "Is Reciprocating",
+            "description": "Pipe being reciprocated.  Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
+            "example": false,
+            "x-osdu-existing-standard": "N"
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+> **Note:** Boolean properties only support two values, `true` and `false`. The value `false` is the default and
+> represents the 'absent value' simultaneously. 
+>
+> If the example value is not set in the proposal workbook, the auto-generated example property value will be set to
+`true`.
+
+### Appendix C.12.2 String Example
+
+#### Appendix C.12.2.1 Simple String Example
+
+<details>
+
+<summary markdown="span">Example simple string definition in the Proposal.</summary>
+
+![Proposal.Example.String](Illustrations/92/Proposal.Example.String.png)
+
+</details>
+
+<details>
+
+<summary markdown="span">An example of a boolean example value definition.</summary>
+
+<OsduImportJSON>[full generated schema](../../Generated/work-product-component/CementJob.1.3.0.json#only.properties.data.allOf[3].properties.LeadCementerName)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "LeadCementerName": {
+            "type": "string",
+            "title": "Lead Cementer Name",
+            "description": "Name of lead cementer",
+            "example": "Joe Bloggs",
+            "x-osdu-existing-standard": "N"
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+> **Note:** Example values in column `I` are validated against the schema type and potentially pattern. 
+>
+> If the example value is not set in the proposal workbook, the auto-generated example property value will be set to the
+> value `"Example <PropertyName>"`.
+
+#### Appendix C.12.2.2 Relationship Example
+
+Relationship references are encoded as string values in the format `record-id:record-version` or more common
+`record-id:` for references to the last record version number.
+
+<details>
+
+<summary markdown="span">Example relationship definition in the Proposal.</summary>
+
+![Proposal.Example.String](Illustrations/92/Proposal.Example.Relationship.png)
+
+</details>
+
+<details>
+
+<summary markdown="span">An example of a relationship example value definition.</summary>
+
+<OsduImportJSON>[full generated schema](../../Generated/work-product-component/CementJob.1.3.0.json#only.properties.data.allOf[3].properties.PumpThroughEquipmentID)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "PumpThroughEquipmentID": {
+            "type": "string",
+            "title": "Pump Through Equipment",
+            "description": "Pump Through Equipment",
+            "example": "namespace:reference-data--CementPumpThroughEquipmentType:CementHead:",
+            "x-osdu-existing-standard": "N",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementPumpThroughEquipmentType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "reference-data",
+                "EntityType": "CementPumpThroughEquipmentType"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+> **Note:** Example relationship values in column `I` are validated against the schema type `string` and `pattern`.
+> **Please mind the trailing colon `:` as separator between `id` and most likely omitted version number.**
+> If the example value is not set in the proposal workbook, the auto-generated example property value will be set to the
+> following value:
+> * target type reference-data: for a given type, the first reference-data record is selected, e.g. for
+    `reference-data--QuantitativeAccuracyBand` it will be the id of the first record in
+    the [manifest](../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.json), example
+    `"namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:"` .
+> * any other target type will use the following convention:
+    `"namespace:target-group-type--TargetEntityType:SomeUniqueRelationshipNameID:"`; example for a property named
+    ProspectID relating to a master-data--Prospect record: `"namespace:master-data--Prospect:SomeUniqueProspectID:"`
+
+### Appendix C.12.3 Numeric Examples
+
+#### Appendix C.12.3.1 Integer Example
+
+<details>
+
+<summary markdown="span">Example integer definition in the Proposal.</summary>
+
+![Proposal.Example.Integer](Illustrations/92/Proposal.Example.Integer.png)
+
+</details>
+
+<details>
+
+<summary markdown="span">An example of an integer example value definition.</summary>
+
+<OsduImportJSON>[full generated schema](../../Generated/work-product-component/CementJob.1.3.0.json#only.properties.data.allOf[3].properties.CementStages.items.properties.CementingFluid.items.properties.FluidIndex)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "CementStages": {
+            "items": {
+              "properties": {
+                "CementingFluid": {
+                  "items": {
+                    "properties": {
+                      "FluidIndex": {
+                        "type": "integer",
+                        "title": "Fluid Index",
+                        "description": "Cement pumping schedule index or sequence number. Fluid Index: 1: first fluid pumped (=original mud)\n\t\t\t\t\t(last-1)=Tail cement, last= displacement mud",
+                        "example": 1,
+                        "x-osdu-attribution-authority": "Energistics",
+                        "x-osdu-attribution-publication": "WITSML CementingFluid.FluidIndex",
+                        "x-osdu-attribution-revision": "v2.0",
+                        "x-osdu-existing-standard": "N"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+> **Note:** Example integer values in column `I` are validated against the schema type `integer`.
+> If the example value is not set in the proposal workbook, the auto-generated example property value will be set the
+> value `2`.
+
+#### Appendix C.12.3.2 Number Example
+
+Number values without a unit quantity context, i.e., an empty column `G`cell (Frame of Reference) can be decorated with
+an explicit example value in column `I`.
+
+> **Note:** Example floating point number values in column `I` are validated against the schema type `number`.
+>
+> If the example value is not set in the proposal workbook, the auto-generated example property value will be set the
+> value `12345.6`.
+
+#### Appendix C.12.3.3 Number Example with Frame of Reference
+
+1. The unit quantity reference is specified in column `G` using the keyword `UOM:` followed by the unit quantity code
+   like `UOM:plane angle` for properties measured in plane angle units. The text string following the prefix `UOM:` must
+   match an Energistics UnitQuantity code exactly. Codes are typically lower case and words are separated by spaces.
+2. The value and value unit are declared as a text string in column `I` consisting of a number followed by a single
+   space and a valid Energistics UnitOfMeasure code.
+
+The example string value is literally in conflict with the schema `"type": "number"`. The OsduSchemaComposer.py script
+will, however, extract the number into a correct property value and add a unit specification into the `meta[]` block of
+the record.
+
+
+<details>
+
+<summary markdown="span">Example number with frame of reference definition in the Proposal.</summary>
+
+![Proposal.Example.Number.FoR](Illustrations/92/Proposal.Example.Number.FoR.png)
+
+</details>
+
+<details>
+
+<summary markdown="span">An example number with frame of reference and example value definition.</summary>
+
+<OsduImportJSON>[full generated schema](../../Generated/work-product-component/CementJob.1.3.0.json#only.properties.data.allOf[3].properties.PreviousShoeTrueVerticalDepth)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "PreviousShoeTrueVerticalDepth": {
+            "type": "number",
+            "title": "Previous Shoe True Vertical Depth",
+            "description": "Estimated True Vertical Depth of previous casing/liner shoe.",
+            "example": "9916.40 ft",
+            "x-osdu-frame-of-reference": "UOM:length",
+            "x-osdu-attribution-authority": "Energistics",
+            "x-osdu-attribution-publication": "WITSML CementJob.TvdPrevShoe",
+            "x-osdu-attribution-revision": "v2.0",
+            "x-osdu-existing-standard": "N"
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+The resulting example record contains the specified example value and the meta[] block entry for the length unit `ft`, declaring that the property name `PreviousShoeTrueVerticalDepth` is measured in `ft`.
+
+<details>
+
+<summary markdown="span">Auto-generated example number value.</summary>
+
+<OsduImportJSON>[full auto-generated example record](../../Examples/work-product-component/CementJob.1.3.0.json#only.data.PreviousShoeTrueVerticalDepth)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "PreviousShoeTrueVerticalDepth": 9916.4
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Auto-generated <code>meta[]</code> definition.</summary>
+
+<OsduImportJSON>[full auto-generated example record](../../Examples/work-product-component/CementJob.1.3.0.json#only.meta[1])</OsduImportJSON>
+
+```json
+{
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "ft",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
+      "propertyNames": [
+        "HoleMeasuredDepth",
+        "StringSetMeasuredDepth",
+        "StringSetTrueVerticalDepth",
+        "StageCollarMeasuredDepth",
+        "LandingFloatCollarMeasuredDepth",
+        "RatholeLength",
+        "PreviousShoeMeasuredDepth",
+        "PreviousShoeTrueVerticalDepth",
+        "EstimatedCementTopMeasuredDepth",
+        "CementStages[].CementingFluid[].TopMeasuredDepth",
+        "CementStages[].CementingFluid[].BaseMeasuredDepth",
+        "CementStages[].CementingFluid[].SlurryHeight",
+        "CementStages[].ShoeTrackLength",
+        "CementStages[].AnnularLength",
+        "ShoeTest.OpenHoleLength",
+        "ShoetrackCement.ShoetrackMeasuredDepth",
+        "ShoetrackCement.ShoetrackLength",
+        "ShoetrackCement.ShoetrackDrillMeasuredDepth"
+      ]
+    }
+  ]
+}
+```
+
+</details>
+
+> **Note:** If column `I` is empty with column `G` specifying a value UnitQuantity, then the value is set to `12345.6`
+> and the unit is selected to be the first UnitOfMeasure record with CoefficientA=0, CoefficientB=1, CoefficientC=1,
+> CoefficientD=0. Examples for `length` would refer to `m` and `plane angle` would use `rad`.
+
+### Appendix C.12.4 Object Example
+
+Often schemas make reference to external schema fragments. It is possible to override the individual auto-generated
+example value in the proposal workbook. The value in column `I` must be a valid JSON structure matching the expected
+schema fragment. Optional properties can be omitted.
+
+<details>
+
+<summary markdown="span">Example object definition in the Proposal.</summary>
+
+![Proposal.Example.Integer](Illustrations/92/Proposal.Example.Object.png)
+
+</details>
+
+<details>
+
+<summary markdown="span">An example of an object example value definition.</summary>
+
+<OsduImportJSON>[full generated schema](../../Generated/work-product-component/CementJob.1.3.0.json#only.properties.data.allOf[3].properties.VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "data": {
+      "allOf": {
+        "properties": {
+          "VerticalMeasurement": {
+            "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+            "title": "Depth Reference Elevation",
+            "description": "ID to the Zero Depth Point Vertical Measure elevation for depths contained in the Cement Job, Stages and Pumping Schedule, depth correction used to correlate MDs to original drilling rig MD. References an entry in the Vertical Measurement array for the Well parented by the wellbore via WellboreID.",
+            "example": {
+              "VerticalReferenceEntityID": "namespace:master-data--Wellbore:11000091175501:",
+              "VerticalReferenceID": "DFE"
+            },
+            "x-osdu-existing-standard": "Y"
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">The auto-generated example value.</summary>
+
+<OsduImportJSON>[full generated schema](../../Examples/work-product-component/CementJob.1.3.0.json#only.data.VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurement": {
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:11000091175501:",
+      "VerticalReferenceID": "DFE"
+    }
+  }
+}
+```
+
+</details>
+
+> **Note:** Example object values in column `I` are validated against the schema fragment. There is a risk that
+> important enhancements of newer fragment schema versions are missed when updating the included fragment versions. Please
+> check if the changed version in column `N` may require an updated example object.
+> 
+> If the example object value is not provided in the proposal workbook, the auto-generated example will be derived from
+> all the included schema fragment property definitions.
 
 ---
 
-## Appendix C.12 Special Cases, Tricks
+## Appendix C.13 Special Cases, Tricks
 
 In some exceptional cases it is necessary to convey extra payload to be included in the generated JSON schemas. This is
 achieved by encoding the additional specifications as JSON structure in the **Example** column associated to the
 property or object.
 
-### Appendix C.12.1 `pattern`
+### Appendix C.13.1 `pattern`
 
 An example for a pattern combined with an example is given in the
 [AbstractFileSourceInfo](../../Generated/abstract/AbstractFileSourceInfo.1.0.0.json#L78-84):
@@ -1224,7 +1645,7 @@ and `example`, however need to be turned into a JSON structure and added into th
 |---------------|-------------------------------------------------------------------------------------|
 | `Checksum`    | `{"pattern": "^([0-9a-fA-F]{2})+$", "example": "d41d8cd98f00b204e9800998ecf8427e"}` |
 
-### Appendix C.12.2 `enum`
+### Appendix C.13.2 `enum`
 
 Generally, enumerations with keyword `enum`are **_not_** used in OSDU. Instead, properties refer to reference-data
 record ids, typically with human-readable codes (natural keys).
@@ -1253,7 +1674,7 @@ The resulting JSON structure is then (as in
 }
 ```
 
-### Appendix C.12.3 `additionalProperties`
+### Appendix C.13.3 `additionalProperties`
 
 For dictionaries (not used frequently in OSDU) it is often necessary to constrain the value content. This can be
 achieved by adding the instruction `"additionalProperties": false`.
@@ -1270,12 +1691,12 @@ Note the combination of the `additionalProperties` and `example` keywords in the
 
 ---
 
-## Appendix C.13 Deprecation
+## Appendix C.14 Deprecation
 
 OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them **_DEPRECATED_**. The
 properties are still indexed and the schemas are still including the definitions.
 
-### Appendix C.13.1 Property Deprecation
+### Appendix C.14.1 Property Deprecation
 
 Properties in higher semantic versions are deprecated by prefixing the `description` with DEPRECATED in capital letters,
 typically followed by a colon and an instruction, which property to use instead.
@@ -1310,7 +1731,7 @@ Deprecated properties are
 * listed in the schema documentation in strike-through font, e.g.: ~~data.ShotpointIncrementDistance~~,
 * omitted in auto-generated example records.
 
-### Appendix C.13.2 Entity Type Deprecation
+### Appendix C.14.2 Entity Type Deprecation
 
 Similar to property deprecation, entity types deprecations works the same way: The entity type `description` property is
 prefixed by the string DEPRECATED.
@@ -1352,7 +1773,7 @@ strike-through font, see ActualIndicatorType.1.0.0.
 
 ---
 
-### Appendix C.13.3 Group Type Migration
+### Appendix C.14.3 Group Type Migration
 
 From time to time the initial group-type classification may turn out to be incorrect/inconvenient. Such group-type
 migrations are implying braking changes. Typically, one wants to keep the original schema untouched. In order to do so,

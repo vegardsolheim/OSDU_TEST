@@ -791,7 +791,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Deprecation"></a>
 * **Deprecation**<br>
   (OSDU Data Definition) OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
-    &rarr; _Schema Usage Guide:_ [Appendix C.13 Deprecation](92-Proposals.md#appendix-c13-deprecation)
+    &rarr; _Schema Usage Guide:_ [Appendix C.14 Deprecation](92-Proposals.md#appendix-c14-deprecation)
 <a name="Deprecation-of-Reference-Values"></a>
 * **Deprecation of Reference Values**<br>
   (OSDU Data Definition) OSDU does not remove reference value records, instead it deprecates the records with the old record `id` and, if feasible, provides the upgrade resources to supersede the references.<br>
