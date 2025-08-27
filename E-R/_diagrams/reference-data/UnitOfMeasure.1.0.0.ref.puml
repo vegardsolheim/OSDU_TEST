@@ -245,9 +245,6 @@ RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[].Value
 RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].PointsSources[].ValueUnitID
 RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].ValueUnitID
 }
-class "DistributedFibreOpticSystem" <<master-data>> {
-CalibrationHistory[].CalibrationParameters[].ParameterUoMID
-}
 class "FluidsProgram" <<master-data>> {
 FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure
 FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure

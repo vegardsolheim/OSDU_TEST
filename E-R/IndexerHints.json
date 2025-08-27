@@ -1105,10 +1105,7 @@
     "data.FacilitySpecifications[]": "flattened",
     "data.Parameters[]": "nested",
     "data.Parameters[].Keys[]": "object",
-    "data.ActivityStates[]": "flattened",
-    "data.OperationalDateRange[]": "object",
-    "data.CalibrationHistory[]": "object",
-    "data.CalibrationHistory[].CalibrationParameters[]": "object"
+    "data.ActivityStates[]": "flattened"
   },
   "osdu:wks:master-data--EvaluationPlan:1.0.0": {
     "data.NameAliases[]": "nested",

@@ -234,10 +234,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Coring.1.1.0](Coring.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Coring.1.1.1](Coring.1.1.1.md) | ServiceCompanyID | one | Deprecated |
-| Referred to by | [DistributedFibreOpticSystem.1.0.0](DistributedFibreOpticSystem.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [DistributedFibreOpticSystem.1.0.0](DistributedFibreOpticSystem.1.0.0.md) | FiberManufacturerID | one |  |
-| Referred to by | [DistributedFibreOpticSystem.1.0.0](DistributedFibreOpticSystem.1.0.0.md) | InstrumentVendorID | one |  |
-| Referred to by | [DistributedFibreOpticSystem.1.0.0](DistributedFibreOpticSystem.1.0.0.md) | CalibrationHistory[].CalibratedByOrganisation | one |  |
 | Referred to by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | ProducedByOrganisationID | one |  |
 | Referred to by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | ProducedForOrganisationID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | TestedByID | one |  |

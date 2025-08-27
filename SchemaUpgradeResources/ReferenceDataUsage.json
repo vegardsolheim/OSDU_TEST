@@ -175949,13 +175949,6 @@
         "SearchModeIDs": [
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
-      },
-      {
-        "Path": "data.CalibrationHistory[].CalibrationParameters[].ParameterUoMID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        ]
       }
     ],
     "osdu:wks:master-data--EvaluationPlan:1.0.0": [
