@@ -2468,3 +2468,9 @@ Detailed report of changes _after_ [2025-06-09](./_ChangeReports/ChangeReport-20
 # Milestone M25.8 Tag v0.28.8
 
 Detailed report of changes _after_ [2025-08-01](./_ChangeReports/ChangeReport-2025-08-01.md).
+
+1. **Well**
+    1. **TrajectoryStationProperties** reference value updates:
+        1. **Deprecated** ``IsOrginal`` replaced with `IsEstimated`
+        2. Updated ``BuildRate`` alias to `RateBuild`
+        3. Minor changes to WITSML property attributions v2.0 --> v2.1  
