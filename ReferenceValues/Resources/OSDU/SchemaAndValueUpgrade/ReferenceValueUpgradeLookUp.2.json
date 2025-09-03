@@ -48467,6 +48467,51 @@
       ]
     }
   },
+  "TrajectoryStationPropertyType": {
+    "Code": "TrajectoryStationPropertyType",
+    "Description": "Reference value upgrade look-up table and usage references for TrajectoryStationPropertyType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:IsOriginal:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:IsEstimated:"
+      }
+    },
+    "Name": "TrajectoryStationPropertyType",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": [
+        {
+          "Path": "data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+        {
+          "Path": "data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreTrajectory:1.3.0": [
+        {
+          "Path": "data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreTrajectory:1.4.0": [
+        {
+          "Path": "data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+          ]
+        }
+      ]
+    }
+  },
   "TubularAssemblyActivityType": {
     "Code": "TubularAssemblyActivityType",
     "Description": "Reference value upgrade look-up table and usage references for TubularAssemblyActivityType.",

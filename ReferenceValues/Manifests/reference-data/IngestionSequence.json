@@ -2631,7 +2631,7 @@
     "kind": "reference-data--TrajectoryStationPropertyType:1.0.0",
     "Key": "TrajectoryStationPropertyType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TrajectoryStationPropertyType.1.json",
-    "LastCommitDate": "2025-07-22T13:01:39+00:00"
+    "LastCommitDate": "2025-08-29T02:54:28+00:00"
   },
   {
     "kind": "reference-data--TubularAssemblyActivityType:1.0.0",
@@ -3183,6 +3183,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-07-17T09:03:33+00:00"
+    "LastCommitDate": "2025-08-29T03:42:44+00:00"
   }
 ]

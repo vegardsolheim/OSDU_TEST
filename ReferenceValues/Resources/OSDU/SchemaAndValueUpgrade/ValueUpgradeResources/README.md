@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 52 reference-value lists provide migration configurations:
+In total 53 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -46,6 +46,7 @@ In total 52 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--SeismicWaveType](Configurations/SeismicWaveType.json) | 5 |
 | [osdu:wks:reference-data--SidewallCoreType](Configurations/SidewallCoreType.json) | 2 |
 | [osdu:wks:reference-data--StratigraphicColumnRankUnitType](Configurations/StratigraphicColumnRankUnitType.json) | 4 |
+| [osdu:wks:reference-data--TrajectoryStationPropertyType](Configurations/TrajectoryStationPropertyType.json) | 1 |
 | [osdu:wks:reference-data--TubularComponentType](Configurations/TubularComponentType.json) | 207 |
 | [osdu:wks:reference-data--TubularSectionType](Configurations/TubularSectionType.json) | 8 |
 | [osdu:wks:reference-data--VelocityAnalysisMethod](Configurations/VelocityAnalysisMethod.json) | 1 |

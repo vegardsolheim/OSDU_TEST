@@ -12,6 +12,7 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 * Governance Authorities: osdu
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ReferenceValueUpgradeLookUp.2.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx)
+* **Migration Guide (M25.8)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../../Guides/MigrationGuides/M25.8/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * **Migration Guide (M25.7)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../../Guides/MigrationGuides/M25.7/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * **Migration Guide (M25.6)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../../Guides/MigrationGuides/M25.6/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * **Migration Guide (M25.5)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
@@ -167,7 +168,7 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below **is truncated** and shows only 14 of total 59 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 14 of total 60 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ReferenceValueUpgradeLookUp](../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json).
 * Link to the reference value workbook for &rarr; [ReferenceValueUpgradeLookUp.2.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx).
 
