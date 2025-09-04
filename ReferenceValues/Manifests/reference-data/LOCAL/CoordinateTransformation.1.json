@@ -3488,7 +3488,6 @@
           "Name": "Vertical Offset and Slope"
         },
         "Name": "Alicante height to EVRF2000 height (1)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5429\"},\"name\":\"Alicante_height_to_EVRF2000_height_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Alicante_height_to_EVRF2000_height_1\\\",VERT_CS[\\\"Alicante_height\\\",VERT_DATUM[\\\"Alicante\\\",2000,AUTHORITY[\\\"EPSG\\\",\\\"5180\\\"]],UNIT[\\\"metre\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"9001\\\"]],AXIS[\\\"H\\\",up],AUTHORITY[\\\"EPSG\\\",\\\"5782\\\"]],VERT_CS[\\\"EVRF2000_height\\\",VERT_DATUM[\\\"European_Vertical_Reference_Frame_2000\\\",2000,AUTHORITY[\\\"EPSG\\\",\\\"5129\\\"]],UNIT[\\\"metre\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"9001\\\"]],AXIS[\\\"H\\\",up],AUTHORITY[\\\"EPSG\\\",\\\"5730\\\"]],METHOD[\\\"Vertical_Offset_and_Slope\\\"],PARAMETER[\\\"Ordinate_1_of_evaluation_point\\\",146780.000000001,AUTHORITY[\\\"EPSG\\\",\\\"8617\\\"]],PARAMETER[\\\"Ordinate_2_of_evaluation_point\\\",-13175.000000001,AUTHORITY[\\\"EPSG\\\",\\\"8618\\\"]],PARAMETER[\\\"Vertical_Offset\\\",-0.486,AUTHORITY[\\\"EPSG\\\",\\\"8603\\\"]],PARAMETER[\\\"Inclination_in_latitude\\\",-0.003,AUTHORITY[\\\"EPSG\\\",\\\"8730\\\"]],PARAMETER[\\\"Inclination_in_longitude\\\",0.006,AUTHORITY[\\\"EPSG\\\",\\\"8731\\\"]],PARAMETER[\\\"EPSG_code_for_Horizontal_CRS\\\",4258,AUTHORITY[\\\"EPSG\\\",\\\"1037\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"5429\\\"]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -4123,10 +4122,10 @@
               "Authority": "EPSG",
               "Code": 1086
             },
-            "Name": "Approximation of horizontal component of official 3D RDNAPTRANS(TM) transformation, which since 1st October 2000 has defined Amersfoort geodetic datum."
+            "Name": "Approximation of horizontal component of official 3D RDNAPTRANS(TM)2008 transformation."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2024-06-26T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -4167,7 +4166,7 @@
                 "Authority": "EPSG",
                 "Code": 1086
               },
-              "Name": "Approximation of horizontal component of official 3D RDNAPTRANS(TM) transformation, which since 1st October 2000 has defined Amersfoort geodetic datum."
+              "Name": "Approximation of horizontal component of official 3D RDNAPTRANS(TM)2008 transformation."
             }
           }
         ],
@@ -5287,7 +5286,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-mean",
-        "Description": "Derived at 41 stations. Accuracy 20m, 33m and 20m in X, Y and Z axes.",
+        "Description": "Derived at 41 stations. Accuracy 20m, 33m and 20m in X, Y and Z axes. Note: Eswatini and Lesotho do not use Arc 1950 but do use Cape (CRS code 4222); Cape and Arc 1950 datums share a common fundamental point.",
         "ID": "EPSG::1113",
         "Kind": "Transformation",
         "Method": {
@@ -5325,7 +5324,7 @@
             "Name": "Military survey."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2025-01-06T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -9808,10 +9807,10 @@
               "Authority": "EPSG",
               "Code": 1286
             },
-            "BoundingBoxEastBoundLongitude": 10.49,
+            "BoundingBoxEastBoundLongitude": 10.5,
             "BoundingBoxNorthBoundLatitude": 47.81,
-            "BoundingBoxSouthBoundLatitude": 45.82,
-            "BoundingBoxWestBoundLongitude": 5.96,
+            "BoundingBoxSouthBoundLatitude": 45.81,
+            "BoundingBoxWestBoundLongitude": 5.95,
             "Description": "Liechtenstein; Switzerland.",
             "Name": "Europe - Liechtenstein and Switzerland"
           },
@@ -9852,10 +9851,10 @@
                 "Authority": "EPSG",
                 "Code": 1286
               },
-              "BoundingBoxEastBoundLongitude": 10.49,
+              "BoundingBoxEastBoundLongitude": 10.5,
               "BoundingBoxNorthBoundLatitude": 47.81,
-              "BoundingBoxSouthBoundLatitude": 45.82,
-              "BoundingBoxWestBoundLongitude": 5.96,
+              "BoundingBoxSouthBoundLatitude": 45.81,
+              "BoundingBoxWestBoundLongitude": 5.95,
               "Description": "Liechtenstein; Switzerland.",
               "Name": "Europe - Liechtenstein and Switzerland"
             },
@@ -9881,24 +9880,24 @@
                 "coordinates": [
                   [
                     [
-                      5.96,
-                      45.82
+                      5.95,
+                      45.81
                     ],
                     [
-                      10.49,
-                      45.82
+                      10.5,
+                      45.81
                     ],
                     [
-                      10.49,
+                      10.5,
                       47.81
                     ],
                     [
-                      5.96,
+                      5.95,
                       47.81
                     ],
                     [
-                      5.96,
-                      45.82
+                      5.95,
+                      45.81
                     ]
                   ]
                 ]
@@ -12655,7 +12654,7 @@
           "Name": "Reversible polynomial of degree 4"
         },
         "Name": "ED50 to ED87 (1)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15753\"},\"name\":\"ED50_to_ED87_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED50_to_ED87_1\\\",GEOGCS[\\\"ED50\\\",DATUM[\\\"European_Datum_1950\\\",SPHEROID[\\\"International_1924\\\",6378388,297,AUTHORITY[\\\"EPSG\\\",\\\"7022\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6230\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4230\\\"]],GEOGCS[\\\"ED87\\\",DATUM[\\\"European_Datum_1987\\\",SPHEROID[\\\"International_1924\\\",6378388,297,AUTHORITY[\\\"EPSG\\\",\\\"7022\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6231\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4231\\\"]],METHOD[\\\"Reversible_polynomial_of_degree_4\\\"],PARAMETER[\\\"Ordinate_1_of_evaluation_point\\\",198000,AUTHORITY[\\\"EPSG\\\",\\\"8617\\\"]],PARAMETER[\\\"Ordinate_2_of_evaluation_point\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8618\\\"]],PARAMETER[\\\"Scaling_factor_for_coord_differences\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"8696\\\"]],PARAMETER[\\\"A0\\\",-0.00000556098,AUTHORITY[\\\"EPSG\\\",\\\"8623\\\"]],PARAMETER[\\\"Au1v0\\\",-0.00000155391,AUTHORITY[\\\"EPSG\\\",\\\"8716\\\"]],PARAMETER[\\\"Au0v1\\\",-4.0262E-07,AUTHORITY[\\\"EPSG\\\",\\\"8717\\\"]],PARAMETER[\\\"Au2v0\\\",-5.09693E-07,AUTHORITY[\\\"EPSG\\\",\\\"8718\\\"]],PARAMETER[\\\"Au1v1\\\",-8.19775E-07,AUTHORITY[\\\"EPSG\\\",\\\"8719\\\"]],PARAMETER[\\\"Au0v2\\\",-2.47592E-07,AUTHORITY[\\\"EPSG\\\",\\\"8720\\\"]],PARAMETER[\\\"Au3v0\\\",1.36682E-07,AUTHORITY[\\\"EPSG\\\",\\\"8721\\\"]],PARAMETER[\\\"Au2v1\\\",1.86198E-07,AUTHORITY[\\\"EPSG\\\",\\\"8722\\\"]],PARAMETER[\\\"Au1v2\\\",1.2335E-07,AUTHORITY[\\\"EPSG\\\",\\\"8723\\\"]],PARAMETER[\\\"Au0v3\\\",5.68797E-08,AUTHORITY[\\\"EPSG\\\",\\\"8632\\\"]],PARAMETER[\\\"Au4v0\\\",-2.32217E-09,AUTHORITY[\\\"EPSG\\\",\\\"8633\\\"]],PARAMETER[\\\"Au3v1\\\",-7.69931E-09,AUTHORITY[\\\"EPSG\\\",\\\"8634\\\"]],PARAMETER[\\\"Au2v2\\\",-7.86953E-09,AUTHORITY[\\\"EPSG\\\",\\\"8635\\\"]],PARAMETER[\\\"Au1v3\\\",-6.12216E-09,AUTHORITY[\\\"EPSG\\\",\\\"8636\\\"]],PARAMETER[\\\"Au0v4\\\",-4.01382E-09,AUTHORITY[\\\"EPSG\\\",\\\"8637\\\"]],PARAMETER[\\\"B0\\\",0.0000148944,AUTHORITY[\\\"EPSG\\\",\\\"8639\\\"]],PARAMETER[\\\"Bu1v0\\\",0.00000268191,AUTHORITY[\\\"EPSG\\\",\\\"8724\\\"]],PARAMETER[\\\"Bu0v1\\\",0.0000024529,AUTHORITY[\\\"EPSG\\\",\\\"8725\\\"]],PARAMETER[\\\"Bu2v0\\\",2.944E-07,AUTHORITY[\\\"EPSG\\\",\\\"8726\\\"]],PARAMETER[\\\"Bu1v1\\\",0.0000015226,AUTHORITY[\\\"EPSG\\\",\\\"8643\\\"]],PARAMETER[\\\"Bu0v2\\\",9.10592E-07,AUTHORITY[\\\"EPSG\\\",\\\"8644\\\"]],PARAMETER[\\\"Bu3v0\\\",-3.68241E-07,AUTHORITY[\\\"EPSG\\\",\\\"8645\\\"]],PARAMETER[\\\"Bu2v1\\\",-8.51732E-07,AUTHORITY[\\\"EPSG\\\",\\\"8646\\\"]],PARAMETER[\\\"Bu1v2\\\",-5.66713E-07,AUTHORITY[\\\"EPSG\\\",\\\"8647\\\"]],PARAMETER[\\\"Bu0v3\\\",-1.85188E-07,AUTHORITY[\\\"EPSG\\\",\\\"8648\\\"]],PARAMETER[\\\"Bu4v0\\\",2.84312E-08,AUTHORITY[\\\"EPSG\\\",\\\"8649\\\"]],PARAMETER[\\\"Bu3v1\\\",6.84853E-08,AUTHORITY[\\\"EPSG\\\",\\\"8650\\\"]],PARAMETER[\\\"Bu2v2\\\",5.00828E-08,AUTHORITY[\\\"EPSG\\\",\\\"8651\\\"]],PARAMETER[\\\"Bu1v3\\\",4.15937E-08,AUTHORITY[\\\"EPSG\\\",\\\"8652\\\"]],PARAMETER[\\\"Bu0v4\\\",7.62236E-09,AUTHORITY[\\\"EPSG\\\",\\\"8653\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"15753\\\"]]\"}",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15753\"},\"name\":\"ED50_to_ED87_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED50_to_ED87_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Reversible_polynomial_of_degree_4\\\"],PARAMETER[\\\"X_Coordinate_of_Rotation_Origin\\\",198000],PARAMETER[\\\"Y_Coordinate_of_Rotation_Origin\\\",0],PARAMETER[\\\"Scaling_factor_for_coord_Differences\\\",1],PARAMETER[\\\"A0\\\",-0.00000556098],PARAMETER[\\\"Au1v0\\\",-0.00000155391],PARAMETER[\\\"Au0v1\\\",-4.0262E-07],PARAMETER[\\\"Au2v0\\\",-5.09693E-07],PARAMETER[\\\"Au1v1\\\",-8.19775E-07],PARAMETER[\\\"Au0v2\\\",-2.47592E-07],PARAMETER[\\\"Au3v0\\\",1.36682E-07],PARAMETER[\\\"Au2v1\\\",1.86198E-07],PARAMETER[\\\"Au1v2\\\",1.2335E-07],PARAMETER[\\\"Au0v3\\\",5.68797E-08],PARAMETER[\\\"Au4v0\\\",-2.32217E-09],PARAMETER[\\\"Au3v1\\\",-7.69931E-09],PARAMETER[\\\"Au2v2\\\",-7.86953E-09],PARAMETER[\\\"Au1v3\\\",-6.12216E-09],PARAMETER[\\\"Au0v4\\\",-4.01382E-09],PARAMETER[\\\"B0\\\",0.0000148944],PARAMETER[\\\"Bu1v0\\\",0.00000268191],PARAMETER[\\\"Bu0v1\\\",0.0000024529],PARAMETER[\\\"Bu2v0\\\",2.944E-07],PARAMETER[\\\"Bu1v1\\\",0.0000015226],PARAMETER[\\\"Bu0v2\\\",9.10592E-07],PARAMETER[\\\"Bu3v0\\\",-3.68241E-07],PARAMETER[\\\"Bu2v1\\\",-8.51732E-07],PARAMETER[\\\"Bu1v2\\\",-5.66713E-07],PARAMETER[\\\"Bu0v3\\\",-1.85188E-07],PARAMETER[\\\"Bu4v0\\\",2.84312E-08],PARAMETER[\\\"Bu3v1\\\",6.84853E-08],PARAMETER[\\\"Bu2v2\\\",5.00828E-08],PARAMETER[\\\"Bu1v3\\\",4.15937E-08],PARAMETER[\\\"Bu0v4\\\",7.62236E-09],OPERATIONACCURACY[1],AUTHORITY[\\\"EPSG\\\",15753]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -12667,7 +12666,7 @@
               "Code": 2330
             },
             "BoundingBoxEastBoundLongitude": 10.86,
-            "BoundingBoxNorthBoundLatitude": 62.01,
+            "BoundingBoxNorthBoundLatitude": 62.0,
             "BoundingBoxSouthBoundLatitude": 51.03,
             "BoundingBoxWestBoundLongitude": -5.05,
             "Description": "Denmark - North Sea; Germany - North Sea; Netherlands - offshore; Norway - North Sea south of 62\u00b0N; United Kingdom (UKCS) - North Sea south of 62\u00b0N.",
@@ -12711,7 +12710,7 @@
                 "Code": 2330
               },
               "BoundingBoxEastBoundLongitude": 10.86,
-              "BoundingBoxNorthBoundLatitude": 62.01,
+              "BoundingBoxNorthBoundLatitude": 62.0,
               "BoundingBoxSouthBoundLatitude": 51.03,
               "BoundingBoxWestBoundLongitude": -5.05,
               "Description": "Denmark - North Sea; Germany - North Sea; Netherlands - offshore; Norway - North Sea south of 62\u00b0N; United Kingdom (UKCS) - North Sea south of 62\u00b0N.",
@@ -12748,11 +12747,11 @@
                     ],
                     [
                       10.86,
-                      62.01
+                      62.0
                     ],
                     [
                       -5.05,
-                      62.01
+                      62.0
                     ],
                     [
                       -5.05,
@@ -12816,7 +12815,7 @@
               "Code": 2330
             },
             "BoundingBoxEastBoundLongitude": 10.86,
-            "BoundingBoxNorthBoundLatitude": 62.01,
+            "BoundingBoxNorthBoundLatitude": 62.0,
             "BoundingBoxSouthBoundLatitude": 51.03,
             "BoundingBoxWestBoundLongitude": -5.05,
             "Description": "Denmark - North Sea; Germany - North Sea; Netherlands - offshore; Norway - North Sea south of 62\u00b0N; United Kingdom (UKCS) - North Sea south of 62\u00b0N.",
@@ -12860,7 +12859,7 @@
                 "Code": 2330
               },
               "BoundingBoxEastBoundLongitude": 10.86,
-              "BoundingBoxNorthBoundLatitude": 62.01,
+              "BoundingBoxNorthBoundLatitude": 62.0,
               "BoundingBoxSouthBoundLatitude": 51.03,
               "BoundingBoxWestBoundLongitude": -5.05,
               "Description": "Denmark - North Sea; Germany - North Sea; Netherlands - offshore; Norway - North Sea south of 62\u00b0N; United Kingdom (UKCS) - North Sea south of 62\u00b0N.",
@@ -12897,11 +12896,11 @@
                     ],
                     [
                       10.86,
-                      62.01
+                      62.0
                     ],
                     [
                       -5.05,
-                      62.01
+                      62.0
                     ],
                     [
                       -5.05,
@@ -12965,7 +12964,7 @@
         "ID": "EPSG::8653",
         "Kind": "ConcatenatedOperation",
         "Name": "ED50 to WGS 84 (14)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8653\"},\"cts\":[{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15753\"},\"name\":\"ED50_to_ED87_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED50_to_ED87_1\\\",GEOGCS[\\\"ED50\\\",DATUM[\\\"European_Datum_1950\\\",SPHEROID[\\\"International_1924\\\",6378388,297,AUTHORITY[\\\"EPSG\\\",\\\"7022\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6230\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4230\\\"]],GEOGCS[\\\"ED87\\\",DATUM[\\\"European_Datum_1987\\\",SPHEROID[\\\"International_1924\\\",6378388,297,AUTHORITY[\\\"EPSG\\\",\\\"7022\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6231\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4231\\\"]],METHOD[\\\"Reversible_polynomial_of_degree_4\\\"],PARAMETER[\\\"Ordinate_1_of_evaluation_point\\\",198000,AUTHORITY[\\\"EPSG\\\",\\\"8617\\\"]],PARAMETER[\\\"Ordinate_2_of_evaluation_point\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8618\\\"]],PARAMETER[\\\"Scaling_factor_for_coord_differences\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"8696\\\"]],PARAMETER[\\\"A0\\\",-0.00000556098,AUTHORITY[\\\"EPSG\\\",\\\"8623\\\"]],PARAMETER[\\\"Au1v0\\\",-0.00000155391,AUTHORITY[\\\"EPSG\\\",\\\"8716\\\"]],PARAMETER[\\\"Au0v1\\\",-4.0262E-07,AUTHORITY[\\\"EPSG\\\",\\\"8717\\\"]],PARAMETER[\\\"Au2v0\\\",-5.09693E-07,AUTHORITY[\\\"EPSG\\\",\\\"8718\\\"]],PARAMETER[\\\"Au1v1\\\",-8.19775E-07,AUTHORITY[\\\"EPSG\\\",\\\"8719\\\"]],PARAMETER[\\\"Au0v2\\\",-2.47592E-07,AUTHORITY[\\\"EPSG\\\",\\\"8720\\\"]],PARAMETER[\\\"Au3v0\\\",1.36682E-07,AUTHORITY[\\\"EPSG\\\",\\\"8721\\\"]],PARAMETER[\\\"Au2v1\\\",1.86198E-07,AUTHORITY[\\\"EPSG\\\",\\\"8722\\\"]],PARAMETER[\\\"Au1v2\\\",1.2335E-07,AUTHORITY[\\\"EPSG\\\",\\\"8723\\\"]],PARAMETER[\\\"Au0v3\\\",5.68797E-08,AUTHORITY[\\\"EPSG\\\",\\\"8632\\\"]],PARAMETER[\\\"Au4v0\\\",-2.32217E-09,AUTHORITY[\\\"EPSG\\\",\\\"8633\\\"]],PARAMETER[\\\"Au3v1\\\",-7.69931E-09,AUTHORITY[\\\"EPSG\\\",\\\"8634\\\"]],PARAMETER[\\\"Au2v2\\\",-7.86953E-09,AUTHORITY[\\\"EPSG\\\",\\\"8635\\\"]],PARAMETER[\\\"Au1v3\\\",-6.12216E-09,AUTHORITY[\\\"EPSG\\\",\\\"8636\\\"]],PARAMETER[\\\"Au0v4\\\",-4.01382E-09,AUTHORITY[\\\"EPSG\\\",\\\"8637\\\"]],PARAMETER[\\\"B0\\\",0.0000148944,AUTHORITY[\\\"EPSG\\\",\\\"8639\\\"]],PARAMETER[\\\"Bu1v0\\\",0.00000268191,AUTHORITY[\\\"EPSG\\\",\\\"8724\\\"]],PARAMETER[\\\"Bu0v1\\\",0.0000024529,AUTHORITY[\\\"EPSG\\\",\\\"8725\\\"]],PARAMETER[\\\"Bu2v0\\\",2.944E-07,AUTHORITY[\\\"EPSG\\\",\\\"8726\\\"]],PARAMETER[\\\"Bu1v1\\\",0.0000015226,AUTHORITY[\\\"EPSG\\\",\\\"8643\\\"]],PARAMETER[\\\"Bu0v2\\\",9.10592E-07,AUTHORITY[\\\"EPSG\\\",\\\"8644\\\"]],PARAMETER[\\\"Bu3v0\\\",-3.68241E-07,AUTHORITY[\\\"EPSG\\\",\\\"8645\\\"]],PARAMETER[\\\"Bu2v1\\\",-8.51732E-07,AUTHORITY[\\\"EPSG\\\",\\\"8646\\\"]],PARAMETER[\\\"Bu1v2\\\",-5.66713E-07,AUTHORITY[\\\"EPSG\\\",\\\"8647\\\"]],PARAMETER[\\\"Bu0v3\\\",-1.85188E-07,AUTHORITY[\\\"EPSG\\\",\\\"8648\\\"]],PARAMETER[\\\"Bu4v0\\\",2.84312E-08,AUTHORITY[\\\"EPSG\\\",\\\"8649\\\"]],PARAMETER[\\\"Bu3v1\\\",6.84853E-08,AUTHORITY[\\\"EPSG\\\",\\\"8650\\\"]],PARAMETER[\\\"Bu2v2\\\",5.00828E-08,AUTHORITY[\\\"EPSG\\\",\\\"8651\\\"]],PARAMETER[\\\"Bu1v3\\\",4.15937E-08,AUTHORITY[\\\"EPSG\\\",\\\"8652\\\"]],PARAMETER[\\\"Bu0v4\\\",7.62236E-09,AUTHORITY[\\\"EPSG\\\",\\\"8653\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"15753\\\"]]\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1146\"},\"name\":\"ED_1987_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1987_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-82.981],PARAMETER[\\\"Y_Axis_Translation\\\",-99.719],PARAMETER[\\\"Z_Axis_Translation\\\",-110.709],PARAMETER[\\\"X_Axis_Rotation\\\",-0.1047000156510261],PARAMETER[\\\"Y_Axis_Rotation\\\",0.03100160037893858],PARAMETER[\\\"Z_Axis_Rotation\\\",0.08040202147511816],PARAMETER[\\\"Scale_Difference\\\",-0.3143],OPERATIONACCURACY[0.8],AUTHORITY[\\\"EPSG\\\",1146]]\"}],\"name\":\"ED50 to WGS 84 (14)\",\"policy\":\"Concatenated\",\"type\":\"CT\",\"ver\":\"PE_10_9_1\"}",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8653\"},\"cts\":[{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15753\"},\"name\":\"ED50_to_ED87_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED50_to_ED87_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Reversible_polynomial_of_degree_4\\\"],PARAMETER[\\\"X_Coordinate_of_Rotation_Origin\\\",198000],PARAMETER[\\\"Y_Coordinate_of_Rotation_Origin\\\",0],PARAMETER[\\\"Scaling_factor_for_coord_Differences\\\",1],PARAMETER[\\\"A0\\\",-0.00000556098],PARAMETER[\\\"Au1v0\\\",-0.00000155391],PARAMETER[\\\"Au0v1\\\",-4.0262E-07],PARAMETER[\\\"Au2v0\\\",-5.09693E-07],PARAMETER[\\\"Au1v1\\\",-8.19775E-07],PARAMETER[\\\"Au0v2\\\",-2.47592E-07],PARAMETER[\\\"Au3v0\\\",1.36682E-07],PARAMETER[\\\"Au2v1\\\",1.86198E-07],PARAMETER[\\\"Au1v2\\\",1.2335E-07],PARAMETER[\\\"Au0v3\\\",5.68797E-08],PARAMETER[\\\"Au4v0\\\",-2.32217E-09],PARAMETER[\\\"Au3v1\\\",-7.69931E-09],PARAMETER[\\\"Au2v2\\\",-7.86953E-09],PARAMETER[\\\"Au1v3\\\",-6.12216E-09],PARAMETER[\\\"Au0v4\\\",-4.01382E-09],PARAMETER[\\\"B0\\\",0.0000148944],PARAMETER[\\\"Bu1v0\\\",0.00000268191],PARAMETER[\\\"Bu0v1\\\",0.0000024529],PARAMETER[\\\"Bu2v0\\\",2.944E-07],PARAMETER[\\\"Bu1v1\\\",0.0000015226],PARAMETER[\\\"Bu0v2\\\",9.10592E-07],PARAMETER[\\\"Bu3v0\\\",-3.68241E-07],PARAMETER[\\\"Bu2v1\\\",-8.51732E-07],PARAMETER[\\\"Bu1v2\\\",-5.66713E-07],PARAMETER[\\\"Bu0v3\\\",-1.85188E-07],PARAMETER[\\\"Bu4v0\\\",2.84312E-08],PARAMETER[\\\"Bu3v1\\\",6.84853E-08],PARAMETER[\\\"Bu2v2\\\",5.00828E-08],PARAMETER[\\\"Bu1v3\\\",4.15937E-08],PARAMETER[\\\"Bu0v4\\\",7.62236E-09],OPERATIONACCURACY[1],AUTHORITY[\\\"EPSG\\\",15753]]\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1146\"},\"name\":\"ED_1987_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1987_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-82.981],PARAMETER[\\\"Y_Axis_Translation\\\",-99.719],PARAMETER[\\\"Z_Axis_Translation\\\",-110.709],PARAMETER[\\\"X_Axis_Rotation\\\",-0.1047000156510261],PARAMETER[\\\"Y_Axis_Rotation\\\",0.03100160037893858],PARAMETER[\\\"Z_Axis_Rotation\\\",0.08040202147511816],PARAMETER[\\\"Scale_Difference\\\",-0.3143],OPERATIONACCURACY[0.8],AUTHORITY[\\\"EPSG\\\",1146]]\"}],\"name\":\"ED50 to WGS 84 (14)\",\"policy\":\"Concatenated\",\"type\":\"CT\",\"ver\":\"PE_10_9_1\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -12977,7 +12976,7 @@
               "Code": 2330
             },
             "BoundingBoxEastBoundLongitude": 10.86,
-            "BoundingBoxNorthBoundLatitude": 62.01,
+            "BoundingBoxNorthBoundLatitude": 62.0,
             "BoundingBoxSouthBoundLatitude": 51.03,
             "BoundingBoxWestBoundLongitude": -5.05,
             "Description": "Denmark - North Sea; Germany - North Sea; Netherlands - offshore; Norway - North Sea south of 62\u00b0N; United Kingdom (UKCS) - North Sea south of 62\u00b0N.",
@@ -13021,7 +13020,7 @@
                 "Code": 2330
               },
               "BoundingBoxEastBoundLongitude": 10.86,
-              "BoundingBoxNorthBoundLatitude": 62.01,
+              "BoundingBoxNorthBoundLatitude": 62.0,
               "BoundingBoxSouthBoundLatitude": 51.03,
               "BoundingBoxWestBoundLongitude": -5.05,
               "Description": "Denmark - North Sea; Germany - North Sea; Netherlands - offshore; Norway - North Sea south of 62\u00b0N; United Kingdom (UKCS) - North Sea south of 62\u00b0N.",
@@ -13058,11 +13057,11 @@
                     ],
                     [
                       10.86,
-                      62.01
+                      62.0
                     ],
                     [
                       -5.05,
-                      62.01
+                      62.0
                     ],
                     [
                       -5.05,
@@ -13863,7 +13862,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Nor N62 2001",
-        "Description": "Parameter values are taken from ED50 to ETRS89 (1), code 1588. Adopted for ED50 to WGS84 transformations offshore Norway north of 62N from April 2001 when it replaced code 1590. Included in Statens Kartverk programme wsktrans from v4.0.",
+        "Description": "Parameter values are taken from ED50 to ETRS89 (1), code 1588, (rotations converted from \u03bcrad). Adopted for ED50 to WGS 84 CTs offshore Norway north of 62\u00b0N from April 2001, replacing code 1590. Included in Statens Kartverk programme wsktrans from v4.0.",
         "ID": "EPSG::1612",
         "Kind": "Transformation",
         "Method": {
@@ -13901,7 +13900,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2025-01-15T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -14185,10 +14184,10 @@
               "Authority": "EPSG",
               "Code": 3237
             },
-            "BoundingBoxEastBoundLongitude": 15.25,
-            "BoundingBoxNorthBoundLatitude": 57.8,
-            "BoundingBoxSouthBoundLatitude": 54.51,
-            "BoundingBoxWestBoundLongitude": 8.0,
+            "BoundingBoxEastBoundLongitude": 15.28,
+            "BoundingBoxNorthBoundLatitude": 57.81,
+            "BoundingBoxSouthBoundLatitude": 54.5,
+            "BoundingBoxWestBoundLongitude": 7.98,
             "Description": "Denmark - onshore.",
             "Name": "Denmark - onshore"
           },
@@ -14229,10 +14228,10 @@
                 "Authority": "EPSG",
                 "Code": 3237
               },
-              "BoundingBoxEastBoundLongitude": 15.25,
-              "BoundingBoxNorthBoundLatitude": 57.8,
-              "BoundingBoxSouthBoundLatitude": 54.51,
-              "BoundingBoxWestBoundLongitude": 8.0,
+              "BoundingBoxEastBoundLongitude": 15.28,
+              "BoundingBoxNorthBoundLatitude": 57.81,
+              "BoundingBoxSouthBoundLatitude": 54.5,
+              "BoundingBoxWestBoundLongitude": 7.98,
               "Description": "Denmark - onshore.",
               "Name": "Denmark - onshore"
             },
@@ -14258,24 +14257,24 @@
                 "coordinates": [
                   [
                     [
-                      8.0,
-                      54.51
+                      7.98,
+                      54.5
                     ],
                     [
-                      15.25,
-                      54.51
+                      15.28,
+                      54.5
                     ],
                     [
-                      15.25,
-                      57.8
+                      15.28,
+                      57.81
                     ],
                     [
-                      8.0,
-                      57.8
+                      7.98,
+                      57.81
                     ],
                     [
-                      8.0,
-                      54.51
+                      7.98,
+                      54.5
                     ]
                   ]
                 ]
@@ -15538,10 +15537,10 @@
             "BoundingBoxNorthBoundLatitude": 43.45,
             "BoundingBoxSouthBoundLatitude": 31.35,
             "BoundingBoxWestBoundLongitude": 28.03,
-            "Description": "Israel and Palestine Territory - offshore Mediterranean Sea; T\u00fcrkiye (Turkey) - offshore Black Sea.",
-            "Name": "Asia - Middle East - Israel, Palestine Territory, Turkey - offshore"
+            "Description": "Israel and Palestine - offshore Mediterranean Sea; T\u00fcrkiye (Turkey) - offshore Black Sea.",
+            "Name": "Asia - Middle East - Israel, Palestine, Turkey - offshore"
           },
-          "Name": "Asia - Middle East - Israel, Palestine Territory, Turkey - offshore",
+          "Name": "Asia - Middle East - Israel, Palestine, Turkey - offshore",
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
@@ -15582,10 +15581,10 @@
               "BoundingBoxNorthBoundLatitude": 43.45,
               "BoundingBoxSouthBoundLatitude": 31.35,
               "BoundingBoxWestBoundLongitude": 28.03,
-              "Description": "Israel and Palestine Territory - offshore Mediterranean Sea; T\u00fcrkiye (Turkey) - offshore Black Sea.",
-              "Name": "Asia - Middle East - Israel, Palestine Territory, Turkey - offshore"
+              "Description": "Israel and Palestine - offshore Mediterranean Sea; T\u00fcrkiye (Turkey) - offshore Black Sea.",
+              "Name": "Asia - Middle East - Israel, Palestine, Turkey - offshore"
             },
-            "Name": "Asia - Middle East - Israel, Palestine Territory, Turkey - offshore",
+            "Name": "Asia - Middle East - Israel, Palestine, Turkey - offshore",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
@@ -18241,13 +18240,13 @@
           "Extent": {
             "AuthorityCode": {
               "Authority": "EPSG",
-              "Code": 1298
+              "Code": 4755
             },
-            "BoundingBoxEastBoundLongitude": 40.18,
+            "BoundingBoxEastBoundLongitude": 38.01,
             "BoundingBoxNorthBoundLatitude": 84.73,
-            "BoundingBoxSouthBoundLatitude": 32.88,
+            "BoundingBoxSouthBoundLatitude": 33.26,
             "BoundingBoxWestBoundLongitude": -16.1,
-            "Description": "Europe - onshore and offshore: Albania; Andorra; Austria; Belgium; Bosnia and Herzegovina; Bulgaria; Croatia; Cyprus; Czechia; Denmark; Estonia; Faroe Islands; Finland; France; Germany; Gibraltar; Greece; Hungary; Ireland; Italy; Kosovo; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Moldova; Monaco; Montenegro; Netherlands; North Macedonia; Norway including Svalbard and Jan Mayen; Poland; Portugal; Romania; San Marino; Serbia; Slovakia; Slovenia; Spain; Sweden; Switzerland; United Kingdom (UK) including Channel Islands and Isle of Man; Vatican City State.",
+            "Description": "Europe - onshore and offshore: Albania; Andorra; Austria; Belgium; Bosnia and Herzegovina; Bulgaria; Croatia; Czechia; Denmark; Estonia; Faroe Islands; Finland; France; Germany; Gibraltar; Greece; Hungary; Ireland; Italy; Kosovo; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Moldova; Monaco; Montenegro; Netherlands; North Macedonia; Norway including Svalbard and Jan Mayen; Poland; Portugal - mainland; Romania; San Marino; Serbia; Slovakia; Slovenia; Spain - mainland and Balearic islands; Sweden; Switzerland; United Kingdom (UK) including Channel Islands and Isle of Man; Vatican City State.",
             "Name": "Europe - ETRF by country"
           },
           "Name": "Europe - ETRF by country",
@@ -18259,7 +18258,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2021-09-23T00:00:00+00:00",
+        "RevisionDate": "2024-02-24T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -18285,13 +18284,13 @@
             "Extent": {
               "AuthorityCode": {
                 "Authority": "EPSG",
-                "Code": 1298
+                "Code": 4755
               },
-              "BoundingBoxEastBoundLongitude": 40.18,
+              "BoundingBoxEastBoundLongitude": 38.01,
               "BoundingBoxNorthBoundLatitude": 84.73,
-              "BoundingBoxSouthBoundLatitude": 32.88,
+              "BoundingBoxSouthBoundLatitude": 33.26,
               "BoundingBoxWestBoundLongitude": -16.1,
-              "Description": "Europe - onshore and offshore: Albania; Andorra; Austria; Belgium; Bosnia and Herzegovina; Bulgaria; Croatia; Cyprus; Czechia; Denmark; Estonia; Faroe Islands; Finland; France; Germany; Gibraltar; Greece; Hungary; Ireland; Italy; Kosovo; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Moldova; Monaco; Montenegro; Netherlands; North Macedonia; Norway including Svalbard and Jan Mayen; Poland; Portugal; Romania; San Marino; Serbia; Slovakia; Slovenia; Spain; Sweden; Switzerland; United Kingdom (UK) including Channel Islands and Isle of Man; Vatican City State.",
+              "Description": "Europe - onshore and offshore: Albania; Andorra; Austria; Belgium; Bosnia and Herzegovina; Bulgaria; Croatia; Czechia; Denmark; Estonia; Faroe Islands; Finland; France; Germany; Gibraltar; Greece; Hungary; Ireland; Italy; Kosovo; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Moldova; Monaco; Montenegro; Netherlands; North Macedonia; Norway including Svalbard and Jan Mayen; Poland; Portugal - mainland; Romania; San Marino; Serbia; Slovakia; Slovenia; Spain - mainland and Balearic islands; Sweden; Switzerland; United Kingdom (UK) including Channel Islands and Isle of Man; Vatican City State.",
               "Name": "Europe - ETRF by country"
             },
             "Name": "Europe - ETRF by country",
@@ -18317,14 +18316,14 @@
                   [
                     [
                       -16.1,
-                      32.88
+                      33.26
                     ],
                     [
-                      40.18,
-                      32.88
+                      38.01,
+                      33.26
                     ],
                     [
-                      40.18,
+                      38.01,
                       84.73
                     ],
                     [
@@ -18333,7 +18332,7 @@
                     ],
                     [
                       -16.1,
-                      32.88
+                      33.26
                     ]
                   ]
                 ]
@@ -21395,10 +21394,10 @@
             "BoundingBoxNorthBoundLatitude": 22.58,
             "BoundingBoxSouthBoundLatitude": 22.13,
             "BoundingBoxWestBoundLongitude": 113.76,
-            "Description": "China - Hong Kong - onshore and offshore.",
-            "Name": "China - Hong Kong"
+            "Description": "Hong Kong - onshore and offshore.",
+            "Name": "Hong Kong"
           },
-          "Name": "China - Hong Kong",
+          "Name": "Hong Kong",
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
@@ -21439,10 +21438,10 @@
               "BoundingBoxNorthBoundLatitude": 22.58,
               "BoundingBoxSouthBoundLatitude": 22.13,
               "BoundingBoxWestBoundLongitude": 113.76,
-              "Description": "China - Hong Kong - onshore and offshore.",
-              "Name": "China - Hong Kong"
+              "Description": "Hong Kong - onshore and offshore.",
+              "Name": "Hong Kong"
             },
-            "Name": "China - Hong Kong",
+            "Name": "Hong Kong",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
@@ -22581,32 +22580,20 @@
         "Name": "WGS 72BE to WGS 84 (1)",
         "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1240\"},\"name\":\"WGS_1972_BE_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"WGS_1972_BE_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_WGS_1972_BE\\\",DATUM[\\\"D_WGS_1972_BE\\\",SPHEROID[\\\"WGS_1972\\\",6378135.0,298.26]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.0],PARAMETER[\\\"Y_Axis_Translation\\\",0.0],PARAMETER[\\\"Z_Axis_Translation\\\",1.9],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",0.814],PARAMETER[\\\"Scale_Difference\\\",-0.38],OPERATIONACCURACY[2.0],AUTHORITY[\\\"EPSG\\\",1240]]\"}",
         "PreferredUsage": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 8161
-          },
           "Extent": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 2346
-            },
             "BoundingBoxEastBoundLongitude": 180.0,
             "BoundingBoxNorthBoundLatitude": 90.0,
             "BoundingBoxSouthBoundLatitude": -90.0,
             "BoundingBoxWestBoundLongitude": -180.0,
-            "Description": "World. Vietnam - offshore.",
-            "Name": "World - WGS72 BE to WGS 84 - by country"
+            "Description": "Multiple usages/extents merged [(World. [1262]), (Vietnam - offshore. [4780])]",
+            "Name": "Multiple usages/extents merged [(World [1262]), (Vietnam - offshore [4780])]"
           },
-          "Name": "World - WGS72 BE to WGS 84 - by country",
+          "Name": "Multiple usages/extents merged [(World [1262]), (Vietnam - offshore [4780])]",
           "Scope": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1027
-            },
-            "Name": "Geodesy."
+            "Name": "Multiple usages/extents merged [(Geodesy. [1027]), (Oil and gas exploration and production. [1136])]"
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2024-12-13T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -22632,22 +22619,48 @@
             "Extent": {
               "AuthorityCode": {
                 "Authority": "EPSG",
-                "Code": 2346
+                "Code": 1262
               },
               "BoundingBoxEastBoundLongitude": 180.0,
               "BoundingBoxNorthBoundLatitude": 90.0,
               "BoundingBoxSouthBoundLatitude": -90.0,
               "BoundingBoxWestBoundLongitude": -180.0,
-              "Description": "World. Vietnam - offshore.",
-              "Name": "World - WGS72 BE to WGS 84 - by country"
+              "Description": "World.",
+              "Name": "World"
             },
-            "Name": "World - WGS72 BE to WGS 84 - by country",
+            "Name": "World",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
                 "Code": 1027
               },
               "Name": "Geodesy."
+            }
+          },
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 21889
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 4780
+              },
+              "BoundingBoxEastBoundLongitude": 112.55,
+              "BoundingBoxNorthBoundLatitude": 21.45,
+              "BoundingBoxSouthBoundLatitude": 5.67,
+              "BoundingBoxWestBoundLongitude": 102.2,
+              "Description": "Vietnam - offshore.",
+              "Name": "Vietnam - offshore"
+            },
+            "Name": "Vietnam - offshore",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
             }
           }
         ],
@@ -23804,10 +23817,10 @@
             "BoundingBoxNorthBoundLatitude": 33.28,
             "BoundingBoxSouthBoundLatitude": 29.45,
             "BoundingBoxWestBoundLongitude": 34.17,
-            "Description": "Israel - onshore; Palestine Territory - onshore.",
-            "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+            "Description": "Israel - onshore; Palestine onshore.",
+            "Name": "Asia - Middle East - Israel and Palestine onshore"
           },
-          "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+          "Name": "Asia - Middle East - Israel and Palestine onshore",
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
@@ -23848,10 +23861,10 @@
               "BoundingBoxNorthBoundLatitude": 33.28,
               "BoundingBoxSouthBoundLatitude": 29.45,
               "BoundingBoxWestBoundLongitude": 34.17,
-              "Description": "Israel - onshore; Palestine Territory - onshore.",
-              "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+              "Description": "Israel - onshore; Palestine onshore.",
+              "Name": "Asia - Middle East - Israel and Palestine onshore"
             },
-            "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+            "Name": "Asia - Middle East - Israel and Palestine onshore",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
@@ -23928,7 +23941,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "UT-Jam 1m",
-        "Description": "Derived at 4 stations, tested at a further 9. Also used as tfm to JAD69 to JAD2001 (see code 15926).\r\nNote: Info source paper contains an error in sign of dS, subsequently confirmed by primary author and NLA of Jamaica, and corrected in this record.",
+        "Description": "Derived at 4 stations, tested at a further 9. Also used as tfm to JAD69 to JAD2001 (see code 15926). Note: Info source paper contains an error in sign of dS, subsequently confirmed by primary author and NLA of Jamaica, and corrected in this record.",
         "ID": "EPSG::15927",
         "Kind": "Transformation",
         "Method": {
@@ -23966,7 +23979,7 @@
             "Name": "Transformation of coordinates at 1m level of accuracy."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-11-19T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -28884,7 +28897,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Mex",
-        "Description": "Approximation at the +/- 1m level assuming that Mexico ITRF2008 is equivalent to WGS 84.\r\n",
+        "Description": "Approximation at the +/- 1m level assuming that Mexico ITRF2008 is equivalent to WGS 84.",
         "ID": "EPSG::6373",
         "Kind": "Transformation",
         "Method": {
@@ -28922,7 +28935,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2021-09-23T00:00:00+00:00",
+        "RevisionDate": "2023-11-19T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -29783,7 +29796,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Stat-Nga",
-        "Description": "Used by Statoil for deep water blocks 210, 213, 217 and 218. Parameter values interpolated from Racal Survey geocentric translation contour charts for each of these four blocks and then meaned.",
+        "Description": "Used by Statoil for deep water blocks 210, 213, 217 and 218. Parameter values interpolated from Racal Survey geocentric translation contour charts for each of these four blocks and then averaged.",
         "ID": "EPSG::1067",
         "Kind": "Transformation",
         "Method": {
@@ -29821,7 +29834,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2025-03-16T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -30683,7 +30696,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "CON89-Nga",
-        "Description": "Derived by Nortech at station L40 Minna using NNPC 1989 GPS network tied to 4 ADOS stations. Used by Conoco in OPLs 219-220 to cm precision and ExxonMobil in OPL 209 to dm precision..",
+        "Description": "Derived by Nortech at station L40 Minna using NNPC 1989 GPS network tied to 4 ADOS stations. Used by Conoco in OPLs 219-220 to cm precision and ExxonMobil in OPL 209 to dm precision.",
         "ID": "EPSG::1820",
         "Kind": "Transformation",
         "Method": {
@@ -30721,7 +30734,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2025-08-24T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -33491,7 +33504,9 @@
                         167.65,
                         47.88
                       ]
-                    ],
+                    ]
+                  ],
+                  [
                     [
                       [
                         -180.0,
@@ -36214,7 +36229,9 @@
                         167.65,
                         47.88
                       ]
-                    ],
+                    ]
+                  ],
+                  [
                     [
                       [
                         -180.0,
@@ -36423,7 +36440,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGNTG-Pan",
-        "Description": "Derived at stations in the provinces of Col\u00f3n, Panam\u00e1, Cocl\u00e9, Veraguas,\r\nHerrera, Los Santos y Chiriqu\u00ed. Standard deviation 0.871m in north and 0.531m in east.",
+        "Description": "Derived at stations in the provinces of Col\u00f3n, Panam\u00e1, Cocl\u00e9, Veraguas, Herrera, Los Santos y Chiriqu\u00ed. Standard deviation 0.871m in north and 0.531m in east.",
         "ID": "EPSG::7698",
         "Kind": "Transformation",
         "Method": {
@@ -36461,7 +36478,7 @@
             "Name": "Transformation of coordinates at 1m level of accuracy."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-11-19T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -36733,7 +36750,7 @@
           "Name": "Geocentric translations (geog2D domain)"
         },
         "Name": "NAD83 to NAD83(2011) (1)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8971\"},\"name\":\"NAD83_to_NAD832011_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD83_to_NAD832011_1\\\",GEOGCS[\\\"NAD83\\\",DATUM[\\\"North_American_Datum_1983\\\",SPHEROID[\\\"GRS_1980\\\",6378137,298.257222101,AUTHORITY[\\\"EPSG\\\",\\\"7019\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6269\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4269\\\"]],GEOGCS[\\\"NAD832011\\\",DATUM[\\\"NAD83_National_Spatial_Reference_System_2011\\\",SPHEROID[\\\"GRS_1980\\\",6378137,298.257222101,AUTHORITY[\\\"EPSG\\\",\\\"7019\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"1116\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"6318\\\"]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_translation\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8605\\\"]],PARAMETER[\\\"Y_Axis_translation\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8606\\\"]],PARAMETER[\\\"Z_Axis_translation\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8607\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"8971\\\"]]\"}",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8971\"},\"name\":\"NAD83_to_NAD832011_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD83_to_NAD832011_1\\\",GEOGCS[\\\"GCS_North_American_1983\\\",DATUM[\\\"D_North_American_1983\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_NAD_1983_2011\\\",DATUM[\\\"D_NAD_1983_2011\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0],PARAMETER[\\\"Y_Axis_Translation\\\",0],PARAMETER[\\\"Z_Axis_Translation\\\",0],OPERATIONACCURACY[1],AUTHORITY[\\\"EPSG\\\",8971]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -38983,7 +39000,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BP-Alg D3",
-        "Description": "Used by BP in District 3 and In Salah Gas.",
+        "Description": "Used by BP in District 3 and In Salah Gas. May be taken as a transformation to RGSH2020 - see CT 10339.",
         "ID": "EPSG::1815",
         "Kind": "Transformation",
         "Method": {
@@ -39021,7 +39038,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-06-29T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -39133,7 +39150,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BPA-Alg InAm",
-        "Description": "Derived at astro station central to concession. Significant and varying differences (>100m) at 4 neighbouring astro stations.",
+        "Description": "Derived at astro station central to concession. Significant and varying differences (>100m) at 4 neighbouring astro stations. May be taken as a transformation to RGSH2020 - see CT 10340.",
         "ID": "EPSG::1816",
         "Kind": "Transformation",
         "Method": {
@@ -39171,7 +39188,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-06-29T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -39283,7 +39300,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ARCO-Alg HBR",
-        "Description": "Derived at astro station Guerrara.",
+        "Description": "Derived at astro station Guerrara. May be taken as a transformation to RGSH2020 - see CT 10341.",
         "ID": "EPSG::1817",
         "Kind": "Transformation",
         "Method": {
@@ -39321,7 +39338,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-06-29T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -39433,7 +39450,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ENG-Dza Mou",
-        "Description": "Derived at 11 stations throughout blocks 317b, 319b, 321b and 322b. Network based on station P4 (horizontal) and benchmark RN51 (vertical) using EGM96 geoid height. Used by Statoil in Hassi Mouina.",
+        "Description": "Derived at 11 stations throughout blocks 317b, 319b, 321b and 322b. Network based on station P4 (horizontal) and benchmark RN51 (vertical) using EGM96 geoid height. Used by Equinor in Hassi Mouina. May be taken as a transformation to RGSH2020 (CT 10342).",
         "ID": "EPSG::15874",
         "Kind": "Transformation",
         "Method": {
@@ -39471,7 +39488,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-06-29T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -39583,7 +39600,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Tot-Dza Ahnet",
-        "Description": "Derived at 1 station (L38).",
+        "Description": "Derived at 1 station (L38).  May be taken as a transformation to RGSH2020 - see CT 10343.",
         "ID": "EPSG::5630",
         "Kind": "Transformation",
         "Method": {
@@ -39621,7 +39638,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-06-29T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -40606,7 +40623,9 @@
                         160.6,
                         -55.95
                       ]
-                    ],
+                    ]
+                  ],
+                  [
                     [
                       [
                         -180.0,
@@ -41741,10 +41760,10 @@
             "BoundingBoxNorthBoundLatitude": 33.28,
             "BoundingBoxSouthBoundLatitude": 29.45,
             "BoundingBoxWestBoundLongitude": 34.17,
-            "Description": "Israel - onshore; Palestine Territory - onshore.",
-            "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+            "Description": "Israel - onshore; Palestine onshore.",
+            "Name": "Asia - Middle East - Israel and Palestine onshore"
           },
-          "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+          "Name": "Asia - Middle East - Israel and Palestine onshore",
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
@@ -41785,10 +41804,10 @@
               "BoundingBoxNorthBoundLatitude": 33.28,
               "BoundingBoxSouthBoundLatitude": 29.45,
               "BoundingBoxWestBoundLongitude": 34.17,
-              "Description": "Israel - onshore; Palestine Territory - onshore.",
-              "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+              "Description": "Israel - onshore; Palestine onshore.",
+              "Name": "Asia - Middle East - Israel and Palestine onshore"
             },
-            "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+            "Name": "Asia - Middle East - Israel and Palestine onshore",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
@@ -41891,10 +41910,10 @@
             "BoundingBoxNorthBoundLatitude": 33.28,
             "BoundingBoxSouthBoundLatitude": 29.45,
             "BoundingBoxWestBoundLongitude": 34.17,
-            "Description": "Israel - onshore; Palestine Territory - onshore.",
-            "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+            "Description": "Israel - onshore; Palestine onshore.",
+            "Name": "Asia - Middle East - Israel and Palestine onshore"
           },
-          "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+          "Name": "Asia - Middle East - Israel and Palestine onshore",
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
@@ -41935,10 +41954,10 @@
               "BoundingBoxNorthBoundLatitude": 33.28,
               "BoundingBoxSouthBoundLatitude": 29.45,
               "BoundingBoxWestBoundLongitude": 34.17,
-              "Description": "Israel - onshore; Palestine Territory - onshore.",
-              "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+              "Description": "Israel - onshore; Palestine onshore.",
+              "Name": "Asia - Middle East - Israel and Palestine onshore"
             },
-            "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+            "Name": "Asia - Middle East - Israel and Palestine onshore",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
@@ -42052,10 +42071,10 @@
             "BoundingBoxNorthBoundLatitude": 33.28,
             "BoundingBoxSouthBoundLatitude": 29.45,
             "BoundingBoxWestBoundLongitude": 34.17,
-            "Description": "Israel - onshore; Palestine Territory - onshore.",
-            "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+            "Description": "Israel - onshore; Palestine onshore.",
+            "Name": "Asia - Middle East - Israel and Palestine onshore"
           },
-          "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+          "Name": "Asia - Middle East - Israel and Palestine onshore",
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
@@ -42096,10 +42115,10 @@
               "BoundingBoxNorthBoundLatitude": 33.28,
               "BoundingBoxSouthBoundLatitude": 29.45,
               "BoundingBoxWestBoundLongitude": 34.17,
-              "Description": "Israel - onshore; Palestine Territory - onshore.",
-              "Name": "Asia - Middle East - Israel and Palestine Territory onshore"
+              "Description": "Israel - onshore; Palestine onshore.",
+              "Name": "Asia - Middle East - Israel and Palestine onshore"
             },
-            "Name": "Asia - Middle East - Israel and Palestine Territory onshore",
+            "Name": "Asia - Middle East - Israel and Palestine onshore",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
@@ -44841,7 +44860,9 @@
                         19.58,
                         41.19
                       ]
-                    ],
+                    ]
+                  ],
+                  [
                     [
                       [
                         -180.0,
@@ -45199,7 +45220,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BP-Aze Aioc95",
-        "Description": "Derived via WGS72 values taken from SOCAR Magnavox 1502 manual. Used by AIOC 1995-1997 then replaced by the AIOC97 values (tfm code 1808).\r\nDo not confuse with AIOC95 vertical datum as used in southern Caspian Sea and at Sangachal terminal by AIOC.",
+        "Description": "Derived via WGS72 values taken from SOCAR Magnavox 1502 manual. Used by AIOC 1995-1997 then replaced by the AIOC97 values (tfm code 1808). Do not confuse with AIOC95 vertical datum as used in southern Caspian Sea and at Sangachal terminal by AIOC.",
         "ID": "EPSG::1807",
         "Kind": "Transformation",
         "Method": {
@@ -45237,7 +45258,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2023-11-19T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -45764,7 +45785,9 @@
                         19.57,
                         35.14
                       ]
-                    ],
+                    ]
+                  ],
+                  [
                     [
                       [
                         -180.0,
@@ -45938,7 +45961,9 @@
                         19.58,
                         41.19
                       ]
-                    ],
+                    ]
+                  ],
+                  [
                     [
                       [
                         -180.0,
@@ -46023,7 +46048,7 @@
             "BoundingBoxNorthBoundLatitude": 55.45,
             "BoundingBoxSouthBoundLatitude": 40.59,
             "BoundingBoxWestBoundLongitude": 46.49,
-            "Description": "Kazakhstan - onshore including Caspian Sea.",
+            "Description": "Kazakhstan - onshore and offshore, including Caspian Sea.",
             "Name": "Kazakhstan"
           },
           "Name": "Kazakhstan",
@@ -46067,7 +46092,7 @@
               "BoundingBoxNorthBoundLatitude": 55.45,
               "BoundingBoxSouthBoundLatitude": 40.59,
               "BoundingBoxWestBoundLongitude": 46.49,
-              "Description": "Kazakhstan - onshore including Caspian Sea.",
+              "Description": "Kazakhstan - onshore and offshore, including Caspian Sea.",
               "Name": "Kazakhstan"
             },
             "Name": "Kazakhstan",
@@ -48120,7 +48145,7 @@
               "Code": 3887
             },
             "BoundingBoxEastBoundLongitude": -34.74,
-            "BoundingBoxNorthBoundLatitude": 4.43,
+            "BoundingBoxNorthBoundLatitude": 4.44,
             "BoundingBoxSouthBoundLatitude": -33.78,
             "BoundingBoxWestBoundLongitude": -60.58,
             "Description": "Brazil - onshore southeast of a line beginning at the intersection of the 53\u00b0W meridian with the northern national boundary then running southwards to 14\u00b0S, then westwards to the national boundary.",
@@ -48164,7 +48189,7 @@
                 "Code": 3887
               },
               "BoundingBoxEastBoundLongitude": -34.74,
-              "BoundingBoxNorthBoundLatitude": 4.43,
+              "BoundingBoxNorthBoundLatitude": 4.44,
               "BoundingBoxSouthBoundLatitude": -33.78,
               "BoundingBoxWestBoundLongitude": -60.58,
               "Description": "Brazil - onshore southeast of a line beginning at the intersection of the 53\u00b0W meridian with the northern national boundary then running southwards to 14\u00b0S, then westwards to the national boundary.",
@@ -48201,11 +48226,11 @@
                     ],
                     [
                       -34.74,
-                      4.43
+                      4.44
                     ],
                     [
                       -60.58,
-                      4.43
+                      4.44
                     ],
                     [
                       -60.58,
@@ -48247,7 +48272,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Nam",
-        "Description": "Derived at 3 stations. Accuracy 20m in each axis.\r\nBeware! Source CRS uses German legal metres, transformation parameter values are in (International) metres. See tfm code 1271 for example.",
+        "Description": "Derived at 3 stations. Accuracy 20m in each axis. Beware! Source CRS uses German legal metres, transformation parameter values are in (International) metres. See tfm code 1271 for example.",
         "ID": "EPSG::1226",
         "Kind": "Transformation",
         "Method": {
@@ -48285,7 +48310,7 @@
             "Name": "Military survey."
           }
         },
-        "RevisionDate": "2023-01-17T00:00:00+00:00",
+        "RevisionDate": "2023-11-19T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -48845,7 +48870,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-Idn Mah",
-        "Description": "Datum shift derived through ITRF93.",
+        "Description": "Datum shift derived through ITRF93. In Pertamina Hulu Mahakam replaced by ITRF2014 to Segara (1) (CT code 10589).",
         "ID": "EPSG::1838",
         "Kind": "Transformation",
         "Method": {
@@ -48883,7 +48908,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2024-03-06T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -51121,7 +51146,7 @@
             "BoundingBoxNorthBoundLatitude": 45.54,
             "BoundingBoxSouthBoundLatitude": 20.37,
             "BoundingBoxWestBoundLongitude": 122.83,
-            "Description": "Japan - onshore; South Korea - onshore.",
+            "Description": "Japan - onshore; Republic of Korea (South Korea) - onshore.",
             "Name": "Asia - Japan and South Korea"
           },
           "Name": "Asia - Japan and South Korea",
@@ -51165,7 +51190,7 @@
               "BoundingBoxNorthBoundLatitude": 45.54,
               "BoundingBoxSouthBoundLatitude": 20.37,
               "BoundingBoxWestBoundLongitude": 122.83,
-              "Description": "Japan - onshore; South Korea - onshore.",
+              "Description": "Japan - onshore; Republic of Korea (South Korea) - onshore.",
               "Name": "Asia - Japan and South Korea"
             },
             "Name": "Asia - Japan and South Korea",
@@ -51422,9 +51447,9 @@
             "BoundingBoxSouthBoundLatitude": 33.14,
             "BoundingBoxWestBoundLongitude": 124.53,
             "Description": "Republic of Korea (South Korea) - onshore.",
-            "Name": "Korea, Republic of (South Korea) - onshore"
+            "Name": "South Korea - onshore"
           },
-          "Name": "Korea, Republic of (South Korea) - onshore",
+          "Name": "South Korea - onshore",
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
@@ -51466,9 +51491,9 @@
               "BoundingBoxSouthBoundLatitude": 33.14,
               "BoundingBoxWestBoundLongitude": 124.53,
               "Description": "Republic of Korea (South Korea) - onshore.",
-              "Name": "Korea, Republic of (South Korea) - onshore"
+              "Name": "South Korea - onshore"
             },
-            "Name": "Korea, Republic of (South Korea) - onshore",
+            "Name": "South Korea - onshore",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
@@ -52305,7 +52330,7 @@
           "Name": "Time-specific Position Vector transform (geocen)"
         },
         "Name": "WGS 84 to ETRS89 (2)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"9225\"},\"name\":\"WGS_84_to_ETRS89_2\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"WGS_84_to_ETRS89_2\\\",GEOGCS[\\\"WGS_84\\\",DATUM[\\\"World_Geodetic_System_1984_ensemble\\\",SPHEROID[\\\"WGS_84\\\",6378137,298.257223563,AUTHORITY[\\\"EPSG\\\",\\\"7030\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6326\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"metre\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"9001\\\"]],AXIS[\\\"X\\\",geocentricX],AXIS[\\\"Y\\\",geocentricY],AXIS[\\\"Z\\\",geocentricZ],AUTHORITY[\\\"EPSG\\\",\\\"4978\\\"]],GEOGCS[\\\"ETRS89\\\",DATUM[\\\"European_Terrestrial_Reference_System_1989_ensemble\\\",SPHEROID[\\\"GRS_1980\\\",6378137,298.257222101,AUTHORITY[\\\"EPSG\\\",\\\"7019\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6258\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"metre\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"9001\\\"]],AXIS[\\\"X\\\",geocentricX],AXIS[\\\"Y\\\",geocentricY],AXIS[\\\"Z\\\",geocentricZ],AUTHORITY[\\\"EPSG\\\",\\\"4936\\\"]],METHOD[\\\"Time-specific_Position_Vector_transform_geocen\\\"],PARAMETER[\\\"X_Axis_translation\\\",0.054,AUTHORITY[\\\"EPSG\\\",\\\"8605\\\"]],PARAMETER[\\\"Y_Axis_translation\\\",0.051,AUTHORITY[\\\"EPSG\\\",\\\"8606\\\"]],PARAMETER[\\\"Z_Axis_translation\\\",-0.085,AUTHORITY[\\\"EPSG\\\",\\\"8607\\\"]],PARAMETER[\\\"X_Axis_rotation\\\",0.0021,AUTHORITY[\\\"EPSG\\\",\\\"8608\\\"]],PARAMETER[\\\"Y_Axis_rotation\\\",0.0126,AUTHORITY[\\\"EPSG\\\",\\\"8609\\\"]],PARAMETER[\\\"Z_Axis_rotation\\\",-0.0204,AUTHORITY[\\\"EPSG\\\",\\\"8610\\\"]],PARAMETER[\\\"Scale_difference\\\",0.0025,AUTHORITY[\\\"EPSG\\\",\\\"8611\\\"]],PARAMETER[\\\"Transformation_reference_epoch\\\",2014.81,AUTHORITY[\\\"EPSG\\\",\\\"1049\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"9225\\\"]]\"}",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"9225\"},\"name\":\"WGS_84_to_ETRS89_2\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"WGS_84_to_ETRS89_2\\\",GEOGCS[\\\"WGS_84\\\",DATUM[\\\"World_Geodetic_System_1984_ensemble\\\",SPHEROID[\\\"WGS_84\\\",6378137,298.257223563]],PRIMEM[\\\"Greenwich\\\",0],UNIT[\\\"Meter\\\",1]],GEOGCS[\\\"ETRS89\\\",DATUM[\\\"European_Terrestrial_Reference_System_1989_ensemble\\\",SPHEROID[\\\"GRS_1980\\\",6378137,298.257222101]],PRIMEM[\\\"Greenwich\\\",0],UNIT[\\\"metre\\\",1]],METHOD[\\\"Time-specific_Position_Vector_transform_geocen\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.054],PARAMETER[\\\"Y_Axis_Translation\\\",0.051],PARAMETER[\\\"Z_Axis_Translation\\\",-0.085],PARAMETER[\\\"X_Axis_Rotation\\\",0.0021],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0126],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.0204],PARAMETER[\\\"Scale_Difference\\\",0.0025],PARAMETER[\\\"Transformation_reference_epoch\\\",2014.81],OPERATIONACCURACY[0.1],AUTHORITY[\\\"EPSG\\\",9225]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
