@@ -894,6 +894,7 @@ class Wgs84Coordinates(object):
                  [180.0, bbox.top_right.Y],
                  [bbox.bottom_left.X, bbox.top_right.Y],
                  [bbox.bottom_left.X, bbox.bottom_left.Y]],
+                 ], [
                 [[-180.0, bbox.bottom_left.Y],
                  [bbox.top_right.X, bbox.bottom_left.Y],
                  [bbox.top_right.X, bbox.top_right.Y],
@@ -982,8 +983,8 @@ class ManifestSortAndMerge(object):
 
         Input:
         -----
-        crs_manifest: str. Path to "CoordinateReferenceSystem.1.1.0.json"
-        ct_manifest: str. Path to "CoordinateTransformation.1.1.0.json"
+        crs_manifest: str. Path to "CoordinateReferenceSystem.1.json"
+        ct_manifest: str. Path to "CoordinateTransformation.1.json"
         merged_manifest: str. Desired path for the "CRS_CT.json" file
 
         Output:
@@ -1025,9 +1026,9 @@ class EpsgManifestGenerator(object):
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.1.0.xlsx']
-    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.1.0.json']
+    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.json']
     TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.1.0.xlsx']
-    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.1.0.json']
+    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.json']
     CRS_CT_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CRS_CT.json']
     EPSG = 'EPSG'
     WKT_LOOKUP = [ROOT, EPSG, 'WKT_LookUp']
@@ -1268,9 +1269,9 @@ class EpsgManifestGenerator(object):
                 logger.warning('ooops')
         internal_manifest_path = [EpsgManifestGenerator.ROOT, Constants.MANIFESTS,
                                   Constants.REF_DATA]
-        path = os.path.join(*internal_manifest_path, 'CoordinateReferenceSystem.1.1.0.json')
+        path = os.path.join(*internal_manifest_path, 'CoordinateReferenceSystem.1.json')
         records = Constants.load_json(path).get(Constants.REFERENCE_DATA)
-        path = os.path.join(*internal_manifest_path, 'CoordinateTransformation.1.1.0.json')
+        path = os.path.join(*internal_manifest_path, 'CoordinateTransformation.1.json')
         records.extend(Constants.load_json(path).get(Constants.REFERENCE_DATA))
         results = Constants.load_json(r_path)
         for record in records:
@@ -2451,7 +2452,7 @@ class EpsgManifestGenerator(object):
 
 class UnitOfMeasures(object):
     PATH = [os.path.dirname(os.path.dirname(os.path.dirname(__file__))), 'Manifests', 'reference-data',
-            'OPEN', 'UnitOfMeasure.1.0.0.json']
+            'OPEN', 'UnitOfMeasure.1.json']
 
     def __init__(self):
         manifest = os.path.join(*self.PATH)

@@ -2469,7 +2469,15 @@ Detailed report of changes _after_ [2025-06-09](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2025-08-01](./_ChangeReports/ChangeReport-2025-08-01.md).
 
-1. **Well**
+1. **Catalogs**
+    1. Correction of anti-meridian wrapping GeoJSON MultiPolygons, specifically for 
+       1. [CoordinateReferenceSystem](../Guides/MigrationGuides/M25.8/reference-data--CoordinateReferenceSystem.1.1.0.md), and
+       2. [CoordinateTransformation](../Guides/MigrationGuides/M25.8/reference-data--CoordinateTransformation.1.1.0.md), as well as
+       3. the merged and dependency-sorted ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json.
+    2. The catalog content for CoordinateReferenceSystem and CoordinateTransformation has been refreshed based on 
+       IOGP 12.022, August 29, 2025 (version 392). As per IOGP rules, this affects only decorative elements, with no 
+       behavioural changes.
+2. **Well**
     1. **TrajectoryStationProperties** reference value updates:
         1. **Deprecated** ``IsOrginal`` replaced with `IsEstimated`
         2. Updated ``BuildRate`` alias to `RateBuild`
