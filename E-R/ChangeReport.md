@@ -2482,3 +2482,9 @@ Detailed report of changes _after_ [2025-08-01](./_ChangeReports/ChangeReport-20
         1. **Deprecated** ``IsOrginal`` replaced with `IsEstimated`
         2. Updated ``BuildRate`` alias to `RateBuild`
         3. Minor changes to WITSML property attributions v2.0 --> v2.1  
+3. **Generic**
+   1. Updates to [DocumentTaxonmy](./reference-data/DocumentTaxonomy.1.0.0.md) reference values, including:
+      1.  Addition of various document types identified in the Form and Manner guidance of the UK North Sea Transition Authority, used to classify documents; and reported to the UK's oil and gas regulator.
+         1. Addition of Seismic Chaining Report, a document type used in onshore seismic surveys, especially in Canada 
+         2. **Deprecated** `WELL_ENGINEERING.WellFunctionalSpecifications` superseded by `MULTIDISCPLINARY.WellFunctionalSpecifications`
+         3. Minor fixes to the descriptions of GEOPHYSICS.GeophysicalGeneral and PETROPHYSICS.PetrophysicalGeneral

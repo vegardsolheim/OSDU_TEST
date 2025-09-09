@@ -8,6 +8,7 @@
 
 * [Content change in osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data--CoordinateReferenceSystem.1.1.0.md)
 * [Content change in osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data--CoordinateTransformation.1.1.0.md)
+* [Content change in osdu:wks:reference-data--DocumentTaxonomy:1.0.0](reference-data--DocumentTaxonomy.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Content change in osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0](reference-data--TrajectoryStationPropertyType.1.0.0.md)
 

@@ -19,6 +19,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:DocumentTaxonomy | DocumentTaxonomy | Reference value upgrade look-up table and usage references for DocumentTaxonomy. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:TrajectoryStationPropertyType | TrajectoryStationPropertyType | Reference value upgrade look-up table and usage references for TrajectoryStationPropertyType. | Value added. |
 
 # Value Spreadsheet and Manifest

@@ -1705,11 +1705,11 @@
       "data": {
         "Name": "GEOPHYSICS.GeophysicalGeneral",
         "ID": "GEOPHYSICS.GeophysicalGeneral",
-        "Description": "Catch-all category for Petrophysics discipline",
+        "Description": "Catch-all category for Geophysics discipline",
         "Code": "GEOPHYSICS.GeophysicalGeneral",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.",
-        "CommitDate": "2024-09-13T02:18:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
       }
     },
     {
@@ -2349,11 +2349,11 @@
       "data": {
         "Name": "PETROPHYSICS.PetrophysicalGeneral",
         "ID": "PETROPHYSICS.PetrophysicalGeneral",
-        "Description": "Catch-all category forPetrophysics discipline",
+        "Description": "Catch-all category for Petrophysics discipline",
         "Code": "PETROPHYSICS.PetrophysicalGeneral",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.",
-        "CommitDate": "2024-09-13T02:18:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
       }
     },
     {
@@ -3689,11 +3689,12 @@
       "data": {
         "Name": "WELL_ENGINEERING.WellFunctionalSpecifications",
         "ID": "WELL_ENGINEERING.WellFunctionalSpecifications",
-        "Description": "Specification detailing the technical reasons behind the construction of a well, and the purpose of that well in relation to Field Development. For example might contain reasons behind why a well is a water injector or a oil producer",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"MULTIDISCIPLINARY.WellFunctionalSpecification\" with Name=\"MULTIDISCIPLINARY.WellFunctionalSpecification\" instead. Specification detailing the technical reasons behind the construction of a well, and the purpose of that well in relation to Field Development. For example might contain reasons behind why a well is a water injector or a oil producer",
         "Code": "WELL_ENGINEERING.WellFunctionalSpecifications",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.",
-        "CommitDate": "2024-09-13T02:18:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
       }
     },
     {
@@ -4013,6 +4014,441 @@
         "AttributionAuthority": "OSDU",
         "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA db686bad.",
         "CommitDate": "2025-05-01T09:33:28+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicSection",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicSection",
+        "ID": "GEOPHYSICS.SeismicSection",
+        "Description": "A graphical representation of seismic data along a seismic line. May be time or depth-based.",
+        "Code": "GEOPHYSICS.SeismicSection",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.TapeInventory",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.TapeInventory",
+        "ID": "GEOPHYSICS.TapeInventory",
+        "Description": "A listing of the tapes that comprise a geophysical survey",
+        "Code": "GEOPHYSICS.TapeInventory",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicSourceLog",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicSourceLog",
+        "ID": "GEOPHYSICS.SeismicSourceLog",
+        "Description": "A record of the parameters and performance of the energy source used during seismic data acquisition",
+        "Code": "GEOPHYSICS.SeismicSourceLog",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicNavigationLog",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicNavigationLog",
+        "ID": "GEOPHYSICS.SeismicNavigationLog",
+        "Description": "A detailed record of positioning data collected during seismic surveys. It documents the precise geographic coordinates of all source points, receiver locations, and (for marine surveys) vessel positions throughout the seismic acquisition process.",
+        "Code": "GEOPHYSICS.SeismicNavigationLog",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOPHYSICS.SeismicChainingReport",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOPHYSICS.SeismicChainingReport",
+        "ID": "GEOPHYSICS.SeismicChainingReport",
+        "Description": "A report detailing seismic line chaining operations for a landward seismic survey - the process of setting out markers for geophone positions along a seismic line, and then recording their positions, along with any relevant terrain features (slopes, river crossings, etc.).",
+        "Code": "GEOPHYSICS.SeismicChainingReport",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GEOMATICS.RigPositioningReport",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GEOMATICS.RigPositioningReport",
+        "ID": "GEOMATICS.RigPositioningReport",
+        "Description": "Documents the actual mobilisation and siting of the drilling rig.",
+        "Code": "GEOMATICS.RigPositioningReport",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:WELL_ENGINEERING.DirectionalSurveyReport",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WELL_ENGINEERING.DirectionalSurveyReport",
+        "ID": "WELL_ENGINEERING.DirectionalSurveyReport",
+        "Description": "Vendor or Operator generated Directional Survey report. May be planned, interim or final.",
+        "Code": "WELL_ENGINEERING.DirectionalSurveyReport",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:WELL_ENGINEERING.CasingReport",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WELL_ENGINEERING.CasingReport",
+        "ID": "WELL_ENGINEERING.CasingReport",
+        "Description": "Details of casing operations during drilling. See also: `WELL_ENGINEERING.CementingReport`",
+        "Code": "WELL_ENGINEERING.CasingReport",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:WELL_ENGINEERING.CementingReport",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WELL_ENGINEERING.CementingReport",
+        "ID": "WELL_ENGINEERING.CementingReport",
+        "Description": "Details of cementing operations during drilling. See also: `WELL_ENGINEERING.CasingReport`",
+        "Code": "WELL_ENGINEERING.CementingReport",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:WELL_ENGINEERING.WellExaminerReport",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WELL_ENGINEERING.WellExaminerReport",
+        "ID": "WELL_ENGINEERING.WellExaminerReport",
+        "Description": "Reports and certificates issued by the independent Well Examiner.",
+        "Code": "WELL_ENGINEERING.WellExaminerReport",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:WELL_ENGINEERING.PerforationReport",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WELL_ENGINEERING.PerforationReport",
+        "ID": "WELL_ENGINEERING.PerforationReport",
+        "Description": "Reports on perforating and perforated or re-perforated intervals.",
+        "Code": "WELL_ENGINEERING.PerforationReport",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:WELL_ENGINEERING.AbandonmentLog",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WELL_ENGINEERING.AbandonmentLog",
+        "ID": "WELL_ENGINEERING.AbandonmentLog",
+        "Description": "Well log images generated during well abandonment operations",
+        "Code": "WELL_ENGINEERING.AbandonmentLog",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:WELL_ENGINEERING.SeabedClearanceCertificate",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WELL_ENGINEERING.SeabedClearanceCertificate",
+        "ID": "WELL_ENGINEERING.SeabedClearanceCertificate",
+        "Description": "Seabed clearance reports and certificates, issued once the wellhead is removed and the well site has been trawl swept.",
+        "Code": "WELL_ENGINEERING.SeabedClearanceCertificate",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:GENERIC.AuthorityForExpenditure",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GENERIC.AuthorityForExpenditure",
+        "ID": "GENERIC.AuthorityForExpenditure",
+        "Description": "Authority for expenditure associated with, for example, drilling a well bore, shooting  a geophysical survey, or any other activity for which such authority is required. May include partner consents.",
+        "Code": "GENERIC.AuthorityForExpenditure",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:MULTIDISCIPLINARY.WellFunctionalSpecification",
+      "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MULTIDISCIPLINARY.WellFunctionalSpecification",
+        "ID": "MULTIDISCIPLINARY.WellFunctionalSpecification",
+        "Description": "Specification detailing the technical reasons behind the construction of a well, and the purpose of that well in relation to Field Development. For example might contain reasons behind why a well is a water injector or a oil producer",
+        "Code": "MULTIDISCIPLINARY.WellFunctionalSpecification",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
+        "CommitDate": "2025-09-04T13:57:03+00:00"
       }
     }
   ]
