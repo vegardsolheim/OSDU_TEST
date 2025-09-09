@@ -633,7 +633,7 @@
     "kind": "Multiple kinds merged in this file",
     "Key": "CRS_CT",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json",
-    "LastCommitDate": "2024-02-09T16:51:36+00:00"
+    "LastCommitDate": "2025-09-04T10:04:16+00:00"
   },
   {
     "kind": "reference-data--CorePreservationType:1.0.1",
@@ -783,7 +783,7 @@
     "kind": "reference-data--DocumentTaxonomy:1.0.0",
     "Key": "DocumentTaxonomy.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DocumentTaxonomy.1.json",
-    "LastCommitDate": "2025-05-01T09:33:28+00:00"
+    "LastCommitDate": "2025-09-04T13:57:03+00:00"
   },
   {
     "kind": "reference-data--DocumentType:1.0.1",
@@ -3183,6 +3183,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-09-03T01:29:08+00:00"
+    "LastCommitDate": "2025-09-04T14:25:19+00:00"
   }
 ]
