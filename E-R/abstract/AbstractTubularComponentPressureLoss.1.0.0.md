@@ -63,6 +63,7 @@ Tubular Component Measured Pressure Losses - Flow rate versus Pressure
 | Included by | [AbstractTubularComponentMotor.1.0.0](AbstractTubularComponentMotor.1.0.0.md) | PressureLossCurve[] | many (as array) |  |
 | Included by | [AbstractTubularComponentMWDTool.1.0.0](AbstractTubularComponentMWDTool.1.0.0.md) | PressureLossCurve[] | many (as array) |  |
 | Included by | [AbstractTubularComponentRSS.1.0.0](AbstractTubularComponentRSS.1.0.0.md) | PressureLossCurve[] | many (as array) |  |
+| Included by | [TubularComponent.2.4.0](../master-data/TubularComponent.2.4.0.md) | PressureLoss | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -29,6 +29,16 @@ package "BitDullInnerOuter Referenced-by View" <<rectangle>>
 class "<size:16>BitDullInnerOuter</size>" as BitDullInnerOuter <<reference-data>>
 left to right direction
 class "BitDullInnerOuter" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentBitRecord" <<abstract>> {
+TubularComponent  →  BitRecord.FinalConditionInnerID
+TubularComponent  →  BitRecord.FinalConditionOuterID
+TubularComponent  →  BitRecord.InitialConditionInnerID
+TubularComponent  →  BitRecord.InitialConditionOuterID
+}
+}
+"Abstract" -->  "BitDullInnerOuter"
 abstract "AbstractCommonResources" <<Abstraction>>
 "BitDullInnerOuter" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

@@ -62,6 +62,16 @@ Captures information about drilling jars, which are mechanical or hydraulic devi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# AbstractTubularComponentJar.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [TubularComponent.2.4.0](../master-data/TubularComponent.2.4.0.md) | Jar | one |  |
+| Included by | [TubularComponent.2.4.0](../master-data/TubularComponent.2.4.0.md) | MWDTool | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # About the Report
 
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:

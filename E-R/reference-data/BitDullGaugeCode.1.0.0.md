@@ -177,6 +177,8 @@ IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | InitialConditionGaugeID | one |  |
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | FinalConditionGaugeID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | InitialConditionGaugeID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | FinalConditionGaugeID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].InitialConditionGauge | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].FinalConditionGauge | one |  |
 

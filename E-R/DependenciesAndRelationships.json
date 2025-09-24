@@ -3749,6 +3749,143 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
+    ],
+    "superseded_by": "abstract--AbstractTubularComponentBitRecord.1.1.0",
+    "superseded_by_latest": "abstract--AbstractTubularComponentBitRecord.1.1.0"
+  },
+  "abstract--AbstractTubularComponentBitRecord.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractTubularComponentBitRecord",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTubularComponentBitRecord:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "TypeBitID",
+        "targetEntity": "BitType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionInnerID",
+        "targetEntity": "BitDullInnerOuter",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionOuterID",
+        "targetEntity": "BitDullInnerOuter",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionDullID",
+        "targetEntity": "BitDullCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionLocationID",
+        "targetEntity": "BitDullLocationCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionBearingID",
+        "targetEntity": "BitDullBearingCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionGaugeID",
+        "targetEntity": "BitDullGaugeCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionOtherID",
+        "targetEntity": "BitDullCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialConditionReasonID",
+        "targetEntity": "BitReasonPulledCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionInnerID",
+        "targetEntity": "BitDullInnerOuter",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionOuterID",
+        "targetEntity": "BitDullInnerOuter",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionDullID",
+        "targetEntity": "BitDullCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionLocationID",
+        "targetEntity": "BitDullLocationCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionBearingID",
+        "targetEntity": "BitDullBearingCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionGaugeID",
+        "targetEntity": "BitDullGaugeCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionOtherID",
+        "targetEntity": "BitDullCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FinalConditionReasonID",
+        "targetEntity": "BitReasonPulledCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HardAbrasiveFormationID",
+        "targetEntity": "BitFormationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
     ]
   },
   "abstract--AbstractTubularComponentConnection.1.0.0": {
@@ -21809,7 +21946,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.1.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.4.0"
   },
   "master-data--TubularComponent.2.1.0": {
     "dependencies": [
@@ -21914,7 +22051,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.2.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.4.0"
   },
   "master-data--TubularComponent.2.2.0": {
     "dependencies": [
@@ -22047,7 +22184,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.3.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.4.0"
   },
   "master-data--TubularComponent.2.3.0": {
     "dependencies": [
@@ -22183,6 +22320,218 @@
         "cardinality": "*",
         "name": "Connections[]",
         "targetEntity": "AbstractTubularComponentConnection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "master-data--TubularComponent.2.4.0",
+    "superseded_by_latest": "master-data--TubularComponent.2.4.0"
+  },
+  "master-data--TubularComponent.2.4.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractMaster.1.2.0",
+      "AbstractTubularComponentConnection.1.0.0",
+      "AbstractTubularComponentBend.1.0.0",
+      "AbstractTubularComponentBitRecord.1.1.0",
+      "AbstractTubularComponentHoleOpener.1.0.0",
+      "AbstractTubularComponentJar.1.0.0",
+      "AbstractTubularComponentMotor.1.0.0",
+      "AbstractTubularComponentPressureLoss.1.0.0",
+      "AbstractTubularComponentRSS.1.0.0",
+      "AbstractTubularComponentStabiliser.1.0.0"
+    ],
+    "entity_name": "TubularComponent",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--TubularComponent:2.4.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupplierID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "TubularSectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTypeID",
+        "targetEntity": "TubularComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentMaterialTypeID",
+        "targetEntity": "TubularMaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTubingGradeID",
+        "targetEntity": "TubularComponentGrade",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentBoxPinConfigID",
+        "targetEntity": "TubularComponentPinBoxType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTopConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentBottomConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Nozzles[].NozzleTypeID",
+        "targetEntity": "TubularComponentNozzleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Sensors[].SensorTypeID",
+        "targetEntity": "TubularComponentSensorType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Sensors[].ToolClassIDs[]",
+        "targetEntity": "WellLogToolClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Sensors[].ToolCodeIDs[]",
+        "targetEntity": "WellLogToolCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Connections[]",
+        "targetEntity": "AbstractTubularComponentConnection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Bend",
+        "targetEntity": "AbstractTubularComponentBend.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BitRecord",
+        "targetEntity": "AbstractTubularComponentBitRecord.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "HoleOpener",
+        "targetEntity": "AbstractTubularComponentHoleOpener.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Jar",
+        "targetEntity": "AbstractTubularComponentJar.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Motor",
+        "targetEntity": "AbstractTubularComponentMotor.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "MWDTool",
+        "targetEntity": "AbstractTubularComponentJar.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureLoss",
+        "targetEntity": "AbstractTubularComponentPressureLoss.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RotarySteerableSystem",
+        "targetEntity": "AbstractTubularComponentRSS.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Stabiliser",
+        "targetEntity": "AbstractTubularComponentStabiliser.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -69775,7 +70124,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.1.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.4.0"
   },
   "work-product-component--TubularComponent.1.1.0": {
     "dependencies": [
@@ -69893,7 +70242,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.2.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.4.0"
   },
   "work-product-component--TubularComponent.1.2.0": {
     "dependencies": [
@@ -70011,7 +70360,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularComponent.1.3.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.4.0"
   },
   "work-product-component--TubularComponent.1.3.0": {
     "dependencies": [
@@ -70136,7 +70485,7 @@
       }
     ],
     "superseded_by": "master-data--TubularComponent.2.0.0",
-    "superseded_by_latest": "master-data--TubularComponent.2.3.0"
+    "superseded_by_latest": "master-data--TubularComponent.2.4.0"
   },
   "work-product-component--TubularExternalComponent.1.0.0": {
     "dependencies": [

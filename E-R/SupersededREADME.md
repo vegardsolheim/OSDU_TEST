@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 45
+Total number of schemas in this group-type: 46
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -74,6 +74,7 @@ Total number of schemas in this group-type: 45
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md) &mdash; _A geographic object which can be described by a set of points._
 * [AbstractTechnicalAssurance.1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractTechnicalAssurance.1.1.0](abstract/AbstractTechnicalAssurance.1.1.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
+* [AbstractTubularComponentBitRecord.1.0.0](abstract/AbstractTubularComponentBitRecord.1.0.0.md) &mdash; _Tubular Component Bit Record specific properties. Based on WITSML Tubular  Component 'BitRecord' ComplexType._
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
@@ -133,7 +134,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 125
+Total number of schemas in this group-type: 126
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -236,6 +237,7 @@ Total number of schemas in this group-type: 125
 * [TubularComponent.2.0.0](master-data/TubularComponent.2.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularComponent.2.1.0](master-data/TubularComponent.2.1.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularComponent.2.2.0](master-data/TubularComponent.2.2.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularComponent.2.3.0](master-data/TubularComponent.2.3.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [Well.1.0.0](master-data/Well.1.0.0.md) &mdash; _The origin of a set of wellbores._
 * [Well.1.1.0](master-data/Well.1.1.0.md) &mdash; _The origin of a set of wellbores._
 * [Well.1.2.0](master-data/Well.1.2.0.md) &mdash; _The origin of a set of wellbores._

@@ -29,6 +29,13 @@ package "BitDullGaugeCode Referenced-by View" <<rectangle>>
 class "<size:16>BitDullGaugeCode</size>" as BitDullGaugeCode <<reference-data>>
 left to right direction
 class "BitDullGaugeCode" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentBitRecord" <<abstract>> {
+TubularComponent  →  BitRecord.FinalConditionGaugeID
+TubularComponent  →  BitRecord.InitialConditionGaugeID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "WellOperationsReport" <<work-product-component>> {
@@ -36,6 +43,7 @@ BitRecord[].FinalConditionGauge
 BitRecord[].InitialConditionGauge
 }
 }
+"Abstract" -->  "BitDullGaugeCode"
 "WorkProductComponent" -->  "BitDullGaugeCode"
 abstract "AbstractCommonResources" <<Abstraction>>
 "BitDullGaugeCode" -right-|>  "AbstractCommonResources"

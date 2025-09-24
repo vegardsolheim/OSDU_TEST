@@ -170,6 +170,10 @@ IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types.
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | InitialConditionOuterID | one |  |
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | FinalConditionInnerID | one |  |
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | FinalConditionOuterID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | InitialConditionInnerID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | InitialConditionOuterID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | FinalConditionInnerID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | FinalConditionOuterID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

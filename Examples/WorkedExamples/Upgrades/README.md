@@ -294,6 +294,14 @@ Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, wh
             ]
           }
         ],
+        "osdu:wks:master-data--TubularComponent:2.4.0": [
+          {
+            "Path": "data.BitRecord.TypeBitID",
+            "SearchModeIDs": [
+              "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            ]
+          }
+        ],
         "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
           {
             "Path": "data.BitRecord[].TypeBit",

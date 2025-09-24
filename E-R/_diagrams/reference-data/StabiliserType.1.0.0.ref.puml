@@ -29,6 +29,13 @@ package "StabiliserType Referenced-by View" <<rectangle>>
 class "<size:16>StabiliserType</size>" as StabiliserType <<reference-data>>
 left to right direction
 class "StabiliserType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentStabiliser" <<abstract>> {
+TubularComponent  →  Stabiliser.StabiliserTypeID
+}
+}
+"Abstract" -->  "StabiliserType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "StabiliserType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

@@ -2482,6 +2482,20 @@ Detailed report of changes _after_ [2025-08-01](./_ChangeReports/ChangeReport-20
         1. **Deprecated** ``IsOrginal`` replaced with `IsEstimated`
         2. Updated ``BuildRate`` alias to `RateBuild`
         3. Minor changes to WITSML property attributions v2.0 --> v2.1  
+    2. **TubularComponent** upgraded from [TubularComponent.2.3.0](../E-R/master-data/TubularComponent.2.3.0.md) to [TubularComponent.2.4.0](../E-R/master-data/TubularComponent.2.4.0.md)
+       1. Adding the following **NEW** properties with relationships to the abstract fragments: 
+          1. `Bend` - AbstractTubularComponentBend
+          2. `BitRecord` - AbstractTubularComponentBitRecord
+          3. `HoleOpener` -AbstractTubularComponentHoleOpener
+          4. `Jar` - AbstractTubularComponentJar
+          5. `Motor` - AbstractTubularComponentMotor
+          6. `MWDTool` - AbstractTubularComponentJar
+          7. `PressureLoss` - AbstractTubularComponentPressureLoss
+          8. `RotarySteerableSystem` - AbstractTubularComponentRSS
+          9. `Stabiliser`- AbstractTubularComponentStabiliser
+       2. Upgraded [AbstractTubularComponentBitRecord.1.0.0](../E-R/abstract/AbstractTubularComponentBitRecord.1.0.0.md) to [AbstractTubularComponentBitRecord.1.1.0](../E-R/abstract/AbstractTubularComponentBitRecord.1.1.0.md) to repair incorrect Unit Quantities for the following properties:
+          1. `BitRecord.Cost` changed to `OUM:cost`
+          2. `BitRecord.HoursOnBit` changed to `UOM:time`
 3. **Generic**
    1. Updates to [DocumentTaxonmy](./reference-data/DocumentTaxonomy.1.0.0.md) reference values, including:
       1.  Addition of various document types identified in the Form and Manner guidance of the UK North Sea Transition Authority, used to classify documents; and reported to the UK's oil and gas regulator.
