@@ -2877,11 +2877,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:master-data--TubularComponent:2\".",
         "Code": "osdu:wks:master-data--TubularComponent:2",
         "MinimumKindVersion": "osdu:wks:master-data--TubularComponent:2.0.0",
-        "PreferredKindVersion": "osdu:wks:master-data--TubularComponent:2.3.0",
-        "MaximumKindVersion": "osdu:wks:master-data--TubularComponent:2.3.0",
+        "PreferredKindVersion": "osdu:wks:master-data--TubularComponent:2.4.0",
+        "MaximumKindVersion": "osdu:wks:master-data--TubularComponent:2.4.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 9a7b37f1.",
-        "CommitDate": "2025-04-10T15:10:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 586cf597.",
+        "CommitDate": "2025-09-18T20:04:55+00:00"
       }
     },
     {

@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 825-addition-of-new-documenttaxonomy-values</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 831-tubularcomponent-abstract-schema-association-broken</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-08-01T14:28:38+08:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|f8a4725ddbdf2143d7413cf1c95fbe315e5c1697|_To be updated manually when publishing to the community repository._|
@@ -125,6 +125,7 @@
 |&rarr; [`osdu:wks:AbstractTrigger:1.0.0`](../abstract/AbstractTrigger.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTubularComponentBend:1.0.0`](../abstract/AbstractTubularComponentBend.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTubularComponentBitRecord:1.0.0`](../abstract/AbstractTubularComponentBitRecord.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:AbstractTubularComponentBitRecord:1.1.0`](../abstract/AbstractTubularComponentBitRecord.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractTubularComponentConnection:1.0.0`](../abstract/AbstractTubularComponentConnection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTubularComponentHoleOpener:1.0.0`](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTubularComponentJar:1.0.0`](../abstract/AbstractTubularComponentJar.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -401,6 +402,7 @@
 |&rarr; [`osdu:wks:master-data--TubularComponent:2.1.0`](../master-data/TubularComponent.2.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--TubularComponent:2.2.0`](../master-data/TubularComponent.2.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--TubularComponent:2.3.0`](../master-data/TubularComponent.2.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--TubularComponent:2.4.0`](../master-data/TubularComponent.2.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--TubularExternalComponent:2.0.0`](../master-data/TubularExternalComponent.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--TubularUmbilical:2.0.0`](../master-data/TubularUmbilical.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--UserProfile:1.0.0`](../master-data/UserProfile.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1374,3 +1376,11 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+
+# Summary of New Schemas
+**Number of new Schemas: 2**
+
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:AbstractTubularComponentBitRecord:1.1.0`](../abstract/AbstractTubularComponentBitRecord.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--TubularComponent:2.4.0`](../master-data/TubularComponent.2.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

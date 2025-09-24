@@ -3362,8 +3362,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Tubular-Component"></a>
 * **Tubular Component**
   * **Tubular Component**<br>
-    (OSDU entity type **TubularComponent** in group-type master-data) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
-      &rarr; _OSDU types/schemas:_ [master-data--TubularComponent](../../E-R/master-data/TubularComponent.2.3.0.md)
+    (OSDU entity type **TubularComponent** in group-type master-data) Description: _Well Tubular data contains information on the tubular assemblies installed into the well, wellbore, or wellbore completion (as appropriate). Tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well e.g. a drillstring, which is then pulled back out._<br>
+      &rarr; _OSDU types/schemas:_ [master-data--TubularComponent](../../E-R/master-data/TubularComponent.2.4.0.md)
   * **Tubular Component**<br>
     (OSDU entity type **TubularComponent** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
       &rarr; _OSDU types/schemas:_ [work-product-component--TubularComponent](../../E-R/work-product-component/TubularComponent.1.3.0.md)

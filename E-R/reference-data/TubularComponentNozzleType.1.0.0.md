@@ -162,6 +162,7 @@ Type of Nozzle installed in TubularComponent
 |-----|-----|-----|-----|-----|
 | Referred to by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | Nozzles[].NozzleTypeID | one |  |
 | Referred to by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | Nozzles[].NozzleTypeID | one |  |
+| Referred to by | [TubularComponent.2.4.0](../master-data/TubularComponent.2.4.0.md) | Nozzles[].NozzleTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

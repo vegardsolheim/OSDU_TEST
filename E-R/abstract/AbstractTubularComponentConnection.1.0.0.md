@@ -71,6 +71,7 @@ Tubular Connection specific properties. Based on WITSML Tubular  Component 'Conn
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | Connections[] | many (as array) |  |
+| Included by | [TubularComponent.2.4.0](../master-data/TubularComponent.2.4.0.md) | Connections[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

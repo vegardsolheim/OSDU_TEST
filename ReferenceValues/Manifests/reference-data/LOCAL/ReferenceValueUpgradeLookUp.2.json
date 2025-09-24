@@ -517,6 +517,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
+            {
+              "Path": "data.BitRecord.TypeBitID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
             {
               "Path": "data.BitRecord[].TypeBit",
@@ -534,8 +542,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -1015,8 +1023,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 09d37c85.",
-        "CommitDate": "2025-09-04T14:25:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -3442,6 +3450,14 @@
             }
           ],
           "osdu:wks:master-data--TubularComponent:2.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -5954,8 +5970,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -7475,6 +7491,14 @@
             }
           ],
           "osdu:wks:master-data--TubularComponent:2.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -9995,8 +10019,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -11261,6 +11285,14 @@
             }
           ],
           "osdu:wks:master-data--TubularComponent:2.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -13773,8 +13805,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -15271,6 +15303,14 @@
             }
           ],
           "osdu:wks:master-data--TubularComponent:2.3.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -19675,8 +19715,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -21701,6 +21741,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--TubularExternalComponent:2.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -29286,8 +29334,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -31036,6 +31084,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--TubularExternalComponent:2.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -38621,8 +38677,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -40362,6 +40418,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--TubularExternalComponent:2.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -47947,8 +48011,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -49299,8 +49363,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 09d37c85.",
-        "CommitDate": "2025-09-04T14:25:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -49983,6 +50047,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
+            {
+              "Path": "data.TubularComponentTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--TubularComponent:1.0.0": [
             {
               "Path": "data.TubularComponentTypeID",
@@ -50016,8 +50088,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2a87e520.",
-        "CommitDate": "2025-04-09T12:06:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {
@@ -50103,6 +50175,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--TubularComponent:2.4.0": [
+            {
+              "Path": "data.SectionTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--TubularComponentType:1.1.0": [
             {
               "Path": "data.SectionTypeID",
@@ -50120,8 +50200,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2a87e520.",
-        "CommitDate": "2025-04-09T12:06:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7180a843.",
+        "CommitDate": "2025-09-18T12:45:17+00:00"
       }
     },
     {

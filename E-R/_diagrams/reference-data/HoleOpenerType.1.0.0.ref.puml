@@ -29,6 +29,13 @@ package "HoleOpenerType Referenced-by View" <<rectangle>>
 class "<size:16>HoleOpenerType</size>" as HoleOpenerType <<reference-data>>
 left to right direction
 class "HoleOpenerType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentHoleOpener" <<abstract>> {
+TubularComponent  →  HoleOpener.HoleOpenerTypeID
+}
+}
+"Abstract" -->  "HoleOpenerType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "HoleOpenerType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

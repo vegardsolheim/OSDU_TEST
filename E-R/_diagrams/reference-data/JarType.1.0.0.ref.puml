@@ -29,6 +29,14 @@ package "JarType Referenced-by View" <<rectangle>>
 class "<size:16>JarType</size>" as JarType <<reference-data>>
 left to right direction
 class "JarType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentJar" <<abstract>> {
+TubularComponent  →  Jar.JarTypeID
+TubularComponent  →  MWDTool.JarTypeID
+}
+}
+"Abstract" -->  "JarType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "JarType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

@@ -2237,6 +2237,19 @@
     "data.Sensors[]": "nested",
     "data.Connections[]": "nested"
   },
+  "osdu:wks:master-data--TubularComponent:2.4.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Nozzles[]": "nested",
+    "data.Sensors[]": "nested",
+    "data.Connections[]": "nested",
+    "data.Motor.PressureLossCurve[]": "object",
+    "data.RotarySteerableSystem.PressureLossCurve[]": "object"
+  },
   "osdu:wks:master-data--TubularExternalComponent:2.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",

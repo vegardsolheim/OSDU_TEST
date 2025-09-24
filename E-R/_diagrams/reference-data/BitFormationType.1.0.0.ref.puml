@@ -29,6 +29,13 @@ package "BitFormationType Referenced-by View" <<rectangle>>
 class "<size:16>BitFormationType</size>" as BitFormationType <<reference-data>>
 left to right direction
 class "BitFormationType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentBitRecord" <<abstract>> {
+TubularComponent  →  BitRecord.HardAbrasiveFormationID
+}
+}
+"Abstract" -->  "BitFormationType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "BitFormationType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
