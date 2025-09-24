@@ -2880,8 +2880,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--TubularComponent:2.4.0",
         "MaximumKindVersion": "osdu:wks:master-data--TubularComponent:2.4.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 586cf597.",
-        "CommitDate": "2025-09-18T20:04:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 648cc4fb.",
+        "CommitDate": "2025-09-24T15:40:53+00:00"
       }
     },
     {
