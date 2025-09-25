@@ -1708,8 +1708,8 @@
         "Description": "Catch-all category for Geophysics discipline",
         "Code": "GEOPHYSICS.GeophysicalGeneral",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -2352,8 +2352,8 @@
         "Description": "Catch-all category for Petrophysics discipline",
         "Code": "PETROPHYSICS.PetrophysicalGeneral",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -3693,8 +3693,8 @@
         "Description": "DEPRECATED: Please use Code=\"MULTIDISCIPLINARY.WellFunctionalSpecification\" with Name=\"MULTIDISCIPLINARY.WellFunctionalSpecification\" instead. Specification detailing the technical reasons behind the construction of a well, and the purpose of that well in relation to Field Development. For example might contain reasons behind why a well is a water injector or a oil producer",
         "Code": "WELL_ENGINEERING.WellFunctionalSpecifications",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4041,8 +4041,8 @@
         "Description": "A graphical representation of seismic data along a seismic line. May be time or depth-based.",
         "Code": "GEOPHYSICS.SeismicSection",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4070,8 +4070,8 @@
         "Description": "A listing of the tapes that comprise a geophysical survey",
         "Code": "GEOPHYSICS.TapeInventory",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4099,8 +4099,8 @@
         "Description": "A record of the parameters and performance of the energy source used during seismic data acquisition",
         "Code": "GEOPHYSICS.SeismicSourceLog",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4128,8 +4128,8 @@
         "Description": "A detailed record of positioning data collected during seismic surveys. It documents the precise geographic coordinates of all source points, receiver locations, and (for marine surveys) vessel positions throughout the seismic acquisition process.",
         "Code": "GEOPHYSICS.SeismicNavigationLog",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4157,8 +4157,8 @@
         "Description": "A report detailing seismic line chaining operations for a landward seismic survey - the process of setting out markers for geophone positions along a seismic line, and then recording their positions, along with any relevant terrain features (slopes, river crossings, etc.).",
         "Code": "GEOPHYSICS.SeismicChainingReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4186,8 +4186,8 @@
         "Description": "Documents the actual mobilisation and siting of the drilling rig.",
         "Code": "GEOMATICS.RigPositioningReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4215,8 +4215,8 @@
         "Description": "Vendor or Operator generated Directional Survey report. May be planned, interim or final.",
         "Code": "WELL_ENGINEERING.DirectionalSurveyReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4244,8 +4244,8 @@
         "Description": "Details of casing operations during drilling. See also: `WELL_ENGINEERING.CementingReport`",
         "Code": "WELL_ENGINEERING.CasingReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4273,8 +4273,8 @@
         "Description": "Details of cementing operations during drilling. See also: `WELL_ENGINEERING.CasingReport`",
         "Code": "WELL_ENGINEERING.CementingReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4302,8 +4302,8 @@
         "Description": "Reports and certificates issued by the independent Well Examiner.",
         "Code": "WELL_ENGINEERING.WellExaminerReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4331,8 +4331,8 @@
         "Description": "Reports on perforating and perforated or re-perforated intervals.",
         "Code": "WELL_ENGINEERING.PerforationReport",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4360,8 +4360,8 @@
         "Description": "Well log images generated during well abandonment operations",
         "Code": "WELL_ENGINEERING.AbandonmentLog",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4389,8 +4389,8 @@
         "Description": "Seabed clearance reports and certificates, issued once the wellhead is removed and the well site has been trawl swept.",
         "Code": "WELL_ENGINEERING.SeabedClearanceCertificate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4418,8 +4418,8 @@
         "Description": "Authority for expenditure associated with, for example, drilling a well bore, shooting  a geophysical survey, or any other activity for which such authority is required. May include partner consents.",
         "Code": "GENERIC.AuthorityForExpenditure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     },
     {
@@ -4447,8 +4447,8 @@
         "Description": "Specification detailing the technical reasons behind the construction of a well, and the purpose of that well in relation to Field Development. For example might contain reasons behind why a well is a water injector or a oil producer",
         "Code": "MULTIDISCIPLINARY.WellFunctionalSpecification",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c4bc1313.",
-        "CommitDate": "2025-09-04T13:57:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.",
+        "CommitDate": "2025-09-09T12:15:49+00:00"
       }
     }
   ]
