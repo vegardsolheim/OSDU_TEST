@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : M25.8-working</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2025-08-01T14:28:38+08:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
-|Commit SHA|f8a4725ddbdf2143d7413cf1c95fbe315e5c1697|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2025-08-01T14:28:38+08:00|2025-09-25T13:46:27+00:00|
+|Last changed by|Chris Hough|Chris Hough|
+|Commit SHA|f8a4725ddbdf2143d7413cf1c95fbe315e5c1697|bdf6f1896dff63863099e9c160178eb24ca24793|
 
 
 # `abstract` Schemas
