@@ -2470,20 +2470,20 @@ Detailed report of changes _after_ [2025-06-09](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2025-08-01](./_ChangeReports/ChangeReport-2025-08-01.md).
 
 1. **Catalogs**
-    1. Correction of anti-meridian wrapping GeoJSON MultiPolygons, specifically for 
+    1. Correction of anti-meridian wrapping GeoJSON MultiPolygons, specifically for
        1. [CoordinateReferenceSystem](../Guides/MigrationGuides/M25.8/reference-data--CoordinateReferenceSystem.1.1.0.md), and
        2. [CoordinateTransformation](../Guides/MigrationGuides/M25.8/reference-data--CoordinateTransformation.1.1.0.md), as well as
        3. the merged and dependency-sorted ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json.
-    2. The catalog content for CoordinateReferenceSystem and CoordinateTransformation has been refreshed based on 
-       IOGP 12.022, August 29, 2025 (version 392). As per IOGP rules, this affects only decorative elements, with no 
+    2. The catalog content for CoordinateReferenceSystem and CoordinateTransformation has been refreshed based on
+       IOGP 12.022, August 29, 2025 (version 392). As per IOGP rules, this affects only decorative elements, with no
        behavioural changes.
 2. **Well**
     1. **TrajectoryStationProperties** reference value updates:
         1. **Deprecated** ``IsOrginal`` replaced with `IsEstimated`
         2. Updated ``BuildRate`` alias to `RateBuild`
-        3. Minor changes to WITSML property attributions v2.0 --> v2.1  
+        3. Minor changes to WITSML property attributions v2.0 --> v2.1
     2. **TubularComponent** upgraded from [TubularComponent.2.3.0](../E-R/master-data/TubularComponent.2.3.0.md) to [TubularComponent.2.4.0](../E-R/master-data/TubularComponent.2.4.0.md)
-       1. Adding the following **NEW** properties with relationships to the abstract fragments: 
+       1. Adding the following **NEW** properties with relationships to the abstract fragments:
           1. `Bend` - AbstractTubularComponentBend
           2. `BitRecord` - AbstractTubularComponentBitRecord
           3. `HoleOpener` -AbstractTubularComponentHoleOpener
@@ -2497,8 +2497,13 @@ Detailed report of changes _after_ [2025-08-01](./_ChangeReports/ChangeReport-20
           1. `BitRecord.Cost` changed to `OUM:cost`
           2. `BitRecord.HoursOnBit` changed to `UOM:time`
 3. **Generic**
-   1. Updates to [DocumentTaxonmy](./reference-data/DocumentTaxonomy.1.0.0.md) reference values, including:
+   1. Updates to [DocumentTaxonomy](./reference-data/DocumentTaxonomy.1.0.0.md) reference values, including:
       1.  Addition of various document types identified in the Form and Manner guidance of the UK North Sea Transition Authority, used to classify documents; and reported to the UK's oil and gas regulator.
-         1. Addition of Seismic Chaining Report, a document type used in onshore seismic surveys, especially in Canada 
+         1. Addition of Seismic Chaining Report, a document type used in onshore seismic surveys, especially in Canada
          2. **Deprecated** `WELL_ENGINEERING.WellFunctionalSpecifications` superseded by `MULTIDISCPLINARY.WellFunctionalSpecifications`
          3. Minor fixes to the descriptions of GEOPHYSICS.GeophysicalGeneral and PETROPHYSICS.PetrophysicalGeneral
+
+
+# Milestone M26.0 Tag v0.29.0
+
+Detailed report of changes _after_ [2025-09-29](./_ChangeReports/ChangeReport-2025-09-29.md).
