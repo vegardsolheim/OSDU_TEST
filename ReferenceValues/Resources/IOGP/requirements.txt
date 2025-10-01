@@ -2,7 +2,7 @@ openpyxl
 python-dateutil
 requests
 pytz
-pyproj==3.6
+pyproj>=3.6.1
 pandas
 Pyarrow
 colorlog

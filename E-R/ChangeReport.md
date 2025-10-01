@@ -2507,3 +2507,12 @@ Detailed report of changes _after_ [2025-08-01](./_ChangeReports/ChangeReport-20
 # Milestone M26.0 Tag v0.29.0
 
 Detailed report of changes _after_ [2025-09-29](./_ChangeReports/ChangeReport-2025-09-29.md).
+
+1. **Geomatics Integration**
+   1. **EPSGManifestGenerator Improvements**
+         1. Performance Enhancement: Implemented caching for dynamically generated ESRI WKT, significantly reducing processing time. Cache stored in `.http_cache/EsriWktCache` directory.
+         2. Molodensky-Badekas Transformation: Added automatic compression of 10-parameter Molodensky-Badekas transformations to 7-parameter Helmert transformations (default behavior). Users can preserve original 10-parameter definitions using the `-doNotReduceBadekas` flag.
+         3. WKT Generation Improvements: Rewrote `EsriWktDynamicGenerator` class to use OGC WKT2 instead of WKT1, providing more robust unit handling and improved error handling for missing grid files.
+         4. Configuration Enhancements: Added support for environment variables via `.env` files for easier configuration of DATA_OWNERS_GROUP, LEGAL_TAG, and other deployment parameters.
+         5. Bug Fixes: Fixed schema reference (UnitOfMeasure.1.json), replaced deprecated datetime methods, corrected geocentric CRS warnings, and improved manifest file naming conventions.
+         6. Dependencies: Updated Pyproj version constraints to allow versions 3.6.1 and newer.
