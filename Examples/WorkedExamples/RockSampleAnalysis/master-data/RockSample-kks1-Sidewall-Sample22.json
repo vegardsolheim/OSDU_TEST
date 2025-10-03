@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--RockSample:KKS1-Sidewall-Sample22",
-  "kind": "osdu:wks:master-data--RockSample:1.1.0",
+  "kind": "osdu:wks:master-data--RockSample:1.1.1",
   "meta": [
     {
       "kind": "Unit",

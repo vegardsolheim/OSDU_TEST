@@ -618,7 +618,19 @@
     "LastCommitDate": "2024-09-27T17:20:23+00:00"
   },
   {
-    "kind": "reference-data--ConventionalCoreType:1.0.1",
+    "kind": "reference-data--ConventionalCoreCatcherType:1.0.0",
+    "Key": "ConventionalCoreCatcherType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ConventionalCoreCatcherType.1.json",
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
+  },
+  {
+    "kind": "reference-data--ConventionalCoreInnerSleeveMaterial:1.0.0",
+    "Key": "ConventionalCoreInnerSleeveMaterial.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ConventionalCoreInnerSleeveMaterial.1.json",
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
+  },
+  {
+    "kind": "reference-data--ConventionalCoreType:1.0.2",
     "Key": "ConventionalCoreType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.json",
     "LastCommitDate": "2023-11-09T16:10:44+00:00"
@@ -921,7 +933,7 @@
     "kind": "reference-data--FacilityType:1.0.0",
     "Key": "FacilityType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FacilityType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-09-25T17:08:55+00:00"
   },
   {
     "kind": "reference-data--FaultThrowType:1.0.0",
@@ -1443,7 +1455,7 @@
     "kind": "reference-data--MudBaseType:1.0.0",
     "Key": "MudBaseType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudBaseType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
   },
   {
     "kind": "reference-data--MudClass:1.0.0",
@@ -2046,10 +2058,10 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--RockSampleType:1.0.0",
+    "kind": "reference-data--RockSampleType:1.0.1",
     "Key": "RockSampleType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/RockSampleType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
   },
   {
     "kind": "reference-data--RotarySteerableDeflectionMethod:1.0.0",
@@ -2070,10 +2082,16 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--SampleAcquisitionToolFamily:1.0.0",
+    "Key": "SampleAcquisitionToolFamily.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAcquisitionToolFamily.1.json",
+    "LastCommitDate": "2025-09-22T22:15:29+00:00"
+  },
+  {
     "kind": "reference-data--SampleAcquisitionType:1.0.0",
     "Key": "SampleAcquisitionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAcquisitionType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisFamily:1.0.0",
@@ -2181,7 +2199,7 @@
     "kind": "reference-data--SampleOriginType:1.0.0",
     "Key": "SampleOriginType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleOriginType.1.json",
-    "LastCommitDate": "2025-01-09T12:46:36+00:00"
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
   },
   {
     "kind": "reference-data--SamplePreparationMethod:1.0.0",
@@ -2193,7 +2211,7 @@
     "kind": "reference-data--SamplePreparationType:1.0.0",
     "Key": "SamplePreparationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
   },
   {
     "kind": "reference-data--SampleStressLoadingMethod:1.0.0",
@@ -2208,16 +2226,22 @@
     "LastCommitDate": "2025-02-09T17:44:00+00:00"
   },
   {
+    "kind": "reference-data--SampleSubstanceFamily:1.0.0",
+    "Key": "SampleSubstanceFamily.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleSubstanceFamily.1.json",
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
+  },
+  {
     "kind": "reference-data--SampleTestCondition:1.0.0",
     "Key": "SampleTestCondition.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleTestCondition.1.json",
     "LastCommitDate": "2025-02-10T17:57:39+00:00"
   },
   {
-    "kind": "reference-data--SampleType:1.0.0",
+    "kind": "reference-data--SampleType:1.1.0",
     "Key": "SampleType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-09-25T21:12:31+00:00"
   },
   {
     "kind": "reference-data--SamplesAnalysisCategoryTag:1.0.0",
@@ -2289,13 +2313,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-09-24T15:40:53+00:00"
+    "LastCommitDate": "2025-09-26T13:45:36+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-09-24T15:40:53+00:00"
+    "LastCommitDate": "2025-09-26T13:45:36+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2442,16 +2466,16 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--SidewallCoreType:1.0.1",
+    "kind": "reference-data--SidewallCoreType:1.0.2",
     "Key": "SidewallCoreType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.json",
     "LastCommitDate": "2023-12-16T06:25:43+00:00"
   },
   {
-    "kind": "reference-data--SiteType:1.0.0",
+    "kind": "reference-data--SiteType:1.0.1",
     "Key": "SiteType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SiteType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-09-22T18:58:50+00:00"
   },
   {
     "kind": "reference-data--SoilGasAnalysisType:1.0.0",
@@ -3183,6 +3207,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-09-24T15:40:53+00:00"
+    "LastCommitDate": "2025-09-26T13:45:36+00:00"
   }
 ]

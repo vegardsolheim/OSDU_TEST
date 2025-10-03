@@ -1,5 +1,9 @@
 {
   "{{NAMESPACE}}:reference-data--SampleOriginType:Recombined:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleOriginType:Combined:"
+  },
+  "{{NAMESPACE}}:reference-data--SampleOriginType:Slick:": {
+    "MigrateToKind": "osdu:wks:reference-data--SiteType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SiteType:Slick:"
   }
 }

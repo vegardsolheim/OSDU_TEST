@@ -182,8 +182,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |  |
 | Included by | [ControlManifoldType.1.0.0](../reference-data/ControlManifoldType.1.0.0.md) | allOf | one |  |
+| Included by | [ConventionalCoreCatcherType.1.0.0](../reference-data/ConventionalCoreCatcherType.1.0.0.md) | allOf | one |  |
+| Included by | [ConventionalCoreInnerSleeveMaterial.1.0.0](../reference-data/ConventionalCoreInnerSleeveMaterial.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.0](../reference-data/ConventionalCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.1](../reference-data/ConventionalCoreType.1.0.1.md) | allOf | one |  |
+| Included by | [ConventionalCoreType.1.0.2](../reference-data/ConventionalCoreType.1.0.2.md) | allOf | one | Deprecated |
 | Included by | [ConveyanceMethod.1.0.0](../reference-data/ConveyanceMethod.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.1.0](../reference-data/CoordinateReferenceSystem.1.1.0.md) | allOf | one |  |
@@ -484,7 +487,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [RockImageType.1.0.0](../reference-data/RockImageType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
+| Included by | [RockSampleType.1.0.1](../reference-data/RockSampleType.1.0.1.md) | allOf | one | Deprecated |
 | Included by | [RotarySteerableDeflectionMethod.1.0.0](../reference-data/RotarySteerableDeflectionMethod.1.0.0.md) | allOf | one |  |
+| Included by | [SampleAcquisitionToolFamily.1.0.0](../reference-data/SampleAcquisitionToolFamily.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAcquisitionType.1.0.0](../reference-data/SampleAcquisitionType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAnalysisFamily.1.0.0](../reference-data/SampleAnalysisFamily.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAnalysisSubFamily.1.0.0](../reference-data/SampleAnalysisSubFamily.1.0.0.md) | allOf | one |  |
@@ -510,8 +515,10 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SamplesAnalysisCategoryTag.1.0.0](../reference-data/SamplesAnalysisCategoryTag.1.0.0.md) | allOf | one |  |
 | Included by | [SampleStressLoadingMethod.1.0.0](../reference-data/SampleStressLoadingMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SampleStressLoadingStage.1.0.0](../reference-data/SampleStressLoadingStage.1.0.0.md) | allOf | one |  |
+| Included by | [SampleSubstanceFamily.1.0.0](../reference-data/SampleSubstanceFamily.1.0.0.md) | allOf | one |  |
 | Included by | [SampleTestCondition.1.0.0](../reference-data/SampleTestCondition.1.0.0.md) | allOf | one |  |
 | Included by | [SampleType.1.0.0](../reference-data/SampleType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleType.1.1.0](../reference-data/SampleType.1.1.0.md) | allOf | one |  |
 | Included by | [SamplingPointType.1.0.0](../reference-data/SamplingPointType.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteGeometry.1.0.0](../reference-data/SatelliteGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteMission.1.0.0](../reference-data/SatelliteMission.1.0.0.md) | allOf | one |  |
@@ -564,7 +571,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SequenceStratigraphySurfaceType.1.0.0](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.0](../reference-data/SidewallCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.1](../reference-data/SidewallCoreType.1.0.1.md) | allOf | one |  |
+| Included by | [SidewallCoreType.1.0.2](../reference-data/SidewallCoreType.1.0.2.md) | allOf | one | Deprecated |
 | Included by | [SiteType.1.0.0](../reference-data/SiteType.1.0.0.md) | allOf | one |  |
+| Included by | [SiteType.1.0.1](../reference-data/SiteType.1.0.1.md) | allOf | one |  |
 | Included by | [SoilGasAnalysisType.1.0.0](../reference-data/SoilGasAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [SoilGasApplication.1.0.0](../reference-data/SoilGasApplication.1.0.0.md) | allOf | one |  |
 | Included by | [SoilGasSamplingMethod.1.0.0](../reference-data/SoilGasSamplingMethod.1.0.0.md) | allOf | one |  |

@@ -12,6 +12,8 @@ The base fluid type of the Mud/Drilling Fluid in well at time of the Formation I
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MudBaseType.1.xlsx](../../ReferenceValues/Published/MudBaseType.1.xlsx)
+* **Migration Guide (M26.0)** [`osdu:wks:reference-data--MudBaseType:1.0.0`](../../Guides/MigrationGuides/M26.0/reference-data--MudBaseType.1.0.0.md)
+* **Migration Guide (M25.8)** [`osdu:wks:reference-data--MudBaseType:1.0.0`](../../Guides/MigrationGuides/M25.8/reference-data--MudBaseType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-MudBaseType.1.0.0.xlsx](../../Proposals/reference-data/schema-MudBaseType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema MudBaseType.1.0.0.json](../../Authoring/reference-data/MudBaseType.1.0.0.json)
 * Link to &rarr; [Generated Schema MudBaseType.1.0.0.json](../../Generated/reference-data/MudBaseType.1.0.0.json)
@@ -142,16 +144,17 @@ The base fluid type of the Mud/Drilling Fluid in well at time of the Formation I
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [MudBaseType](../../ReferenceValues/Manifests/reference-data/OPEN/MudBaseType.1.json).
 * Link to the reference value workbook for &rarr; [MudBaseType.1.xlsx](../../ReferenceValues/Published/MudBaseType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--MudBaseType:`|Code|Name|NameAlias|Description|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Brine|Brine|Brine|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Brine"<br>&nbsp;&nbsp;}<br>]|-|Shell|Shell|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Oil|Oil|Oil|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Oil"<br>&nbsp;&nbsp;}<br>]|-|Shell|Shell|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Synthetic|Synthetic|Synthetic|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Synthetic"<br>&nbsp;&nbsp;}<br>]|-|Shell|Shell|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Water|Water|Water|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Water"<br>&nbsp;&nbsp;}<br>]|-|Shell|Shell|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|`id` with prefix `namespace:reference-data--MudBaseType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Air|Air|Air|-|A wellbore fluid consisting of compressed air or other gases (e.g., nitrogen) used in air drilling, mainly for drilling in stable, hard formations to enhance speed and minimize fluid loss.|Air|OSDU|evergreen|Add because it is relevant to sample analysis - &quot;Air core&quot; or &quot;drilled with air&quot;|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.|2025-09-22T18:58:50+00:00|
+|Brine|Brine|Brine|-|A wellbore mud base type consisting of highly concentrated saltwater, commonly used to control formation pressure, stabilize shales, and prevent hydration during drilling.|Brine|OSDU|evergreen|Remove redundant alias; Add description  Add &quot;revision&quot; of &quot;evergreen&quot;|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.|2025-09-22T18:58:50+00:00|
+|Oil|Oil|Oil|-|A wellbore mud base type consisting of highly concentrated saltwater, commonly used to control formation pressure, stabilize shales, and prevent hydration during drilling.|Oil|OSDU|evergreen|Remove redundant alias; Add description  Add &quot;revision&quot; of &quot;evergreen&quot;|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.|2025-09-22T18:58:50+00:00|
+|Synthetic|Synthetic|Synthetic|-|A wellbore mud base type made from synthetic hydrocarbons (e.g., esters, olefins) engineered to combine the benefits of oil-based mud with reduced environmental impact.|Synthetic|OSDU|evergreen|Remove redundant alias; Add description  Add &quot;revision&quot; of &quot;evergreen&quot;|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.|2025-09-22T18:58:50+00:00|
+|Water|Water|Water|-|A wellbore mud base type that uses fresh or treated water as the continuous phase, typically inexpensive and used for drilling in non-reactive formations.|Water|OSDU|evergreen|Remove redundant alias; Add description  Add &quot;revision&quot; of &quot;evergreen&quot;|Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.|2025-09-22T18:58:50+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -170,6 +173,7 @@ The base fluid type of the Mud/Drilling Fluid in well at time of the Formation I
 | Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | MudBaseType | one |  |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.MudBaseTypeID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.MudBaseTypeID | one |  |
+| Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.MudBaseTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

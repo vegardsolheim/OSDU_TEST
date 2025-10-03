@@ -10,6 +10,9 @@ A location of interest classified by a site type, for example an outcrop, where 
 * Schema status: DEVELOPMENT
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--GenericSite:1.1.1`](GenericSite.1.1.1.md)
+* **Migration Guide (M26.0)** [`osdu:wks:master-data--GenericSite:1.1.0` &rarr; `osdu:wks:master-data--GenericSite:1.1.1`](../../Guides/MigrationGuides/M26.0/master-data--GenericSite.1.1.0.md)
+* **Migration Guide (M25.8)** [`osdu:wks:master-data--GenericSite:1.1.0` &rarr; `osdu:wks:master-data--GenericSite:1.1.1`](../../Guides/MigrationGuides/M25.8/master-data--GenericSite.1.1.0.md)
 * **Migration Guide (M24.2)** [`osdu:wks:master-data--GenericSite:1.0.0` &rarr; `osdu:wks:master-data--GenericSite:1.1.0`](../../Guides/MigrationGuides/M24.2/master-data--GenericSite.1.0.0.md)
 * Link to &rarr; Proposal workbook [GenericSite.1.1.0.xlsx](../../Proposals/master-data/GenericSite.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericSite.1.1.0.json](../../Authoring/master-data/GenericSite.1.1.0.json)
@@ -188,7 +191,7 @@ A location of interest classified by a site type, for example an outcrop, where 
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of this generic site.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SiteTypeID<br> &rarr; [SiteType](../reference-data/SiteType.1.0.0.md)| |string|optional|Site Type ID|The classification of the site.|<code>^[\w\-\.]+:reference-data\-\-SiteType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SiteType](../reference-data/SiteType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SiteTypeID<br> &rarr; [SiteType](../reference-data/SiteType.1.0.1.md)| |string|optional|Site Type ID|The classification of the site.|<code>^[\w\-\.]+:reference-data\-\-SiteType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SiteType](../reference-data/SiteType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_An array of remarks. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -222,6 +225,7 @@ A location of interest classified by a site type, for example an outcrop, where 
 |-----|-----|-----|-----|-----|
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
+| Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

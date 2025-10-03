@@ -35,6 +35,7 @@ class "SamplesAnalysesReport" <<work-product-component>> {
 SampleAnalysisTypeIDs[]
 }
 class "SamplesAnalysis" <<work-product-component>> {
+SampleAnalysisTypeID
 SampleAnalysisTypeIDs[]
 }
 }

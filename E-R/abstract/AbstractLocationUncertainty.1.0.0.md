@@ -62,6 +62,7 @@ A simple uncertainty quantification for a point location.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | LocationUncertainty | one |  |
+| Included by | [GenericSite.1.1.1](../master-data/GenericSite.1.1.1.md) | LocationUncertainty | one |  |
 | Included by | [Well.1.4.0](../master-data/Well.1.4.0.md) | LocationUncertainty | one |  |
 | Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | LocationUncertainty | one |  |
 | Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | WellSlots[].SlotLocationUncertainty | one |  |

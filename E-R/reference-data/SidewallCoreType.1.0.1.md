@@ -11,6 +11,9 @@ A type of sidewall core based on the method of collection.
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.2`](SidewallCoreType.1.0.2.md)
+* **Migration Guide (M26.0)** [`osdu:wks:reference-data--SidewallCoreType:1.0.1` &rarr; `osdu:wks:reference-data--SidewallCoreType:1.0.2`](../../Guides/MigrationGuides/M26.0/reference-data--SidewallCoreType.1.0.1.md)
+* **Migration Guide (M25.8)** [`osdu:wks:reference-data--SidewallCoreType:1.0.1` &rarr; `osdu:wks:reference-data--SidewallCoreType:1.0.2`](../../Guides/MigrationGuides/M25.8/reference-data--SidewallCoreType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SidewallCoreType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SidewallCoreType:1.0.0` &rarr; `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SidewallCoreType.1.0.1.xlsx](../../Proposals/reference-data/schema-SidewallCoreType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -141,6 +144,7 @@ A type of sidewall core based on the method of collection.
 
 # Reference Values for SidewallCoreType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SidewallCoreType:1.0.2`.
 * Status: Published by PPDM
 * Governance: FIXED, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"

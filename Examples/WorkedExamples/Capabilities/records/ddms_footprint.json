@@ -222,10 +222,10 @@
       "WKS": "osdu:wks:reference-data--NMRTestCondition:1.0.0"
     },
     {
-      "WKS": "osdu:wks:master-data--GenericFacility:1.0.0"
+      "WKS": "osdu:wks:master-data--GenericFacility:1.0.1"
     },
     {
-      "WKS": "osdu:wks:master-data--GenericSite:1.1.0"
+      "WKS": "osdu:wks:master-data--GenericSite:1.1.1"
     },
     {
       "WKS": "osdu:wks:master-data--Sample:2.1.0"
@@ -234,7 +234,7 @@
       "WKS": "osdu:wks:master-data--SampleAcquisitionJob:1.0.0"
     },
     {
-      "WKS": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0"
+      "WKS": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0"
     },
     {
       "WKS": "osdu:wks:master-data--SampleContainer:1.0.0"
