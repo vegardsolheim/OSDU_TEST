@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 442 configurations defined.
+There are 453 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -76,7 +76,9 @@ There are 442 configurations defined.
 |[osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.1.0](master-data/FluidsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--GenericFacility:1.0.1](master-data/GenericFacility.1.0.1.json)|_Default_|
 |[osdu:wks:master-data--GenericSite:1.1.0](master-data/GenericSite.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--GenericSite:1.1.1](master-data/GenericSite.1.1.1.json)|_Default_|
 |[osdu:wks:master-data--GeometricTargetSet:1.1.0](master-data/GeometricTargetSet.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--GeoPoliticalEntity:1.1.0](master-data/GeoPoliticalEntity.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--HoleSection:1.1.0](master-data/HoleSection.1.1.0.json)|_Default_|
@@ -117,9 +119,12 @@ There are 442 configurations defined.
 |[osdu:wks:master-data--Risk:1.1.0](master-data/Risk.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--RockSample:1.1.0](master-data/RockSample.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--RockSample:1.1.1](master-data/RockSample.1.1.1.json)|_Default_|
 |[osdu:wks:master-data--RockVolumeFeature:1.1.0](master-data/RockVolumeFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--Sample:2.1.0](master-data/Sample.2.1.0.json)|_Default_|
+|[osdu:wks:master-data--Sample:3.0.0](master-data/Sample.3.0.0.json)|_Default_|
+|[osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0](master-data/SampleChainOfCustodyEvent.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0](master-data/Seismic2DInterpretationSet.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Seismic2DInterpretationSet:1.2.0](master-data/Seismic2DInterpretationSet.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0](master-data/Seismic3DInterpretationSet.1.1.0.json)|_Default_|
@@ -184,6 +189,7 @@ There are 442 configurations defined.
 |[osdu:wks:reference-data--ColumnBasedTableType:1.1.1](reference-data/ColumnBasedTableType.1.1.1.json)|_Default_|
 |[osdu:wks:reference-data--CompressionMethodType:1.0.1](reference-data/CompressionMethodType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ConventionalCoreType:1.0.2](reference-data/ConventionalCoreType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
@@ -232,7 +238,9 @@ There are 442 configurations defined.
 |[osdu:wks:reference-data--RiskDiscipline:1.0.1](reference-data/RiskDiscipline.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskHierarchyLevel:1.0.1](reference-data/RiskHierarchyLevel.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskSubCategory:1.0.1](reference-data/RiskSubCategory.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--RockSampleType:1.0.1](reference-data/RockSampleType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SampleOrientationType:1.0.1](reference-data/SampleOrientationType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--SampleType:1.1.0](reference-data/SampleType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--SaturationMethodType:1.0.1](reference-data/SaturationMethodType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SectionType:1.0.1](reference-data/SectionType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicEnergySourceType:1.0.1](reference-data/SeismicEnergySourceType.1.0.1.json)|_Default_|
@@ -247,6 +255,8 @@ There are 442 configurations defined.
 |[osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1](reference-data/SeismicTraceDataDimensionalityType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--SidewallCoreType:1.0.2](reference-data/SidewallCoreType.1.0.2.json)|_Default_|
+|[osdu:wks:reference-data--SiteType:1.0.1](reference-data/SiteType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--TestSubType:1.0.1](reference-data/TestSubType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--TestType:1.0.1](reference-data/TestType.1.0.1.json)|_Default_|
@@ -364,6 +374,7 @@ There are 442 configurations defined.
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](work-product-component/RockSampleAnalysis.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.1](work-product-component/RockSampleAnalysis.1.3.1.json)|_Default_|
 |[osdu:wks:work-product-component--SampleImage:1.1.0](work-product-component/SampleImage.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--SamplesAnalysis:2.0.0](work-product-component/SamplesAnalysis.2.0.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.1.0](work-product-component/SealedSurfaceFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedVolumeFramework:1.1.0](work-product-component/SealedVolumeFramework.1.1.0.json)|_Default_|

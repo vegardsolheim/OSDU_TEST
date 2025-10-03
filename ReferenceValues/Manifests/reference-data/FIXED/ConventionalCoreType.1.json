@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Conventional",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,7 +44,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:FullClosure",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -79,7 +79,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Piston",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -119,7 +119,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Pressure",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -154,7 +154,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:RubberSleeve",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -189,7 +189,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Sponge",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -224,7 +224,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Unspecified",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -251,7 +251,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:ConventionalCore",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -280,7 +280,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:DropCore",
-      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

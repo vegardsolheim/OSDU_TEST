@@ -168,6 +168,7 @@ The orientation of the long axis of a rock sample, relative to the bedding in th
 | Referred to by | [AbstractSampleProperties.1.1.0](../abstract/AbstractSampleProperties.1.1.0.md) | SampleOrientationTypeID | one |  |
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleOrientationID | one |  |
 | Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | SampleOrientationID | one |  |
+| Referred to by | [RockSample.1.1.1](../master-data/RockSample.1.1.1.md) | SampleOrientationID | one | Deprecated |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | SampleOrientationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | SampleOrientationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | SampleOrientationID | one |  |

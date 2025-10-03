@@ -266,6 +266,7 @@ A two-level, hierarchical sample analysis classification combining a higher leve
 |-----|-----|-----|-----|-----|
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | SampleAnalysisTypeIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | SampleAnalysisTypeIDs[] | many (as array) |  |
+| Referred to by | [SamplesAnalysis.2.0.0](../work-product-component/SamplesAnalysis.2.0.0.md) | SampleAnalysisTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

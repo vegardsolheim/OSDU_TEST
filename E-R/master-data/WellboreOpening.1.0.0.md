@@ -220,6 +220,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 | Referred to by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | ReportingEntityID | one |  |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.ContributingWellboreOpeningIDs[] | many (as array) |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.ContributingWellboreOpeningIDs[] | many (as array) |  |
+| Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.ContributingWellboreOpeningIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

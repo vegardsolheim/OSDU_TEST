@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--SampleAcquisitionType:OutcropSampleAcquisition:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:SurfaceAcquisition:"
+  },
+  "{{NAMESPACE}}:reference-data--SampleAcquisitionType:SurfaceSedimentAcquisition:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:SurfaceAcquisition:"
+  }
+}

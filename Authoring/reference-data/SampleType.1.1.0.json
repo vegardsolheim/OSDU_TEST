@@ -1,0 +1,39 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SampleType.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SampleType",
+  "description": "The classification of the type of specimen/sample, which is identified for the purpose of analysing the specimen or a subsample of it. For rock, the sample type is based on a combination of general substance type, size, shape, and in certain cases, the retrieval method. For fluids, sample type is based on general substance type and source, which affects how it will be analysed. For other materials, sample type is based primarily on general substance type. In rare cases, the special purpose of a specimen might contribute to its sample type classification.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "SampleSubstanceFamilyID": {
+          "type": "string",
+          "title": "Sample Substance Family ID",
+          "description": "Identifies the category of the substance of the sample/specimen, such as rock or fluid, for the purpose of general filtering.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleSubstanceFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

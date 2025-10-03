@@ -67,6 +67,9 @@ The pair of absolute pressure and temperature values describing the condition fo
 | Included by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | MeasurementConditions | one |  |
 | Included by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | MeasurementConditions | one |  |
 | Included by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | MeasurementConditions | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.1.0](../master-data/SampleChainOfCustodyEvent.1.1.0.md) | TransferCondition | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.1.0](../master-data/SampleChainOfCustodyEvent.1.1.0.md) | OpeningCondition | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.1.0](../master-data/SampleChainOfCustodyEvent.1.1.0.md) | ClosingCondition | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -165,6 +165,7 @@ Enter a meaningful description for MudTracerType.
 |-----|-----|-----|-----|-----|
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.MudTracerTypeID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.MudTracerTypeID | one |  |
+| Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.MudTracerTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

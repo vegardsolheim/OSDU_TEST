@@ -15,7 +15,7 @@ There are number of ways to obtain actual rock samples:
 
 ### 12.1.1 Coring, Rock Samples and Analyses
 
-The first cases, 1., 2., 3., are covered by a [master-data--RockSample](../../E-R/master-data/RockSample.1.1.0.md), which
+The first cases, 1., 2., 3., are covered by a [master-data--RockSample](../../E-R/master-data/RockSample.1.1.1.md), which
 relates to a [master-data--Coring](../../E-R/master-data/Coring.1.1.1.md). Coring  is a specialized project activity
 (i.e., it includes the [AbstractProjectActivity](../../E-R/abstract/AbstractProjectActivity.1.0.0.md)). In case 4. the
 RockSample is not related to a Coring, neither to a Wellbore, but carries its own location in `data.SpatialLocation`

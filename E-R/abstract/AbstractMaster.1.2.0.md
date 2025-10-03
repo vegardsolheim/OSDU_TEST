@@ -158,8 +158,10 @@ Properties shared with all master-data schema instances.
 | Included by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | allOf | one |  |
 | Included by | [FluidsReport.1.2.0](../master-data/FluidsReport.1.2.0.md) | allOf | one |  |
 | Included by | [GenericFacility.1.0.0](../master-data/GenericFacility.1.0.0.md) | allOf | one |  |
+| Included by | [GenericFacility.1.0.1](../master-data/GenericFacility.1.0.1.md) | allOf | one |  |
 | Included by | [GenericSite.1.0.0](../master-data/GenericSite.1.0.0.md) | allOf | one |  |
 | Included by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | allOf | one |  |
+| Included by | [GenericSite.1.1.1](../master-data/GenericSite.1.1.1.md) | allOf | one |  |
 | Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | allOf | one |  |
 | Included by | [GeoPoliticalEntity.1.1.0](../master-data/GeoPoliticalEntity.1.1.0.md) | allOf | one |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | allOf | one |  |
@@ -195,12 +197,15 @@ Properties shared with all master-data schema instances.
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | allOf | one |  |
 | Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | allOf | one |  |
 | Included by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | allOf | one |  |
+| Included by | [RockSample.1.1.1](../master-data/RockSample.1.1.1.md) | allOf | one | Deprecated |
 | Included by | [RockVolumeFeature.1.1.0](../master-data/RockVolumeFeature.1.1.0.md) | allOf | one |  |
 | Included by | [Sample.1.0.0](../master-data/Sample.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | allOf | one |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | allOf | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | allOf | one |  |
 | Included by | [SampleAcquisitionJob.1.0.0](../master-data/SampleAcquisitionJob.1.0.0.md) | allOf | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | allOf | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.1.0](../master-data/SampleChainOfCustodyEvent.1.1.0.md) | allOf | one |  |
 | Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | allOf | one |  |
 | Included by | [Seismic2DInterpretationSet.1.2.0](../master-data/Seismic2DInterpretationSet.1.2.0.md) | allOf | one |  |
 | Included by | [Seismic3DInterpretationSet.1.2.0](../master-data/Seismic3DInterpretationSet.1.2.0.md) | allOf | one |  |

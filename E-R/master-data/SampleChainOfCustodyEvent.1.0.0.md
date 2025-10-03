@@ -10,6 +10,9 @@ This provides historical information on the events that affect the physical samp
 * Schema status: PUBLISHED
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0`](SampleChainOfCustodyEvent.1.1.0.md)
+* **Migration Guide (M26.0)** [`osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0` &rarr; `osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0`](../../Guides/MigrationGuides/M26.0/master-data--SampleChainOfCustodyEvent.1.0.0.md)
+* **Migration Guide (M25.8)** [`osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0` &rarr; `osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0`](../../Guides/MigrationGuides/M25.8/master-data--SampleChainOfCustodyEvent.1.0.0.md)
 * Link to &rarr; Proposal workbook [SampleChainOfCustodyEvent.1.0.0.xlsx](../../Proposals/master-data/SampleChainOfCustodyEvent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleChainOfCustodyEvent.1.0.0.json](../../Authoring/master-data/SampleChainOfCustodyEvent.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleChainOfCustodyEvent.1.0.0.json](../../Generated/master-data/SampleChainOfCustodyEvent.1.0.0.json)
@@ -224,7 +227,7 @@ This provides historical information on the events that affect the physical samp
 |data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remarks[].RemarkSource|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remarks[].RemarkDate|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SampleID<br> &rarr; [Sample](Sample.2.1.0.md)| |string|optional|Sample ID|The OSDU Record ID for the Sample.|<code>^[\w\-\.]+:master-data\-\-Sample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Sample](Sample.2.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e:|
+|data.SampleID<br> &rarr; [Sample](Sample.3.0.0.md)| |string|optional|Sample ID|The OSDU Record ID for the Sample.|<code>^[\w\-\.]+:master-data\-\-Sample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Sample](Sample.3.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

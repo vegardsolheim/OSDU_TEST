@@ -624,10 +624,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Conventional**<br>
   (PlayType) An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir. Conventional is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.1.0.md)
-<a name="Conventional-Core-Type"></a>
-* **Conventional Core Type**<br>
-  (OSDU entity type **ConventionalCoreType** in group-type reference-data) Description: _An interval of rock core extracted from the bottom of a wellbore._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ConventionalCoreType](../../E-R/reference-data/ConventionalCoreType.1.0.1.md)
+<a name="Conventional-Core-Catcher-Type"></a>
+* **Conventional Core Catcher Type**<br>
+  (OSDU entity type **ConventionalCoreCatcherType** in group-type reference-data) Description: _Identifies the category of the core catcher used in core acquisition. A core catcher is a device located in the core barrel of drilling tools that securely retains the core sample during its extraction from the subsurface._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ConventionalCoreCatcherType](../../E-R/reference-data/ConventionalCoreCatcherType.1.0.0.md)
+<a name="Conventional-Core-Inner-Sleeve-Material"></a>
+* **Conventional Core Inner Sleeve Material**<br>
+  (OSDU entity type **ConventionalCoreInnerSleeveMaterial** in group-type reference-data) Description: _Identifies the category of material of the cylindrical sleeve that lines the inside of the inner core barrel during coring operations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ConventionalCoreInnerSleeveMaterial](../../E-R/reference-data/ConventionalCoreInnerSleeveMaterial.1.0.0.md)
 <a name="Conveyance-Method"></a>
 * **Conveyance Method**<br>
   (OSDU entity type **ConveyanceMethod** in group-type reference-data) Description: _The conveyance method captures the method used to acquire and convey the log information._<br>
@@ -1365,8 +1369,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--GCMSMSCompounds](../../E-R/reference-data/GCMSMSCompounds.1.0.0.md)
 <a name="Generic-Facility"></a>
 * **Generic Facility**<br>
-  (OSDU entity type **GenericFacility** in group-type master-data) Description: _A generic facility, which is not one of the explicitly modelled 'facilities', like Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--GenericFacility](../../E-R/master-data/GenericFacility.1.0.0.md)
+  (OSDU entity type **GenericFacility** in group-type master-data) Description: _A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. A generic facility identifies a facility that is not defined by a specialized data schema such as Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--GenericFacility](../../E-R/master-data/GenericFacility.1.0.1.md)
 <a name="Generic-Image"></a>
 * **Generic Image**<br>
   (OSDU entity type **GenericImage** in group-type work-product-component) Description: _A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types._<br>
@@ -1381,8 +1385,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--GenericRepresentation](../../E-R/work-product-component/GenericRepresentation.1.2.0.md)
 <a name="Generic-Site"></a>
 * **Generic Site**<br>
-  (OSDU entity type **GenericSite** in group-type master-data) Description: _A location of interest classified by a site type, for example an outcrop, where a sample has been acquired._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--GenericSite](../../E-R/master-data/GenericSite.1.1.0.md)
+  (OSDU entity type **GenericSite** in group-type master-data) Description: _A non-facility location that can be used for energy industry related activities, such as the collection of a rock or fluid sample. In contrast with a facility, a generic site is usually a natural location (e.g. beach, oil seep, outcrop, sinkhole), not a man-made structure or a grouping of equipment. It is classified by Site Type._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--GenericSite](../../E-R/master-data/GenericSite.1.1.1.md)
 <a name="Geo-Context"></a>
 * **Geo Context**<br>
   (OSDU) A standardised mechanism to associate master-data and work-product-component data records with one or many GeoPoliticalEntity, Basin, Field, Play and Prospect records.<br>
@@ -2631,18 +2635,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Rock Image Type**<br>
   (OSDU entity type **RockImageType** in group-type reference-data) Description: _The type of image taken of a rock sample. For example a photograph or CT image_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--RockImageType](../../E-R/reference-data/RockImageType.1.0.0.md)
-<a name="Rock-Sample"></a>
-* **Rock Sample**<br>
-  (OSDU entity type **RockSample** in group-type master-data) Description: _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--RockSample](../../E-R/master-data/RockSample.1.1.0.md)
 <a name="Rock-Sample-Analysis-Type"></a>
 * **Rock Sample Analysis Type**<br>
   (OSDU entity type **RockSampleAnalysisType** in group-type reference-data) Description: _A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--RockSampleAnalysisType](../../E-R/reference-data/RockSampleAnalysisType.1.0.0.md)
-<a name="Rock-Sample-Type"></a>
-* **Rock Sample Type**<br>
-  (OSDU entity type **RockSampleType** in group-type reference-data) Description: _The classification of rock samples._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--RockSampleType](../../E-R/reference-data/RockSampleType.1.0.0.md)
 <a name="Rock-Volume-Feature"></a>
 * **Rock Volume Feature**<br>
   (OSDU entity type **RockVolumeFeature** in group-type master-data) Description: _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._<br>
@@ -2657,7 +2653,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Routine-Core-Analysis"></a>
 * **Routine Core Analysis**<br>
   (OSDU) A kind of rock sample analysis containing in the `work-product-component--SamplesAnalysis`. See also [Samples Analysis](#Samples-Analysis).<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SamplesAnalysis](../../E-R/work-product-component/SamplesAnalysis.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SamplesAnalysis](../../E-R/work-product-component/SamplesAnalysis.2.0.0.md)
 <a name="Rural"></a>
 * **Rural**<br>
   (GeoPoliticalEntityType) Area governed by a Rural-like related system. Rural is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -2673,12 +2669,16 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
 <a name="Sample"></a>
 * **Sample**<br>
-  (OSDU entity type **Sample** in group-type master-data) Description: _This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Sample](../../E-R/master-data/Sample.2.1.0.md)
+  (OSDU entity type **Sample** in group-type master-data) Description: _This object captures attributes of a sample/ specimen (rocks, fluids, or other materials) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--Sample](../../E-R/master-data/Sample.3.0.0.md)
 <a name="Sample-Acquisition-Job"></a>
 * **Sample Acquisition Job**<br>
   (OSDU entity type **SampleAcquisitionJob** in group-type master-data) Description: _This provides information about the project / job responsible for managing one or more sample acquisition events undertaken within a given period._<br>
     &rarr; _OSDU types/schemas:_ [master-data--SampleAcquisitionJob](../../E-R/master-data/SampleAcquisitionJob.1.0.0.md)
+<a name="Sample-Acquisition-Tool-Family"></a>
+* **Sample Acquisition Tool Family**<br>
+  (OSDU entity type **SampleAcquisitionToolFamily** in group-type reference-data) Description: _Identifies the category of the tool type used to acquire the sample/specimen, such as rotary or percussive sidewall tooling, or the inner barrel type for conventional coring. Note that other relevant facets of tool identification are captured by other reference lists, such as core catcher type, inner sleeve material type, drill bit, and sample container._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleAcquisitionToolFamily](../../E-R/reference-data/SampleAcquisitionToolFamily.1.0.0.md)
 <a name="Sample-Acquisition-Type"></a>
 * **Sample Acquisition Type**<br>
   (OSDU entity type **SampleAcquisitionType** in group-type reference-data) Description: _This is a reference list of the different types of sample acquisition events used in acquiring samples. i.e. downhole sample acquisition type, outcrop, coring, non-facility site, etc_<br>
@@ -2698,7 +2698,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Sample-Chain-Of-Custody-Event"></a>
 * **Sample Chain Of Custody Event**<br>
   (OSDU entity type **SampleChainOfCustodyEvent** in group-type master-data) Description: _This provides historical information on the events that affect the physical sample, such as sub-sampling, or changing storage container or storage location._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--SampleChainOfCustodyEvent](../../E-R/master-data/SampleChainOfCustodyEvent.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--SampleChainOfCustodyEvent](../../E-R/master-data/SampleChainOfCustodyEvent.1.1.0.md)
 <a name="Sample-Composition-Component"></a>
 * **Sample Composition Component**<br>
   (OSDU entity type **SampleCompositionComponent** in group-type reference-data) Description: _The list of sample components that make up a sample._<br>
@@ -2783,22 +2783,26 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sample Stress Loading Stage**<br>
   (OSDU entity type **SampleStressLoadingStage** in group-type reference-data) Description: _The stages of loading and unloading of stress from a sample._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SampleStressLoadingStage](../../E-R/reference-data/SampleStressLoadingStage.1.0.0.md)
+<a name="Sample-Substance-Family"></a>
+* **Sample Substance Family**<br>
+  (OSDU entity type **SampleSubstanceFamily** in group-type reference-data) Description: _Identifies the category of the substance of the sample/specimen, such as rock or fluid, for the purpose of general filtering._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleSubstanceFamily](../../E-R/reference-data/SampleSubstanceFamily.1.0.0.md)
 <a name="Sample-Test-Condition"></a>
 * **Sample Test Condition**<br>
   (OSDU entity type **SampleTestCondition** in group-type reference-data) Description: _The category of environmental parameters and conditions under which fluid samples are analyzed and tested. These test conditions are designed to replicate the temperature and pressure conditions found in the subsurface reservoir._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SampleTestCondition](../../E-R/reference-data/SampleTestCondition.1.0.0.md)
 <a name="Sample-Type"></a>
 * **Sample Type**<br>
-  (OSDU entity type **SampleType** in group-type reference-data) Description: _The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SampleType](../../E-R/reference-data/SampleType.1.0.0.md)
+  (OSDU entity type **SampleType** in group-type reference-data) Description: _The classification of the type of specimen/sample, which is identified for the purpose of analysing the specimen or a subsample of it. For rock, the sample type is based on a combination of general substance type, size, shape, and in certain cases, the retrieval method. For fluids, sample type is based on general substance type and source, which affects how it will be analysed. For other materials, sample type is based primarily on general substance type. In rare cases, the special purpose of a specimen might contribute to its sample type classification._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleType](../../E-R/reference-data/SampleType.1.1.0.md)
 <a name="Samples-Analyses-Report"></a>
 * **Samples Analyses Report**<br>
   (OSDU entity type **SamplesAnalysesReport** in group-type work-product-component) Description: _Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--SamplesAnalysesReport](../../E-R/work-product-component/SamplesAnalysesReport.1.0.0.md)
 <a name="Samples-Analysis"></a>
 * **Samples Analysis**<br>
-  (OSDU entity type **SamplesAnalysis** in group-type work-product-component) Description: _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SamplesAnalysis](../../E-R/work-product-component/SamplesAnalysis.1.0.0.md)
+  (OSDU entity type **SamplesAnalysis** in group-type work-product-component) Description: _Samples Analysis is the data resulting when a scientific lab has analyzed physical specimens such as rock core, fluid samples such as dead oil or headspace gas, or other substances. A single Samples Analysis record can relate to more than one sample/specimen, but is characterized by only one Sample Analysis Type such as routine core analysis, compositional analysis, or differential liberation._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SamplesAnalysis](../../E-R/work-product-component/SamplesAnalysis.2.0.0.md)
 <a name="Samples-Analysis-Category-Tag"></a>
 * **Samples Analysis Category Tag**<br>
   (OSDU entity type **SamplesAnalysisCategoryTag** in group-type reference-data) Description: _List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on._<br>
@@ -3052,14 +3056,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Side-car**<br>
   (OSDU) A OSDU design pattern to define domain specific extensions to frequently used, cross-domain relevant schemas. An example is WellPlanningWellbore extending (=being the side-car) Wellbore ('motorbike').<br>
     &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.3.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
-<a name="Sidewall-Core-Type"></a>
-* **Sidewall Core Type**<br>
-  (OSDU entity type **SidewallCoreType** in group-type reference-data) Description: _A type of sidewall core based on the method of collection._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SidewallCoreType](../../E-R/reference-data/SidewallCoreType.1.0.1.md)
 <a name="Site-Type"></a>
 * **Site Type**<br>
-  (OSDU entity type **SiteType** in group-type reference-data) Description: _The reference value list containing site classification._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SiteType](../../E-R/reference-data/SiteType.1.0.0.md)
+  (OSDU entity type **SiteType** in group-type reference-data) Description: _Identifies the type of non-facility location (e.g. beach, oil seep, outcrop, sinkhole) that can be used for energy industry related activities, such as the collection of a rock or fluid sample. Being different from a facility, a generic site is usually a natural location, not a man-made structure or a grouping of equipment._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SiteType](../../E-R/reference-data/SiteType.1.0.1.md)
 <a name="SMDS"></a>
 * **SMDS**<br>
   A term no longer in use. Subsurface Master Data Store (or Services). A historical name for the OSDU data platform capabilities related to master data and reference data resource types.

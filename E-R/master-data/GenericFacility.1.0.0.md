@@ -10,6 +10,9 @@ A generic facility, which is not one of the explicitly modelled 'facilities', li
 * Schema status: PUBLISHED
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--GenericFacility:1.0.1`](GenericFacility.1.0.1.md)
+* **Migration Guide (M26.0)** [`osdu:wks:master-data--GenericFacility:1.0.0` &rarr; `osdu:wks:master-data--GenericFacility:1.0.1`](../../Guides/MigrationGuides/M26.0/master-data--GenericFacility.1.0.0.md)
+* **Migration Guide (M25.8)** [`osdu:wks:master-data--GenericFacility:1.0.0` &rarr; `osdu:wks:master-data--GenericFacility:1.0.1`](../../Guides/MigrationGuides/M25.8/master-data--GenericFacility.1.0.0.md)
 * Link to &rarr; Proposal workbook [GenericFacility.1.0.0.xlsx](../../Proposals/master-data/GenericFacility.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericFacility.1.0.0.json](../../Authoring/master-data/GenericFacility.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericFacility.1.0.0.json](../../Generated/master-data/GenericFacility.1.0.0.json)
@@ -259,6 +262,7 @@ A generic facility, which is not one of the explicitly modelled 'facilities', li
 |-----|-----|-----|-----|-----|
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
+| Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

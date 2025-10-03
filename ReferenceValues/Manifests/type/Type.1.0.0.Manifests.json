@@ -3891,10 +3891,10 @@
       },
       "data": {
         "Name": "GenericFacility",
-        "Description": "A generic facility, which is not one of the explicitly modelled 'facilities', like Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc.",
+        "Description": "A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. A generic facility identifies a facility that is not defined by a specialized data schema such as Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericFacility.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericFacility:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericFacility.1.0.1.json",
+        "SchemaKind": "osdu:wks:master-data--GenericFacility:1.0.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3923,10 +3923,10 @@
       },
       "data": {
         "Name": "GenericFacility.1",
-        "Description": "A generic facility, which is not one of the explicitly modelled 'facilities', like Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc.",
+        "Description": "A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. A generic facility identifies a facility that is not defined by a specialized data schema such as Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericFacility.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericFacility:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericFacility.1.0.1.json",
+        "SchemaKind": "osdu:wks:master-data--GenericFacility:1.0.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3955,10 +3955,10 @@
       },
       "data": {
         "Name": "GenericSite",
-        "Description": "A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.",
+        "Description": "A non-facility location that can be used for energy industry related activities, such as the collection of a rock or fluid sample. In contrast with a facility, a generic site is usually a natural location (e.g. beach, oil seep, outcrop, sinkhole), not a man-made structure or a grouping of equipment. It is classified by Site Type.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.1.json",
+        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3987,10 +3987,10 @@
       },
       "data": {
         "Name": "GenericSite.1",
-        "Description": "A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.",
+        "Description": "A non-facility location that can be used for energy industry related activities, such as the collection of a rock or fluid sample. In contrast with a facility, a generic site is usually a natural location (e.g. beach, oil seep, outcrop, sinkhole), not a man-made structure or a grouping of equipment. It is classified by Site Type.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.1.json",
+        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5311,10 +5311,10 @@
       },
       "data": {
         "Name": "RockSample",
-        "Description": "A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc.",
+        "Description": "DEPRECATED: Please use master-data--Sample instead. A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RockSample.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--RockSample:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RockSample.1.1.1.json",
+        "SchemaKind": "osdu:wks:master-data--RockSample:1.1.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5343,10 +5343,10 @@
       },
       "data": {
         "Name": "RockSample.1",
-        "Description": "A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc.",
+        "Description": "DEPRECATED: Please use master-data--Sample instead. A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RockSample.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--RockSample:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RockSample.1.1.1.json",
+        "SchemaKind": "osdu:wks:master-data--RockSample:1.1.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5439,10 +5439,10 @@
       },
       "data": {
         "Name": "Sample",
-        "Description": "This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample.",
+        "Description": "This object captures attributes of a sample/ specimen (rocks, fluids, or other materials) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Sample.2.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--Sample:2.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Sample.3.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--Sample:3.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5507,6 +5507,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Sample.2.1.0.json",
         "SchemaKind": "osdu:wks:master-data--Sample:2.1.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:Sample.3",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sample.3",
+        "Description": "This object captures attributes of a sample/ specimen (rocks, fluids, or other materials) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Sample.3.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--Sample:3.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5607,8 +5639,8 @@
         "Name": "SampleChainOfCustodyEvent",
         "Description": "This provides historical information on the events that affect the physical sample, such as sub-sampling, or changing storage container or storage location.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SampleChainOfCustodyEvent.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SampleChainOfCustodyEvent.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5639,8 +5671,8 @@
         "Name": "SampleChainOfCustodyEvent.1",
         "Description": "This provides historical information on the events that affect the physical sample, such as sub-sampling, or changing storage container or storage location.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SampleChainOfCustodyEvent.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SampleChainOfCustodyEvent.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -14339,6 +14371,154 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ConventionalCoreCatcherType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ConventionalCoreCatcherType",
+        "Description": "Identifies the category of the core catcher used in core acquisition. A core catcher is a device located in the core barrel of drilling tools that securely retains the core sample during its extraction from the subsurface.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreCatcherType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreCatcherType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ConventionalCoreCatcherType.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ConventionalCoreCatcherType.1",
+        "Description": "Identifies the category of the core catcher used in core acquisition. A core catcher is a device located in the core barrel of drilling tools that securely retains the core sample during its extraction from the subsurface.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreCatcherType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreCatcherType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ConventionalCoreInnerSleeveMaterial",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ConventionalCoreInnerSleeveMaterial",
+        "Description": "Identifies the category of material of the cylindrical sleeve that lines the inside of the inner core barrel during coring operations.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreInnerSleeveMaterial.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreInnerSleeveMaterial:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ConventionalCoreInnerSleeveMaterial.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ConventionalCoreInnerSleeveMaterial.1",
+        "Description": "Identifies the category of material of the cylindrical sleeve that lines the inside of the inner core barrel during coring operations.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreInnerSleeveMaterial.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreInnerSleeveMaterial:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ConventionalCoreType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -14359,10 +14539,10 @@
       },
       "data": {
         "Name": "ConventionalCoreType",
-        "Description": "An interval of rock core extracted from the bottom of a wellbore.",
+        "Description": "DEPRECATED: Please use SampleType, ConventionalCoreCatcherType, SampleAcquisitionToolFamily, and ConventionalCoreInnerSleeveMaterial, as appropriate. An interval of rock core extracted from the bottom of a wellbore.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreType.1.0.1.json",
-        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreType.1.0.2.json",
+        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -14396,10 +14576,10 @@
       },
       "data": {
         "Name": "ConventionalCoreType.1",
-        "Description": "An interval of rock core extracted from the bottom of a wellbore.",
+        "Description": "DEPRECATED: Please use SampleType, ConventionalCoreCatcherType, SampleAcquisitionToolFamily, and ConventionalCoreInnerSleeveMaterial, as appropriate. An interval of rock core extracted from the bottom of a wellbore.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreType.1.0.1.json",
-        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreType.1.0.2.json",
+        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -33162,10 +33342,10 @@
       },
       "data": {
         "Name": "RockSampleType",
-        "Description": "The classification of rock samples.",
+        "Description": "DEPRECATED: Please use SampleType or SamplePreparationType, as appropriate. The classification of rock samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RockSampleType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RockSampleType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--RockSampleType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -33199,10 +33379,10 @@
       },
       "data": {
         "Name": "RockSampleType.1",
-        "Description": "The classification of rock samples.",
+        "Description": "DEPRECATED: Please use SampleType or SamplePreparationType, as appropriate. The classification of rock samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RockSampleType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RockSampleType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--RockSampleType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -33361,6 +33541,80 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SampleAcquisitionToolFamily",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleAcquisitionToolFamily",
+        "Description": "Identifies the category of the tool type used to acquire the sample/specimen, such as rotary or percussive sidewall tooling, or the inner barrel type for conventional coring. Note that other relevant facets of tool identification are captured by other reference lists, such as core catcher type, inner sleeve material type, drill bit, and sample container.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleAcquisitionToolFamily.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleAcquisitionToolFamily:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SampleAcquisitionToolFamily.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleAcquisitionToolFamily.1",
+        "Description": "Identifies the category of the tool type used to acquire the sample/specimen, such as rotary or percussive sidewall tooling, or the inner barrel type for conventional coring. Note that other relevant facets of tool identification are captured by other reference lists, such as core catcher type, inner sleeve material type, drill bit, and sample container.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleAcquisitionToolFamily.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleAcquisitionToolFamily:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -35066,6 +35320,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SampleSubstanceFamily",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleSubstanceFamily",
+        "Description": "Identifies the category of the substance of the sample/specimen, such as rock or fluid, for the purpose of general filtering.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleSubstanceFamily.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleSubstanceFamily:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SampleSubstanceFamily.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleSubstanceFamily.1",
+        "Description": "Identifies the category of the substance of the sample/specimen, such as rock or fluid, for the purpose of general filtering.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleSubstanceFamily.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleSubstanceFamily:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SampleTestCondition",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -35160,10 +35488,10 @@
       },
       "data": {
         "Name": "SampleType",
-        "Description": "The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
+        "Description": "The classification of the type of specimen/sample, which is identified for the purpose of analysing the specimen or a subsample of it. For rock, the sample type is based on a combination of general substance type, size, shape, and in certain cases, the retrieval method. For fluids, sample type is based on general substance type and source, which affects how it will be analysed. For other materials, sample type is based primarily on general substance type. In rare cases, the special purpose of a specimen might contribute to its sample type classification.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SampleType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -35197,10 +35525,10 @@
       },
       "data": {
         "Name": "SampleType.1",
-        "Description": "The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
+        "Description": "The classification of the type of specimen/sample, which is identified for the purpose of analysing the specimen or a subsample of it. For rock, the sample type is based on a combination of general substance type, size, shape, and in certain cases, the retrieval method. For fluids, sample type is based on general substance type and source, which affects how it will be analysed. For other materials, sample type is based primarily on general substance type. In rare cases, the special purpose of a specimen might contribute to its sample type classification.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SampleType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -37972,10 +38300,10 @@
       },
       "data": {
         "Name": "SidewallCoreType",
-        "Description": "A type of sidewall core based on the method of collection.",
+        "Description": "DEPRECATED: Please use SampleType and SampleAcquisitionToolFamily as appropriate. A type of sidewall core based on the method of collection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SidewallCoreType.1.0.1.json",
-        "SchemaKind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SidewallCoreType.1.0.2.json",
+        "SchemaKind": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -38009,10 +38337,10 @@
       },
       "data": {
         "Name": "SidewallCoreType.1",
-        "Description": "A type of sidewall core based on the method of collection.",
+        "Description": "DEPRECATED: Please use SampleType and SampleAcquisitionToolFamily as appropriate. A type of sidewall core based on the method of collection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SidewallCoreType.1.0.1.json",
-        "SchemaKind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SidewallCoreType.1.0.2.json",
+        "SchemaKind": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -38046,10 +38374,10 @@
       },
       "data": {
         "Name": "SiteType",
-        "Description": "The reference value list containing site classification.",
+        "Description": "Identifies the type of non-facility location (e.g. beach, oil seep, outcrop, sinkhole) that can be used for energy industry related activities, such as the collection of a rock or fluid sample. Being different from a facility, a generic site is usually a natural location, not a man-made structure or a grouping of equipment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SiteType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SiteType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SiteType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SiteType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -38083,10 +38411,10 @@
       },
       "data": {
         "Name": "SiteType.1",
-        "Description": "The reference value list containing site classification.",
+        "Description": "Identifies the type of non-facility location (e.g. beach, oil seep, outcrop, sinkhole) that can be used for energy industry related activities, such as the collection of a rock or fluid sample. Being different from a facility, a generic site is usually a natural location, not a man-made structure or a grouping of equipment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SiteType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SiteType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SiteType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SiteType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -50876,10 +51204,10 @@
       },
       "data": {
         "Name": "SamplesAnalysis",
-        "Description": "Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab.",
+        "Description": "Samples Analysis is the data resulting when a scientific lab has analyzed physical specimens such as rock core, fluid samples such as dead oil or headspace gas, or other substances. A single Samples Analysis record can relate to more than one sample/specimen, but is characterized by only one Sample Analysis Type such as routine core analysis, compositional analysis, or differential liberation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SamplesAnalysis.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--SamplesAnalysis:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SamplesAnalysis.2.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SamplesAnalysis:2.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -50912,6 +51240,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SamplesAnalysis.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--SamplesAnalysis:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SamplesAnalysis.2",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SamplesAnalysis.2",
+        "Description": "Samples Analysis is the data resulting when a scientific lab has analyzed physical specimens such as rock core, fluid samples such as dead oil or headspace gas, or other substances. A single Samples Analysis record can relate to more than one sample/specimen, but is characterized by only one Sample Analysis Type such as routine core analysis, compositional analysis, or differential liberation.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SamplesAnalysis.2.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SamplesAnalysis:2.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

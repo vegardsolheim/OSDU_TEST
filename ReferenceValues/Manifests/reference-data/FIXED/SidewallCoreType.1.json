@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--SidewallCoreType:Percussion",
-      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -38,7 +38,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SidewallCoreType:Rotary",
-      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -73,7 +73,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SidewallCoreType:Pressurized",
-      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -101,7 +101,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SidewallCoreType:PercussionSidewallCore",
-      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,7 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SidewallCoreType:RotarySidewallCore",
-      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
+      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
