@@ -341,7 +341,6 @@
     "MeanValue": 25.0,
     "MinValue": 0.0,
     "StdDeviation": 10.0,
-    "PropertyUnitID": "namespace:reference-data--UnitOfMeasure:Mpsi:",
     "ClassificationTableID": "namespace:work-product-component--ColumnBasedTable:ColumnBasedTable-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "RealizationIndices": [
       12345.6

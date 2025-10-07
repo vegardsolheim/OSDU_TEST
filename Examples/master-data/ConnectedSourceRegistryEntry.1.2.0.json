@@ -261,7 +261,6 @@
     ],
     "AirflowStableAPIUrl": "https://osdu-gcz.com/api/airflow/api/v1",
     "SourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "ReferenceValueMappings": {},
     "ExtensionProperties": {}
   }
 }
