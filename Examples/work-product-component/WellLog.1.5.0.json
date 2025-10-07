@@ -400,7 +400,6 @@
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
     "IsRegular": true,
-    "LogRemark": "tool failure, bad weather",
     "WellLogAcquisitionDetails": {
       "WellLogAcquisitionID": "namespace:master-data--WellLogAcquisition:SomeUniqueWellLogAcquisitionID:",
       "LogRunIDs": [
