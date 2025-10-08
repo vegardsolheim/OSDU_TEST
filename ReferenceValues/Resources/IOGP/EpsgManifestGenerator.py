@@ -8,7 +8,7 @@ import argparse
 import sys
 import copy
 import warnings
-from typing import Union, Tuple, List
+from typing import Union, Tuple, List, Literal
 import re
 import openpyxl
 import pytz
@@ -20,7 +20,10 @@ from EsriWktDynamicGenerator import EsriWktDynamicGenerator
 from SphericalBox import SphericalBox2, Point2
 import logging
 import colorlog
+from MBadekasMapper import convert_mbadekas_to_helmert_wkt
 from georepository_auth import cred
+from dotenv import load_dotenv
+load_dotenv(override=True)
 
 
 class Constants(object):
@@ -463,6 +466,9 @@ class GeoRepository(object):
     C_TRF = 'ConcatenatedOperation'
     DATA_SOURCE = 'DataSource'
     CRS_KIND = 'Kind'
+    ESRI_WKT_CACHE = os.path.join(LOCAL_CACHE, "EsriWktCache" )
+    CRS_ESRI_WKT_CACHE = os.path.join(ESRI_WKT_CACHE, "CrsWkt.json")
+    CTS_ESRI_WKT_CACHE = os.path.join(ESRI_WKT_CACHE, "TrfWkt.json")
     GENERIC = [CRS]
     INVENTORIES = [CRS, CRS_WGS84, BOUND_CRS, TRF, C_TRF]
     WGS84_BY_NAME = 'keywords=WGS%2084&sortField=code&'
@@ -534,7 +540,7 @@ class GeoRepository(object):
     @staticmethod
     def __make_get_request(url: str):
         try:
-            response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=30)
+            response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=60)
             response.raise_for_status()  # Raises HTTPError for bad HTTP response status codes
             logger.debug(f"GET request to URL: '{url}' completed with Status Code: {response.status_code}")
             return response
@@ -649,7 +655,7 @@ class GeoRepository(object):
         try:
             if not GeoRepository.TOKEN is None:
                 GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN
-            response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=20)
+            response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=60)
             if response.status_code in range(200, 300):
                 logger.info(f'...Caching {url.replace(GeoRepository.GEO_REPOSITORY_URL_ROOT, "")}')
                 return GeoRepository.__extract_one_item(cache_path, response)
@@ -894,6 +900,7 @@ class Wgs84Coordinates(object):
                  [180.0, bbox.top_right.Y],
                  [bbox.bottom_left.X, bbox.top_right.Y],
                  [bbox.bottom_left.X, bbox.bottom_left.Y]],
+                 ], [
                 [[-180.0, bbox.bottom_left.Y],
                  [bbox.top_right.X, bbox.bottom_left.Y],
                  [bbox.top_right.X, bbox.top_right.Y],
@@ -982,8 +989,8 @@ class ManifestSortAndMerge(object):
 
         Input:
         -----
-        crs_manifest: str. Path to "CoordinateReferenceSystem.1.1.0.json"
-        ct_manifest: str. Path to "CoordinateTransformation.1.1.0.json"
+        crs_manifest: str. Path to "CoordinateReferenceSystem.1.json"
+        ct_manifest: str. Path to "CoordinateTransformation.1.json"
         merged_manifest: str. Desired path for the "CRS_CT.json" file
 
         Output:
@@ -1025,9 +1032,9 @@ class EpsgManifestGenerator(object):
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.1.0.xlsx']
-    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.1.0.json']
+    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.json']
     TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.1.0.xlsx']
-    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.1.0.json']
+    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.json']
     CRS_CT_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CRS_CT.json']
     EPSG = 'EPSG'
     WKT_LOOKUP = [ROOT, EPSG, 'WKT_LookUp']
@@ -1045,10 +1052,11 @@ class EpsgManifestGenerator(object):
     NAME_KEY = 'Name'
     CODE_KEY = GeoRepository.CODE_KEY
     LATEST_VERSION_ID = '{}:'
-    LAST_MODIFIED = datetime.datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
+    LAST_MODIFIED = datetime.datetime.now(datetime.timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0, tzinfo=None)
     USAGE_REPORT = {'FromCT': 0, 'FromCRS': 0, 'Intersection': 0, 'Identical': 0, 'NoOverlap': 0}
     CRS = 'crs'
     CT = 'ct'
+    CT_METHODS_TO_MODIFY = [9636, 1063] # Molodensky-Badekas (CF geog2D domain) & Molodensky-Badekas (PV geog2D domain)
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -1103,6 +1111,8 @@ class EpsgManifestGenerator(object):
                             help='By default, the EpsgManifestGenerator will merge the CRS and CT manifests into a single file, sorting'
                                 'it in such a way that the base CRSs are ingested first, followed by the transformations, and finally the bound CRSs. By including the -noMerge argument, merging will not happen.',
                             default=None)
+        parser.add_argument('-doNotReduceBadekas', action='store_true', default=False,
+            help='If set, the EpsgManifestGenerator will keep the 10 parameter Molodensky-Badekas transformation. By default, compression to a 7 parameter Helmert transformation is enabled.')
         parser.add_argument('-lfn', type=str,
                             help='Set the path/file name of a logging file. If defined, a log file will be created.',
                             default=None)
@@ -1152,6 +1162,7 @@ class EpsgManifestGenerator(object):
         arguments = parser.parse_args()
         self.doDynamicWKT = arguments.doDynamicWKT
         self.noMerge = arguments.noMerge
+        self.doNotReduceBadekas  = arguments.doNotReduceBadekas 
         self.lfn = arguments.lfn # log file name
         self.lfl = arguments.lfl # file logging level
         self.lsl = arguments.lsl # screen logging level
@@ -1182,6 +1193,11 @@ class EpsgManifestGenerator(object):
             logger.addHandler(fh)
 
         self.eb_crs_name = arguments.ebcrsname
+
+        # Initialize the cache files for ESRI WKT
+        self.__initialize_cache_file(GeoRepository.CRS_ESRI_WKT_CACHE)
+        self.__initialize_cache_file(GeoRepository.CTS_ESRI_WKT_CACHE)
+
         self.esri = EsriWkt.EsriWkt()
         if arguments.check:
             self.__parse_epsg_wkt_workbook()
@@ -1268,9 +1284,9 @@ class EpsgManifestGenerator(object):
                 logger.warning('ooops')
         internal_manifest_path = [EpsgManifestGenerator.ROOT, Constants.MANIFESTS,
                                   Constants.REF_DATA]
-        path = os.path.join(*internal_manifest_path, 'CoordinateReferenceSystem.1.1.0.json')
+        path = os.path.join(*internal_manifest_path, 'CoordinateReferenceSystem.1.json')
         records = Constants.load_json(path).get(Constants.REFERENCE_DATA)
-        path = os.path.join(*internal_manifest_path, 'CoordinateTransformation.1.1.0.json')
+        path = os.path.join(*internal_manifest_path, 'CoordinateTransformation.1.json')
         records.extend(Constants.load_json(path).get(Constants.REFERENCE_DATA))
         results = Constants.load_json(r_path)
         for record in records:
@@ -2221,6 +2237,58 @@ class EpsgManifestGenerator(object):
             method.name = method_in.get(EpsgManifestGenerator.NAME_KEY)
         return method
 
+    def __initialize_cache_file(self, file_path: str):
+        directory = os.path.dirname(file_path)
+        if not os.path.exists(directory):
+            os.makedirs(directory)
+        if not os.path.exists(file_path):
+            with open(file_path, "w", encoding='utf-8') as f:
+                json.dump({}, f, ensure_ascii=False, indent=4)
+
+    def get_esri_wkt_from_local_cache(self, auth_code: str, entity_type: Literal["crs", "transformation"]) -> str:
+        local_cache_file = GeoRepository.CRS_ESRI_WKT_CACHE if entity_type == "crs" else GeoRepository.CTS_ESRI_WKT_CACHE
+        with open(local_cache_file, "r", encoding='utf-8') as f:
+            cache_dict = json.load(f)
+        return cache_dict.get(auth_code)
+
+    def save_esri_wkt_cache(self, authority: str, code: str, esri_wkt: str, entity_type: Literal["crs", "transformation"], overwrite: bool = False):
+        """Saves the ESRI WKT representation to the local cache file"""
+        local_cache_file = GeoRepository.CRS_ESRI_WKT_CACHE if entity_type == "crs" else GeoRepository.CTS_ESRI_WKT_CACHE
+        with open(local_cache_file, "r+", encoding='utf-8') as f:
+            cache_dict = json.load(f)
+            auth_code = f"{authority}:{code}"
+            if auth_code not in cache_dict or cache_dict[auth_code] is None or overwrite:
+                logger.info(f'...caching ESRI WKT for {auth_code}')
+                cache_dict[auth_code] = esri_wkt
+                f.seek(0)
+                json.dump(cache_dict, f, ensure_ascii=False, indent=4)
+                f.truncate()
+
+    def get_esri_wkt_crs(self, authority: str, code: str, entity_type: Literal["crs", "transformation"]) -> str:
+        esri_wkt = self.get_esri_wkt_from_local_cache(f"{authority}:{code}", entity_type)
+        if esri_wkt is None:
+            auth_code = PersistableReference.AuthorityCode(authority, code)
+            esri_wkt = EsriWktDynamicGenerator.get_esri_for_crs(
+                GeoRepository.HEADERS, 
+                GeoRepository.GEO_REPOSITORY_URL_ROOT, 
+                auth_code
+            )
+            self.save_esri_wkt_cache(authority, code, esri_wkt, entity_type)
+        return esri_wkt
+    
+    def get_esri_wkt_trf(self, authority: str, code: str, accuracy: str, entity_type: Literal["crs", "transformation"]) -> str:
+        esri_wkt = self.get_esri_wkt_from_local_cache(f"{authority}:{code}", entity_type)
+        if esri_wkt is None:
+            auth_code = PersistableReference.AuthorityCode(authority, code)
+            esri_wkt = EsriWktDynamicGenerator.get_esri_for_ct(
+                GeoRepository.HEADERS,  
+                GeoRepository.GEO_REPOSITORY_URL_ROOT, 
+                auth_code
+            )
+            if esri_wkt:
+                self.save_esri_wkt_cache(authority, code, esri_wkt, entity_type)
+        return esri_wkt
+
     def __create_lb_pr(self, authority: str, code: str , kind: str) -> Union[str, None]:
         pr = None
         info = self.esri.LOOKUP_CRS.get(code)
@@ -2234,9 +2302,8 @@ class EpsgManifestGenerator(object):
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         else:
             auth_code = PersistableReference.AuthorityCode(authority, code)
-            if kind != 'geocentric':
-                wkt = EsriWktDynamicGenerator.get_esri_for_crs(GeoRepository.HEADERS, EpsgManifestGenerator.CRS,
-                                                            GeoRepository.GEO_REPOSITORY_URL_ROOT,auth_code)
+            if 'geocentric' not in kind:
+                wkt = self.get_esri_wkt_crs(authority, code, "crs")
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
                     lb = PersistableReference.LateBoundCRS(name, PersistableReference.HorzLateBoundCRSType.LBC, wkt,
@@ -2287,14 +2354,28 @@ class EpsgManifestGenerator(object):
             else:
                 auth_code = PersistableReference.AuthorityCode(authority, code)
                 trf_accuracy = self.__get_trf_accuracy(trf)
-                wkt = EsriWktDynamicGenerator.get_esri_for_ct(GeoRepository.HEADERS, EpsgManifestGenerator.CT,
-                                                     GeoRepository.GEO_REPOSITORY_URL_ROOT, auth_code, trf_accuracy)
+                wkt = self.get_esri_wkt_trf(authority, code, trf_accuracy, "transformation")
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
                                                            auth_code, self.PR_VERSION)
-        if pr:
-            return json.dumps(pr.to_dict(), sort_keys=True, separators=(',', ':'))
+                    
+        # Check whether the transformation method is in the list of methods to modify
+        pr_dict = pr.to_dict() if pr else None
+        if (
+            pr_dict 
+            and trf.kind != 'ConcatenatedOperation' 
+            and self.doNotReduceBadekas is False 
+            and trf.method.authority_code.code in EpsgManifestGenerator.CT_METHODS_TO_MODIFY
+        ):
+            pr_dict["wkt"], need_to_update_cache = self.strip_down_mol_badekas_10_to_7_param(pr_dict, trf.method.authority_code.code)
+
+            if need_to_update_cache:
+                pr_dict["authCode"]["auth"] = EpsgManifestGenerator.OVERRIDE_CODE_SPACE
+                self.save_esri_wkt_cache(authority, code, pr_dict["wkt"], "transformation", overwrite=True)
+        
+        if pr_dict:
+            return json.dumps(pr_dict, sort_keys=True, separators=(',', ':'))
         return None
 
     def __create_eb_pr(self, crs: CoordinateReferenceSystem.CoordinateReferenceSystem) -> Union[str, None]:
@@ -2323,14 +2404,43 @@ class EpsgManifestGenerator(object):
             auth_code = PersistableReference.AuthorityCode(crs.code_space, crs.code)
             eb_pr.auth_code = auth_code
             eb_pr.ver = self.PR_VERSION
-            d = Cleaner.clean_nones(eb_pr.to_dict())
-            pr = json.dumps(d, sort_keys=True, separators=(',', ':'))
+            pr_dict = Cleaner.clean_nones(eb_pr.to_dict())
+
+            # Check wheter the transformation method is in the list of methods to modify
+            if t_r.kind != 'ConcatenatedOperation' and t_r.method.authority_code.code in EpsgManifestGenerator.CT_METHODS_TO_MODIFY:
+                dkey = "singleCT" if "singleCT" in pr_dict else "compoundCT"
+                pr_trf_dict = json.loads(t_r.persistable_reference)
+                # Replace the transformation with the modified one
+                pr_dict[dkey] = pr_trf_dict  # Transformation is already fixed on this stage
+
+
+            # Dump the PersistableReference dict to a string
+            pr = json.dumps(pr_dict, sort_keys=True, separators=(',', ':'))
+
         except EpsgManifestGeneratorException as e:
             logger.warning(e)
         except json.JSONDecodeError as e:
             logger.warning(f'Warning: No persistableReference string created: {str(e)}')
         return pr
-
+    
+    @staticmethod
+    def get_geogtran_method(ct_wkt: str) -> str:
+        """Extract CT method from ESRI WKT"""
+        ct_method = ct_wkt.split('METHOD')[1].split(',')[0].replace('[', '').replace('"', '').replace(']','')
+        return ct_method
+    
+    @staticmethod
+    def strip_down_mol_badekas_10_to_7_param(trf_pr_ref: dict, ct_method_code: int) -> Union[str, bool]:
+        """Strips down a Molodensky-Badekas transformation from 10 parameters to 7 parameters"""
+        ct_esri_wkt = trf_pr_ref["wkt"]
+        need_to_update_cache = True
+        if EpsgManifestGenerator.get_geogtran_method(ct_esri_wkt) != 'Molodensky_Badekas':
+            authcode = f"{trf_pr_ref['authCode']['auth']}:{trf_pr_ref['authCode']['code']}"
+            logger.info(f'Transformation {authcode} is alredy compressed. Using the ESRI WKT from cache.')
+            return ct_esri_wkt, False
+        modified_esri_wkt = convert_mbadekas_to_helmert_wkt(ct_esri_wkt, ct_method_code)
+        return modified_esri_wkt, need_to_update_cache
+   
     @staticmethod
     def __latest_version(item_id: Union[str, None]) -> Union[str, None]:
         if item_id is not None and len(item_id) > 0:
@@ -2438,7 +2548,7 @@ class EpsgManifestGenerator(object):
             logger.info(f'Created TRF {self.count} of {self.total}: "{self.__get_catalog_item_name(trf)}"')
         for item in eb_items:
             self.__create_bound_crs_from_geo_repository(item)
-        self.__save_crs_manifest()  # save any cached changes'
+        self.__save_crs_manifest()  # save any cached changes
         self.__save_trf_manifest()  # save any cached changes
 
     @staticmethod
@@ -2451,7 +2561,7 @@ class EpsgManifestGenerator(object):
 
 class UnitOfMeasures(object):
     PATH = [os.path.dirname(os.path.dirname(os.path.dirname(__file__))), 'Manifests', 'reference-data',
-            'OPEN', 'UnitOfMeasure.1.0.0.json']
+            'OPEN', 'UnitOfMeasure.1.json']
 
     def __init__(self):
         manifest = os.path.join(*self.PATH)

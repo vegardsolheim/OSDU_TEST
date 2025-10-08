@@ -2461,5 +2461,86 @@ Detailed report of changes _after_ [2025-06-09](./_ChangeReports/ChangeReport-20
 
 1. **Subsurface**
    1. **Reservoir**
-      1. [GenericProperty](../E-R/work-product-component/GenericProperty.1.3.0.md) is updated to the new semantic version **1.3.0**. This update extends the typed `PropertyTopologyID` relationships to include both `SeismicTraceData`, to accommodate **geophysical-related properties** and `WellLog`, to accommodate potential and future use and integration of a Well log within the GenericProperty and RESQML knowledge hierarchy. Refer to the [Earth Modelling Guide](../Guides/Chapters/13-EarthModelling.md) for detailed information. The updated `GenericProperty` work product component also inherits an updated relationship to [AbstractReferencePropertyType.1.2.2](../E-R/abstract/AbstractReferencePropertyType.1.2.2.md).   
-      2. Updated [AbstractReferencePropertyType.1.2.2](../E-R/abstract/AbstractReferencePropertyType.1.2.2.md) property descriptions, adding  additional clarity for both the `QualityType` and `PropertyType` property types and fixing a typo, resulting in a patch update. 
+      1. [GenericProperty](../E-R/work-product-component/GenericProperty.1.3.0.md) is updated to the new semantic version **1.3.0**. This update extends the typed `PropertyTopologyID` relationships to include both `SeismicTraceData`, to accommodate **geophysical-related properties** and `WellLog`, to accommodate potential and future use and integration of a Well log within the GenericProperty and RESQML knowledge hierarchy. Refer to the [Earth Modelling Guide](../Guides/Chapters/13-EarthModelling.md) for detailed information. The updated `GenericProperty` work product component also inherits an updated relationship to [AbstractReferencePropertyType.1.2.2](../E-R/abstract/AbstractReferencePropertyType.1.2.2.md).
+      2. Updated [AbstractReferencePropertyType.1.2.2](../E-R/abstract/AbstractReferencePropertyType.1.2.2.md) property descriptions, adding  additional clarity for both the `QualityType` and `PropertyType` property types and fixing a typo, resulting in a patch update.
+
+
+# Milestone M25.8 Tag v0.28.8
+
+Detailed report of changes _after_ [2025-08-01](./_ChangeReports/ChangeReport-2025-08-01.md).
+
+1. **Catalogs**
+    1. Correction of anti-meridian wrapping GeoJSON MultiPolygons, specifically for
+       1. [CoordinateReferenceSystem](../Guides/MigrationGuides/M25.8/reference-data--CoordinateReferenceSystem.1.1.0.md), and
+       2. [CoordinateTransformation](../Guides/MigrationGuides/M25.8/reference-data--CoordinateTransformation.1.1.0.md), as well as
+       3. the merged and dependency-sorted ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json.
+    2. The catalog content for CoordinateReferenceSystem and CoordinateTransformation has been refreshed based on
+       IOGP 12.022, August 29, 2025 (version 392). As per IOGP rules, this affects only decorative elements, with no
+       behavioural changes.
+2. **Well**
+    1. **TrajectoryStationProperties** reference value updates:
+        1. **Deprecated** ``IsOrginal`` replaced with `IsEstimated`
+        2. Updated ``BuildRate`` alias to `RateBuild`
+        3. Minor changes to WITSML property attributions v2.0 --> v2.1
+    2. **TubularComponent** upgraded from [TubularComponent.2.3.0](../E-R/master-data/TubularComponent.2.3.0.md) to [TubularComponent.2.4.0](../E-R/master-data/TubularComponent.2.4.0.md)
+       1. Adding the following **NEW** properties with relationships to the abstract fragments:
+          1. `Bend` - AbstractTubularComponentBend
+          2. `BitRecord` - AbstractTubularComponentBitRecord
+          3. `HoleOpener` -AbstractTubularComponentHoleOpener
+          4. `Jar` - AbstractTubularComponentJar
+          5. `Motor` - AbstractTubularComponentMotor
+          6. `MWDTool` - AbstractTubularComponentJar
+          7. `PressureLoss` - AbstractTubularComponentPressureLoss
+          8. `RotarySteerableSystem` - AbstractTubularComponentRSS
+          9. `Stabiliser`- AbstractTubularComponentStabiliser
+       2. Upgraded [AbstractTubularComponentBitRecord.1.0.0](../E-R/abstract/AbstractTubularComponentBitRecord.1.0.0.md) to [AbstractTubularComponentBitRecord.1.1.0](../E-R/abstract/AbstractTubularComponentBitRecord.1.1.0.md) to repair incorrect Unit Quantities for the following properties:
+          1. `BitRecord.Cost` changed to `OUM:cost`
+          2. `BitRecord.HoursOnBit` changed to `UOM:time`
+3. **Generic**
+   1. Updates to [DocumentTaxonomy](./reference-data/DocumentTaxonomy.1.0.0.md) reference values, including:
+      1.  Addition of various document types identified in the Form and Manner guidance of the UK North Sea Transition Authority, used to classify documents; and reported to the UK's oil and gas regulator.
+         1. Addition of Seismic Chaining Report, a document type used in onshore seismic surveys, especially in Canada
+         2. **Deprecated** `WELL_ENGINEERING.WellFunctionalSpecifications` superseded by `MULTIDISCPLINARY.WellFunctionalSpecifications`
+         3. Minor fixes to the descriptions of GEOPHYSICS.GeophysicalGeneral and PETROPHYSICS.PetrophysicalGeneral
+
+
+# Milestone M26.0 Tag v0.29.0
+
+Detailed report of changes _after_ [2025-09-29](./_ChangeReports/ChangeReport-2025-09-29.md).
+
+1. **Geomatics Integration**
+   1. **EPSGManifestGenerator Improvements**
+         1. Performance Enhancement: Implemented caching for dynamically generated ESRI WKT, significantly reducing processing time. Cache stored in `.http_cache/EsriWktCache` directory.
+         2. Molodensky-Badekas Transformation: Added automatic compression of 10-parameter Molodensky-Badekas transformations to 7-parameter Helmert transformations (default behavior). Users can preserve original 10-parameter definitions using the `-doNotReduceBadekas` flag.
+         3. WKT Generation Improvements: Rewrote `EsriWktDynamicGenerator` class to use OGC WKT2 instead of WKT1, providing more robust unit handling and improved error handling for missing grid files.
+         4. Configuration Enhancements: Added support for environment variables via `.env` files for easier configuration of DATA_OWNERS_GROUP, LEGAL_TAG, and other deployment parameters.
+         5. Bug Fixes: Fixed schema reference (UnitOfMeasure.1.json), replaced deprecated datetime methods, corrected geocentric CRS warnings, and improved manifest file naming conventions.
+         6. Dependencies: Updated Pyproj version constraints to allow versions 3.6.1 and newer.
+2. **Geology / Petrophysics**
+   1. Updates affecting **20 schemas** and **14 reference lists** related to `master-data--Sample` (which primarily represents rock and fluid samples/specimens), with the intent to expand and/or better organize classifications and relationships, especially pertaining to the concept of `SampleType`. The most significant changes include:
+      1. Deprecating the following schemas (while moving relevant concepts to `reference-data--SampleType` and other reference lists as conceptually appropriate):
+         1. `reference-data--ConventionalCoreType`
+         1. `reference-data--SidewallCoreType`
+         1. `reference-data--RockSampleType`
+      2. Adding reference lists:
+         1. `reference-data--ConventionalCoreCatcherType`
+         1. `reference-data--ConventionalCoreInnerSleeveMaterial`
+         1. `reference-data--SampleAcquisitionToolFamily`
+         1. `reference-data--SampleSubstanceFamily`
+      3. Various updates to `master-data--Sample` **Note: Major version upgrade**
+         1. Add/update attributes and relationships based on the other reference data changes
+         1. Update `SampleTypeID`; Add relationships to `WellFLuidType` and `StimJobFluidType`; **Remove** relationships to `ConventionalCoreType`, `SidewallCoreType`, and `RockSampleType`
+         1. Add the concept of `IsCommingledProductionFluid`, having removed the concept from `reference-data--SampleOriginType`
+         1. Add the concept of `WasCryogenicallyAcquired`
+      4. Update `reference-data--FacilityType` and `reference-data--SiteType`, moving many concepts previously on the "sites" list to the "facilities" list where they better fit in OSDU, and taking other clean-up actions
+      5. Update `reference-data--SampleOriginType`
+         1. Add `Original As-Acquired` and `Derived`
+         1. Deprecate `Commingled` and `Slick`
+      6. Update `reference-data--MudBaseType` to add `Air`
+      7. Update `reference-data--SampleType`
+         1. Map each SampleType to a `SampleSubstanceFamily`, which is a new reference list
+         1. Add, update, and deprecate various values in tandem with other reference data clean-up
+         1. Included the concepts of non-rock and non-fluid samples likes Glass, Metal, etc.
+   2. `work-product-component--SamplesAnalysis` was updated to accept only one `SampleAnalysisTypeID`. **Note: Major version upgrade**
+   3. `master-data--SampleChainOfCustodyEvent` was updated to use more current abstract schema fragments. 
+   4. The SampleAnalysis WorkedExample page is updated with guidance

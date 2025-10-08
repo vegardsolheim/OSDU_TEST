@@ -11,7 +11,7 @@ A document can be any document that is required to be stored in an electronic fo
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `pdf`, `csv`, `txt`, `docx`, `xlsx`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--Document:1.3.0`](Document.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--Document:1.3.0`](Document.1.3.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--Document:2.0.0`](Document.2.0.0.md)
 * **Migration Guide (M25.1)** [`osdu:wks:work-product-component--Document:1.2.0` &rarr; `osdu:wks:work-product-component--Document:1.3.0`](../../Guides/MigrationGuides/M25.1/work-product-component--Document.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--Document:1.1.0` &rarr; `osdu:wks:work-product-component--Document:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--Document.1.1.0.md)
 * Link to &rarr; Proposal workbook [Document.1.2.0.xlsx](../../Proposals/work-product-component/Document.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -266,6 +266,7 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleDisposalInstructionID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleDisposalInstructionID | one |  |
+| Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleDisposalInstructionID | one |  |
 | Referred to by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | ContainerCertifications[].TransportCertificateDocumentID | one |  |
 | Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | ObserverLogIDs[] | many (as array) |  |
 | Referred to by | [SeismicAcquisitionDocuments.2.0.0](SeismicAcquisitionDocuments.2.0.0.md) | LineLogIDs[] | many (as array) |  |

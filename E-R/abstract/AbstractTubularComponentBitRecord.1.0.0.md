@@ -9,6 +9,8 @@ Tubular Component Bit Record specific properties. Based on WITSML Tubular  Compo
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractTubularComponentBitRecord:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
+* **Superseded by** &rarr; [`osdu:wks:AbstractTubularComponentBitRecord:1.1.0`](AbstractTubularComponentBitRecord.1.1.0.md)
+* **Migration Guide (M25.8)** [`osdu:wks:AbstractTubularComponentBitRecord:1.0.0` &rarr; `osdu:wks:AbstractTubularComponentBitRecord:1.1.0`](../../Guides/MigrationGuides/M25.8/abstract--AbstractTubularComponentBitRecord.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractTubularComponentBitRecord.1.0.0.xlsx](../../Proposals/abstract/AbstractTubularComponentBitRecord.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractTubularComponentBitRecord.1.0.0.json](../../Authoring/abstract/AbstractTubularComponentBitRecord.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractTubularComponentBitRecord.1.0.0.json](../../Generated/abstract/AbstractTubularComponentBitRecord.1.0.0.json)

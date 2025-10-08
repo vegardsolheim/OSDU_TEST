@@ -195,6 +195,7 @@ The Fluid Types and associated Sub-types which may be pumped during a Stimulatio
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleTypeID | one |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | JobStep[].Fluid.FluidTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -4,7 +4,7 @@
 
 # A Note about Deprecated Sample-related Schemas
 
-:warning: **WARNING** 
+:warning: **WARNING**
 
 This page represents old, out-of-date, information. This page represents a data model from before the creation of the "unified" data model for Rock and Fluid Samples, and the development of the RAFS (Rock and Fluid Sample) DDMS. As a result of the unified approach, some of these older schemas are in the process of being deprecated (Jan. 2025), and should not be used moving forward.
 
@@ -198,7 +198,7 @@ Guide.
 
 ## RockImage Schema
 The schema documentation for RockImage can be found
-[here](../../../E-R/work-product-component/RockImage.1.3.1.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The rock image record
+[here](../../../E-R/work-product-component/RockImage.1.3.1.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.1.1.md). The rock image record
 **_refers_** to a wellbore, a rock sample (preferred relationship) or coring event (optional relationship).
 
 #### Below is a schema fragment of the RockImage .data block with example values

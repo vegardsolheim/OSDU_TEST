@@ -164,6 +164,7 @@ Type of Chain of Custody Action
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | CustodyEventTypeID | one |  |
+| Referred to by | [SampleChainOfCustodyEvent.1.1.0](../master-data/SampleChainOfCustodyEvent.1.1.0.md) | CustodyEventTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

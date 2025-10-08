@@ -12,6 +12,8 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DocumentTaxonomy.1.xlsx](../../ReferenceValues/Published/DocumentTaxonomy.1.xlsx)
+* **Migration Guide (M25.8)** [`osdu:wks:reference-data--DocumentTaxonomy:1.0.0`](../../Guides/MigrationGuides/M25.8/reference-data--DocumentTaxonomy.1.0.0.md)
+* **Migration Guide (M25.7)** [`osdu:wks:reference-data--DocumentTaxonomy:1.0.0`](../../Guides/MigrationGuides/M25.7/reference-data--DocumentTaxonomy.1.0.0.md)
 * **Migration Guide (M25.6)** [`osdu:wks:reference-data--DocumentTaxonomy:1.0.0`](../../Guides/MigrationGuides/M25.6/reference-data--DocumentTaxonomy.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DocumentTaxonomy.1.0.0.xlsx](../../Proposals/reference-data/schema-DocumentTaxonomy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DocumentTaxonomy.1.0.0.json](../../Authoring/reference-data/DocumentTaxonomy.1.0.0.json)
@@ -143,7 +145,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 
 * Status: Published
 * Governance: OPEN
-* The table below **is truncated** and shows only 100 of total 138 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 153 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DocumentTaxonomy](../../ReferenceValues/Manifests/reference-data/OPEN/DocumentTaxonomy.1.json).
 * Link to the reference value workbook for &rarr; [DocumentTaxonomy.1.xlsx](../../ReferenceValues/Published/DocumentTaxonomy.1.xlsx).
 
@@ -213,7 +215,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 |GEOMECHANICS.WellboreStabilityReport|GEOMECHANICS.WellboreStabilityReport|GEOMECHANICS.WellboreStabilityReport|-|Report detailing the problem, investigation and solution to some geomechanical issue. Examples include wellbore stability reports, rock compaction studies, rock strength studies etc|GEOMECHANICS.WellboreStabilityReport|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |GEOPHYSICS.CheckshotSurveysAndData|GEOPHYSICS.CheckshotSurveysAndData|GEOPHYSICS.CheckshotSurveysAndData|-|Reports and documents pertaining to check-shot surveys, checkshot raw data, calibrated sonic logs|GEOPHYSICS.CheckshotSurveysAndData|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |GEOPHYSICS.DepthConversionReport|GEOPHYSICS.DepthConversionReport|GEOPHYSICS.DepthConversionReport|-|Output document from meetings concerning depth conversion|GEOPHYSICS.DepthConversionReport|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
-|GEOPHYSICS.GeophysicalGeneral|GEOPHYSICS.GeophysicalGeneral|GEOPHYSICS.GeophysicalGeneral|-|Catch-all category for Petrophysics discipline|GEOPHYSICS.GeophysicalGeneral|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
+|GEOPHYSICS.GeophysicalGeneral|GEOPHYSICS.GeophysicalGeneral|GEOPHYSICS.GeophysicalGeneral|-|Catch-all category for Geophysics discipline|GEOPHYSICS.GeophysicalGeneral|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.|2025-09-09T12:15:49+00:00|
 |GEOPHYSICS.GeophysicalStandardsAndReferences|GEOPHYSICS.GeophysicalStandardsAndReferences|GEOPHYSICS.GeophysicalStandardsAndReferences|-|Reference material and applicable standards for the Geophysics discipline|GEOPHYSICS.GeophysicalStandardsAndReferences|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |GEOPHYSICS.NonSeismic|GEOPHYSICS.NonSeismic|GEOPHYSICS.NonSeismic|-|Gravimetry, Magnetometry and Electric Resistivity (Acquisition and Interpretation) Proposal Tender related to Potential Field methods|GEOPHYSICS.NonSeismic|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |GEOPHYSICS.SeismicInterpretation|GEOPHYSICS.SeismicInterpretation|GEOPHYSICS.SeismicInterpretation|-|Interpretation of seismic survey data (both field level and borehole) in order to determine sequence stratigraphy of the source rock|GEOPHYSICS.SeismicInterpretation|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
@@ -235,7 +237,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 |PETROPHYSICS.LogProcessingQI|PETROPHYSICS.LogProcessingQI|PETROPHYSICS.LogProcessingQI|-|Log processing quantitative interpretation|PETROPHYSICS.LogProcessingQI|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |PETROPHYSICS.LogQCAssessment|PETROPHYSICS.LogQCAssessment|PETROPHYSICS.LogQCAssessment|-|Output document from meeting between Operator and Logging Contractor re logging quality|PETROPHYSICS.LogQCAssessment|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |PETROPHYSICS.PetrophysicalFieldStudy|PETROPHYSICS.PetrophysicalFieldStudy|PETROPHYSICS.PetrophysicalFieldStudy|-|Petrophysical field-specific discipline study/evaluation/report. Field mentioned in title. Does not mention wellbores in title, though can contain data from multiple wells.|PETROPHYSICS.PetrophysicalFieldStudy|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
-|PETROPHYSICS.PetrophysicalGeneral|PETROPHYSICS.PetrophysicalGeneral|PETROPHYSICS.PetrophysicalGeneral|-|Catch-all category forPetrophysics discipline|PETROPHYSICS.PetrophysicalGeneral|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
+|PETROPHYSICS.PetrophysicalGeneral|PETROPHYSICS.PetrophysicalGeneral|PETROPHYSICS.PetrophysicalGeneral|-|Catch-all category for Petrophysics discipline|PETROPHYSICS.PetrophysicalGeneral|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA c04d42ba.|2025-09-09T12:15:49+00:00|
 |PETROPHYSICS.PetrophysicalLogImage|PETROPHYSICS.PetrophysicalLogImage|PETROPHYSICS.PetrophysicalLogImage|-|Petrophysical log image|PETROPHYSICS.PetrophysicalLogImage|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |PETROPHYSICS.PetrophysicalLogInterpretation|PETROPHYSICS.PetrophysicalLogInterpretation|PETROPHYSICS.PetrophysicalLogInterpretation|-|Reports which interpret the data from a log/suite of open-hole logs|PETROPHYSICS.PetrophysicalLogInterpretation|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
 |PETROPHYSICS.PetrophysicalMiniplotsAndQuicklook|PETROPHYSICS.PetrophysicalMiniplotsAndQuicklook|PETROPHYSICS.PetrophysicalMiniplotsAndQuicklook|-|Single page graphical petrophysical well summary|PETROPHYSICS.PetrophysicalMiniplotsAndQuicklook|OSDU|Workbook ReferenceValues/Published/DocumentTaxonomy.1.xlsx; commit SHA 73447506.|2024-09-13T02:18:39+00:00|
@@ -261,6 +263,7 @@ The Document Taxonomy provides a structured taxonomy for categorising document t
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [Document.1.3.0](../work-product-component/Document.1.3.0.md) | DocumentTaxonomyID | one |  |
+| Referred to by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | TaxonomyIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

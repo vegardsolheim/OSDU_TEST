@@ -362,13 +362,13 @@ class ExampleGenerator(object):
         return v_t
 
     def __generate_recursive(self, example: dict, key: str, schema_fragment):
-        if key in ExampleGenerator.__SUPPRESS_EXAMPLES:
-            return  # do not populate 'bad guidance' examples
+        if key in ExampleGenerator.__SUPPRESS_EXAMPLES or self.__is_deprecated(schema_fragment):
+            return  # do not populate 'bad guidance' examples or deprecated properties
         if isinstance(schema_fragment, str) and schema_fragment == 'object':
             self.__merge_example(example, key.replace('.type', ''), {}, schema_fragment)
         elif isinstance(schema_fragment, dict):
             done, val = self.__try_extract_example(example, key, schema_fragment)
-            if done:  # do not pollute with further dump defaults
+            if done:  # do not pollute with further auto-generated defaults
                 return
             self.__generate_recursive_example(example, key, schema_fragment, val)
 

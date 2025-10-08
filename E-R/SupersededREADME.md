@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 45
+Total number of schemas in this group-type: 46
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -74,6 +74,7 @@ Total number of schemas in this group-type: 45
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md) &mdash; _A geographic object which can be described by a set of points._
 * [AbstractTechnicalAssurance.1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractTechnicalAssurance.1.1.0](abstract/AbstractTechnicalAssurance.1.1.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
+* [AbstractTubularComponentBitRecord.1.0.0](abstract/AbstractTubularComponentBitRecord.1.0.0.md) &mdash; _Tubular Component Bit Record specific properties. Based on WITSML Tubular  Component 'BitRecord' ComplexType._
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
@@ -133,7 +134,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 125
+Total number of schemas in this group-type: 131
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -171,7 +172,9 @@ Total number of schemas in this group-type: 125
 * [FluidsReport.1.0.0](master-data/FluidsReport.1.0.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [FluidsReport.1.1.0](master-data/FluidsReport.1.1.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [FluidsReport.1.2.0](master-data/FluidsReport.1.2.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
+* [GenericFacility.1.0.0](master-data/GenericFacility.1.0.0.md) &mdash; _A generic facility, which is not one of the explicitly modelled 'facilities', like Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc._
 * [GenericSite.1.0.0](master-data/GenericSite.1.0.0.md) &mdash; _A location of interest classified by a site type, for example an outcrop, where a sample has been acquired._
+* [GenericSite.1.1.0](master-data/GenericSite.1.1.0.md) &mdash; _A location of interest classified by a site type, for example an outcrop, where a sample has been acquired._
 * [GeometricTargetSet.1.0.0](master-data/GeometricTargetSet.1.0.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
 * [HoleSection.1.0.0](master-data/HoleSection.1.0.0.md) &mdash; _A section of a wellbore of a constant diameter_
@@ -213,9 +216,12 @@ Total number of schemas in this group-type: 125
 * [Risk.1.0.0](master-data/Risk.1.0.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
 * [Risk.1.1.0](master-data/Risk.1.1.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
 * [RockSample.1.0.0](master-data/RockSample.1.0.0.md) &mdash; _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._
+* [RockSample.1.1.0](master-data/RockSample.1.1.0.md) &mdash; _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._
 * [RockVolumeFeature.1.0.0](master-data/RockVolumeFeature.1.0.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._
 * [Sample.1.0.0](master-data/Sample.1.0.0.md) &mdash; _~~DEPRECATED: Empty placeholder schema superseded by osdu:wks:master-data--Sample:2.0.0.~~_
 * [Sample.2.0.0](master-data/Sample.2.0.0.md) &mdash; _This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample._
+* [Sample.2.1.0](master-data/Sample.2.1.0.md) &mdash; _This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample._
+* [SampleChainOfCustodyEvent.1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md) &mdash; _This provides historical information on the events that affect the physical sample, such as sub-sampling, or changing storage container or storage location._
 * [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
 * [Seismic2DInterpretationSet.1.1.0](master-data/Seismic2DInterpretationSet.1.1.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
 * [Seismic3DInterpretationSet.1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md) &mdash; _A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
@@ -236,6 +242,7 @@ Total number of schemas in this group-type: 125
 * [TubularComponent.2.0.0](master-data/TubularComponent.2.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularComponent.2.1.0](master-data/TubularComponent.2.1.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularComponent.2.2.0](master-data/TubularComponent.2.2.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularComponent.2.3.0](master-data/TubularComponent.2.3.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [Well.1.0.0](master-data/Well.1.0.0.md) &mdash; _The origin of a set of wellbores._
 * [Well.1.1.0](master-data/Well.1.1.0.md) &mdash; _The origin of a set of wellbores._
 * [Well.1.2.0](master-data/Well.1.2.0.md) &mdash; _The origin of a set of wellbores._
@@ -269,7 +276,7 @@ Total number of schemas in this group-type: 125
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 92
+Total number of schemas in this group-type: 97
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -286,6 +293,7 @@ Total number of schemas in this group-type: 92
 * [ColumnBasedTableType.1.1.0](reference-data/ColumnBasedTableType.1.1.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
 * [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md) &mdash; _A scheme for packing data into a smaller digital space._
 * [ConventionalCoreType.1.0.0](reference-data/ConventionalCoreType.1.0.0.md) &mdash; _A reference value type for Conventional Cores._
+* [ConventionalCoreType.1.0.1](reference-data/ConventionalCoreType.1.0.1.md) &mdash; _An interval of rock core extracted from the bottom of a wellbore._
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
@@ -334,7 +342,9 @@ Total number of schemas in this group-type: 92
 * [RiskDiscipline.1.0.0](reference-data/RiskDiscipline.1.0.0.md) &mdash; _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_
 * [RiskHierarchyLevel.1.0.0](reference-data/RiskHierarchyLevel.1.0.0.md) &mdash; _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_
 * [RiskSubCategory.1.0.0](reference-data/RiskSubCategory.1.0.0.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
+* [RockSampleType.1.0.0](reference-data/RockSampleType.1.0.0.md) &mdash; _The classification of rock samples._
 * [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
+* [SampleType.1.0.0](reference-data/SampleType.1.0.0.md) &mdash; _The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides._
 * [SaturationMethodType.1.0.0](reference-data/SaturationMethodType.1.0.0.md) &mdash; _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
 * [SectionType.1.0.0](reference-data/SectionType.1.0.0.md) &mdash; _Used to describe the type of sections._
 * [SeismicEnergySourceType.1.0.0](reference-data/SeismicEnergySourceType.1.0.0.md) &mdash; _Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun._
@@ -349,6 +359,8 @@ Total number of schemas in this group-type: 92
 * [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) &mdash; _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._
 * [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
 * [SidewallCoreType.1.0.0](reference-data/SidewallCoreType.1.0.0.md) &mdash; _A reference value type for Sidewall Cores._
+* [SidewallCoreType.1.0.1](reference-data/SidewallCoreType.1.0.1.md) &mdash; _A type of sidewall core based on the method of collection._
+* [SiteType.1.0.0](reference-data/SiteType.1.0.0.md) &mdash; _The reference value list containing site classification._
 * [StratigraphicColumnRankUnitType.1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md) &mdash; _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._
 * [TestSubType.1.0.0](reference-data/TestSubType.1.0.0.md) &mdash; _Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test_
 * [TestType.1.0.0](reference-data/TestType.1.0.0.md) &mdash; _Well Barrier Element test types_
@@ -372,7 +384,7 @@ Total number of schemas in this group-type: 92
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 191
+Total number of schemas in this group-type: 193
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -396,6 +408,7 @@ Total number of schemas in this group-type: 191
 * [Document.1.0.0](work-product-component/Document.1.0.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [Document.1.1.0](work-product-component/Document.1.1.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [Document.1.2.0](work-product-component/Document.1.2.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
+* [Document.1.3.0](work-product-component/Document.1.3.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [EarthModelInterpretation.1.0.0](work-product-component/EarthModelInterpretation.1.0.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [EarthModelInterpretation.1.1.0](work-product-component/EarthModelInterpretation.1.1.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.0.0](work-product-component/FaultInterpretation.1.0.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
@@ -476,6 +489,7 @@ Total number of schemas in this group-type: 191
 * [RockSampleAnalysis.1.2.0](work-product-component/RockSampleAnalysis.1.2.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [RockSampleAnalysis.1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [SampleImage.1.0.0](work-product-component/SampleImage.1.0.0.md) &mdash; _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_
+* [SamplesAnalysis.1.0.0](work-product-component/SamplesAnalysis.1.0.0.md) &mdash; _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._
 * [SealedSurfaceFramework.1.0.0](work-product-component/SealedSurfaceFramework.1.0.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedSurfaceFramework.1.1.0](work-product-component/SealedSurfaceFramework.1.1.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedVolumeFramework.1.0.0](work-product-component/SealedVolumeFramework.1.0.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._

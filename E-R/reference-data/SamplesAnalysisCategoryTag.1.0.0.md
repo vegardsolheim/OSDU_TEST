@@ -160,6 +160,7 @@ List of higher level grouping terms for rock and fluid sample analyses that are 
 |-----|-----|-----|-----|-----|
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | SamplesAnalysisCategoryTagIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | SamplesAnalysisCategoryTagIDs[] | many (as array) |  |
+| Referred to by | [SamplesAnalysis.2.0.0](../work-product-component/SamplesAnalysis.2.0.0.md) | SamplesAnalysisCategoryTagIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

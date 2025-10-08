@@ -17,6 +17,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 * Link to &rarr; [Generated Schema SeismicHorizon.2.0.0.json](../../Generated/work-product-component/SeismicHorizon.2.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicHorizon.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SeismicHorizon.2.0.0.json)
 * Link to &rarr; [Example Record SeismicHorizon.2.0.0.json](../../Examples/work-product-component/SeismicHorizon.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Introduction](../../Examples/WorkedExamples/SeismicHorizon/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

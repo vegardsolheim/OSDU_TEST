@@ -6,6 +6,22 @@
 
 # cache
 /__pycache__/
+# Ignore Cython-generated files
+*.c
+*.cpp
+*.so
+*.pyd
+
+# Ignore Python bytecode files
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore .env file
+.env
+
+# Ignore .vscode folder
+.vscode/
 
 # helper utility and experimental scripts using official scripts and baseline contents
 GitChecker.py

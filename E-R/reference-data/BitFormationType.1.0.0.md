@@ -162,6 +162,7 @@ Bit Formation Type
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | HardAbrasiveFormationID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | HardAbrasiveFormationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

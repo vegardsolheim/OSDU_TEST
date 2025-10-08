@@ -1,0 +1,53 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
+# Milestone M26.0 Migration
+
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--GenericFacility:1.0.0 &rarr; osdu:wks:master-data--GenericFacility:1.0.1](master-data--GenericFacility.1.0.0.md)
+* [Migration from osdu:wks:master-data--GenericSite:1.1.0 &rarr; osdu:wks:master-data--GenericSite:1.1.1](master-data--GenericSite.1.1.0.md)
+* [Migration from osdu:wks:master-data--RockSample:1.1.0 &rarr; osdu:wks:master-data--RockSample:1.1.1](master-data--RockSample.1.1.0.md)
+* [Migration from osdu:wks:master-data--Sample:2.1.0 &rarr; osdu:wks:master-data--Sample:3.0.0](master-data--Sample.2.1.0.md)
+* [Migration from osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0 &rarr; osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0](master-data--SampleChainOfCustodyEvent.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
+## reference-data Group Type
+
+* [Migration from osdu:wks:reference-data--ConventionalCoreType:1.0.1 &rarr; osdu:wks:reference-data--ConventionalCoreType:1.0.2](reference-data--ConventionalCoreType.1.0.1.md)
+* [Content change in osdu:wks:reference-data--FacilityType:1.0.0](reference-data--FacilityType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--MudBaseType:1.0.0](reference-data--MudBaseType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
+* [Migration from osdu:wks:reference-data--RockSampleType:1.0.0 &rarr; osdu:wks:reference-data--RockSampleType:1.0.1](reference-data--RockSampleType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SampleAcquisitionType:1.0.0](reference-data--SampleAcquisitionType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SampleOriginType:1.0.0](reference-data--SampleOriginType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SamplePreparationType:1.0.0](reference-data--SamplePreparationType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--SampleType:1.0.0 &rarr; osdu:wks:reference-data--SampleType:1.1.0](reference-data--SampleType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
+* [Migration from osdu:wks:reference-data--SidewallCoreType:1.0.1 &rarr; osdu:wks:reference-data--SidewallCoreType:1.0.2](reference-data--SidewallCoreType.1.0.1.md)
+* [Migration from osdu:wks:reference-data--SiteType:1.0.0 &rarr; osdu:wks:reference-data--SiteType:1.0.1](reference-data--SiteType.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
+## work-product-component Group Type
+
+* [Migration from osdu:wks:work-product-component--SamplesAnalysis:1.0.0 &rarr; osdu:wks:work-product-component--SamplesAnalysis:2.0.0](work-product-component--SamplesAnalysis.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
+---
+
+# Links
+
+* [Back to TOC](#TOC)
+* [Back to Migration Guides](../README.md)
+* [Back to Guides](../../README.md)

@@ -252,6 +252,8 @@ The list of sample components that make up a sample.
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinationSpecification.RecombinedSampleFraction[].SampleCompositionComponentID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.TargetSampleComposition[].SampleCompositionComponentID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.RecombinedSampleFraction[].SampleCompositionComponentID | one |  |
+| Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | RecombinationSpecification.TargetSampleComposition[].SampleCompositionComponentID | one |  |
+| Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | RecombinationSpecification.RecombinedSampleFraction[].SampleCompositionComponentID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

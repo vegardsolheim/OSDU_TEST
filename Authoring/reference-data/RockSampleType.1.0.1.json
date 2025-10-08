@@ -1,0 +1,22 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/RockSampleType.1.0.1.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RockSampleType",
+  "description": "DEPRECATED: Please use SampleType or SamplePreparationType, as appropriate. The classification of rock samples.",
+  "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}

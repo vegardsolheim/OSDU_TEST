@@ -33,6 +33,9 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractSampleProperties" <<abstract>> {
 Sample  →  SampleProperties.SampleOrientationTypeID
+SampleChainOfCustodyEvent  →  InitialSampleProperties.SampleOrientationTypeID
+SampleChainOfCustodyEvent  →  LostSampleProperties.SampleOrientationTypeID
+SampleChainOfCustodyEvent  →  RemainingSampleProperties.SampleOrientationTypeID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

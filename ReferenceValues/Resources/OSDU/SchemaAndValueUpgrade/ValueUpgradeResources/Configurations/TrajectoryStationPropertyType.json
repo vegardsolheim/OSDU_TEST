@@ -1,0 +1,5 @@
+{
+  "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:IsOriginal:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:IsEstimated:"
+  }
+}

@@ -180,6 +180,8 @@ IADC Dull Grade Reason Pulled or Run Terminated Codes for Roller Cone and Fixed 
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | InitialConditionReasonID | one |  |
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | FinalConditionReasonID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | InitialConditionReasonID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | FinalConditionReasonID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].InitialConditionReason | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].FinalConditionReason | one |  |
 

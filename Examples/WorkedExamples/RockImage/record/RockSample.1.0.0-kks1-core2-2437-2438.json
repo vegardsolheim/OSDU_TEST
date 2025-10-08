@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--RockSample:KKS1-CORE2-2437-2438",
-  "kind": "osdu:wks:master-data--RockSample:1.1.0",
+  "kind": "osdu:wks:master-data--RockSample:1.1.1",
   "version": 1562066010000002,
   "acl": {
     "owners": [

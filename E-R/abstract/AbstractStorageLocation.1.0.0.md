@@ -70,8 +70,11 @@ A record about the storage location of an item, e.g. a rock or fluid sample, sei
 | Included by | [PhysicalMedia.1.0.1](../dataset/PhysicalMedia.1.0.1.md) | DatasetProperties.PreviousStorageLocations[] | many (as array) |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleStorageLocations[] | many (as array) |  |
 | Included by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | SampleStorageLocations[] | many (as array) |  |
+| Included by | [RockSample.1.1.1](../master-data/RockSample.1.1.1.md) | SampleStorageLocations[] | many (as array) | Deprecated |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | PreviousStorageLocation | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | CurrentStorageLocation | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.1.0](../master-data/SampleChainOfCustodyEvent.1.1.0.md) | PreviousStorageLocation | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.1.0](../master-data/SampleChainOfCustodyEvent.1.1.0.md) | CurrentStorageLocation | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

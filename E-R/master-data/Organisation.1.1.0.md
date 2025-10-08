@@ -234,6 +234,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Coring.1.1.0](Coring.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Coring.1.1.1](Coring.1.1.1.md) | ServiceCompanyID | one | Deprecated |
+| Referred to by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | ProducedByOrganisationID | one |  |
+| Referred to by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | ProducedForOrganisationID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | TestedByID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | FluidsSupplierID | one |  |
@@ -320,6 +322,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | ServiceCompanyID | one | Deprecated |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | SampleOwnerID | one |  |
 | Referred to by | [RockSample.1.1.0](RockSample.1.1.0.md) | SampleOwnerID | one |  |
+| Referred to by | [RockSample.1.1.1](RockSample.1.1.1.md) | SampleOwnerID | one | Deprecated |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | AnalysisOrganisationID | one |  |
@@ -329,13 +332,17 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.HandlingServiceCompanyID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.CollectionServiceCompanyID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.HandlingServiceCompanyID | one |  |
+| Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.CollectionServiceCompanyID | one |  |
+| Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.HandlingServiceCompanyID | one |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | CustodyEventLocationID | one |  |
+| Referred to by | [SampleChainOfCustodyEvent.1.1.0](SampleChainOfCustodyEvent.1.1.0.md) | CustodyEventLocationID | one |  |
 | Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | OwnerID | one |  |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
+| Referred to by | [SamplesAnalysis.2.0.0](../work-product-component/SamplesAnalysis.2.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | JobStep[].Fluid.SupplierID | one |  |
@@ -359,6 +366,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [TubularComponent.2.2.0](TubularComponent.2.2.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.2.3.0](TubularComponent.2.3.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.2.3.0](TubularComponent.2.3.0.md) | SupplierID | one |  |
+| Referred to by | [TubularComponent.2.4.0](TubularComponent.2.4.0.md) | ManufacturerID | one |  |
+| Referred to by | [TubularComponent.2.4.0](TubularComponent.2.4.0.md) | SupplierID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserCompanyID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserDataGovernanceRoles[].OrganisationID | one |  |

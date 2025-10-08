@@ -80,6 +80,15 @@ The pair of absolute pressure and temperature values describing the condition fo
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.RecombinationGasOilRatio.VolumeReferenceConditionGas | one |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.RecombinationGasOilRatio.VolumeReferenceConditionOil | one |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].SamplePreparationCondition | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellheadOperatingCondition | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SeparatorOperatingCondition | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.FormationCondition | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.FacilityEquipmentOperatingCondition | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.AcquisitionCondition | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | RecombinationSpecification.RecombinationCondition | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | RecombinationSpecification.RecombinationGasOilRatio.VolumeReferenceConditionGas | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | RecombinationSpecification.RecombinationGasOilRatio.VolumeReferenceConditionOil | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SamplePreparation[].SamplePreparationCondition | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | TransferCondition | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | OpeningCondition | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | ClosingCondition | one |  |

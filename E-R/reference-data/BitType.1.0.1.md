@@ -182,6 +182,7 @@ The general type of drilling bit used to create a wellbore interval.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractTubularComponentBitRecord.1.0.0](../abstract/AbstractTubularComponentBitRecord.1.0.0.md) | TypeBitID | one |  |
+| Referred to by | [AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md) | TypeBitID | one |  |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].TypeBit | one |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | BitRecord[].TypeBit | one |  |
 | Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | BitRecord[].TypeBit | one |  |

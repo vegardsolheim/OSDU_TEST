@@ -29,6 +29,13 @@ package "BitDullBearingCode Referenced-by View" <<rectangle>>
 class "<size:16>BitDullBearingCode</size>" as BitDullBearingCode <<reference-data>>
 left to right direction
 class "BitDullBearingCode" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentBitRecord" <<abstract>> {
+TubularComponent  →  BitRecord.FinalConditionBearingID
+TubularComponent  →  BitRecord.InitialConditionBearingID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "WellOperationsReport" <<work-product-component>> {
@@ -36,6 +43,7 @@ BitRecord[].FinalConditionBearing
 BitRecord[].InitialConditionBearing
 }
 }
+"Abstract" -->  "BitDullBearingCode"
 "WorkProductComponent" -->  "BitDullBearingCode"
 abstract "AbstractCommonResources" <<Abstraction>>
 "BitDullBearingCode" -right-|>  "AbstractCommonResources"

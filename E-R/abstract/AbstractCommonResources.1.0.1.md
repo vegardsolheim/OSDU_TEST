@@ -78,10 +78,13 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CompressibilityMeasurementType.1.0.0](../reference-data/CompressibilityMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [ConductivityMeasurementMethod.1.0.0](../reference-data/ConductivityMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ConsolidationType.1.0.0](../reference-data/ConsolidationType.1.0.0.md) | allOf | one |  |
+| Included by | [ConventionalCoreCatcherType.1.0.0](../reference-data/ConventionalCoreCatcherType.1.0.0.md) | allOf | one |  |
+| Included by | [ConventionalCoreInnerSleeveMaterial.1.0.0](../reference-data/ConventionalCoreInnerSleeveMaterial.1.0.0.md) | allOf | one |  |
 | Included by | [CutFluidType.1.0.0](../reference-data/CutFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRule.1.1.0](../reference-data/DataQualityRule.1.1.0.md) | allOf | one |  |
 | Included by | [DesaturationMethod.1.0.0](../reference-data/DesaturationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [DisplacedFluidType.1.0.0](../reference-data/DisplacedFluidType.1.0.0.md) | allOf | one |  |
+| Included by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | allOf | one |  |
 | Included by | [DrainageCondition.1.0.0](../reference-data/DrainageCondition.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.1](../reference-data/DurationContext.1.0.1.md) | allOf | one |  |
 | Included by | [ElementalAnalysisMethod.1.0.0](../reference-data/ElementalAnalysisMethod.1.0.0.md) | allOf | one |  |
@@ -109,6 +112,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | allOf | one |  |
 | Included by | [ReportingPeriod.1.0.1](../reference-data/ReportingPeriod.1.0.1.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumes.1.1.1](../work-product-component/ReservoirEstimatedVolumes.1.1.1.md) | allOf | one |  |
+| Included by | [SampleAcquisitionToolFamily.1.0.0](../reference-data/SampleAcquisitionToolFamily.1.0.0.md) | allOf | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.1.0](../master-data/SampleChainOfCustodyEvent.1.1.0.md) | allOf | one |  |
 | Included by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | allOf | one |  |
 | Included by | [SampleImageBeamType.1.0.0](../reference-data/SampleImageBeamType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleImageColourSpace.1.0.0](../reference-data/SampleImageColourSpace.1.0.0.md) | allOf | one |  |
@@ -120,9 +125,12 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SampleImageXRayDetector.1.0.0](../reference-data/SampleImageXRayDetector.1.0.0.md) | allOf | one |  |
 | Included by | [SampleInjectionFluidType.1.0.0](../reference-data/SampleInjectionFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrganicCompositionComponent.1.0.0](../reference-data/SampleOrganicCompositionComponent.1.0.0.md) | allOf | one |  |
+| Included by | [SamplesAnalysis.2.0.0](../work-product-component/SamplesAnalysis.2.0.0.md) | allOf | one |  |
 | Included by | [SampleStressLoadingMethod.1.0.0](../reference-data/SampleStressLoadingMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SampleStressLoadingStage.1.0.0](../reference-data/SampleStressLoadingStage.1.0.0.md) | allOf | one |  |
+| Included by | [SampleSubstanceFamily.1.0.0](../reference-data/SampleSubstanceFamily.1.0.0.md) | allOf | one |  |
 | Included by | [SampleTestCondition.1.0.0](../reference-data/SampleTestCondition.1.0.0.md) | allOf | one |  |
+| Included by | [SampleType.1.1.0](../reference-data/SampleType.1.1.0.md) | allOf | one |  |
 | Included by | [SaturateGCMSCompounds.1.0.0](../reference-data/SaturateGCMSCompounds.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationFluidType.1.0.0](../reference-data/SaturationFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationMeasurementLocation.1.0.0](../reference-data/SaturationMeasurementLocation.1.0.0.md) | allOf | one |  |
@@ -130,8 +138,10 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SaturationProcessMethod.1.0.0](../reference-data/SaturationProcessMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionDocuments.2.0.0](../work-product-component/SeismicAcquisitionDocuments.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.4.0](../master-data/SeismicProcessingProject.1.4.0.md) | allOf | one |  |
+| Included by | [SiteType.1.0.1](../reference-data/SiteType.1.0.1.md) | allOf | one |  |
 | Included by | [TensileStrengthMethod.1.0.0](../reference-data/TensileStrengthMethod.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponent.2.3.0](../master-data/TubularComponent.2.3.0.md) | allOf | one |  |
+| Included by | [TubularComponent.2.4.0](../master-data/TubularComponent.2.4.0.md) | allOf | one |  |
 | Included by | [UniaxialCycleType.1.0.0](../reference-data/UniaxialCycleType.1.0.0.md) | allOf | one |  |
 | Included by | [UniaxialTestControlType.1.0.0](../reference-data/UniaxialTestControlType.1.0.0.md) | allOf | one |  |
 | Included by | [ViscosityMethod.1.0.0](../reference-data/ViscosityMethod.1.0.0.md) | allOf | one |  |

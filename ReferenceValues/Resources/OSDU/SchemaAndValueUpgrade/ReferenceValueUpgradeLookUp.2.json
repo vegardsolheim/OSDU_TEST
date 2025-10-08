@@ -522,6 +522,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
+        {
+          "Path": "data.BitRecord.TypeBitID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
         {
           "Path": "data.BitRecord[].TypeBit",
@@ -788,6 +796,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.PreservationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Sample:2.0.0": [
         {
           "Path": "data.SampleAcquisition.SampleAcquisitionDetail.PreservationTypeID",
@@ -797,6 +813,14 @@
         }
       ],
       "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleAcquisition.SampleAcquisitionDetail.PreservationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
         {
           "Path": "data.SampleAcquisition.SampleAcquisitionDetail.PreservationTypeID",
           "SearchModeIDs": [
@@ -885,6 +909,35 @@
       "osdu:wks:work-product-component--ProductionValues:1.1.1": [
         {
           "Path": "data.DispositionIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
+  "DocumentTaxonomy": {
+    "Code": "DocumentTaxonomy",
+    "Description": "Reference value upgrade look-up table and usage references for DocumentTaxonomy.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--DocumentTaxonomy:WELL_ENGINEERING.WellFunctionalSpecifications:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--DocumentTaxonomy:MULTIDISCIPLINARY.WellFunctionalSpecification:"
+      }
+    },
+    "Name": "DocumentTaxonomy",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--Document:1.3.0": [
+        {
+          "Path": "data.DocumentTaxonomyID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--Document:2.0.0": [
+        {
+          "Path": "data.TaxonomyIDs[]",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
@@ -1540,6 +1593,214 @@
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ]
+    }
+  },
+  "FacilityType": {
+    "Code": "FacilityType",
+    "Description": "Reference value upgrade look-up table and usage references for FacilityType.",
+    "IsComplexUpgrade": false,
+    "Name": "FacilityType",
+    "UsingKinds": {
+      "osdu:wks:master-data--GenericFacility:1.0.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericFacility:1.0.1": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--IsolatedInterval:1.0.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--IsolatedInterval:1.1.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--IsolatedInterval:1.2.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Rig:1.0.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Rig:1.1.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Rig:1.2.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--StorageFacility:1.0.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--StorageFacility:1.1.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--StorageFacility:1.2.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Well:1.0.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Well:1.1.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Well:1.2.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Well:1.3.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Well:1.4.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellSiteStructure:1.0.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Wellbore:1.0.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Wellbore:1.1.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Wellbore:1.1.1": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Wellbore:1.2.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Wellbore:1.3.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Wellbore:1.4.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Wellbore:1.5.0": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Wellbore:1.5.1": [
+        {
+          "Path": "data.FacilityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
         }
       ]
@@ -2375,6 +2636,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--GenericFacility:1.0.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--GenericSite:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2384,6 +2653,14 @@
         }
       ],
       "osdu:wks:master-data--GenericSite:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -2883,6 +3160,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--RockVolumeFeature:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2923,6 +3208,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2932,6 +3225,14 @@
         }
       ],
       "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -3164,6 +3465,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -3716,6 +4025,14 @@
         }
       ],
       "osdu:wks:work-product-component--Document:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--Document:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -4676,6 +4993,14 @@
         }
       ],
       "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -6360,6 +6685,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--GenericFacility:1.0.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--GenericSite:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6369,6 +6702,14 @@
         }
       ],
       "osdu:wks:master-data--GenericSite:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -6868,6 +7209,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--RockVolumeFeature:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6908,6 +7257,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6917,6 +7274,14 @@
         }
       ],
       "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -7149,6 +7514,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -7709,6 +8082,14 @@
         }
       ],
       "osdu:wks:work-product-component--Document:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--Document:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -8669,6 +9050,14 @@
         }
       ],
       "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10116,6 +10505,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--GenericFacility:1.0.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--GenericSite:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -10125,6 +10522,14 @@
         }
       ],
       "osdu:wks:master-data--GenericSite:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.1": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10624,6 +11029,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--RockVolumeFeature:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -10664,6 +11077,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -10673,6 +11094,14 @@
         }
       ],
       "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10905,6 +11334,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -11457,6 +11894,14 @@
         }
       ],
       "osdu:wks:work-product-component--Document:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--Document:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -12417,6 +12862,14 @@
         }
       ],
       "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -14060,6 +14513,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--GenericFacility:1.0.1": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--GenericSite:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -14069,6 +14530,14 @@
         }
       ],
       "osdu:wks:master-data--GenericSite:1.1.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.1": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -14582,6 +15051,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--RockVolumeFeature:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -14622,6 +15099,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -14631,6 +15116,14 @@
         }
       ],
       "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -14863,6 +15356,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -15699,6 +16200,20 @@
         }
       ],
       "osdu:wks:work-product-component--Document:1.3.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--Document:2.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -17403,6 +17918,20 @@
         }
       ],
       "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -20443,6 +20972,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--GenericFacility:1.0.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--GenericSite:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -20452,6 +20989,14 @@
         }
       ],
       "osdu:wks:master-data--GenericSite:1.1.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -20939,6 +21484,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--RockVolumeFeature:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -20979,6 +21532,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -20988,6 +21549,14 @@
         }
       ],
       "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -21220,6 +21789,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -22403,6 +22980,22 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ConventionalCoreCatcherType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ConventionalCoreInnerSleeveMaterial:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ConventionalCoreType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -22412,6 +23005,14 @@
         }
       ],
       "osdu:wks:reference-data--ConventionalCoreType:1.0.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ConventionalCoreType:1.0.2": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -24819,6 +25420,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--RockSampleType:1.0.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -24828,6 +25437,14 @@
         }
       ],
       "osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleAcquisitionToolFamily:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -25027,6 +25644,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--SampleSubstanceFamily:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -25036,6 +25661,14 @@
         }
       ],
       "osdu:wks:reference-data--SampleType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleType:1.1.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -25459,7 +26092,23 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--SidewallCoreType:1.0.2": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--SiteType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SiteType:1.0.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -26859,6 +27508,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--Document:2.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--DowntimeEvent:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -27812,6 +28469,14 @@
         }
       ],
       "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -29748,6 +30413,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--GenericFacility:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--GenericSite:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -29757,6 +30430,14 @@
         }
       ],
       "osdu:wks:master-data--GenericSite:1.1.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -30244,6 +30925,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--RockVolumeFeature:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -30284,6 +30973,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -30293,6 +30990,14 @@
         }
       ],
       "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -30525,6 +31230,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -31708,6 +32421,22 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ConventionalCoreCatcherType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ConventionalCoreInnerSleeveMaterial:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ConventionalCoreType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -31717,6 +32446,14 @@
         }
       ],
       "osdu:wks:reference-data--ConventionalCoreType:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ConventionalCoreType:1.0.2": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -34124,6 +34861,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--RockSampleType:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -34133,6 +34878,14 @@
         }
       ],
       "osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleAcquisitionToolFamily:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -34332,6 +35085,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--SampleSubstanceFamily:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -34341,6 +35102,14 @@
         }
       ],
       "osdu:wks:reference-data--SampleType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleType:1.1.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -34764,7 +35533,23 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--SidewallCoreType:1.0.2": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--SiteType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SiteType:1.0.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -36164,6 +36949,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--Document:2.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--DowntimeEvent:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -37117,6 +37910,14 @@
         }
       ],
       "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -39044,6 +39845,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--GenericFacility:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--GenericSite:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -39053,6 +39862,14 @@
         }
       ],
       "osdu:wks:master-data--GenericSite:1.1.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -39540,6 +40357,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--RockVolumeFeature:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -39580,6 +40405,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -39589,6 +40422,14 @@
         }
       ],
       "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -39821,6 +40662,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -41004,6 +41853,22 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ConventionalCoreCatcherType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ConventionalCoreInnerSleeveMaterial:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ConventionalCoreType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -41013,6 +41878,14 @@
         }
       ],
       "osdu:wks:reference-data--ConventionalCoreType:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ConventionalCoreType:1.0.2": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -43420,6 +44293,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--RockSampleType:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--RotarySteerableDeflectionMethod:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -43429,6 +44310,14 @@
         }
       ],
       "osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleAcquisitionToolFamily:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -43628,6 +44517,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--SampleSubstanceFamily:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--SampleTestCondition:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -43637,6 +44534,14 @@
         }
       ],
       "osdu:wks:reference-data--SampleType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleType:1.1.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -44060,7 +44965,23 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--SidewallCoreType:1.0.2": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--SiteType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SiteType:1.0.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -45460,6 +46381,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--Document:2.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--DowntimeEvent:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -46413,6 +47342,14 @@
         }
       ],
       "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -47484,6 +48421,180 @@
       ]
     }
   },
+  "RockSampleType": {
+    "Code": "RockSampleType",
+    "Description": "Reference value upgrade look-up table and usage references for RockSampleType.",
+    "IsComplexUpgrade": true,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--RockSampleType:Chip:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:RockChip:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCore:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:WholeCore.Conventional:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCoring.Chip:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:RockChip:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCoring.Crushed:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CrushedRock:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCoring.SlabPreservation:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CoreSlab.PreservationSlab:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCoring.SlabWorking:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CoreSlab.WorkingSlab:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:CorePlug.MicroPlug:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Microplug:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:CorePlug.Trim:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:EndTrim:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:CorePlug:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CorePlug:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Crushed:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CrushedRock:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Cuttings.Crushed:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CrushedRock:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Cuttings:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Cuttings:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:MicroPlug:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Microplug:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Plug:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Plug.Unspecified:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:SidewallCore.Crushed:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CrushedRock:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:SidewallCore.Trim:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:EndTrim:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:SidewallCore:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:SidewallCore:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Slide.Palaeontological:": {
+        "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.Palaeontological:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Slide.Palynological:": {
+        "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.Palynological:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Slide.PolishedSection:": {
+        "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.PolishedSection:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Slide.ThinSection:": {
+        "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:ThinSection:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Slide:": {
+        "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide:"
+      },
+      "{{NAMESPACE}}:reference-data--RockSampleType:Trim:": {
+        "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:EndTrim:"
+      }
+    },
+    "Name": "RockSampleType",
+    "UsingKinds": {
+      "osdu:wks:master-data--RockSample:1.0.0": [
+        {
+          "Path": "data.SampleTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--RockSample:1.1.0": [
+        {
+          "Path": "data.SampleTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.SampleTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
+  "SampleAcquisitionType": {
+    "Code": "SampleAcquisitionType",
+    "Description": "Reference value upgrade look-up table and usage references for SampleAcquisitionType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleAcquisitionType:OutcropSampleAcquisition:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:SurfaceAcquisition:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAcquisitionType:SurfaceSedimentAcquisition:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:SurfaceAcquisition:"
+      }
+    },
+    "Name": "SampleAcquisitionType",
+    "UsingKinds": {
+      "osdu:wks:master-data--Sample:2.0.0": [
+        {
+          "Path": "data.SampleAcquisition.SampleAcquisitionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleAcquisition.SampleAcquisitionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.SampleAcquisition.SampleAcquisitionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "SampleAnalysisSubFamily": {
     "Code": "SampleAnalysisSubFamily",
     "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisSubFamily.",
@@ -47552,6 +48663,14 @@
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
         }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
+        {
+          "Path": "data.SampleAnalysisTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
       ]
     }
   },
@@ -47582,9 +48701,45 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.SampleOrientationID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Sample:2.1.0": [
         {
           "Path": "data.SampleProperties.SampleOrientationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.SampleProperties.SampleOrientationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0": [
+        {
+          "Path": "data.InitialSampleProperties.SampleOrientationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.RemainingSampleProperties.SampleOrientationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.LostSampleProperties.SampleOrientationTypeID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
@@ -47635,10 +48790,14 @@
   "SampleOriginType": {
     "Code": "SampleOriginType",
     "Description": "Reference value upgrade look-up table and usage references for SampleOriginType.",
-    "IsComplexUpgrade": false,
+    "IsComplexUpgrade": true,
     "LookUp": {
       "{{NAMESPACE}}:reference-data--SampleOriginType:Recombined:": {
         "SupersededBy": "{{NAMESPACE}}:reference-data--SampleOriginType:Combined:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleOriginType:Slick:": {
+        "MigrateToKind": "osdu:wks:reference-data--SiteType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SiteType:Slick:"
       }
     },
     "Name": "SampleOriginType",
@@ -47654,6 +48813,149 @@
       "osdu:wks:master-data--Sample:2.1.0": [
         {
           "Path": "data.SampleOriginTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.SampleOriginTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
+  "SamplePreparationType": {
+    "Code": "SamplePreparationType",
+    "Description": "Reference value upgrade look-up table and usage references for SamplePreparationType.",
+    "IsComplexUpgrade": false,
+    "Name": "SamplePreparationType",
+    "UsingKinds": {
+      "osdu:wks:master-data--Sample:2.0.0": [
+        {
+          "Path": "data.SamplePreparation[].SamplePreparationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SamplePreparation[].SamplePreparationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.SamplePreparation[].SamplePreparationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ]
+    }
+  },
+  "SampleType": {
+    "Code": "SampleType",
+    "Description": "Reference value upgrade look-up table and usage references for SampleType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleType:Additive.Liquid:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Additive:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Additive.Solid:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Additive:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Bitumen:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:TarBitumen:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Dead%2520Oil:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Dead Oil:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Fluid:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Fluid.Unspecified:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Formation%2520Water:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Formation:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Gas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.Unspecified:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Ground%2520Water:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Formation:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Headspace%2520Gas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.Headspace:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Filtrate:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:MudFiltrate:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Gas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.MudGas:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Oil:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.MudOil:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Oil:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Unspecified:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Outcrop:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Rock.Unspecified:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Processing%2520Water:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Processing:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Refined%2520Oil:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Refined:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Rock:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Rock.Unspecified:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Soil:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Sediment:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Solid:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Solid.Unspecified:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Steam:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.SteamSystem:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Tar:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:TarBitumen:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Trip%2520Gas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.TripGas:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleType:Water:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Unspecified:"
+      }
+    },
+    "Name": "SampleType",
+    "UsingKinds": {
+      "osdu:wks:master-data--Sample:2.0.0": [
+        {
+          "Path": "data.SampleTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.SampleTypeID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
@@ -48319,6 +49621,120 @@
       ]
     }
   },
+  "SiteType": {
+    "Code": "SiteType",
+    "Description": "Reference value upgrade look-up table and usage references for SiteType.",
+    "IsComplexUpgrade": true,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SiteType:Biomass:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Cement:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Factory:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Coal:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Cogeneration:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Drillhole:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Wellbore:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Geothermal:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Hydro:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:IndustrialPlant:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Factory:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:InjectionSystem:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:InjectionSystem:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Nuclear:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Petcoke:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Port:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:ShippingPort:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:PowerPlant:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Solar:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Steel:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Factory:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Storage:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Waste:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:WaveAndTidal:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Wellbore:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Wellbore:"
+      },
+      "{{NAMESPACE}}:reference-data--SiteType:Wind:": {
+        "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+      }
+    },
+    "Name": "SiteType",
+    "UsingKinds": {
+      "osdu:wks:master-data--GenericSite:1.0.0": [
+        {
+          "Path": "data.SiteTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.0": [
+        {
+          "Path": "data.SiteTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--GenericSite:1.1.1": [
+        {
+          "Path": "data.SiteTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "StratigraphicColumnRankUnitType": {
     "Code": "StratigraphicColumnRankUnitType",
     "Description": "Reference value upgrade look-up table and usage references for StratigraphicColumnRankUnitType.",
@@ -48400,6 +49816,51 @@
           "Path": "data.StratigraphicColumnRankUnitType",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
+  "TrajectoryStationPropertyType": {
+    "Code": "TrajectoryStationPropertyType",
+    "Description": "Reference value upgrade look-up table and usage references for TrajectoryStationPropertyType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:IsOriginal:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:IsEstimated:"
+      }
+    },
+    "Name": "TrajectoryStationPropertyType",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": [
+        {
+          "Path": "data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": [
+        {
+          "Path": "data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreTrajectory:1.3.0": [
+        {
+          "Path": "data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreTrajectory:1.4.0": [
+        {
+          "Path": "data.AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
           ]
         }
       ]
@@ -49098,6 +50559,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--TubularComponent:1.0.0": [
         {
           "Path": "data.TubularComponentTypeID",
@@ -49189,6 +50658,14 @@
         }
       ],
       "osdu:wks:master-data--TubularComponent:2.3.0": [
+        {
+          "Path": "data.SectionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.4.0": [
         {
           "Path": "data.SectionTypeID",
           "SearchModeIDs": [
@@ -49524,6 +51001,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Sample:2.0.0": [
         {
           "Path": "data.SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementPathID",
@@ -49533,6 +51018,14 @@
         }
       ],
       "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
         {
           "Path": "data.SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementPathID",
           "SearchModeIDs": [
@@ -50519,6 +52012,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--RockSample:1.1.1": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--Sample:2.0.0": [
         {
           "Path": "data.SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -50528,6 +52029,14 @@
         }
       ],
       "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
         {
           "Path": "data.SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeIDs": [
@@ -51501,6 +53010,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Sample:3.0.0": [
+        {
+          "Path": "data.SampleTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--TubularAssembly:2.1.0": [
         {
           "Path": "data.FluidBehindTypeID",
@@ -51623,6 +53140,14 @@
         }
       ],
       "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleAcquisition.SampleAcquisitionDetail.GrossFluidKindID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:3.0.0": [
         {
           "Path": "data.SampleAcquisition.SampleAcquisitionDetail.GrossFluidKindID",
           "SearchModeIDs": [

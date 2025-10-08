@@ -363,6 +363,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | WellboreID | one | Deprecated |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [RockSample.1.1.0](RockSample.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [RockSample.1.1.1](RockSample.1.1.1.md) | WellboreID | one | Deprecated |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | WellboreID | one |  |
@@ -370,6 +371,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | WellboreID | one | Deprecated |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellboreID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellboreID | one |  |
+| Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellboreID | one |  |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].SourceWellboreID | one |  |
@@ -402,6 +404,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [TubularComponent.2.1.0](TubularComponent.2.1.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.2.2.0](TubularComponent.2.2.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.2.3.0](TubularComponent.2.3.0.md) | ParentWellboreID | one |  |
+| Referred to by | [TubularComponent.2.4.0](TubularComponent.2.4.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularExternalComponent.1.0.0](../work-product-component/TubularExternalComponent.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularExternalComponent.1.1.0](../work-product-component/TubularExternalComponent.1.1.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularExternalComponent.2.0.0](TubularExternalComponent.2.0.0.md) | ParentWellboreID | one |  |

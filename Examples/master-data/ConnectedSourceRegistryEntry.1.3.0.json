@@ -172,7 +172,6 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "TechnicalAssurances": [
       {
         "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
@@ -347,7 +346,6 @@
     ],
     "AirflowStableAPIUrl": "https://osdu-gcz.com/api/airflow/api/v1",
     "SourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "ReferenceValueMappings": {},
     "ExtensionProperties": {}
   }
 }

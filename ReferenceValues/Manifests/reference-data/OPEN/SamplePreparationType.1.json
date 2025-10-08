@@ -255,11 +255,12 @@
       "data": {
         "Name": "Slide",
         "ID": "Slide",
-        "Description": "Involves cutting, polishing, and mounting a thin section of the rock onto a glass slide to facilitate microscopic examination",
+        "Description": "Involves cutting, polishing, and mounting a thin section of the rock onto a glass slide to facilitate microscopic examination. This option can be used when a more detailed category of slide on this list cannot be specified.",
         "Code": "Slide",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
+        "CommitDate": "2025-09-22T18:58:50+00:00"
       }
     },
     {
@@ -369,13 +370,15 @@
         ]
       },
       "data": {
-        "Name": "Thin Section",
+        "Name": "Thin Section Slide",
         "ID": "ThinSection",
         "Description": "Involves slicing a representative rock sample into thin slices (typically 30 micrometers thick), mounting it on a glass slide, and polishing to create a transparent sample for detailed examination",
         "Code": "ThinSection",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "AttributionRevision": "evergreen",
+        "(COMPANY: insert comment)": "Should we deprecate and re-add with a code that is \"Slide.ThinSection\"?",
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
+        "CommitDate": "2025-09-22T18:58:50+00:00"
       }
     },
     {
@@ -579,6 +582,96 @@
         "AttributionAuthority": "OpenGroup",
         "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 56f7c736.",
         "CommitDate": "2024-02-09T16:51:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.Palaeontological",
+      "kind": "osdu:wks:reference-data--SamplePreparationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Palaeontological Slide",
+        "ID": "Slide.Palaeontological",
+        "Description": "Slide sample prepared for paleontological studies from a biostratigraphy sample. Prepared to evaluate the fauna.",
+        "Code": "Slide.Palaeontological",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
+        "CommitDate": "2025-09-22T18:58:50+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.Palynological",
+      "kind": "osdu:wks:reference-data--SamplePreparationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Palynological Slide",
+        "ID": "Slide.Palynological",
+        "Description": "Slide sample prepared for palynological studies from a biostratigraphy sample. Prepared to evaluate the flora.",
+        "Code": "Slide.Palynological",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
+        "CommitDate": "2025-09-22T18:58:50+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.PolishedSection",
+      "kind": "osdu:wks:reference-data--SamplePreparationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Polished Section Slide",
+        "ID": "Slide.PolishedSection",
+        "Description": "Slide sample prepared as a polished section for Scanning Electron Microscopy (SEM).",
+        "Code": "Slide.PolishedSection",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
+        "CommitDate": "2025-09-22T18:58:50+00:00"
       }
     }
   ]

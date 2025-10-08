@@ -29,12 +29,19 @@ package "BitType Referenced-by View" <<rectangle>>
 class "<size:16>BitType</size>" as BitType <<reference-data>>
 left to right direction
 class "BitType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTubularComponentBitRecord" <<abstract>> {
+TubularComponent  →  BitRecord.TypeBitID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "WellOperationsReport" <<work-product-component>> {
 BitRecord[].TypeBit
 }
 }
+"Abstract" -->  "BitType"
 "WorkProductComponent" -->  "BitType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "BitType" -right-|>  "AbstractCommonResources"

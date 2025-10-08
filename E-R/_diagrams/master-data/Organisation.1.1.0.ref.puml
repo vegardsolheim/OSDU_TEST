@@ -209,6 +209,10 @@ CementStages[].CementingFluid[].FluidSupplier
 CementStages[].PlugManufacturer
 ContractorID
 }
+class "Document" <<work-product-component>> {
+ProducedByOrganisationID
+ProducedForOrganisationID
+}
 class "FlowTest" <<work-product-component>> {
 TestedByID
 }

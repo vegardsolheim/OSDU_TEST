@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 52 reference-value lists provide migration configurations:
+In total 58 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -13,6 +13,7 @@ In total 52 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
 | [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
 | [osdu:wks:reference-data--DispositionType](Configurations/DispositionType.json) | 4 |
+| [osdu:wks:reference-data--DocumentTaxonomy](Configurations/DocumentTaxonomy.json) | 1 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
 | [osdu:wks:reference-data--DurationContext](Configurations/DurationContext.json) | 1 |
 | [osdu:wks:reference-data--FacetRole](Configurations/FacetRole.json) | 16 |
@@ -34,10 +35,13 @@ In total 52 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ResourceLifecycleStatus](Configurations/ResourceLifecycleStatus.json) | 5 |
 | [osdu:wks:reference-data--ResourceSecurityClassification](Configurations/ResourceSecurityClassification.json) | 2 |
 | [osdu:wks:reference-data--RockImageType](Configurations/RockImageType.json) | 4 |
+| [osdu:wks:reference-data--RockSampleType](Configurations/RockSampleType.json) | 23 |
+| [osdu:wks:reference-data--SampleAcquisitionType](Configurations/SampleAcquisitionType.json) | 2 |
 | [osdu:wks:reference-data--SampleAnalysisSubFamily](Configurations/SampleAnalysisSubFamily.json) | 4 |
 | [osdu:wks:reference-data--SampleAnalysisType](Configurations/SampleAnalysisType.json) | 5 |
 | [osdu:wks:reference-data--SampleOrientationType](Configurations/SampleOrientationType.json) | 1 |
-| [osdu:wks:reference-data--SampleOriginType](Configurations/SampleOriginType.json) | 1 |
+| [osdu:wks:reference-data--SampleOriginType](Configurations/SampleOriginType.json) | 2 |
+| [osdu:wks:reference-data--SampleType](Configurations/SampleType.json) | 23 |
 | [osdu:wks:reference-data--SeismicEnergySourceType](Configurations/SeismicEnergySourceType.json) | 4 |
 | [osdu:wks:reference-data--SeismicFaultType](Configurations/SeismicFaultType.json) | 1 |
 | [osdu:wks:reference-data--SeismicHorizonType](Configurations/SeismicHorizonType.json) | 1 |
@@ -45,7 +49,9 @@ In total 52 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--SeismicPickingType](Configurations/SeismicPickingType.json) | 3 |
 | [osdu:wks:reference-data--SeismicWaveType](Configurations/SeismicWaveType.json) | 5 |
 | [osdu:wks:reference-data--SidewallCoreType](Configurations/SidewallCoreType.json) | 2 |
+| [osdu:wks:reference-data--SiteType](Configurations/SiteType.json) | 20 |
 | [osdu:wks:reference-data--StratigraphicColumnRankUnitType](Configurations/StratigraphicColumnRankUnitType.json) | 4 |
+| [osdu:wks:reference-data--TrajectoryStationPropertyType](Configurations/TrajectoryStationPropertyType.json) | 1 |
 | [osdu:wks:reference-data--TubularComponentType](Configurations/TubularComponentType.json) | 207 |
 | [osdu:wks:reference-data--TubularSectionType](Configurations/TubularSectionType.json) | 8 |
 | [osdu:wks:reference-data--VelocityAnalysisMethod](Configurations/VelocityAnalysisMethod.json) | 1 |

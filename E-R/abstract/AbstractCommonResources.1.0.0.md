@@ -229,6 +229,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ControlManifoldType.1.0.0](../reference-data/ControlManifoldType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.0](../reference-data/ConventionalCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.1](../reference-data/ConventionalCoreType.1.0.1.md) | allOf | one |  |
+| Included by | [ConventionalCoreType.1.0.2](../reference-data/ConventionalCoreType.1.0.2.md) | allOf | one |  |
 | Included by | [ConveyanceMethod.1.0.0](../reference-data/ConveyanceMethod.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.1.0](../reference-data/CoordinateReferenceSystem.1.1.0.md) | allOf | one |  |
@@ -415,6 +416,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [GasReadingType.1.0.0](../reference-data/GasReadingType.1.0.0.md) | allOf | one |  |
 | Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | data | one |  |
 | Included by | [GenericFacility.1.0.0](../master-data/GenericFacility.1.0.0.md) | allOf | one |  |
+| Included by | [GenericFacility.1.0.1](../master-data/GenericFacility.1.0.1.md) | allOf | one |  |
 | Included by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | allOf | one |  |
 | Included by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | allOf | one |  |
 | Included by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | allOf | one |  |
@@ -428,6 +430,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [GenericRepresentation.1.2.0](../work-product-component/GenericRepresentation.1.2.0.md) | allOf | one |  |
 | Included by | [GenericSite.1.0.0](../master-data/GenericSite.1.0.0.md) | allOf | one |  |
 | Included by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | allOf | one |  |
+| Included by | [GenericSite.1.1.1](../master-data/GenericSite.1.1.1.md) | allOf | one |  |
 | Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | data | one |  |
 | Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | data | one |  |
 | Included by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | allOf | one |  |
@@ -756,6 +759,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [RockImageType.1.0.0](../reference-data/RockImageType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |  |
 | Included by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | allOf | one |  |
+| Included by | [RockSample.1.1.1](../master-data/RockSample.1.1.1.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | allOf | one |  |
@@ -763,12 +767,14 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | allOf | one |  |
 | Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
+| Included by | [RockSampleType.1.0.1](../reference-data/RockSampleType.1.0.1.md) | allOf | one |  |
 | Included by | [RockVolumeFeature.1.0.0](../master-data/RockVolumeFeature.1.0.0.md) | allOf | one |  |
 | Included by | [RockVolumeFeature.1.1.0](../master-data/RockVolumeFeature.1.1.0.md) | allOf | one |  |
 | Included by | [RotarySteerableDeflectionMethod.1.0.0](../reference-data/RotarySteerableDeflectionMethod.1.0.0.md) | allOf | one |  |
 | Included by | [Sample.1.0.0](../master-data/Sample.1.0.0.md) | allOf | one |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | allOf | one |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | allOf | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | allOf | one |  |
 | Included by | [SampleAcquisitionJob.1.0.0](../master-data/SampleAcquisitionJob.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAcquisitionType.1.0.0](../reference-data/SampleAcquisitionType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAnalysisFamily.1.0.0](../reference-data/SampleAnalysisFamily.1.0.0.md) | allOf | one |  |
@@ -885,6 +891,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SequenceStratigraphySurfaceType.1.0.0](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.0](../reference-data/SidewallCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.1](../reference-data/SidewallCoreType.1.0.1.md) | allOf | one |  |
+| Included by | [SidewallCoreType.1.0.2](../reference-data/SidewallCoreType.1.0.2.md) | allOf | one |  |
 | Included by | [SiteType.1.0.0](../reference-data/SiteType.1.0.0.md) | allOf | one |  |
 | Included by | [SoilGasAnalysisType.1.0.0](../reference-data/SoilGasAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [SoilGasApplication.1.0.0](../reference-data/SoilGasApplication.1.0.0.md) | allOf | one |  |
