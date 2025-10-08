@@ -217,9 +217,9 @@ class ActivityTemplateProposalGenerator:
             'Y if parameter is output from activity',
             'Minimum required occurrences (usually 1)',
             'Maximum allowed occurrences (use -1 for infinity)',
-            'Comma-separated list of constraining parameters',
-            'Additional constraint description',
-            'Pipe-separated content types: type1|type2|type3',
+            'OPTIONAL: Parameter name(s) this depends on (for array alignment)',
+            'OPTIONAL: Text description of additional constraints (rarely used)',
+            'OSDU kind pattern: work-product-component--SeismicHorizon',
             'Unit quantity reference (either this OR Property Type)',
             'Property type ID (either this OR Unit Quantity)',
             'Property type display name',
@@ -239,29 +239,29 @@ class ActivityTemplateProposalGenerator:
         for col, help_text in enumerate(help_texts):
             sheet.write(1, col, help_text, self.formats['help'])
 
-        # Add example parameter rows
+        # Add example parameter rows matching real OSDU examples
         examples = [
-            # Example 1: Simple string parameter
+            # Example 1: Input DataObject (like "Horizon Above Contact" in Simple/NonTrivial examples)
             [
-                'Well Name', 'String', 'Name of the well being processed', 'Y', 'N',
-                '1', '1', '', '', 'application/json',
-                '', '', '', 'Default Well Name', 'User Selection',
-                'StringParameter', 'WELL-001', '', '', '', '', '', 'String', ''
+                'Horizon Above Contact', 'DataObject', 'User selects the seismic horizon above the fluid contact', 'Y',
+                'N',
+                '1', '-1', '', '', 'work-product-component--SeismicHorizon',
+                '', '', '', '', '',
+                'None', '', '', '', '', '', '', '', ''
             ],
-            # Example 2: Complex data quantity parameter with infinity
+            # Example 2: Input Double with Property Type (like "Contact Depth" in Simple example)
             [
-                'Gamma Ray Values', 'DataObject', 'Gamma ray log measurements', 'Y', 'N',
-                '0', '-1', '', '', 'work-product-component--WellLog|dataset--LogData',
-                'energistics:eml21:UnitQuantity:gamma ray API unit', '', '', 'Default GR Selection', 'Highest Quality',
-                'DataQuantityParameter', '', '150.0 gAPI', '', '', '', '', 'DataQuantity', 'gAPI'
+                'Contact Depth', 'Double', 'Depth of the fluid contact', 'Y', 'N',
+                '1', '-1', '', '', '',
+                '', 'namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf', 'depth',
+                '', '', 'None', '', '', '', '', '', '', '', ''
             ],
-            # Example 3: Property type reference parameter
+            # Example 3: Output with KeyConstraints (like "Fluid Statistics" in NonTrivial example)
             [
-                'Porosity Type', 'String', 'Type of porosity measurement', 'Y', 'N',
-                '1', '1', 'Gamma Ray Values', 'Must specify measurement type',
-                'application/json', '', 'energistics:eml21:PropertyType:porosity', 'porosity',
-                'Default Porosity Type', 'Most Common', 'StringParameter', 'effective',
-                '', '', '', '', '', 'String', ''
+                'Fluid Statistics', 'DataObject', 'Statistics for the calculated fluid volumes', 'N', 'Y',
+                '1', '-1', 'Fluid Phase', '', 'work-product-component--FluidStatistics',
+                '', '', '', '', '',
+                'None', '', '', '', '', '', '', '', ''
             ]
         ]
 
@@ -319,10 +319,11 @@ class ActivityTemplateProposalGenerator:
             ['Key Features:', ''],
             ['✅ Simple dropdown values → Full OSDU references', ''],
             ['✅ MaxOccurs infinity support (-1)', ''],
-            ['✅ Pipe-separated content types', ''],
             ['✅ Either/or Unit vs Property validation', ''],
+            ['✅ Key Constraints for array parameter alignment', ''],
             ['✅ Complex default value support', ''],
             ['✅ 24 enhanced columns with validation', ''],
+            ['✅ Based on real OSDU ActivityTemplate examples', ''],
             ['', ''],
             ['Important Rules:', ''],
             ['', ''],
@@ -335,9 +336,17 @@ class ActivityTemplateProposalGenerator:
             ['   Use -1 to represent unlimited occurrences', ''],
             ['   Example: -1 = infinite parameters allowed', ''],
             ['', ''],
-            ['3. Content Types (Pipe-Separated):', ''],
-            ['   Single: work-product-component--WellLog', ''],
-            ['   Multiple: work-product-component--WellLog|dataset--Seismic', ''],
+            ['3. Data Object Content Types (OSDU Kind Patterns):', ''],
+            ['   For DataObject parameters only, use OSDU kind patterns:', ''],
+            ['   SINGLE VALUE (most common):', ''],
+            ['   - work-product-component--SeismicHorizon', ''],
+            ['   - work-product-component--WellLog', ''],
+            ['   MULTIPLE VALUES (rare, use | separator):', ''],
+            ['   - work-product-component--WellLog|work-product-component--WellboreMarker', ''],
+            ['   Pattern: <group-type>--<entity-type>', ''],
+            ['   ⚠️  Real templates typically use SINGLE content types', ''],
+            ['   NOT application/json or MIME types!', ''],
+            ['   Leave blank for non-DataObject parameters', ''],
             ['', ''],
             ['4. Either/Or Unit References:', ''],
             ['   Option A - Unit Quantity ID: Fill UnitQuantityID, leave PropertyType empty', ''],
@@ -348,9 +357,23 @@ class ActivityTemplateProposalGenerator:
             ['   Specify Default Value Type + corresponding default parameter', ''],
             ['   Example: StringParameter + Default String Parameter = "GR"', ''],
             ['', ''],
-            ['6. Parameter Constraints:', ''],
-            ['   Key Constraints: Comma-separated list of parameters this depends on', ''],
-            ['   Constraint: Text description of the constraint', ''],
+            ['6. Key Constraints (For Array Parameter Alignment):', ''],
+            ['   Purpose: Ensures array parameters align correctly', ''],
+            ['   SINGLE PARAMETER (most common):', ''],
+            ['   - Fluid Phase', ''],
+            ['   MULTIPLE PARAMETERS (use , separator):', ''],
+            ['   - Fluid Phase, Contact Depth, Wellbore ID', ''],
+            ['   Usage: Enter parameter name(s) this parameter depends on', ''],
+            ['   Real Example: Output arrays must match input array indices', ''],
+            ['   Leave blank if no array alignment needed', ''],
+            ['', ''],
+            ['7. Constraint (Text Description - Rarely Used):', ''],
+            ['   Additional text description of constraints', ''],
+            ['   Not used in standard OSDU templates', ''],
+            ['', ''],
+            ['📌 SEPARATOR QUICK REFERENCE:', ''],
+            ['   Key Constraints: Use COMMAS for multiple parameter names', ''],
+            ['   Data Object Content Type: Use PIPES | for multiple types (rare)', ''],
             ['', ''],
             ['Need Help?', ''],
             ['Check the Examples in the Parameters sheet (rows 2-4)', ''],
