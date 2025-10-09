@@ -79,7 +79,7 @@ class ActivityTemplateWorkflowManager:
     def parse_proposal(self, excel_path, namespace="osdu:wks"):
         """Parse Excel proposal to JSON"""
 
-        print(f"🔄 Parsing ActivityTemplate Proposal")
+        print(f"📄 Parsing ActivityTemplate Proposal")
         print("-" * 50)
 
         if not os.path.exists(excel_path):
@@ -90,7 +90,64 @@ class ActivityTemplateWorkflowManager:
         print(f"\n✅ Parsing completed successfully!")
         print(f"📁 JSON Location: {json_path}")
 
+        # Auto-validate
+        print(f"\n📄 Auto-validating generated template...")
+        is_valid = self.validate_template(json_path)
+
+        if is_valid:
+            print(f"✅ Validation passed!")
+
+            # Auto-generate documentation
+            print(f"\n📄 Auto-generating documentation...")
+            self.generate_documentation(json_path)
+
+            # Auto-generate diagram
+            print(f"\n📄 Auto-generating workflow diagram...")
+            try:
+                self.generate_diagram(json_path)
+            except Exception as e:
+                print(f"⚠️  Diagram generation skipped: {e}")
+
+            print(f"\n🎉 Complete! Generated files:")
+            print(f"  📄 JSON: {json_path}")
+            print(f"  📖 Documentation: {json_path.replace('.json', '.md')}")
+            print(f"  📊 Diagram: {json_path.replace('.json', '.mmd')} (if generated)")
+        else:
+            print(f"❌ Validation failed! Please fix the issues and try again.")
+            print(f"💡 Check the error messages above for specific problems.")
+
         return json_path
+
+    def generate_diagram(self, json_path):
+        """Generate workflow diagram for ActivityTemplate"""
+
+        print(f"📊 Generating Diagram")
+        print("-" * 50)
+
+        if not os.path.exists(json_path):
+            raise FileNotFoundError(f"JSON file not found: {json_path}")
+
+        # Import diagram generator
+        try:
+            from ActivityTemplateDiagramGenerator import ActivityTemplateDiagramGenerator
+
+            # Create arguments object
+            class Args:
+                def __init__(self, json_path):
+                    self.template_json_path = json_path
+                    self.output_dir = None
+                    self.format = 'mermaid'
+                    self.auto_generate = False
+
+            args = Args(json_path)
+            generator = ActivityTemplateDiagramGenerator(args)
+
+            print(f"\n✅ Diagram generated successfully!")
+
+        except ImportError as e:
+            print(f"⚠️  Could not import diagram generator: {e}")
+        except Exception as e:
+            print(f"⚠️  Diagram generation failed: {e}")
 
     def validate_template(self, json_path):
         """Validate ActivityTemplate JSON"""

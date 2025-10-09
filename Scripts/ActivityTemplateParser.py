@@ -51,11 +51,12 @@ class ActivityTemplateParser:
 
         schema_root = self.find_schema_root()
 
-        # Extract template info from filename or path
+        # Extract template name from filename
         filename = os.path.basename(excel_path)
+        # Remove "ActivityTemplate_Proposal_" prefix and ".xlsx" suffix
         template_name = filename.replace('ActivityTemplate_Proposal_', '').replace('.xlsx', '')
 
-        print(f"🔄 Parsing enhanced ActivityTemplate: {template_name}")
+        print(f"📄 Parsing enhanced ActivityTemplate: {template_name}")
 
         # Read Excel file
         try:
@@ -70,6 +71,11 @@ class ActivityTemplateParser:
         template_sheet = workbook['ActivityTemplate']
         template_info = self.parse_template_info(template_sheet)
 
+        # CRITICAL: Use the filename-based template name if Excel name is missing/unknown
+        if not template_info.get('name') or template_info.get('name') == 'Unknown':
+            template_info['name'] = template_name
+            print(f"  ℹ️  Using filename as template name: {template_name}")
+
         # Parse enhanced Parameters sheet
         if 'Parameters' not in workbook.sheetnames:
             raise Exception("Parameters sheet not found in workbook")
@@ -80,14 +86,14 @@ class ActivityTemplateParser:
         print(f"✅ Parsed {len(parameters)} parameters with enhanced features")
 
         # Build enhanced ActivityTemplate JSON
-        activity_template = self.build_enhanced_activity_template(template_info, parameters, namespace)
+        activity_template = self.build_enhanced_activity_template(template_info, parameters, namespace, template_name)
 
         # Determine output location using OSDU patterns
         domain_path = f"{template_info['domain_l1']}.{template_info['domain_l2']}"
         output_dir = os.path.join(schema_root, "OsduStandardRecords", "ActivityTemplates", domain_path)
         os.makedirs(output_dir, exist_ok=True)
 
-        # Write JSON file
+        # Write JSON file - use filename-based name for consistency
         json_filename = f"{template_name}.1.json"
         json_path = os.path.join(output_dir, json_filename)
 
@@ -367,35 +373,97 @@ class ActivityTemplateParser:
             if meaningful_params and 'ParameterKind' not in default_value:
                 print(f"  ⚠️  Warning: Parameter '{parameter['Name']}' has default value but no Default Parameter Kind")
 
-    def build_enhanced_activity_template(self, template_info, parameters, namespace):
-        """Build complete enhanced ActivityTemplate JSON"""
+    def build_enhanced_activity_template(self, template_info, parameters, namespace, template_name):
+        """Build OSDU-compliant ActivityTemplate JSON matching VolumeOfShaleCalculation format"""
 
-        return {
-            "$schema": f"https://schema.osdu.opengroup.org/{namespace}/ActivityTemplate.1.1.0.json",
-            "kind": f"{namespace}:ActivityTemplate:1.1.0",
+        # Use the display name from Excel (or filename if not set)
+        display_name = template_info.get('name', template_name)
+        domain_l1 = template_info.get('domain_l1', 'Unknown')
+        domain_l2 = template_info.get('domain_l2', 'Unknown')
+        description = template_info.get('description', '')
+        source = template_info.get('source', 'OSDU Forum')
+        version_reason = template_info.get('version_creation_reason', 'Initial creation')
+
+        # Build record ID following OSDU pattern
+        # Pattern: {{NAMESPACE}}:master-data--ActivityTemplate:Domain.L1Domain.L2--TemplateName.1
+        # CRITICAL: Use template_name (from filename) for ID consistency
+        record_id = f"{{{{NAMESPACE}}}}:master-data--ActivityTemplate:{domain_l1}.{domain_l2}--{template_name}.1"
+
+        # Build the ActivityTemplate record
+        activity_template = {
+            "id": record_id,
+            "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
+            "version": 1,
             "acl": {
-                "viewers": [f"data.default.viewers@{{{{PARTITION}}}}.dataservices.energy"],
-                "owners": [f"data.default.owners@{{{{PARTITION}}}}.dataservices.energy"]
+                "owners": [
+                    "{{DATA_OWNERS_GROUP}}"
+                ],
+                "viewers": [
+                    "{{DATA_VIEWERS_GROUP}}"
+                ]
             },
             "legal": {
-                "legaltags": [f"{{{{PARTITION}}}}-public-domain-data-{{{{RANDOM}}}}"],
-                "otherRelevantDataCountries": ["US"],
-                "status": "compliant"
+                "legaltags": [
+                    "{{LEGAL_TAG}}"
+                ],
+                "otherRelevantDataCountries": [
+                    "{{ISO_3166_ALPHA_2_CODE}}"
+                ]
             },
+            "meta": [],
             "data": {
-                "Name": template_info.get('template_name', ''),
-                "Description": template_info.get('description', ''),
-                "Domain": {
-                    "L1": template_info.get('domain_l1', ''),
-                    "L2": template_info.get('domain_l2', '')
-                },
-                "Parameters": parameters,
-                "Source": template_info.get('source', 'OSDU Forum'),
-                "CreationDateTime": datetime.now().isoformat(),
-                "SchemaVersion": "ActivityTemplate.1.1.0",
-                "VersionCreationReason": template_info.get('version_creation_reason', 'Initial creation')
+                "Name": display_name,  # Use display name in data
+                "Description": description,
+                "Source": source,
+                "VersionCreationReason": version_reason,
+                "Parameters": self._clean_parameters_for_output(parameters),
+                "ExtensionProperties": {}
             }
         }
+
+        return activity_template
+
+    def _clean_parameters_for_output(self, parameters):
+        """Clean parameters to match OSDU format - remove Name field, keep Title only"""
+
+        cleaned_params = []
+
+        for param in parameters:
+            # Create cleaned parameter - IMPORTANT: No "Name" field, only "Title"
+            cleaned = {
+                "Title": param.get('Title', ''),
+                "AllowedParameterKind": param.get('AllowedParameterKind', ''),
+                "IsInput": param.get('IsInput', False),
+                "IsOutput": param.get('IsOutput', False),
+                "MaxOccurs": param.get('MaxOccurs', 1),
+                "MinOccurs": param.get('MinOccurs', 1)
+            }
+
+            # Add optional fields only if present
+            if 'Description' in param and param['Description']:
+                cleaned['Description'] = param['Description']
+
+            if 'DataObjectContentType' in param:
+                cleaned['DataObjectContentType'] = param['DataObjectContentType']
+
+            if 'UnitQuantityID' in param:
+                cleaned['UnitQuantityID'] = param['UnitQuantityID']
+
+            if 'PropertyType' in param:
+                cleaned['PropertyType'] = param['PropertyType']
+
+            if 'DefaultValue' in param:
+                cleaned['DefaultValue'] = param['DefaultValue']
+
+            if 'KeyConstraints' in param:
+                cleaned['KeyConstraints'] = param['KeyConstraints']
+
+            if 'Constraint' in param:
+                cleaned['Constraint'] = param['Constraint']
+
+            cleaned_params.append(cleaned)
+
+        return cleaned_params
 
 
 if __name__ == "__main__":
