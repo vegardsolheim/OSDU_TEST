@@ -7,23 +7,33 @@ class ActivityTemplateDocumentationGenerator:
     """Generate documentation matching exact OSDU VolumeOfShaleCalculation-GR.1.md format"""
 
     def generate_documentation(self, json_path):
-        """Generate markdown documentation from ActivityTemplate JSON"""
+        """Generate markdown documentation for ActivityTemplate"""
 
-        print(f"🔄 Generating OSDU-format documentation for: {os.path.basename(json_path)}")
-
+        # Load the JSON
         with open(json_path, 'r', encoding='utf-8') as f:
             template = json.load(f)
 
-        # Generate markdown content in exact OSDU format
-        doc_content = self.build_exact_osdu_documentation(template, json_path)
+        # Extract domain info
+        domain = template.get('data', {}).get('Domain', {})
+        domain_l1 = domain.get('L1', 'Unknown')
+        domain_l2 = domain.get('L2', 'Unknown')
 
-        # Determine output path (same directory as JSON)
-        doc_path = json_path.replace('.json', '.md')
+        # Get template name from file
+        template_name = os.path.basename(json_path).replace('.json', '')
 
+        # Save documentation in same folder as JSON
+        # OsduStandardRecords/ActivityTemplates/<Domain.L1>.<Domain.L2>/<TemplateName>.md
+        json_dir = os.path.dirname(json_path)
+        doc_path = os.path.join(json_dir, f"{template_name}.md")
+
+        # Generate documentation content
+        doc_content = self.build_documentation(template, json_path)
+
+        # Write markdown file
         with open(doc_path, 'w', encoding='utf-8') as f:
             f.write(doc_content)
 
-        print(f"✅ Generated OSDU documentation: {os.path.relpath(doc_path, self.find_schema_root())}")
+        print(f"✅ Generated documentation: {doc_path}")
         return doc_path
 
     def build_exact_osdu_documentation(self, template, json_path):

@@ -91,33 +91,88 @@ class ActivityTemplateDiagramGenerator:
         print(f"Parameters: {len(self.input_params)} inputs, {len(self.output_params)} outputs")
 
     def _generate_diagram(self):
-        """Generate the diagram in specified format"""
+        """Generate Mermaid diagram for ActivityTemplate workflow"""
+
+        # Separate input and output parameters
+        self.input_params = []
+        self.output_params = []
+
+        for param in self.parameters:
+            if param.get('IsInput', False):
+                self.input_params.append(param)
+            if param.get('IsOutput', False):
+                self.output_params.append(param)
+
+        # Generate Mermaid code
+        mermaid_code = self._generate_mermaid_code()
 
         # Determine output directory
         if self.output_dir:
-            output_dir = self.output_dir
+            diagram_dir = self.output_dir
         else:
-            # Use OSDU directory structure for diagrams
-            domain_folder = f"{self.domain_l1}.{self.domain_l2}"
-            output_dir = os.path.join(Constants.SCHEMA_ROOT, "OsduStandardRecords", "ActivityTemplates", "_diagrams", domain_folder)
+            # Extract domain from template ID or use default
+            schema_root = self.find_schema_root()
 
-        os.makedirs(output_dir, exist_ok=True)
+            # Try to get domain from data
+            domain = self.template.get('data', {}).get('Domain', {})
+            domain_l1 = domain.get('L1', self.domain_l1 if hasattr(self, 'domain_l1') else 'Unknown')
+            domain_l2 = domain.get('L2', self.domain_l2 if hasattr(self, 'domain_l2') else 'Unknown')
 
-        # Generate Mermaid diagram code
-        mermaid_code = self._generate_mermaid_code()
+            domain_path = f"{domain_l1}.{domain_l2}"
 
-        # Save Mermaid file
-        mermaid_filename = f"{self.template_name}.1.mmd"
-        mermaid_path = os.path.join(output_dir, mermaid_filename)
+            # NEW: Save in _diagrams folder under domain
+            # OsduStandardRecords/ActivityTemplates/_diagrams/<Domain>/
+            diagram_dir = os.path.join(
+                schema_root,
+                "OsduStandardRecords",
+                "ActivityTemplates",
+                "_diagrams",
+                domain_path
+            )
 
-        with open(mermaid_path, 'w', encoding='utf-8') as f:
-            f.write(mermaid_code)
+        # Create directory if it doesn't exist
+        os.makedirs(diagram_dir, exist_ok=True)
 
-        print(f"Generated Mermaid diagram: {mermaid_path}")
+        # Determine output filename
+        output_filename = f"{self.template_name}.{self.format}"
+        if self.format == 'mermaid':
+            output_filename = f"{self.template_name}.mmd"
 
-        # Generate other formats if requested
-        if self.format != 'mermaid' or self.auto_generate:
-            self._convert_to_format(mermaid_path, output_dir)
+        output_path = os.path.join(diagram_dir, output_filename)
+
+        # Save Mermaid code
+        if self.format == 'mermaid':
+            mermaid_path = output_path
+            with open(mermaid_path, 'w', encoding='utf-8') as f:
+                f.write(mermaid_code)
+
+            print(f"\n✅ Mermaid diagram generated:")
+            print(f"   📁 {mermaid_path}")
+            print(f"\n💡 To visualize:")
+            print(f"   • Open https://mermaid.live/")
+            print(f"   • Copy/paste the content from {mermaid_path}")
+
+            return mermaid_path
+
+        # For PNG/SVG/PDF - need Mermaid CLI
+        elif self.format in ['png', 'svg', 'pdf']:
+            # First save as .mmd
+            mermaid_path = os.path.join(diagram_dir, f"{self.template_name}.mmd")
+            with open(mermaid_path, 'w', encoding='utf-8') as f:
+                f.write(mermaid_code)
+
+            if self.auto_generate:
+                # Try to generate with mmdc
+                if self._check_mermaid_cli():
+                    self._generate_with_cli(mermaid_path, output_path)
+                else:
+                    print(f"\n⚠️  Mermaid CLI not installed")
+                    self._print_manual_instructions(mermaid_path, output_path)
+            else:
+                print(f"\n✅ Mermaid source generated: {mermaid_path}")
+                self._print_manual_instructions(mermaid_path, output_path)
+
+            return mermaid_path
 
     def _generate_mermaid_code(self) -> str:
         """Generate Mermaid flowchart code"""
@@ -306,6 +361,14 @@ class ActivityTemplateDiagramGenerator:
             return parts[-2]
         return param_kind_id
 
+    def find_schema_root(self):
+        """Find schema root directory"""
+        current = os.getcwd()
+        while current != os.path.dirname(current):
+            if os.path.exists(os.path.join(current, "Scripts")):
+                return current
+            current = os.path.dirname(current)
+        return os.getcwd()
 
 def main():
     """Main entry point with usage examples"""
