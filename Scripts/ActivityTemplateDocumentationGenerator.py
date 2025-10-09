@@ -9,32 +9,179 @@ class ActivityTemplateDocumentationGenerator:
     def generate_documentation(self, json_path):
         """Generate markdown documentation for ActivityTemplate"""
 
+        print(f"📄 Generating documentation for: {os.path.basename(json_path)}")
+
         # Load the JSON
         with open(json_path, 'r', encoding='utf-8') as f:
             template = json.load(f)
 
+        # Extract template info
+        data = template.get('data', {})
+        template_name = data.get('Name', 'Unknown Template')
+        description = data.get('Description', '')
+        source = data.get('Source', '')
+
         # Extract domain info
-        domain = template.get('data', {}).get('Domain', {})
+        domain = data.get('Domain', {})
         domain_l1 = domain.get('L1', 'Unknown')
         domain_l2 = domain.get('L2', 'Unknown')
 
-        # Get template name from file
-        template_name = os.path.basename(json_path).replace('.json', '')
+        # Get template file name (without path)
+        file_basename = os.path.basename(json_path).replace('.json', '')
+
+        # Separate input and output parameters
+        parameters = data.get('Parameters', [])
+        input_params = [p for p in parameters if p.get('IsInput', False)]
+        output_params = [p for p in parameters if p.get('IsOutput', False)]
+
+        # Build markdown documentation
+        doc = self._build_markdown_doc(
+            template_name, description, source,
+            domain_l1, domain_l2, file_basename,
+            input_params, output_params, json_path
+        )
 
         # Save documentation in same folder as JSON
-        # OsduStandardRecords/ActivityTemplates/<Domain.L1>.<Domain.L2>/<TemplateName>.md
         json_dir = os.path.dirname(json_path)
-        doc_path = os.path.join(json_dir, f"{template_name}.md")
-
-        # Generate documentation content
-        doc_content = self.build_documentation(template, json_path)
+        doc_path = os.path.join(json_dir, f"{file_basename}.md")
 
         # Write markdown file
         with open(doc_path, 'w', encoding='utf-8') as f:
-            f.write(doc_content)
+            f.write(doc)
 
         print(f"✅ Generated documentation: {doc_path}")
         return doc_path
+
+    def _build_markdown_doc(self, template_name, description, source,
+                            domain_l1, domain_l2, file_basename,
+                            input_params, output_params, json_path):
+        """Build complete markdown documentation"""
+
+        # Build header
+        doc = f"""# {template_name}
+
+    **Status:** PUBLISHED  
+    **Domain:** {domain_l1}.{domain_l2}  
+    **Source:** {source}
+
+    ## Description
+
+    {description}
+
+    ## Record Information
+
+    * **Record ID:** `{{{{NAMESPACE}}}}:master-data--ActivityTemplate:{domain_l1}.{domain_l2}--{file_basename}`
+    * **Schema Kind:** `osdu:wks:master-data--ActivityTemplate:1.1.0`
+    * **Record Version:** `1`
+
+    ---
+
+    ## Input and Output Parameters
+
+    """
+
+        # Add input parameters section
+        if input_params:
+            doc += "### Input Parameters\n\n"
+            doc += self._build_parameter_table(input_params)
+            doc += "\n"
+        else:
+            doc += "### Input Parameters\n\nNo input parameters defined.\n\n"
+
+        # Add output parameters section
+        if output_params:
+            doc += "### Output Parameters\n\n"
+            doc += self._build_parameter_table(output_params)
+            doc += "\n"
+        else:
+            doc += "### Output Parameters\n\nNo output parameters defined.\n\n"
+
+        # Add footer
+        doc += """
+    ---
+
+    ## Usage Notes
+
+    * Minimum Occurrence of `1` is a required parameter
+    * Maximum Occurrence of `-1` represents infinity (arrays)
+    * Default values can be overwritten by the user
+    * Parameters can have either a UnitQuantity or a PropertyType
+
+    ---
+
+    ## Copyright Notice
+
+    _**Copyright 2025, The Open Group**_  
+    _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
+    """
+
+        return doc
+
+    def _build_parameter_table(self, parameters):
+        """Build markdown table for parameters"""
+
+        # Table header
+        table = """| Parameter Name | Parameter Kind | Description | Min Occurs | Max Occurs | Default Value |
+    |----------------|----------------|-------------|------------|------------|---------------|
+    """
+
+        for param in parameters:
+            # Extract parameter details
+            name = param.get('Title', param.get('Name', 'Unknown'))
+
+            # Get parameter kind (extract simple name)
+            param_kind = param.get('AllowedParameterKind', '')
+            if ':ParameterKind:' in param_kind:
+                param_kind = param_kind.split(':ParameterKind:')[1].rstrip(':')
+
+            description = param.get('Description', '')
+            min_occurs = param.get('MinOccurs', 0)
+            max_occurs = param.get('MaxOccurs', 1)
+
+            # Format max occurs (-1 = infinity)
+            max_occurs_str = 'Infinity' if max_occurs == -1 else str(max_occurs)
+
+            # Get default value
+            default_value = self._format_default_value(param.get('DefaultValue', ''))
+
+            # Add row
+            table += f"| `{name}` | {param_kind} | {description} | {min_occurs} | {max_occurs_str} | {default_value} |\n"
+
+        return table
+
+    def _format_default_value(self, default_value):
+        """Format default value for display"""
+
+        if not default_value:
+            return ""
+
+        if isinstance(default_value, dict):
+            # Extract the actual value from the complex default structure
+            if 'StringParameter' in default_value:
+                return f"`{default_value['StringParameter']}`"
+            elif 'DataQuantityParameter' in default_value:
+                return f"`{default_value['DataQuantityParameter']}`"
+            elif 'IntegerQuantityParameter' in default_value:
+                return f"`{default_value['IntegerQuantityParameter']}`"
+            elif 'BooleanParameter' in default_value:
+                return f"`{default_value['BooleanParameter']}`"
+            elif 'DataObjectParameter' in default_value:
+                return f"`{default_value['DataObjectParameter']}`"
+            elif 'TimeIndexParameter' in default_value:
+                return f"`{default_value['TimeIndexParameter']}`"
+            else:
+                return ""
+
+        return f"`{default_value}`"
+
+    def find_schema_root(self):
+        """Find schema root directory"""
+        current = os.getcwd()
+        while current != os.path.dirname(current):
+            if os.path.exists(os.path.join(current, "Scripts")):
+                return current
+            current = os.path.dirname(current)
+        return os.getcwd()
 
     def build_exact_osdu_documentation(self, template, json_path):
         """Build documentation matching exact VolumeOfShaleCalculation-GR.1.md format"""
