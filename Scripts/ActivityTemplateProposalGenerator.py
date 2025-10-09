@@ -132,7 +132,7 @@ class ActivityTemplateProposalGenerator:
         """Create hidden validation sheet with dropdown lists"""
 
         validation_sheet = self.workbook.add_worksheet('Validation')
-        validation_sheet.hide()
+        validation_sheet.hide()  # Hide the validation sheet from users
 
         # Parameter Kind dropdown
         parameter_kinds = list(self.parameter_kind_mapping.keys())
@@ -208,57 +208,58 @@ class ActivityTemplateProposalGenerator:
         for col, header in enumerate(self.parameter_columns):
             sheet.write(0, col, header, self.formats['header'])
 
-        # Add help row explaining each column
+        # Add help row explaining each column with clear REQUIRED vs optional guidance
         help_texts = [
-            'Parameter display name',
-            'Simple dropdown: DataObject, String, Double, etc.',
-            'Detailed parameter description',
-            'Y if parameter is input to activity',
-            'Y if parameter is output from activity',
-            'Minimum required occurrences (usually 1)',
-            'Maximum allowed occurrences (use -1 for infinity)',
-            'OPTIONAL: Parameter name(s) this depends on (for array alignment)',
-            'OPTIONAL: Text description of additional constraints (rarely used)',
-            'OSDU kind pattern: work-product-component--SeismicHorizon',
-            'Unit quantity reference (either this OR Property Type)',
-            'Property type ID (either this OR Unit Quantity)',
-            'Property type display name',
-            'Default value title/name',
-            'Default value selection criteria',
-            'Type: StringParameter, DataQuantityParameter, etc.',
-            'Default string value',
-            'Default data quantity with UoM',
-            'Default integer value',
-            'Default boolean (true/false)',
-            'Default data object reference',
-            'Default time index value',
-            'Parameter kind for default value',
-            'Unit of measure for default value'
+            'REQUIRED: Parameter display name',
+            'REQUIRED: Dropdown - DataObject, String, Double, Integer, Boolean, TimeIndex',
+            'REQUIRED: Detailed description of what this parameter does',
+            'REQUIRED: Y if this is an input parameter, N otherwise',
+            'REQUIRED: Y if this is an output parameter, N otherwise',
+            'REQUIRED: Minimum occurrences (usually 1)',
+            'REQUIRED: Maximum occurrences (use -1 for unlimited/infinity)',
+            'For array alignment: Parameter name(s) (e.g., "Fluid Phase, Contact Depth")',
+            'Text description of constraints (rarely needed)',
+            'REQUIRED for DataObject: OSDU kind (e.g., "work-product-component--WellLog")',
+            'Either this OR Property Type: Unit quantity reference',
+            'Either this OR Unit Quantity: Property type ID',
+            'If Property Type ID provided: Property type display name',
+            'If default provided: Title or name for the default value',
+            'If default provided: Description of how default was selected',
+            'If default provided: Type (StringParameter, DataQuantityParameter, etc.)',
+            'If StringParameter default: The string value (e.g., "GR")',
+            'If DataQuantityParameter default: Value with unit (e.g., "150.0 gAPI")',
+            'If IntegerQuantityParameter default: Integer value (e.g., 100)',
+            'If BooleanParameter default: true or false',
+            'If DataObjectParameter default: Reference to data object',
+            'If TimeIndexParameter default: Time index value',
+            'If default provided: REQUIRED - Parameter kind for default',
+            'If default provided: Unit of measure reference'
         ]
 
         for col, help_text in enumerate(help_texts):
             sheet.write(1, col, help_text, self.formats['help'])
 
-        # Add example parameter rows matching real OSDU examples
+        # Add example parameter rows showing REQUIRED fields and default value examples
         examples = [
-            # Example 1: Input DataObject (like "Horizon Above Contact" in Simple/NonTrivial examples)
+            # Example 1: String with default value (like "Curve ID" from VolumeOfShaleCalculation-GR)
             [
-                'Horizon Above Contact', 'DataObject', 'User selects the seismic horizon above the fluid contact', 'Y',
-                'N',
-                '1', '-1', '', '', 'work-product-component--SeismicHorizon',
-                '', '', '', '', '',
-                'None', '', '', '', '', '', '', '', ''
-            ],
-            # Example 2: Input Double with Property Type (like "Contact Depth" in Simple example)
-            [
-                'Contact Depth', 'Double', 'Depth of the fluid contact', 'Y', 'N',
+                'Curve ID', 'String', 'User selects the relevant Curve ID from the OSDU WellLog', 'Y', 'N',
                 '1', '-1', '', '', '',
-                '', 'namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf', 'depth',
-                '', '', 'None', '', '', '', '', '', '', '', ''
+                '', '', '', 'Default Curve ID', 'Most commonly used curve',
+                'StringParameter', 'GR', '', '', '', '', '', 'String', ''
             ],
-            # Example 3: Output with KeyConstraints (like "Fluid Statistics" in NonTrivial example)
+            # Example 2: Double with default value showing number format
             [
-                'Fluid Statistics', 'DataObject', 'Statistics for the calculated fluid volumes', 'N', 'Y',
+                'Lower Percentile Distribution', 'Double', 'Lower bound of input measurement distribution (e.g., 5%)',
+                'Y', 'N',
+                '1', '-1', '', '', '',
+                'energistics:eml21:UnitQuantity:1', '', '', 'Default Percentile', 'Standard lower percentile',
+                'DataQuantityParameter', '', '5.0', '', '', '', '', 'Double', 'energistics:eml21:UnitQuantity:1'
+            ],
+            # Example 3: DataObject output with KeyConstraints (no default)
+            [
+                'Fluid Statistics', 'DataObject',
+                'Statistics for calculated fluid volumes, aligned with Fluid Phase input', 'N', 'Y',
                 '1', '-1', 'Fluid Phase', '', 'work-product-component--FluidStatistics',
                 '', '', '', '', '',
                 'None', '', '', '', '', '', '', '', ''
@@ -327,10 +328,15 @@ class ActivityTemplateProposalGenerator:
             ['', ''],
             ['Important Rules:', ''],
             ['', ''],
-            ['1. Parameter Kind Conversion:', ''],
-            ['   DataObject → {NAMESPACE}:reference-data--ParameterKind:DataObject:', ''],
-            ['   String → {NAMESPACE}:reference-data--ParameterKind:String:', ''],
-            ['   Double → {NAMESPACE}:reference-data--ParameterKind:Double:', ''],
+            ['1. REQUIRED FIELDS (Must be filled for every parameter):', ''],
+            ['   • Title: Parameter name', ''],
+            ['   • Allowed Parameter Kind: Dropdown selection', ''],
+            ['   • Description: What the parameter does', ''],
+            ['   • Is Input: Y or N', ''],
+            ['   • Is Output: Y or N', ''],
+            ['   • Min Occurs: Usually 1', ''],
+            ['   • Max Occurs: 1, 2, 3... or -1 for unlimited', ''],
+            ['   • Data Object Content Type: REQUIRED only for DataObject parameters', ''],
             ['', ''],
             ['2. MaxOccurs Infinity:', ''],
             ['   Use -1 to represent unlimited occurrences', ''],
@@ -353,31 +359,44 @@ class ActivityTemplateProposalGenerator:
             ['   Option B - Property Type: Fill PropertyTypeID + Name, leave UnitQuantity empty', ''],
             ['   NEVER fill both!', ''],
             ['', ''],
-            ['5. Complex Default Values:', ''],
-            ['   Specify Default Value Type + corresponding default parameter', ''],
-            ['   Example: StringParameter + Default String Parameter = "GR"', ''],
+            ['5. Default Values (All Optional):', ''],
+            ['   If providing a default value, fill these fields:', ''],
+            ['   • Default Title: Name for the default', ''],
+            ['   • Default Selection: How it was selected', ''],
+            ['   • Default Value Type: REQUIRED if providing default', ''],
+            ['   • Corresponding default field (e.g., Default String Parameter)', ''],
+            ['   • Default Parameter Kind: REQUIRED if providing default', ''],
+            ['   Examples:', ''],
+            ['   - String: Default String Parameter = "GR"', ''],
+            ['   - Number: Default Data Quantity Parameter = "150.0 gAPI"', ''],
+            ['   - Integer: Default Integer Parameter = 100', ''],
+            ['   - Boolean: Default Boolean Parameter = true', ''],
             ['', ''],
             ['6. Key Constraints (For Array Parameter Alignment):', ''],
-            ['   Purpose: Ensures array parameters align correctly', ''],
+            ['   When to use: Output arrays must match input array indices', ''],
             ['   SINGLE PARAMETER (most common):', ''],
             ['   - Fluid Phase', ''],
-            ['   MULTIPLE PARAMETERS (use , separator):', ''],
+            ['   MULTIPLE PARAMETERS (use comma separator):', ''],
             ['   - Fluid Phase, Contact Depth, Wellbore ID', ''],
-            ['   Usage: Enter parameter name(s) this parameter depends on', ''],
-            ['   Real Example: Output arrays must match input array indices', ''],
             ['   Leave blank if no array alignment needed', ''],
             ['', ''],
-            ['7. Constraint (Text Description - Rarely Used):', ''],
+            ['7. Constraint (Text Description):', ''],
             ['   Additional text description of constraints', ''],
-            ['   Not used in standard OSDU templates', ''],
+            ['   Rarely needed - leave blank unless specific documentation required', ''],
             ['', ''],
             ['📌 SEPARATOR QUICK REFERENCE:', ''],
-            ['   Key Constraints: Use COMMAS for multiple parameter names', ''],
-            ['   Data Object Content Type: Use PIPES | for multiple types (rare)', ''],
+            ['   Key Constraints: Use COMMAS → "Fluid Phase, Contact Depth"', ''],
+            ['   Data Object Content Type: Use PIPES → "type1|type2" (single most common)', ''],
+            ['', ''],
+            ['💡 TIPS:', ''],
+            ['   • See example rows 3-5 for patterns', ''],
+            ['   • Required fields are marked in row 2 (help text)', ''],
+            ['   • Most fields can be left blank except the REQUIRED ones', ''],
+            ['   • Examples show how to format numbers and strings', ''],
             ['', ''],
             ['Need Help?', ''],
-            ['Check the Examples in the Parameters sheet (rows 2-4)', ''],
-            ['Each example demonstrates different complexity features', '']
+            ['Check the Examples in the Parameters sheet (rows 3-5)', ''],
+            ['Each example demonstrates different features and patterns', '']
         ]
 
         for row, (col1, col2) in enumerate(help_content):
