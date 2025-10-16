@@ -28,8 +28,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -59,8 +59,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -90,8 +90,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -121,8 +121,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -152,8 +152,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -183,8 +183,8 @@
         "Code": "OutcropSampleAcquisition",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Code": "SidewallCoringSampleAcquisition",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -243,8 +243,8 @@
         "Code": "ConventionalCoringSampleAcquisition",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -273,8 +273,8 @@
         "Code": "CuttingsSampleAcquisition",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -304,8 +304,8 @@
         "Code": "SurfaceSedimentAcquisition",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -334,8 +334,8 @@
         "Code": "MiningAcquisition",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -364,8 +364,8 @@
         "Code": "WaterBodyAcquisition",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -394,8 +394,8 @@
         "Code": "SurfaceAcquisition",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -424,8 +424,8 @@
         "Code": "Other",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     }
   ]

@@ -8,31 +8,31 @@
   "{{NAMESPACE}}:reference-data--SampleType:Bitumen:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:TarBitumen:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Dead%2520Oil:": {
-    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Dead Oil:"
+  "{{NAMESPACE}}:reference-data--SampleType:DeadOil:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.DeadOil:"
   },
   "{{NAMESPACE}}:reference-data--SampleType:Fluid:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Fluid.Unspecified:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Formation%2520Water:": {
+  "{{NAMESPACE}}:reference-data--SampleType:FormationWater:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Formation:"
   },
   "{{NAMESPACE}}:reference-data--SampleType:Gas:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.Unspecified:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Ground%2520Water:": {
+  "{{NAMESPACE}}:reference-data--SampleType:GroundWater:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Formation:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Headspace%2520Gas:": {
+  "{{NAMESPACE}}:reference-data--SampleType:HeadspaceGas:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.Headspace:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Filtrate:": {
+  "{{NAMESPACE}}:reference-data--SampleType:Mud%20Filtrate:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:MudFiltrate:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Gas:": {
+  "{{NAMESPACE}}:reference-data--SampleType:MudGas:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.MudGas:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Oil:": {
+  "{{NAMESPACE}}:reference-data--SampleType:MudOil:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.MudOil:"
   },
   "{{NAMESPACE}}:reference-data--SampleType:Oil:": {
@@ -41,10 +41,10 @@
   "{{NAMESPACE}}:reference-data--SampleType:Outcrop:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Rock.Unspecified:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Processing%2520Water:": {
+  "{{NAMESPACE}}:reference-data--SampleType:ProcessingWater:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Processing:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Refined%2520Oil:": {
+  "{{NAMESPACE}}:reference-data--SampleType:RefinedOil:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Refined:"
   },
   "{{NAMESPACE}}:reference-data--SampleType:Rock:": {
@@ -62,7 +62,7 @@
   "{{NAMESPACE}}:reference-data--SampleType:Tar:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:TarBitumen:"
   },
-  "{{NAMESPACE}}:reference-data--SampleType:Trip%2520Gas:": {
+  "{{NAMESPACE}}:reference-data--SampleType:TripGas:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.TripGas:"
   },
   "{{NAMESPACE}}:reference-data--SampleType:Water:": {

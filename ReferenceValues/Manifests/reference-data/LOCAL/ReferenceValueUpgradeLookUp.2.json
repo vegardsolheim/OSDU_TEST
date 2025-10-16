@@ -912,8 +912,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -6034,8 +6034,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -10131,8 +10131,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -13965,8 +13965,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -19929,8 +19929,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -29668,8 +29668,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -39131,8 +39131,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -48585,8 +48585,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -48841,8 +48841,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -48903,8 +48903,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -48932,16 +48932,16 @@
         "Code": "SampleAnalysisSubFamily",
         "IsComplexUpgrade": false,
         "LookUp": {
-          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-Harvey:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-USBM:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS-Mapping:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non-Gas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas:"
           }
         },
@@ -48955,8 +48955,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
-        "CommitDate": "2025-01-15T03:32:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -48984,19 +48984,19 @@
         "Code": "SampleAnalysisType",
         "IsComplexUpgrade": false,
         "LookUp": {
-          "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS%252DMapping:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS-Mapping:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDSMapping:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non%252DGas:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non-Gas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.NonGas:"
           },
           "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DHarvey:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott-Harvey:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottHarvey:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DUSBM:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott-USBM:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottUSBM:"
           }
         },
@@ -49026,8 +49026,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -49161,8 +49161,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -49224,8 +49224,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -49262,31 +49262,31 @@
           "{{NAMESPACE}}:reference-data--SampleType:Bitumen:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:TarBitumen:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Dead%2520Oil:": {
-            "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Dead Oil:"
+          "{{NAMESPACE}}:reference-data--SampleType:DeadOil:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.DeadOil:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Fluid:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Fluid.Unspecified:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Formation%2520Water:": {
+          "{{NAMESPACE}}:reference-data--SampleType:FormationWater:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Formation:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Gas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.Unspecified:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Ground%2520Water:": {
+          "{{NAMESPACE}}:reference-data--SampleType:GroundWater:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Formation:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Headspace%2520Gas:": {
+          "{{NAMESPACE}}:reference-data--SampleType:HeadspaceGas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.Headspace:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Filtrate:": {
+          "{{NAMESPACE}}:reference-data--SampleType:Mud%20Filtrate:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:MudFiltrate:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Gas:": {
+          "{{NAMESPACE}}:reference-data--SampleType:MudGas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.MudGas:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Oil:": {
+          "{{NAMESPACE}}:reference-data--SampleType:MudOil:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.MudOil:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Oil:": {
@@ -49295,10 +49295,10 @@
           "{{NAMESPACE}}:reference-data--SampleType:Outcrop:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Rock.Unspecified:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Processing%2520Water:": {
+          "{{NAMESPACE}}:reference-data--SampleType:ProcessingWater:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Processing:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Refined%2520Oil:": {
+          "{{NAMESPACE}}:reference-data--SampleType:RefinedOil:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Refined:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Rock:": {
@@ -49316,7 +49316,7 @@
           "{{NAMESPACE}}:reference-data--SampleType:Tar:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:TarBitumen:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Trip%2520Gas:": {
+          "{{NAMESPACE}}:reference-data--SampleType:TripGas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.TripGas:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Water:": {
@@ -49349,8 +49349,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -50297,8 +50297,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -52429,8 +52429,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -53686,8 +53686,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -54271,8 +54271,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -54669,8 +54669,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -54851,8 +54851,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     },
     {
@@ -55023,8 +55023,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2984499e.",
+        "CommitDate": "2025-10-15T05:39:08+00:00"
       }
     }
   ]

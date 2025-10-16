@@ -146,8 +146,8 @@ An interval of rock core extracted from the bottom of a wellbore.
 # Reference Values for ConventionalCoreType
 
 * **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ConventionalCoreType:1.0.2`.
-* Status: Published by PPDM
-* Governance: FIXED, governed by PPDM
+* Status: Unknown
+* Governance: FIXED
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Conventional Core Type**", PPDM Table Name "**R_CORE_TYPE**"
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.json).

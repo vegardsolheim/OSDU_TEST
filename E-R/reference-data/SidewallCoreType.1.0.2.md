@@ -10,7 +10,7 @@ DEPRECATED: Please use SampleType and SampleAcquisitionToolFamily as appropriate
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SidewallCoreType:1.0.2`
 * Schema status: PUBLISHED
 * First deployed with milestone M26.0, tag v0.29.0
-* Governance Authorities: PPDM
+* Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * **Migration Guide (M26.0)** [`osdu:wks:reference-data--SidewallCoreType:1.0.1` &rarr; `osdu:wks:reference-data--SidewallCoreType:1.0.2`](../../Guides/MigrationGuides/M26.0/reference-data--SidewallCoreType.1.0.1.md)
 * **Migration Guide (M25.8)** [`osdu:wks:reference-data--SidewallCoreType:1.0.1` &rarr; `osdu:wks:reference-data--SidewallCoreType:1.0.2`](../../Guides/MigrationGuides/M25.8/reference-data--SidewallCoreType.1.0.1.md)
@@ -142,8 +142,8 @@ DEPRECATED: Please use SampleType and SampleAcquisitionToolFamily as appropriate
 
 # Reference Values for SidewallCoreType
 
-* Status: Published by PPDM
-* Governance: FIXED, governed by PPDM
+* Status: Unknown
+* Governance: FIXED
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.json).

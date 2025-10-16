@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non%252DGas",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non-Gas",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -26,13 +26,13 @@
         "Description": "DEPRECATED: Please use Code=\"Isotope.NonGas\" with Name=\"Isotope, Non Gas\" instead. Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
         "Code": "Isotope.Non%2DGas",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non-Gas:",
         "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
         "CommitDate": "2025-01-09T08:10:52+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS%252DMapping",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS-Mapping",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -56,13 +56,13 @@
         "Description": "DEPRECATED: Please use Code=\"ElementalComposition.EDSMapping\" with Name=\"Elemental Composition, EDS Mapping\" instead. Elemental Dispersive Spectroscopy technique applied to the surface of a thin section.",
         "Code": "ElementalComposition.EDS%2DMapping",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS-Mapping:",
         "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
         "CommitDate": "2025-01-09T08:10:52+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DHarvey",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott-Harvey",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -86,13 +86,13 @@
         "Description": "DEPRECATED: Please use Code=\"Wettability.AmottHarvey\" with Name=\"Wettability, Amott Harvey\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids.",
         "Code": "Wettability.Amott%2DHarvey",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-Harvey:",
         "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
         "CommitDate": "2025-01-09T08:10:52+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DUSBM",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott-USBM",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -116,7 +116,7 @@
         "Description": "DEPRECATED: Please use Code=\"Wettability.AmottUSBM\" with Name=\"Wettability, Amott USBM\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
         "Code": "Wettability.Amott%2DUSBM",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-USBM:",
         "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
         "CommitDate": "2025-01-09T08:10:52+00:00"
       }

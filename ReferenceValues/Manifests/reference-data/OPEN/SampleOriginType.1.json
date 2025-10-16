@@ -27,8 +27,8 @@
         "Code": "Synthetic",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -87,8 +87,8 @@
         "Description": "DEPRECATED: Please use the attribute \"IsCommingledProductionFluid\" on master-data--Sample instead.  This describes samples which are obtained from the commingling of production streams from multiple reservoirs",
         "Code": "Commingled",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -117,8 +117,8 @@
         "Code": "SubSampled",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -147,8 +147,8 @@
         "Description": "DEPRECATED: Please use Code=\"SiteType:Slick\" with Name=\"Slick\" instead. This describes hydrocarbon sample that originated as a slick (unintentional spill) on any environmental surface.",
         "Code": "Slick",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -189,8 +189,8 @@
         "Code": "Combined",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -219,8 +219,8 @@
         "Code": "OriginalAsAcquired",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Code": "Derived",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     }
   ]
