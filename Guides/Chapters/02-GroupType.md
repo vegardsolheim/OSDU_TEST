@@ -560,7 +560,7 @@ In milestone M22 (tag v0.25.1) quite a few group-type migrations were
 executed, [see ChangeReport](../../E-R/ChangeReport.md#milestone-m22-tag-v0251). Such migrations can be very costly when
 done after applications have started creating records according to the 'theoretically wrong' group-type.
 
-## 2.8 Example
+## 2.8 GroupType Example
 
 To help explain, here is an example of the group types for a cohesive set of entities. The JSON portion is removed just
 to show the meaningful parts. Note that the reference data values are just samples for illustrative purposes and are not

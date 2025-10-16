@@ -142,8 +142,8 @@ A reference value type for Sidewall Cores.
 # Reference Values for SidewallCoreType
 
 * **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SidewallCoreType:1.0.2`.
-* Status: Published by PPDM
-* Governance: FIXED, governed by PPDM
+* Status: Unknown
+* Governance: FIXED
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.json).

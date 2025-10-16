@@ -460,7 +460,7 @@
       ],
       "RecombinedSampleFraction": [
         {
-          "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:1%25202%25204%2520TRIMETHYLBENZENE:",
+          "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:1%202%204%20TRIMETHYLBENZENE:",
           "VolumeFraction": 0.2,
           "MassFraction": 0.03,
           "MoleFraction": 0.5

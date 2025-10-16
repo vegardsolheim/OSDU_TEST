@@ -374,7 +374,7 @@ There are 453 configurations defined.
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](work-product-component/RockSampleAnalysis.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.1](work-product-component/RockSampleAnalysis.1.3.1.json)|_Default_|
 |[osdu:wks:work-product-component--SampleImage:1.1.0](work-product-component/SampleImage.1.1.0.json)|_Default_|
-|[osdu:wks:work-product-component--SamplesAnalysis:2.0.0](work-product-component/SamplesAnalysis.2.0.0.json)|_Default_|
+|[osdu:wks:work-product-component--SamplesAnalysis:2.0.0](work-product-component/SamplesAnalysis.2.0.0.json)|**Customized**|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.1.0](work-product-component/SealedSurfaceFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedVolumeFramework:1.1.0](work-product-component/SealedVolumeFramework.1.1.0.json)|_Default_|

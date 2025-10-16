@@ -38307,7 +38307,7 @@
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "PPDM"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -38344,7 +38344,7 @@
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "PPDM"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",

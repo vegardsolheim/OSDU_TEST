@@ -224,7 +224,10 @@ class RvConstants(object):
 
     @staticmethod
     def create_id(in_code: str) -> str:
-        return urllib.parse.quote(in_code, safe=':', encoding=Constants.UTF8)
+        # First decode to handle already-encoded values (e.g., Mud%20Filtrate),
+        # then encode cleanly to prevent double-encoding
+        decoded = urllib.parse.unquote(in_code)
+        return urllib.parse.quote(decoded, safe=':', encoding=Constants.UTF8)
 
 
 class ReferenceValueTypeDependencies(object):

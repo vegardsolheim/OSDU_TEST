@@ -28,8 +28,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Remove redundant alias; Add description\n\nAdd \"revision\" of \"evergreen\"",
-        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -59,8 +59,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Remove redundant alias; Add description\n\nAdd \"revision\" of \"evergreen\"",
-        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -90,8 +90,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Remove redundant alias; Add description\n\nAdd \"revision\" of \"evergreen\"",
-        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -121,8 +121,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Remove redundant alias; Add description\n\nAdd \"revision\" of \"evergreen\"",
-        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -152,8 +152,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Add because it is relevant to sample analysis - \"Air core\" or \"drilled with air\"\n",
-        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/MudBaseType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     }
   ]

@@ -43,7 +43,7 @@
     * [2.6.3 DataCollection](Chapters/02-GroupType.md#263-datacollection)
     * [2.6.4 Content](Chapters/02-GroupType.md#264-content)
   * [2.7 Determining the group-type](Chapters/02-GroupType.md#27-determining-the-group-type)
-  * [2.8 Example](Chapters/02-GroupType.md#28-example)
+  * [2.8 GroupType Example](Chapters/02-GroupType.md#28-grouptype-example)
 * [3 Vertical Measurements](Chapters/03-VerticalMeasurements.md#3-vertical-measurements)
   * [3.1 Vertical Measurement Schema](Chapters/03-VerticalMeasurements.md#31-vertical-measurement-schema)
   * [3.2 Vertical Measurement Design](Chapters/03-VerticalMeasurements.md#32-vertical-measurement-design)

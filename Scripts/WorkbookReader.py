@@ -499,7 +499,8 @@ class WorkbookReader(object):
             return actual if isinstance(actual, list) else [actual]
         vals = value.split(WorkbookReader.ARRAY_LIST_SEPARATOR)  # assuming v_type is string[]
         for i, v in enumerate(vals):
-            rid = urllib.parse.quote(v.strip(), safe=':')
+            # Decode first to handle already-encoded values, then encode cleanly
+            rid = urllib.parse.quote(urllib.parse.unquote(v.strip()), safe=':')
             vals[i] = f'{Constants.MANIFEST_SRN_NAMESPACE}:' \
                       f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
         return vals
