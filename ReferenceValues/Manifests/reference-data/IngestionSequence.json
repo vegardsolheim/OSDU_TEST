@@ -2241,7 +2241,7 @@
     "kind": "reference-data--SampleType:1.1.0",
     "Key": "SampleType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleType.1.json",
-    "LastCommitDate": "2025-10-12T13:47:01+00:00"
+    "LastCommitDate": "2025-10-16T08:12:32+00:00"
   },
   {
     "kind": "reference-data--SamplesAnalysisCategoryTag:1.0.0",
@@ -2313,7 +2313,7 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-10-12T11:00:26+00:00"
+    "LastCommitDate": "2025-10-16T08:12:32+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
@@ -3207,6 +3207,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-10-15T05:39:08+00:00"
+    "LastCommitDate": "2025-10-16T08:12:32+00:00"
   }
 ]
