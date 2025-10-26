@@ -1,0 +1,78 @@
+{
+    "9601": [],
+    "9603": [
+        "X_Axis_Translation",
+        "Y_Axis_Translation",
+        "Z_Axis_Translation"
+    ],
+    "9606": [
+        "X_Axis_Translation",
+        "Y_Axis_Translation",
+        "Z_Axis_Translation",
+        "X_Axis_Rotation",
+        "Y_Axis_Rotation",
+        "Z_Axis_Rotation",
+        "Scale_Difference"
+    ],
+    "9607": [
+        "X_Axis_Translation",
+        "Y_Axis_Translation",
+        "Z_Axis_Translation",
+        "X_Axis_Rotation",
+        "Y_Axis_Rotation",
+        "Z_Axis_Rotation",
+        "Scale_Difference"
+    ],
+    "9619": [
+        "Longitude_Offset",
+        "Latitude_Offset"
+    ],
+    "9636": [
+        "X_Axis_Translation",
+        "Y_Axis_Translation",
+        "Z_Axis_Translation",
+        "X_Axis_Rotation",
+        "Y_Axis_Rotation",
+        "Z_Axis_Rotation",
+        "Scale_Difference",
+        "X_Coordinate_of_Rotation_Origin",
+        "Y_Coordinate_of_Rotation_Origin",
+        "Z_Coordinate_of_Rotation_Origin"
+    ],
+    "109600": [],
+    "109601": [],
+    "109616": [
+        "X_Axis_Translation",
+        "Y_Axis_Translation",
+        "Z_Axis_Translation",
+        "X_Axis_Rotation",
+        "Y_Axis_Rotation",
+        "Z_Axis_Rotation",
+        "Scale_Difference",
+        "X_Axis_Translation_Rate",
+        "Y_Axis_Translation_Rate",
+        "Z_Axis_Translation_Rate",
+        "X_Axis_Rotation_Rate",
+        "Y_Axis_Rotation_Rate",
+        "Z_Axis_Rotation_Rate",
+        "Scale_Difference_Rate",
+        "Reference_Time"
+    ],
+    "109617": [
+        "X_Axis_Translation",
+        "Y_Axis_Translation",
+        "Z_Axis_Translation",
+        "X_Axis_Rotation",
+        "Y_Axis_Rotation",
+        "Z_Axis_Rotation",
+        "Scale_Difference",
+        "X_Axis_Translation_Rate",
+        "Y_Axis_Translation_Rate",
+        "Z_Axis_Translation_Rate",
+        "X_Axis_Rotation_Rate",
+        "Y_Axis_Rotation_Rate",
+        "Z_Axis_Rotation_Rate",
+        "Scale_Difference_Rate",
+        "Reference_Time"
+    ]
+}

@@ -1,0 +1,29 @@
+{
+  "SourceKind": "osdu:wks:work-product-component--SamplesAnalysis:1.0.0",
+  "TargetKind": "osdu:wks:work-product-component--SamplesAnalysis:2.0.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "data": {
+          "Parameters": "data.Parameters",
+          "SampleAnalysisTypeIDs": {
+            "0": "data.SampleAnalysisTypeID"
+          },
+          "*": "data.ExtensionProperties.&"
+        },
+        "*": "&",
+        "#osdu:wks:work-product-component--SamplesAnalysis:2\\.0\\.0": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:work-product-component--SamplesAnalysis:2.0.0"
+  }
+}

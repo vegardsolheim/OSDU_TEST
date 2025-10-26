@@ -21,15 +21,15 @@
         ]
       },
       "data": {
-        "Name": "Downhole Sample Acquisition",
+        "Name": "Downhole Fluid Sample Acquisition",
         "ID": "DownholeSampleAcquisition",
         "Description": "This references the acquisition event type for a sample acquired from a downhole location within a completed  (perforated or openhole interval) wellbore.",
         "Code": "DownholeSampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "PRODML",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -52,15 +52,15 @@
         ]
       },
       "data": {
-        "Name": "Facility Sample Acquisition",
+        "Name": "Facility Fluid Sample Acquisition",
         "ID": "FacilitySampleAcquisition",
         "Description": "This references the acquisition event type for a sample acquired from a flow port or  Equipment within a Facility.",
         "Code": "FacilitySampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "PRODML",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -83,15 +83,15 @@
         ]
       },
       "data": {
-        "Name": "Wellhead Sample Acquisition",
+        "Name": "Wellhead Fluid Sample Acquisition",
         "ID": "WellheadSampleAcquisition",
         "Description": "This references the acquisition event type for a sample acquired at the wellhead location of a completed wellbore. The sample stream could come from a single wellbore opening downhole or could be comingled with contributions from multiple wellbore openings.",
         "Code": "WellheadSampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "PRODML",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -114,15 +114,15 @@
         ]
       },
       "data": {
-        "Name": "Separator Sample Acquisition",
+        "Name": "Separator Fluid Sample Acquisition",
         "ID": "SeparatorSampleAcquisition",
         "Description": "This references the acquisition event type for a sample is acquired from a test Separator.",
         "Code": "SeparatorSampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "PRODML",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -145,15 +145,15 @@
         ]
       },
       "data": {
-        "Name": "Formation Sample Acquisition",
+        "Name": "Formation Testing Fluid Sample Acquisition",
         "ID": "FormationSampleAcquisition",
         "Description": "This references the acquisition event type for a sample acquired from a downhole location within the subsurface during a formation testing event. ",
         "Code": "FormationSampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "PRODML",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML (adapted)",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -178,13 +178,13 @@
       "data": {
         "Name": "Outcrop Sample Acquisition",
         "ID": "OutcropSampleAcquisition",
-        "Description": "This references the surface acquisition event type for a sample acquired from an outcrop",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"SurfaceAcquisition\" with Name=\"Surface Sample Acquisition\" instead. Then consider using master-data--GenericSite with SiteType \"Outcrop\". This references the surface acquisition event type for a sample acquired from an outcrop",
         "Code": "OutcropSampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "OSDU",
-        "AttributionRevision": "1.0.0",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -207,15 +207,14 @@
         ]
       },
       "data": {
-        "Name": "Sidewall Coring Sample Acquisition",
+        "Name": "Sidewall Coring Rock Sample Acquisition",
         "ID": "SidewallCoringSampleAcquisition",
-        "Description": "This references the downhole acquisition event type for a  sidewall core sample acquired from a coring operation.",
+        "Description": "This references the downhole acquisition event type for a sidewall core sample acquired from a coring operation.",
         "Code": "SidewallCoringSampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "OSDU",
-        "AttributionRevision": "1.0.0",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -238,15 +237,14 @@
         ]
       },
       "data": {
-        "Name": "Conventional Coring Sample Acquisition",
+        "Name": "Conventional Coring Rock Sample Acquisition",
         "ID": "ConventionalCoringSampleAcquisition",
         "Description": "This references the downhole acquisition event type for a  conventional core sample acquired from a coring operation.",
         "Code": "ConventionalCoringSampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "OSDU",
-        "AttributionRevision": "1.0.0",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -269,15 +267,14 @@
         ]
       },
       "data": {
-        "Name": "Cuttings Sample Acquisition",
+        "Name": "Cuttings Rock Sample Acquisition",
         "ID": "CuttingsSampleAcquisition",
-        "Description": "This references the downhole acquisition event type for a  cuttings acquired during drilling operations.",
+        "Description": "This references the downhole acquisition event type for rock cuttings acquired during drilling operations.",
         "Code": "CuttingsSampleAcquisition",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "OSDU",
-        "AttributionRevision": "1.0.0",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -302,13 +299,133 @@
       "data": {
         "Name": "Surface Sediment Acquisition",
         "ID": "SurfaceSedimentAcquisition",
-        "Description": " Involves the collection and analysis of sediment samples from the top layer of the seabed or other water bodies to study the composition, characteristics, and environmental conditions of the sediment",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "OSDU",
-        "AttributionRevision": "1.0.0",
-        "Code": "Surface Sediment Acquisition",
-        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"SurfaceAcquisition\" with Name=\"Surface Sample Acquisition\" instead. Involves the collection and analysis of sediment samples from the top layer of the seabed or other water bodies to study the composition, characteristics, and environmental conditions of the sediment",
+        "Code": "SurfaceSedimentAcquisition",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:MiningAcquisition",
+      "kind": "osdu:wks:reference-data--SampleAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mining Sample Acquisition",
+        "ID": "MiningAcquisition",
+        "Description": "An acquisition event type involving the collection of specimens/samples from mining activities that extract minerals from the earth.",
+        "Code": "MiningAcquisition",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:WaterBodyAcquisition",
+      "kind": "osdu:wks:reference-data--SampleAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Water Body Sample Acquisition",
+        "ID": "WaterBodyAcquisition",
+        "Description": "An acquisition event type involving the collection of specimens/samples from the surface or midst of the body of water (e.g., oil slick), but not from its bottom.",
+        "Code": "WaterBodyAcquisition",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:SurfaceAcquisition",
+      "kind": "osdu:wks:reference-data--SampleAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Surface Sample Acquisition",
+        "ID": "SurfaceAcquisition",
+        "Description": "An acquisition event type involving the collection of specimens/samples of rock, sediment, or fluid from the surface of the earth - either exposed dry land (e.g., outcrop), or from the base of a water body (e.g., seabed).",
+        "Code": "SurfaceAcquisition",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:Other",
+      "kind": "osdu:wks:reference-data--SampleAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Other Sample Acquisition",
+        "ID": "Other",
+        "Description": "An acquisition event type not otherwise captured by this list.",
+        "Code": "Other",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "evergreen",
+        "Source": "Workbook ReferenceValues/Published/SampleAcquisitionType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     }
   ]

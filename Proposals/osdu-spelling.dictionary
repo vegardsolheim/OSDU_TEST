@@ -448,6 +448,7 @@ albite
 alhi
 alhix
 alhiy
+aliquot
 alite
 alkalifeldspar
 alkalinity
@@ -1901,6 +1902,7 @@ catrot
 catt
 cautleyan
 cavallo
+cavings
 cawd
 cazi
 cazim
@@ -3697,6 +3699,7 @@ definewellheadlocations
 defl
 defn
 defoamer
+defoamers
 defta
 deftab
 deftb
@@ -3729,6 +3732,8 @@ demobilise
 demobilising
 demodulation
 demulsifier
+demulsifiers
+demulsifiers 
 demultiple
 demultiplex
 demx
@@ -4630,6 +4635,7 @@ dtyp
 dtyy
 dtyyr
 dtzl
+ductility
 dudir
 dugeo
 dumc
@@ -4974,6 +4980,8 @@ ekofisk
 elachi
 elanmodels
 elasticsearch
+elastomer
+elastomers
 elb
 elbaite
 elbr
@@ -5985,6 +5993,7 @@ fluidtmpdf
 fluorapatite
 fluorene
 fluorite
+fluoropolymer
 flushby
 flushstring
 fluvio
@@ -10413,6 +10422,7 @@ mtvf
 mtx
 mubd
 mubt
+mudbase
 mudcake
 mudcell
 mudck
@@ -12304,6 +12314,8 @@ polarizations
 polishdresstestlinertop
 polishdresstestlinertoprunotheractivities
 polycrystalline
+polyethelene
+polyethelyne
 polyhalite
 polyhedra
 polyline
@@ -12884,6 +12896,7 @@ puu
 puxl
 puxu
 pv
+pvc
 pvel
 pvl
 pvlt
@@ -15098,6 +15111,7 @@ scapolite
 scatterer
 scatterers
 scau
+scavangers
 scbhc
 scbl
 scca
@@ -15232,6 +15246,7 @@ secohopanoids
 securewellothersurfaceactivities
 sedb
 sedco
+sedges
 sedimentite
 sedimentological
 sedimentologist
@@ -16515,6 +16530,7 @@ subproduct
 subrepresentation
 subsalt
 subsample
+subsampled
 subsamples
 subsampling
 subsea
@@ -16556,6 +16572,7 @@ supv
 surelock
 surfaceflowbacksystemotheractivities
 surfacic
+surfactants
 surfback
 surinam
 suriname
@@ -16864,6 +16881,7 @@ tedt
 telc
 teledrift
 telem
+telescopically
 televiewer
 telychian
 temn
@@ -18817,6 +18835,7 @@ wopm
 wopo
 wopt
 wordian
+wordsmithed
 workflows
 workover
 workstring

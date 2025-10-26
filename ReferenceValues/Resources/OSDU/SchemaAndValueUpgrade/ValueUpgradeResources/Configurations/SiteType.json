@@ -1,0 +1,82 @@
+{
+  "{{NAMESPACE}}:reference-data--SiteType:Biomass:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Cement:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Factory:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Coal:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Cogeneration:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Drillhole:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Wellbore:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Geothermal:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Hydro:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:IndustrialPlant:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Factory:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:InjectionSystem:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:InjectionSystem:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Nuclear:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Petcoke:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Port:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:ShippingPort:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:PowerPlant:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Solar:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Steel:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Factory:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Storage:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Waste:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:WaveAndTidal:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Wellbore:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:Wellbore:"
+  },
+  "{{NAMESPACE}}:reference-data--SiteType:Wind:": {
+    "MigrateToKind": "osdu:wks:reference-data--FacilityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacilityType:PowerPlant:"
+  }
+}

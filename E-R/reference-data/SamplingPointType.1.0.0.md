@@ -161,6 +161,7 @@ A reference list containing the different types of sampling points. It refers to
 |-----|-----|-----|-----|-----|
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SamplingPoint.SamplingPointTypeID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.SamplingPoint.SamplingPointTypeID | one |  |
+| Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SamplingPoint.SamplingPointTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

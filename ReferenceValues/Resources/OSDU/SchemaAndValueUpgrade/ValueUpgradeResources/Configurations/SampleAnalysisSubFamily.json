@@ -1,14 +1,14 @@
 {
-  "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:": {
+  "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-Harvey:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey:"
   },
-  "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:": {
+  "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-USBM:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM:"
   },
-  "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:": {
+  "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS-Mapping:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping:"
   },
-  "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:": {
+  "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non-Gas:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas:"
   }
 }

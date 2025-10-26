@@ -237,8 +237,11 @@ Information on the sample container used in storing the sample.
 |-----|-----|-----|-----|-----|
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionContainerID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionContainerID | one |  |
+| Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionContainerID | one |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | PreviousContainerID | one |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | CurrentContainerID | one |  |
+| Referred to by | [SampleChainOfCustodyEvent.1.1.0](SampleChainOfCustodyEvent.1.1.0.md) | PreviousContainerID | one |  |
+| Referred to by | [SampleChainOfCustodyEvent.1.1.0](SampleChainOfCustodyEvent.1.1.0.md) | CurrentContainerID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

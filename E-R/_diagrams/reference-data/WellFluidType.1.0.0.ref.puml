@@ -26,13 +26,16 @@ skinparam class {
 }
 package "WellFluidType Referenced-by View" <<rectangle>>
 {
-class "<size:16>WellFluidType</size>" as WellFluidType <<reference-data>>
+class "<size:24>WellFluidType</size>" as WellFluidType <<reference-data>>
 left to right direction
 class "WellFluidType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
 class "FluidsProgram" <<master-data>> {
 FluidIntervals[].FluidTypeID
+}
+class "Sample" <<master-data>> {
+SampleTypeID
 }
 class "TubularAssembly" <<master-data>> {
 FluidBehindTypeID

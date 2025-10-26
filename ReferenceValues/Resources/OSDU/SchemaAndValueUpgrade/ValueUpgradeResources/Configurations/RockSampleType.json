@@ -1,0 +1,94 @@
+{
+  "{{NAMESPACE}}:reference-data--RockSampleType:Chip:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:RockChip:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCore:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:WholeCore.Conventional:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCoring.Chip:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:RockChip:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCoring.Crushed:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CrushedRock:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCoring.SlabPreservation:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CoreSlab.PreservationSlab:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:ConventionalCoring.SlabWorking:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CoreSlab.WorkingSlab:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:CorePlug.MicroPlug:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Microplug:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:CorePlug.Trim:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:EndTrim:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:CorePlug:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CorePlug:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Crushed:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CrushedRock:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Cuttings.Crushed:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CrushedRock:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Cuttings:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Cuttings:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:MicroPlug:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Microplug:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Plug:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Plug.Unspecified:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:SidewallCore.Crushed:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:CrushedRock:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:SidewallCore.Trim:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:EndTrim:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:SidewallCore:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:SidewallCore:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Slide.Palaeontological:": {
+    "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.Palaeontological:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Slide.Palynological:": {
+    "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.Palynological:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Slide.PolishedSection:": {
+    "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide.PolishedSection:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Slide.ThinSection:": {
+    "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:ThinSection:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Slide:": {
+    "MigrateToKind": "osdu:wks:reference-data--SamplePreparationType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SamplePreparationType:Slide:"
+  },
+  "{{NAMESPACE}}:reference-data--RockSampleType:Trim:": {
+    "MigrateToKind": "osdu:wks:reference-data--SampleType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:EndTrim:"
+  }
+}

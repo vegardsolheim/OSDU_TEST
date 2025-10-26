@@ -164,6 +164,7 @@ Provide additional details on which industrial/lab method used to conduct the sa
 |-----|-----|-----|-----|-----|
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].SamplePreparationMethodID | one |  |
 | Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].SamplePreparationMethodID | one |  |
+| Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SamplePreparation[].SamplePreparationMethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

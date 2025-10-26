@@ -1,0 +1,163 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SamplesAnalysis.2.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SamplesAnalysis",
+  "description": "Samples Analysis is the data resulting when a scientific lab has analyzed physical specimens such as rock core, fluid samples such as dead oil or headspace gas, or other substances. A single Samples Analysis record can relate to more than one sample/specimen, but is characterized by only one Sample Analysis Type such as routine core analysis, compositional analysis, or differential liberation.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWPCActivity.1.2.1.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "SampleIDs": {
+          "type": "array",
+          "title": "Sample IDs",
+          "description": "Identifies the specific physical sample(s) on which this batch of lab analysis was performed.",
+          "example": [
+            "namespace:master-data--Sample:Kentish-Knock-South-1_KK-16:",
+            "namespace:master-data--Sample:Kentish-Knock-South-1_KK-17:",
+            "namespace:master-data--Sample:Kentish-Knock-South-1_KK-21:"
+          ],
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Sample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ReportSampleIdentifiers": {
+          "type": "array",
+          "title": "Report Sample Identifiers",
+          "description": "The names or identifiers of the analyzed samples in this report or document. These names or identifiers are often assigned by the laboratory. This list can be used to assist in locating the appropriate OSDU Sample records or to find the dataset in the parent report.",
+          "example": [
+            "KK-16",
+            "KK-17",
+            "KK-21"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "DateAnalyzed": {
+          "type": "string",
+          "title": "Date Analyzed",
+          "description": "The date the batch of sample analysis was completed.",
+          "format": "date"
+        },
+        "LaboratoryIDs": {
+          "type": "array",
+          "title": "Laboratory IDs",
+          "description": "Identifies the laboratories that conducted the sample analysis contained in this dataset.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "LaboratoryNames": {
+          "type": "array",
+          "title": "Laboratory Names",
+          "description": "List of names of laboratories used to conduct the sample analyses contained in this report. This attribute is more freeform than Laboratory IDs and does not have relationships to OSDU Record IDs.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "LaboratoryAnalysts": {
+          "type": "array",
+          "title": "Laboratory Analysts",
+          "description": "The names and other information of the analysts responsible for conducting and reporting on the analysis performed.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "Remarks": {
+          "type": "array",
+          "title": "Remarks",
+          "description": "An array containing operational or quality comments pertaining to the sample analysis represented by this work product component.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractRemark.1.0.0.json"
+          }
+        },
+        "DatePublished": {
+          "type": "string",
+          "title": "Date Published",
+          "description": "The date that the results of the analysis containing observed measurements or calculations was published.",
+          "format": "date"
+        },
+        "ParentSamplesAnalysesReports": {
+          "type": "array",
+          "title": "Parent Samples Analyses Reports",
+          "description": "Identifies the report from which this analysis was extracted or multiple reports from which this analysis was reconstructed.",
+          "items": {
+            "type": "object",
+            "title": "ParentSamplesAnalysesReport",
+            "description": "A pair of properties building a reference to a report combined with a page reference inside the document.",
+            "properties": {
+              "ParentSamplesAnalysesReportID": {
+                "type": "string",
+                "title": "Parent Samples Analyses Report ID",
+                "description": "An OSDU Record representing the report from which this analysis was extracted or an OSDU Record from which this analysis was reconstructed.",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SamplesAnalysesReport:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "ParentSamplesAnalysesReportPageNumbers": {
+                "type": "string",
+                "title": "Parent Samples Analyses Report Page Numbers",
+                "description": "If this dataset was extracted from a larger report, this identifies the page number or range (if in document format such as PDF) or sheet names (if in document format such as spreadsheet). For ease of parsing, ranges should be denoted with hyphens with no spaces, and divided with commas). E.g. \"12-15,17\" or \"Sheet1,Sheet2\".",
+                "example": "12-15,17"
+              }
+            }
+          }
+        },
+        "SamplesAnalysisCategoryTagIDs": {
+          "type": "array",
+          "title": "Samples Analysis Category Tag IDs",
+          "description": "List of higher level grouping terms that are often used within organisations to search for analysis types in addition to the formal Family and Method properties, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a namespace, like the operators name, like \u201cShell.SCAL\u201d. BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL.....",
+          "example": [
+            "namespace:reference-data--SamplesAnalysisCategoryTag:ExxonMobil-SCAL:"
+          ],
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SamplesAnalysisCategoryTag:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SampleAnalysisTypeID": {
+          "type": "string",
+          "title": "Sample Analysis Type ID",
+          "description": "The type of scientific lab analysis (such as routine core analysis, compositional analysis, differential liberation, etc.) performed on a physical specimen. Sample Analysis is characterized by an analysis family and sub family, based on criteria such as analysis method or highly relevant parameters.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleAnalysisType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      },
+      "required": [
+        "SampleAnalysisTypeID"
+      ]
+    }
+  ]
+}

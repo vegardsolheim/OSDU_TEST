@@ -11,6 +11,9 @@ An interval of rock core extracted from the bottom of a wellbore.
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ConventionalCoreType:1.0.2`](ConventionalCoreType.1.0.2.md)
+* **Migration Guide (M26.0)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.1` &rarr; `osdu:wks:reference-data--ConventionalCoreType:1.0.2`](../../Guides/MigrationGuides/M26.0/reference-data--ConventionalCoreType.1.0.1.md)
+* **Migration Guide (M25.8)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.1` &rarr; `osdu:wks:reference-data--ConventionalCoreType:1.0.2`](../../Guides/MigrationGuides/M25.8/reference-data--ConventionalCoreType.1.0.1.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--ConventionalCoreType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--ConventionalCoreType.1.0.1.md)
 * **Migration Guide (M16)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.0` &rarr; `osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md)
@@ -142,8 +145,9 @@ An interval of rock core extracted from the bottom of a wellbore.
 
 # Reference Values for ConventionalCoreType
 
-* Status: Published by PPDM
-* Governance: FIXED, governed by PPDM
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ConventionalCoreType:1.0.2`.
+* Status: Unknown
+* Governance: FIXED
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Conventional Core Type**", PPDM Table Name "**R_CORE_TYPE**"
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.json).

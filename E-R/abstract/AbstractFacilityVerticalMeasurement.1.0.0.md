@@ -107,6 +107,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | VerticalMeasurement | one | Deprecated |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [RockSample.1.1.1](../master-data/RockSample.1.1.1.md) | VerticalMeasurement | one | Deprecated |
 | Included by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | VerticalMeasurement | one |  |
@@ -114,6 +115,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [RockSampleAnalysis.1.3.1](../work-product-component/RockSampleAnalysis.1.3.1.md) | VerticalMeasurement | one | Deprecated |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement | one |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement | one |  |
+| Included by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement | one |  |
 | Included by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | VerticalMeasurement | one |  |

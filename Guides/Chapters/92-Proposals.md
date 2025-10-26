@@ -1247,7 +1247,7 @@ subsections.
 </details>
 
 > **Note:** Boolean properties only support two values, `true` and `false`. The value `false` is the default and
-> represents the 'absent value' simultaneously. 
+> represents the 'absent value' simultaneously.
 >
 > If the example value is not set in the proposal workbook, the auto-generated example property value will be set to
 `true`.
@@ -1292,7 +1292,7 @@ subsections.
 
 </details>
 
-> **Note:** Example values in column `I` are validated against the schema type and potentially pattern. 
+> **Note:** Example values in column `I` are validated against the schema type and potentially pattern.
 >
 > If the example value is not set in the proposal workbook, the auto-generated example property value will be set to the
 > value `"Example <PropertyName>"`.
@@ -1548,6 +1548,11 @@ Often schemas make reference to external schema fragments. It is possible to ove
 example value in the proposal workbook. The value in column `I` must be a valid JSON structure matching the expected
 schema fragment. Optional properties can be omitted.
 
+Please note, that these explicit example objects are included in the auto-generated example records under the
+[Examples folder](../../Examples). If newer schema fragment versions are included, please make sure that the example
+objects are updated and adjusted such that deprecated properties are removed from the example and the auto-generated
+example remain a trustworthy resource for developers.
+
 <details>
 
 <summary markdown="span">Example object definition in the Proposal.</summary>
@@ -1609,7 +1614,7 @@ schema fragment. Optional properties can be omitted.
 > **Note:** Example object values in column `I` are validated against the schema fragment. There is a risk that
 > important enhancements of newer fragment schema versions are missed when updating the included fragment versions. Please
 > check if the changed version in column `N` may require an updated example object.
-> 
+>
 > If the example object value is not provided in the proposal workbook, the auto-generated example will be derived from
 > all the included schema fragment property definitions.
 
@@ -1695,6 +1700,12 @@ Note the combination of the `additionalProperties` and `example` keywords in the
 
 OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them **_DEPRECATED_**. The
 properties are still indexed and the schemas are still including the definitions.
+
+When deprecating properties in abstract schemas (schema fragments), there may be explicit example objects in schemas,
+which **_include_** the new fragment version with deprecated properties. In order to keep the auto-generated examples
+trustworthy, any explicit example (see
+[Appendix C.12.4 Object Example](#appendix-c124-object-example)) must be checked for possible use of deprecated
+properties and values. The E-R documentation of the abstract schema fragment provides the table of usage.
 
 ### Appendix C.14.1 Property Deprecation
 

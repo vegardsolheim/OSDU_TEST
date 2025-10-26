@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Adit",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -27,15 +27,16 @@
             "AliasName": "ADIT"
           }
         ],
+        "ID": "Adit",
         "Description": "A horizontal or nearly horizontal entrance to an underground mine",
         "Code": "Adit",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:ArtificialExposure",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -59,15 +60,16 @@
             "AliasName": "ARTEX"
           }
         ],
+        "ID": "ArtificialExposure",
         "Description": "An artificially exposed surface like a road cut",
         "Code": "ArtificialExposure",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Beach",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -91,15 +93,16 @@
             "AliasName": "BEACH"
           }
         ],
+        "ID": "Beach",
         "Description": "A pebbly or sandy shore, especially by the sea between high- and low-water marks",
         "Code": "Beach",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Biomass",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -123,15 +126,18 @@
             "AliasName": "BIO"
           }
         ],
-        "Description": "Biomass power generation plant",
+        "ID": "Biomass",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Biomass power generation plant",
         "Code": "Biomass",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Canal",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -155,15 +161,17 @@
             "AliasName": "CANAL"
           }
         ],
-        "Description": "An artificial waterway across a drainage divide that connects two  drainage basins",
+        "ID": "Canal",
+        "Description": "A canal is an artificial waterway across a drainage divide that connects two drainage basins.",
         "Code": "Canal",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Fix formatting, clarification",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Cement",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -187,15 +195,18 @@
             "AliasName": "CEM"
           }
         ],
-        "Description": "Cement industrial factory",
+        "ID": "Cement",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:Factory\" with Name=\"Factory\" instead. Cement industrial factory",
         "Code": "Cement",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Coal",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -219,15 +230,18 @@
             "AliasName": "COAL"
           }
         ],
-        "Description": "Coal power generation plant",
+        "ID": "Coal",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Coal power generation plant",
         "Code": "Coal",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Cogeneration",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -251,15 +265,18 @@
             "AliasName": "COG"
           }
         ],
-        "Description": "Cogeneration power generation plant",
+        "ID": "Cogeneration",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Cogeneration power generation plant",
         "Code": "Cogeneration",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Deposit",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -283,15 +300,17 @@
             "AliasName": "DEPOSIT"
           }
         ],
-        "Description": "eg Tar Sand",
+        "ID": "Deposit",
+        "Description": "A deposit refers to a naturally occurring accumulation of minerals, organic materials, or geological substances (e.g., tar sands) concentrated in the Earth's crust, often formed through long-term geological processes like sedimentation, chemical precipitation, or biological activity. ",
         "Code": "Deposit",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Wordsmithed description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:DredgeSite",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -315,15 +334,17 @@
             "AliasName": "DREDGE"
           }
         ],
-        "Description": "Dredge site",
+        "ID": "DredgeSite",
+        "Description": "A dredge site is a specific location, typically in a body of water such as a river, seabed, or harbor, where material (e.g., sediment, minerals, or debris) is excavated or removed using dredging equipment to deepen channels, extract resources, or clean and maintain waterways.",
         "Code": "DredgeSite",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Wordsmithed description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Drillhole",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -347,15 +368,18 @@
             "AliasName": "DRILLHOLE"
           }
         ],
-        "Description": "A hole drilled for the purpose of mineral exploration, mineral resource delineation or resource expansion",
+        "ID": "Drillhole",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:Wellbore\" with Name=\"Wellbore\" instead. Capture this relationship from master-data--Wellbore rather than master-data--GenericFacility. A hole drilled for the purpose of mineral exploration, mineral resource delineation or resource expansion",
         "Code": "Drillhole",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Fen",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -379,15 +403,16 @@
             "AliasName": "FEN"
           }
         ],
+        "ID": "Fen",
         "Description": "A type of peat-accumulating wetland fed by mineral-rich ground or surface water",
         "Code": "Fen",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Field",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -411,15 +436,18 @@
             "AliasName": "FIELD"
           }
         ],
-        "Description": "Mineral deposit that has been exploited for commercial purposes",
+        "ID": "Field",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use master-data--Field or SiteType \"Deposit\" instead, as appropriate. Mineral deposit that has been exploited for commercial purposes",
         "Code": "Field",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, Field is its own master-data schema, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Fumarole",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -443,15 +471,16 @@
             "AliasName": "FUMAROLE"
           }
         ],
+        "ID": "Fumarole",
         "Description": "A vent that emits hot gases to the atmosphere, usually associated with past or current magmatic activity below",
         "Code": "Fumarole",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Geothermal",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -475,15 +504,18 @@
             "AliasName": "GEOTH"
           }
         ],
-        "Description": "Geothermal power generation plant",
+        "ID": "Geothermal",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Geothermal power generation plant",
         "Code": "Geothermal",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Geyser",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -507,15 +539,16 @@
             "AliasName": "GEYSER"
           }
         ],
+        "ID": "Geyser",
         "Description": "A hot spring that intermittently erupts a spray of steam and hot water. Caused by the heating of groundwater within a confined opening in hot rock.",
         "Code": "Geyser",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Hydro",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -539,15 +572,18 @@
             "AliasName": "HYDR"
           }
         ],
-        "Description": "Hydro power generation plant",
+        "ID": "Hydro",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Hydro power generation plant",
         "Code": "Hydro",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:IndustrialPlant",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -571,15 +607,18 @@
             "AliasName": "INDPLT"
           }
         ],
-        "Description": "Industrial factories including steel and cement",
+        "ID": "IndustrialPlant",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:Factory\" with Name=\"Factory\" instead. Industrial factories including steel and cement",
         "Code": "IndustrialPlant",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:InjectionSystem",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -603,15 +642,18 @@
             "AliasName": "INJSYS"
           }
         ],
-        "Description": "An injection system or station from which fluids are injected through well(s) into a producing reservoir",
+        "ID": "InjectionSystem",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:InjectionSystem\" with Name=\"Injection System\" instead. An injection system or station from which fluids are injected through well(s) into a producing reservoir",
         "Code": "InjectionSystem",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Lake",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -635,15 +677,17 @@
             "AliasName": "LAKE"
           }
         ],
-        "Description": "Lake",
+        "ID": "Lake",
+        "Description": "A lake is a large, inland body of water, surrounded by land, and typically formed through geological or hydrological processes such as glacial activity, tectonic movements, or river flow.",
         "Code": "Lake",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Better description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Marsh",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -667,15 +711,17 @@
             "AliasName": "MARSH"
           }
         ],
-        "Description": "A marsh or wetland",
+        "ID": "Marsh",
+        "Description": "A marsh is a type of wetland characterized by waterlogged, nutrient-rich soil and dominated by herbaceous plants like grasses, reeds, and sedges.",
         "Code": "Marsh",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Better description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:MineDump",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -699,15 +745,16 @@
             "AliasName": "MDUMP"
           }
         ],
+        "ID": "MineDump",
         "Description": "A stockpile of mined overburden or ore that was not processed",
         "Code": "MineDump",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Mine",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -731,15 +778,17 @@
             "AliasName": "MINE"
           }
         ],
-        "Description": "Mine location",
+        "ID": "Mine",
+        "Description": "A mine is an excavation or site where minerals, ores, or other valuable geological materials are extracted from the earth.",
         "Code": "Mine",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Clarify description. Note that this is not Mutually Exclusive from other entries, but it is not the focus of this cleanup, June 2025.",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Miscellaneous",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -763,15 +812,18 @@
             "AliasName": "MISC"
           }
         ],
-        "Description": "Various Oil sites (Refinery, Terminal, Tanks, raw crudes, Drill mud, Landfill)",
+        "ID": "Miscellaneous",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use an appropriate SiteType or FacilityType instead. Various Oil sites (Refinery, Terminal, Tanks, raw crudes, Drill mud, Landfill)",
         "Code": "Miscellaneous",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:MineTunnel",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -795,15 +847,17 @@
             "AliasName": "MTUNNEL"
           }
         ],
-        "Description": "A horizontal or nearly horizontal passageway in an underground mine",
+        "ID": "MineTunnel",
+        "Description": "A mine tunnel is a horizontal or nearly horizontal passageway in an underground mine.",
         "Code": "MineTunnel",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Clarification, syntax",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:MudPool",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -827,15 +881,16 @@
             "AliasName": "MUDPOOL"
           }
         ],
+        "ID": "MudPool",
         "Description": "Mudpot, or mud pool, is a sort of acidic hot spring, or fumarole, with limited water",
         "Code": "MudPool",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Nuclear",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -859,15 +914,18 @@
             "AliasName": "NUCR"
           }
         ],
-        "Description": "Nuclear power generation plant",
+        "ID": "Nuclear",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Nuclear power generation plant",
         "Code": "Nuclear",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:OpenPitMine",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -891,15 +949,17 @@
             "AliasName": "OPMINE"
           }
         ],
-        "Description": "A mine in which the ore is exposed to the surface, generally being excavated from a pit",
+        "ID": "OpenPitMine",
+        "Description": "An open pit mine is a mine in which the ore is exposed to the surface, generally being excavated from a pit.",
         "Code": "OpenPitMine",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Syntax, clarification",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Outcrop",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -923,15 +983,16 @@
             "AliasName": "OTCP"
           }
         ],
-        "Description": "Raised outcrop surface location. Not surface sample location e.g. pit/trench, surface geochem etc",
+        "ID": "Outcrop",
+        "Description": "An outcrop is bedrock or another type of rock formation visibly exposed on the surface of the earth.",
         "Code": "Outcrop",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Petcoke",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -955,15 +1016,18 @@
             "AliasName": "PETCO"
           }
         ],
-        "Description": "Petcoke power generation plant",
+        "ID": "Petcoke",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Petcoke power generation plant",
         "Code": "Petcoke",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Pit",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -987,15 +1051,16 @@
             "AliasName": "PIT"
           }
         ],
+        "ID": "Pit",
         "Description": "Shallow surface pit or trench",
         "Code": "Pit",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:PlayaLake",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1019,15 +1084,17 @@
             "AliasName": "PLAYA"
           }
         ],
-        "Description": "A dry or ephemeral lake, usually in interior desert basins or adjacent to the coast in arid or semiarid regions",
+        "ID": "PlayaLake",
+        "Description": "A playa lake is a dry or ephemeral lake, usually in interior desert basins or adjacent to the coast in arid or semiarid regions.",
         "Code": "PlayaLake",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Clarify description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Pond",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1051,15 +1118,16 @@
             "AliasName": "POND"
           }
         ],
+        "ID": "Pond",
         "Description": "An artificial or natural pond, smaller than a lake",
         "Code": "Pond",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Pool",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1083,15 +1151,16 @@
             "AliasName": "POOL"
           }
         ],
+        "ID": "Pool",
         "Description": "A geothermal pool or hot lake",
         "Code": "Pool",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Port",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1115,15 +1184,18 @@
             "AliasName": "PORT"
           }
         ],
-        "Description": "Shipping ports",
+        "ID": "Port",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:ShippingPort\" with Name=\"Shipping Port\" instead. Shipping ports",
         "Code": "Port",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:PowerPlant",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1147,15 +1219,18 @@
             "AliasName": "POWPLT"
           }
         ],
-        "Description": "Power generation plant",
+        "ID": "PowerPlant",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Power generation plant",
         "Code": "PowerPlant",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:River",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1179,15 +1254,17 @@
             "AliasName": "RIVER"
           }
         ],
-        "Description": "River",
+        "ID": "River",
+        "Description": "A river is a natural flowing body of freshwater that moves along a defined channel, typically from higher to lower elevation, eventually emptying into a sea, lake, or another river.",
         "Code": "River",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Better description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:SaltFlat",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1211,15 +1288,16 @@
             "AliasName": "SALTFLAT"
           }
         ],
+        "ID": "SaltFlat",
         "Description": "Flat expanses of ground covered with salt and other minerals",
         "Code": "SaltFlat",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:ShallowSurfaceCores",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1243,15 +1321,17 @@
             "AliasName": "SCORE"
           }
         ],
+        "ID": "ShallowSurfaceCores",
         "Description": "Var shallow surf cores, incl. piston-, vibra-, dart-, soft sed-, box-, but excl. drop- (SGC)",
         "Code": "ShallowSurfaceCores",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Problematic item; Not yet discussed",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Seabed",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1275,15 +1355,16 @@
             "AliasName": "SEABED"
           }
         ],
+        "ID": "Seabed",
         "Description": "A location at the seafloor or ocean floor",
         "Code": "Seabed",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Seep",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1307,15 +1388,17 @@
             "AliasName": "SEEP"
           }
         ],
-        "Description": "flow or leak slowly through porous material or small holes",
+        "ID": "Seep",
+        "Description": "A seep is a natural, slow release of liquid hydrocarbons, water, or gas from underground reservoirs to the Earth's surface",
         "Code": "Seep",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Needs wordsmithed description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Shaft",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1339,15 +1422,16 @@
             "AliasName": "SHAFT"
           }
         ],
+        "ID": "Shaft",
         "Description": "A vertical or steeply inclined passageway in an underground mine",
         "Code": "Shaft",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Sinkhole",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1371,15 +1455,16 @@
             "AliasName": "SINKHOLE"
           }
         ],
+        "ID": "Sinkhole",
         "Description": "A depression in the ground created by erosion and the drainage of water, that has no natural external surface drainage",
         "Code": "Sinkhole",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Solar",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1403,15 +1488,18 @@
             "AliasName": "SOLR"
           }
         ],
-        "Description": "Solar power generation plant",
+        "ID": "Solar",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Solar power generation plant",
         "Code": "Solar",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Spring",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1435,15 +1523,17 @@
             "AliasName": "SPRING"
           }
         ],
-        "Description": "Spring, undifferentiated for thermal or cold",
+        "ID": "Spring",
+        "Description": "A natural spring of water, of any temperature.",
         "Code": "Spring",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Needs wordsmithed description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Steel",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1467,15 +1557,18 @@
             "AliasName": "STL"
           }
         ],
-        "Description": "Steel industrial factory",
+        "ID": "Steel",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:Factory\" with Name=\"Factory\" instead. Steel industrial factory",
         "Code": "Steel",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Storage",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1499,15 +1592,18 @@
             "AliasName": "STOR"
           }
         ],
-        "Description": "Storage power generation plant",
+        "ID": "Storage",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Storage power generation plant",
         "Code": "Storage",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Stream",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1531,15 +1627,17 @@
             "AliasName": "STREAM"
           }
         ],
-        "Description": "Stream (geomorphological)",
+        "ID": "Stream",
+        "Description": "A geomorphological stream is a naturally flowing watercourse shaped by geological and climatic processes, which contributes to the erosion, transportation, and deposition of sediments, thereby influencing the landforms and overall physical landscape in its drainage basin.",
         "Code": "Stream",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Wordsmithed description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:MineTailing",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1563,15 +1661,17 @@
             "AliasName": "TAIL"
           }
         ],
-        "Description": "A pond, dam or dump in which mine tailings are stored",
+        "ID": "MineTailing",
+        "Description": "A pond, dam or dump in which mine tailings (waste materials from mining, such as rock, chemicals, and water), are stored",
         "Code": "MineTailing",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Wordsmithed description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:UndergroundMine",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1595,15 +1695,17 @@
             "AliasName": "UGMINE"
           }
         ],
-        "Description": "A mine in which ore is not exposed to the surface and is accessed by shafts, adits, declines or ramps",
+        "ID": "UndergroundMine",
+        "Description": "An underground mine is a mine in which ore is not exposed to the surface and is accessed by shafts, adits, declines or ramps.",
         "Code": "UndergroundMine",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Clarify description",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Vented",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1627,15 +1729,17 @@
             "AliasName": "VENT"
           }
         ],
+        "ID": "Vented",
         "Description": "Vented Site",
         "Code": "Vented",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Needs wordsmithed description; not yet discussed",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Waste",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1659,15 +1763,18 @@
             "AliasName": "WAST"
           }
         ],
-        "Description": "Waste power generation plant",
+        "ID": "Waste",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Waste power generation plant",
         "Code": "Waste",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:WaveAndTidal",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1691,15 +1798,18 @@
             "AliasName": "WAVTID"
           }
         ],
-        "Description": "Wave and Tidal power generation plant",
+        "ID": "WaveAndTidal",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Wave and Tidal power generation plant",
         "Code": "WaveAndTidal",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Wellbore",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1723,15 +1833,18 @@
             "AliasName": "WELLBORE"
           }
         ],
-        "Description": "A type of borehole, which is a narrow shaft that is drilled into the ground",
+        "ID": "Wellbore",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:Wellbore\" with Name=\"Wellbore\" instead. Capture this relationship from master-data--Wellbore rather than master-data--GenericFacility. A type of borehole, which is a narrow shaft that is drilled into the ground",
         "Code": "Wellbore",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nOSDU classifies a Wellbore as a specialized Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--SiteType:Wind",
-      "kind": "osdu:wks:reference-data--SiteType:1.0.0",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1755,10 +1868,69 @@
             "AliasName": "WIND"
           }
         ],
-        "Description": "Wind power generation plant",
+        "ID": "Wind",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FacilityType:PowerPlant\" with Name=\"Power Plant\" instead. Wind power generation plant",
         "Code": "Wind",
-        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Soft deprecate\n\nBy OSDU definitions, this is a Facility, not a Site",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SiteType:OpenSea",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Open Sea",
+        "ID": "OpenSea",
+        "Description": "Open sea is a location in an ocean or sea, far away from land, which is not further differentiated.",
+        "Code": "OpenSea",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SiteType:Slick",
+      "kind": "osdu:wks:reference-data--SiteType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slick",
+        "ID": "Slick",
+        "Description": "A slick is a layer or film of hydrocarbon oil floating on the surface of a natural body of water, such as an ocean, river, or lake, often as a result of an oil spill or natural seep. ",
+        "Code": "Slick",
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     }
   ]

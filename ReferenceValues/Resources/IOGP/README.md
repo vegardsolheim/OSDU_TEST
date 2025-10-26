@@ -21,11 +21,13 @@ pip install -r requirements.txt
 Before the data are ready to be loaded, the manifest files need to be adapted to the target OSDU environment. The
 following table explains the values. If the environment settings are absent, the placeholder values are inserted
 instead. These can later be adapted to multiple deployments by text-replacing the placeholders globally, e.g. in a text
-editor.
+editor. These placeholders can either be replaced by their true values when the manifests are generated or during ingestion. To replace these placeholders when running the ``EpsgManifestGenerator``, you just have to set them as environment variables, and the ``EpsgManifestGenerator`` will automatically replace them. The manifest file(s) will then be ready for ingestion.
+
+
 
 | Placeholder                 | Environment Variable      | Example                           | Description                                                                                                     |
 |-----------------------------|---------------------------|-----------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| `{{NAMESPACE}}`             | `SRN_NAMESPACE`           | `data-partition-id`               | The first part of the record id, typically the data partition id.                                               |
+| `{{NAMESPACE}}`             | `SRN_NAMESPACE`           | `your-data-partition-id`               | The first part of the record id, typically the data partition id.                                               |
 | `{{DATA_OWNERS_GROUP}}`     | `DATA_OWNERS_GROUP`       | `reference-value-owners@osdu.com` | The data owner group id in the ACL.                                                                             |
 | `{{DATA_VIEWERS_GROUP}}`    | `DATA_VIEWERS_GROUP`      | `everybody@osdu.com`              | The data viewers group id in the ACL.                                                                           |
 | `{{ISO_3166_ALPHA_2_CODE}}` | `ISO_3166_ALPHA_2_CODE`   | `US`                              | Used in the `otherRelevantDataCountries` property in the `legal` structure.                                     |
@@ -42,27 +44,46 @@ The `EpsgManifestGenerator` has functionality for requesting an access token fro
 
 #### Setting Environment Variables
 
-You can set these variables in your environment before running the application. The way to set environment variables may depend on your operating system. Here are some examples: 
+You can set these variables in your environment before running the application. The way to set environment variables may depend on your operating system. If `NAMESPACE`, `DATA_OWNERS_GROUP`, `DATA_VIEWERS_GROUP`, `ISO_3166_ALPHA_2_CODE`, or `LEGAL_TAG` are not set, the placeholders presented in the table under [Environment settings](#environment-settings) will be used. Here are some examples: 
 
 **Add the enivornment variables to a ".env" file**
+
+You can create a `.env` file in the same directory where the `EpsgManifestGenerator` script is located. Python will then be able to pick it up automatically. Add the following lines to the `.env` file:
+
 ```sh
+NAMESPACE=your-data-partition-id
+DATA_OWNERS_GROUP="reference-value-owners@osdu.com"
+DATA_VIEWERS_GROUP="everybody@osdu.com"
+ISO_3166_ALPHA_2_CODE=US
+LEGAL_TAG=SomeLegalTag
 GEOREPOSITORY_URL=https://your-georepository-api-url
 GEOREPOSITORY_CLIENT_ID=your-client-id
 GEOREPOSITORY_CLIENT_SECRET=your-client-secret
 ```
-This file should be placed in the same folder from which the `EpsgManifestGenerator` is running. Python will then be able to pick it up. 
+
+
 
 **For Unix-based systems (Linux/macOS)**:
 
 You can set the environment variables temporarily in your current terminal session by using the export command:
 
 ```sh
+export NAMESPACE=your-data-partition-id
+export DATA_OWNERS_GROUP="reference-value-owners@osdu.com"
+export DATA_VIEWERS_GROUP="everybody@osdu.com"
+export ISO_3166_ALPHA_2_CODE=US
+export LEGAL_TAG=SomeLegalTag
 export GEOREPOSITORY_URL='https://your-georepository-api-url'
 export GEOREPOSITORY_CLIENT_ID='your-client-id'
 export GEOREPOSITORY_CLIENT_SECRET='your-client-secret'
 ```
 **For Windows**:
 ```sh
+set NAMESPACE=your-data-partition-id
+set DATA_OWNERS_GROUP="reference-value-owners@osdu.com"
+set DATA_VIEWERS_GROUP="everybody@osdu.com"
+set ISO_3166_ALPHA_2_CODE=US
+set LEGAL_TAG=SomeLegalTag
 set GEOREPOSITORY_URL=https://your-georepository-api-url
 set GEOREPOSITORY_CLIENT_ID=your-client-id
 set GEOREPOSITORY_CLIENT_SECRET=your-client-secret
@@ -112,7 +133,7 @@ The following command provides the help:
 ```shell
 python EpsgManifestGenerator.py -h
 usage: EpsgManifestGenerator.py [-h] [-url URL] [-token TOKEN] [-doRequestToken] [-doAnyCRSs DOANYCRSS] [-doWgs84CRSs DOWGS84CRSS] [-doCTs DOCTS]
-                                [-doBoundCRSs DOBOUNDCRSS] [-doDynamicWKT] [-noMerge] [-lfn LOGFILE_PATH] [-lfl FILE_LOG_LEVEL] [-lsl SCREEN_LOG_LEVEL] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
+                                [-doBoundCRSs DOBOUNDCRSS] [-doDynamicWKT] [-noMerge] [-doNotReduceBadekas] [-lfn LOGFILE_PATH] [-lfl FILE_LOG_LEVEL] [-lsl SCREEN_LOG_LEVEL] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
                                 [-code_space CODE_SPACE] [-source SOURCE] [-start_from START_FROM]
                                 [-save_after SAVE_AFTER] [-check] [-workbook]
 
@@ -146,20 +167,25 @@ optional arguments:
                         Create BoundCRSs as defined in the GeoRepository - requires a value "*" for "all" or a
                         keyword search query value. An absent -doBoundCRSs argument does not alter the catalog
                         result.
-  -doDynamicWKT         By default the EpsgManifestGenerator will use lookup tables to extract ESRI WKT for CRSs and CTs.
-                        By adding the argument "-doDynamicWKT", Esri WKT gets generated dynamically for every CRS and CT
-                        with no use of lookup tables. No trailing argument is necessary.
+  -doDynamicWKT         By default the EpsgManifestGenerator uses lookup tables to extract ESRI WKT for both CRSs and CTs. 
+                        If the lookup fails, then WKT is dynamically generated. The option “-doDynamicWKT” forces dynamic generating of WKT for all entities, never using the lookup tables.
+
   -noMerge              By default, the EpsgManifestGenerator will sort and merge the CRS and CT manifests into a single file.
                         It sorts it in such a way that the base CRSs are ingested first, followed by the transformations, and finally the bound CRSs. 
-                        This ensures referential integrity. The file is named "CRS_CT.json" and is placed in "IOGP/Manifests/reference-data/".
-                        By adding the "-noMerge" argument, merging will not happen.
+                        This ensures referential integrity. The file is named "CRS_CT.json" and is placed in "IOGP/Manifests/reference-data/". By adding the "-noMerge" argument, merging will not happen.
+
+  -doNotReduceBadekas
+                        By default, the EpsgManifestGenerator will reduce the 10-parameter Molodensky-Badekas transformation to a 7-parameter Helmert.
+                        This is because this method is not supported by Apache SIS. The reduction to an equivalent 7 parameter will happen for the methods 
+                        "Molodensky-Badekas (CF geog2D domain) (EPSG:9636)" and "Molodensky-Badekas (PV geog2D domain) (EPSG:1063)".
+                        By adding the "-doNotReduceBadekas" argument, the reduction will NOT happen, and the original 10 parameteres transformation will be preserved.
+
   -lfn LOGFILE_PATH     Set the path/file name of a logging file. If defined, a log file will be created.
   -lfl FILE_LOG_LEVEL   Set the logging level of the logfile. Default is "DEBUG". Supported levels: ['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL']
   -lsl SCREEN_LOG_LEVEL Set the logging level of the screen. Default is "INFO". Supported levels: ['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL']
   -crs CRS              Single CRS catalog augmentation; the EPSG code of the CRS
   -trf TRF              Single CT catalog augmentation; the EPSG Code of the Transformation
-  -ebcrsname EBCRSNAME  Only meaningful with both -crs and -trf defined. The name of the BoundCRS. Only
-                        meaningful if both -crs and -trf are set. Default: BoundCRS name is set according to
+  -ebcrsname EBCRSNAME  Only meaningful when both -crs and -trf arguments are set. The name of the BoundCRS is set according to
                         EPSG recommendation.
   -code_space CODE_SPACE
                         The Code space for non-EPSG data, unless specified via GeoRepository
