@@ -27,7 +27,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -56,7 +56,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -85,7 +85,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -114,7 +114,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -150,7 +150,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -186,7 +186,7 @@
         "AttributionPublication": "Encyclopedic Dictionary Of Applied Geophysics, Third Edition",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -215,7 +215,7 @@
         "Description": "Indicates that the Velocity has been computed using Dix formula",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -244,7 +244,7 @@
         "Description": "Indicates that the Velocity type is a Migration velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -273,7 +273,7 @@
         "Description": "DEPRECATED: Please use Code=\"NormalMoveout\" with Name=\"Normal moveout\" instead. Indicates that the Velocity type is a Normal Moveout velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -302,7 +302,7 @@
         "Description": "DEPRECATED: Please use Code=\"RootMeanSquare\" with Name=\"Root mean square\" instead. Indicates that the Velocity type is a Root Mean Square velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     },
     {
@@ -331,7 +331,7 @@
         "Description": "Indicates that the Velocity type is a Stacking velocity",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-18T21:51:44+00:00"
+        "CommitDate": "2025-06-17T15:42:44+00:00"
       }
     }
   ]

@@ -203,6 +203,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellProductType"
   },
+  "Production Amendment Reason": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "AmendReason"
+  },
   "Profile Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellboreTrajectoryType"
@@ -291,6 +295,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "AzimuthReferenceType"
   },
+  "R_PDEN_AMEND_REASON": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "AmendReason"
+  },
   "R_PERFORATION_METHOD": {
     "AliasName": "PPDM Table Name",
     "OSDU": "WellboreOpeningType"
@@ -338,6 +346,10 @@
   "R_STRAT_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "MarkerType"
+  },
+  "R_TREATMENT_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "WellTreatmentType"
   },
   "R_VELOCITY_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -482,6 +494,10 @@
   "Subsidence regime": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
+  },
+  "Treatment Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "WellTreatmentType"
   },
   "Velocity Analysis Method": {
     "AliasName": "PPDM List Name",
