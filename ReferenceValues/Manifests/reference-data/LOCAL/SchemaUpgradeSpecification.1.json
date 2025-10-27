@@ -3104,8 +3104,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--GenericFacility:1.0.0",
         "TargetKind": "osdu:wks:master-data--GenericFacility:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -3198,8 +3198,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--GenericSite:1.1.0",
         "TargetKind": "osdu:wks:master-data--GenericSite:1.1.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -5131,8 +5131,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--RockSample:1.1.0",
         "TargetKind": "osdu:wks:master-data--RockSample:1.1.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -5325,8 +5325,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--Sample:2.1.0",
         "TargetKind": "osdu:wks:master-data--Sample:3.0.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -5372,8 +5372,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0",
         "TargetKind": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -8032,6 +8032,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--AmendReason:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--AmendReason:1.0.1",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--AmendReason:1.0.0 to osdu:wks:reference-data--AmendReason:1.0.1",
+        "Code": "osdu:wks:reference-data--AmendReason:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--AmendReason:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--AmendReason:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--AmendReason:1.0.0",
+        "TargetKind": "osdu:wks:reference-data--AmendReason:1.0.1",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ArtefactRole:1.0.1",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -8497,8 +8544,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.1",
         "TargetKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -10803,8 +10850,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--RockSampleType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--RockSampleType:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -10897,8 +10944,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--SampleType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--SampleType:1.1.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -11602,8 +11649,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--SidewallCoreType:1.0.1",
         "TargetKind": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -11649,8 +11696,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--SiteType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--SiteType:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -12215,6 +12262,53 @@
         "TargetKind": "osdu:wks:reference-data--WellSiteStructureType:1.0.1",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 4382033f.",
         "CommitDate": "2025-05-28T07:48:20+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--WellTreatmentType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--WellTreatmentType:1.0.1",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--WellTreatmentType:1.0.0 to osdu:wks:reference-data--WellTreatmentType:1.0.1",
+        "Code": "osdu:wks:reference-data--WellTreatmentType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--WellTreatmentType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--WellTreatmentType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--WellTreatmentType:1.0.0",
+        "TargetKind": "osdu:wks:reference-data--WellTreatmentType:1.0.1",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {
@@ -17243,8 +17337,8 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--SamplesAnalysis:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--SamplesAnalysis:2.0.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA a489fc4b.",
-        "CommitDate": "2025-10-16T08:12:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA d63a5cd0.",
+        "CommitDate": "2025-10-17T08:10:43+00:00"
       }
     },
     {

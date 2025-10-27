@@ -95,6 +95,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [AliasNameType.1.0.0](../reference-data/AliasNameType.1.0.0.md) | allOf | one |  |
 | Included by | [AliasNameTypeClass.1.0.0](../reference-data/AliasNameTypeClass.1.0.0.md) | allOf | one |  |
 | Included by | [AmendReason.1.0.0](../reference-data/AmendReason.1.0.0.md) | allOf | one |  |
+| Included by | [AmendReason.1.0.1](../reference-data/AmendReason.1.0.1.md) | allOf | one |  |
 | Included by | [AnisotropyType.1.0.0](../reference-data/AnisotropyType.1.0.0.md) | allOf | one |  |
 | Included by | [AnnularFluidType.1.0.0](../reference-data/AnnularFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [AquiferStrengthType.1.0.0](../reference-data/AquiferStrengthType.1.0.0.md) | allOf | one |  |
@@ -711,6 +712,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellStatusSummary.1.0.0](../reference-data/WellStatusSummary.1.0.0.md) | allOf | one |  |
 | Included by | [WellTechnologyApplied.1.0.0](../reference-data/WellTechnologyApplied.1.0.0.md) | allOf | one |  |
 | Included by | [WellTreatmentType.1.0.0](../reference-data/WellTreatmentType.1.0.0.md) | allOf | one |  |
+| Included by | [WellTreatmentType.1.0.1](../reference-data/WellTreatmentType.1.0.1.md) | allOf | one |  |
 | Included by | [WettabilityIndexType.1.0.0](../reference-data/WettabilityIndexType.1.0.0.md) | allOf | one |  |
 | Included by | [WettabilityPhaseType.1.0.0](../reference-data/WettabilityPhaseType.1.0.0.md) | allOf | one |  |
 | Included by | [WOGnCycleNotation.1.0.0](../reference-data/WOGnCycleNotation.1.0.0.md) | allOf | one |  |
