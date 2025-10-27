@@ -19,6 +19,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:AmendReason | AmendReason | Reference value upgrade look-up table and usage references for AmendReason. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:CorePreservationType | CorePreservationType | Reference value upgrade look-up table and usage references for CorePreservationType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FacilityType | FacilityType | Reference value upgrade look-up table and usage references for FacilityType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |

@@ -385,3 +385,26 @@
 |Simulated|2025-04-25|New value and added an alias|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellTreatmentType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Acidizing|2025-06-06|Replaced by another value|MatrixAcidizing|
+|NitroglycerinExplosives|2025-06-06|Replaced by another value|NitroglycerineExplosion|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--AmendReason:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|CalculationError|2025-06-13|New value| |
+|InstrumentationAdjustment|2025-06-13|New value| |
+|InventoryAdjustment|2025-06-13|New value| |
+|RegulatoryCorrection|2025-06-13|New definition| |
+|VolumeBalancing|2025-06-13|New value| |
+|MeterAdjustment|2025-06-13|Too equipment specific|InstrumentationAdjustment|
+|ProductAnalysis|2025-06-13|Too vague|RevisedProductAnalysis|
+
+[Back to TOC](#TOC)

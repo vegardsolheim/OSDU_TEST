@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--WellTreatmentType:Acidizing:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellTreatmentType:MatrixAcidizing:"
+  },
+  "{{NAMESPACE}}:reference-data--WellTreatmentType:NitroglycerinExplosives:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellTreatmentType:NitroglycerineExplosion:"
+  }
+}

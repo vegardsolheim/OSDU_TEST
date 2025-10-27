@@ -2879,6 +2879,9 @@
   "osdu:wks:reference-data--AmendReason:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--AmendReason:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--AnisotropyType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -4749,6 +4752,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellTreatmentType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellTreatmentType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellboreFluidType:1.0.0": {

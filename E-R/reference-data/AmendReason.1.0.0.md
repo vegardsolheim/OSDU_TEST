@@ -11,7 +11,8 @@ The reason why a production amendment was posted, such as instrument calibration
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [AmendReason.1.xlsx](../../ReferenceValues/Authoring/AmendReason.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--AmendReason:1.0.1`](AmendReason.1.0.1.md)
+* **Migration Guide (M26.0)** [`osdu:wks:reference-data--AmendReason:1.0.0` &rarr; `osdu:wks:reference-data--AmendReason:1.0.1`](../../Guides/MigrationGuides/M26.0/reference-data--AmendReason.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-AmendReason.1.0.0.xlsx](../../Proposals/reference-data/schema-AmendReason.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AmendReason.1.0.0.json](../../Authoring/reference-data/AmendReason.1.0.0.json)
 * Link to &rarr; [Generated Schema AmendReason.1.0.0.json](../../Generated/reference-data/AmendReason.1.0.0.json)
@@ -140,18 +141,24 @@ The reason why a production amendment was posted, such as instrument calibration
 
 # Reference Values for AmendReason
 
-* Status: Authoring
-* Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--AmendReason:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Production Amendment Reason**", PPDM Table Name "**R_PDEN_AMEND_REASON**"
+* The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AmendReason](../../ReferenceValues/Manifests/reference-data/OPEN/AmendReason.1.json).
-* Link to the reference value workbook for &rarr; [AmendReason.1.xlsx](../../ReferenceValues/Authoring/AmendReason.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AmendReason:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AmendReason:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|InputError|Input Error|Input Error|-|-|InputError|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|MeterAdjustment|Meter Adjustment|Meter Adjustment|-|-|MeterAdjustment|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|ProductAnalysis|Product Analysis|Product Analysis|-|-|ProductAnalysis|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|RegulatoryCorrection|Regulatory Correction|Regulatory Correction|-|-|RegulatoryCorrection|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CalculationError|CalculationError|Calculation error|-|Amended because an algorithm or process in computing the reported data was corrected.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-13T16:35:42+00:00|-|
+|InputError|InputError|Input error|-|Correction of a data input error or omission.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-13T16:35:42+00:00|-|
+|InstrumentationAdjustment|InstrumentationAdjustment|Instrumentation adjustment|-|Amended because the instrument used to collect or process the data was recalibrated or replaced.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-13T16:35:42+00:00|-|
+|InventoryAdjustment|InventoryAdjustment|Inventory adjustment|-|Amended to report gains and losses that cannot be identified by a specific activity and/or production month.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-13T16:35:42+00:00|-|
+|MeterAdjustment|~~MeterAdjustment~~|~~Meter adjustment~~|~~-~~|~~DEPRECATED: Please use Code=&quot;InstrumentationAdjustment&quot; with Name=&quot;Instrumentation adjustment&quot; instead. A meter adjustment amendment reason is the explanation for changing a record or measurement due to the calibration, malfunction, replacement, or correction of a metering system that was used to collect data.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-06-13T16:35:42+00:00~~|~~True~~|
+|ProductAnalysis|~~ProductAnalysis~~|~~Product analysis~~|~~-~~|~~DEPRECATED: Please use Code=&quot;RevisedProductAnalysis&quot; with Name=&quot;Revised product analysis&quot; instead.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-06-13T16:35:42+00:00~~|~~True~~|
+|RegulatoryCorrection|RegulatoryCorrection|Regulatory correction|-|Amended to comply with laws, regulations, or governing body expectations.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-13T16:35:42+00:00|-|
+|RevisedProductAnalysis|RevisedProductAnalysis|Revised product analysis|-|Amended to incorporate revised product analysis, such as oil composition.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-13T16:35:42+00:00|-|
+|VolumeBalancing|VolumeBalancing|Volume balancing|-|The record or measurement was changed due to inconsistency or inaccuracy of reported volumes.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-13T16:35:42+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

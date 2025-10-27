@@ -8471,14 +8471,14 @@
       },
       "data": {
         "Name": "AmendReason",
-        "Description": "The reason why a production amendment was posted, such as instrument calibration, calculation error or volume balancing.",
+        "Description": "The reason for amending a production value that was reported to a regulator or partner.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AmendReason.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--AmendReason:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AmendReason.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--AmendReason:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -8508,14 +8508,14 @@
       },
       "data": {
         "Name": "AmendReason.1",
-        "Description": "The reason why a production amendment was posted, such as instrument calibration, calculation error or volume balancing.",
+        "Description": "The reason for amending a production value that was reported to a regulator or partner.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AmendReason.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--AmendReason:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AmendReason.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--AmendReason:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -47108,14 +47108,14 @@
       },
       "data": {
         "Name": "WellTreatmentType",
-        "Description": "Describes the type of treatment applied to a specific well or wellbore (such as acidizing,\u2026 )",
+        "Description": "The activity to enhance the reservoir properties for fluid flow or to repair damage to the formation and/or the production string(s).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellTreatmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--WellTreatmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellTreatmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--WellTreatmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -47145,14 +47145,14 @@
       },
       "data": {
         "Name": "WellTreatmentType.1",
-        "Description": "Describes the type of treatment applied to a specific well or wellbore (such as acidizing,\u2026 )",
+        "Description": "The activity to enhance the reservoir properties for fluid flow or to repair damage to the formation and/or the production string(s).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellTreatmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--WellTreatmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellTreatmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--WellTreatmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
