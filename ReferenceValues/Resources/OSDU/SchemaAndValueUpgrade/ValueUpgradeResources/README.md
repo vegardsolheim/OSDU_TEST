@@ -1,12 +1,13 @@
 # Reference Value Migration Resources
 
-In total 58 reference-value lists provide migration configurations:
+In total 60 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
 | [osdu:wks:reference-data--ActivityType](Configurations/ActivityType.json) | 2 |
 | [osdu:wks:reference-data--AdditiveType](Configurations/AdditiveType.json) | 42 |
 | [osdu:wks:reference-data--AgreementType](Configurations/AgreementType.json) | 7 |
+| [osdu:wks:reference-data--AmendReason](Configurations/AmendReason.json) | 2 |
 | [osdu:wks:reference-data--BitType](Configurations/BitType.json) | 5 |
 | [osdu:wks:reference-data--CalculationMethodType](Configurations/CalculationMethodType.json) | 2 |
 | [osdu:wks:reference-data--CompressionMethodType](Configurations/CompressionMethodType.json) | 3 |
@@ -62,3 +63,4 @@ In total 58 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--WellboreTrajectoryType](Configurations/WellboreTrajectoryType.json) | 1 |
 | [osdu:wks:reference-data--WellPressureTestGaugeType](Configurations/WellPressureTestGaugeType.json) | 2 |
 | [osdu:wks:reference-data--WellProductType](Configurations/WellProductType.json) | 7 |
+| [osdu:wks:reference-data--WellTreatmentType](Configurations/WellTreatmentType.json) | 2 |

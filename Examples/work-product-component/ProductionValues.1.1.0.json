@@ -377,7 +377,7 @@
       }
     ],
     "ReservoirModelScenarioID": "namespace:work-product-component--ReservoirModelScenario:ReservoirModelScenario-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "AmendReasonID": "namespace:reference-data--AmendReason:ProductAnalysis:",
+    "AmendReasonID": "namespace:reference-data--AmendReason:CalculationError:",
     "MeasurementConditions": {
       "Pressure": 1.0,
       "Temperature": 15.0,

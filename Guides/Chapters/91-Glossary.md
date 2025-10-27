@@ -94,8 +94,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--AliasNameTypeClass](../../E-R/reference-data/AliasNameTypeClass.1.0.0.md)
 <a name="Amend-Reason"></a>
 * **Amend Reason**<br>
-  (OSDU entity type **AmendReason** in group-type reference-data) Description: _The reason why a production amendment was posted, such as instrument calibration, calculation error or volume balancing._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--AmendReason](../../E-R/reference-data/AmendReason.1.0.0.md)
+  (OSDU entity type **AmendReason** in group-type reference-data) Description: _The reason for amending a production value that was reported to a regulator or partner._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AmendReason](../../E-R/reference-data/AmendReason.1.0.1.md)
 <a name="Anisotropy-Type"></a>
 * **Anisotropy Type**<br>
   (OSDU entity type **AnisotropyType** in group-type reference-data) Description: _Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic._<br>
@@ -3855,8 +3855,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellTechnologyApplied](../../E-R/reference-data/WellTechnologyApplied.1.0.0.md)
 <a name="Well-Treatment-Type"></a>
 * **Well Treatment Type**<br>
-  (OSDU entity type **WellTreatmentType** in group-type reference-data) Description: _Describes the type of treatment applied to a specific well or wellbore (such as acidizing,… )_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--WellTreatmentType](../../E-R/reference-data/WellTreatmentType.1.0.0.md)
+  (OSDU entity type **WellTreatmentType** in group-type reference-data) Description: _The activity to enhance the reservoir properties for fluid flow or to repair damage to the formation and/or the production string(s)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellTreatmentType](../../E-R/reference-data/WellTreatmentType.1.0.1.md)
 <a name="Well-known-Schema"></a>
 * **Well-known Schema**<br>
   A standardized schema associated with a 'type' of the data, i.e. `kind` within a data domain. The schema will be most accommodative for that data domain type. It is a schema that is used to understand and/or process data in particular for discovery, exchange and default consumption. Schemas delivered by OSDU Data Definitions all carry the `wks` identifier in the `kind` and are well-known by definition.

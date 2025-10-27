@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 453 configurations defined.
+There are 455 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -180,6 +180,7 @@ There are 453 configurations defined.
 |[osdu:wks:reference-data--ActivityType:1.0.1](reference-data/ActivityType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AgreementType:1.0.1](reference-data/AgreementType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--AmendReason:1.0.1](reference-data/AmendReason.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ArtefactRole:1.0.1](reference-data/ArtefactRole.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitDullCode:1.0.1](reference-data/BitDullCode.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
@@ -271,6 +272,7 @@ There are 453 configurations defined.
 |[osdu:wks:reference-data--WellboreOpeningType:1.0.1](reference-data/WellboreOpeningType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WellboreReason:1.0.1](reference-data/WellboreReason.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WellSiteStructureType:1.0.1](reference-data/WellSiteStructureType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--WellTreatmentType:1.0.1](reference-data/WellTreatmentType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowPersonaType:1.0.1](reference-data/WorkflowPersonaType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowUsageType:1.0.1](reference-data/WorkflowUsageType.1.0.1.json)|_Default_|
 |[osdu:wks:work-product-component--Activity:1.1.0](work-product-component/Activity.1.1.0.json)|_Default_|

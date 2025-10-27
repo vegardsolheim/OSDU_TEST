@@ -677,6 +677,9 @@
   "osdu:wks:reference-data--AgreementType:1.0.1": [
     "osdu:wks:reference-data--AgreementType:1.0.0"
   ],
+  "osdu:wks:reference-data--AmendReason:1.0.1": [
+    "osdu:wks:reference-data--AmendReason:1.0.0"
+  ],
   "osdu:wks:reference-data--ArtefactRole:1.0.1": [
     "osdu:wks:reference-data--ArtefactRole:1.0.0"
   ],
@@ -954,6 +957,9 @@
   ],
   "osdu:wks:reference-data--WellSiteStructureType:1.0.1": [
     "osdu:wks:reference-data--WellSiteStructureType:1.0.0"
+  ],
+  "osdu:wks:reference-data--WellTreatmentType:1.0.1": [
+    "osdu:wks:reference-data--WellTreatmentType:1.0.0"
   ],
   "osdu:wks:reference-data--WellboreOpeningType:1.0.1": [
     "osdu:wks:reference-data--WellboreOpeningType:1.0.0"

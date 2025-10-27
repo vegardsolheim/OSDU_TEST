@@ -1671,8 +1671,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--GenericFacility:1.0.1",
         "MaximumKindVersion": "osdu:wks:master-data--GenericFacility:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -1702,8 +1702,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--GenericSite:1.1.1",
         "MaximumKindVersion": "osdu:wks:master-data--GenericSite:1.1.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -2446,8 +2446,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--RockSample:1.1.1",
         "MaximumKindVersion": "osdu:wks:master-data--RockSample:1.1.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -2539,8 +2539,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--Sample:2.1.0",
         "MaximumKindVersion": "osdu:wks:master-data--Sample:2.1.0",
         "IsPreferredMajorVersion": false,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -2570,8 +2570,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--Sample:3.0.0",
         "MaximumKindVersion": "osdu:wks:master-data--Sample:3.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -2632,8 +2632,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0",
         "MaximumKindVersion": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -3900,11 +3900,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--AmendReason:1\".",
         "Code": "osdu:wks:reference-data--AmendReason:1",
         "MinimumKindVersion": "osdu:wks:reference-data--AmendReason:1.0.0",
-        "PreferredKindVersion": "osdu:wks:reference-data--AmendReason:1.0.0",
-        "MaximumKindVersion": "osdu:wks:reference-data--AmendReason:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--AmendReason:1.0.1",
+        "MaximumKindVersion": "osdu:wks:reference-data--AmendReason:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
-        "CommitDate": "2024-11-15T12:51:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -6383,8 +6383,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--ConventionalCoreCatcherType:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--ConventionalCoreCatcherType:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -6414,8 +6414,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--ConventionalCoreInnerSleeveMaterial:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--ConventionalCoreInnerSleeveMaterial:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -6445,8 +6445,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
         "MaximumKindVersion": "osdu:wks:reference-data--ConventionalCoreType:1.0.2",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -14350,8 +14350,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--RockSampleType:1.0.1",
         "MaximumKindVersion": "osdu:wks:reference-data--RockSampleType:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -14412,8 +14412,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleAcquisitionToolFamily:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleAcquisitionToolFamily:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -15187,8 +15187,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleSubstanceFamily:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleSubstanceFamily:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -15249,8 +15249,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SampleType:1.1.0",
         "MaximumKindVersion": "osdu:wks:reference-data--SampleType:1.1.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -16427,8 +16427,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
         "MaximumKindVersion": "osdu:wks:reference-data--SidewallCoreType:1.0.2",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -16458,8 +16458,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--SiteType:1.0.1",
         "MaximumKindVersion": "osdu:wks:reference-data--SiteType:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -20268,11 +20268,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--WellTreatmentType:1\".",
         "Code": "osdu:wks:reference-data--WellTreatmentType:1",
         "MinimumKindVersion": "osdu:wks:reference-data--WellTreatmentType:1.0.0",
-        "PreferredKindVersion": "osdu:wks:reference-data--WellTreatmentType:1.0.0",
-        "MaximumKindVersion": "osdu:wks:reference-data--WellTreatmentType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--WellTreatmentType:1.0.1",
+        "MaximumKindVersion": "osdu:wks:reference-data--WellTreatmentType:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
-        "CommitDate": "2024-11-15T12:51:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -22100,8 +22100,8 @@
         "PreferredKindVersion": "osdu:wks:work-product-component--SamplesAnalysis:1.0.0",
         "MaximumKindVersion": "osdu:wks:work-product-component--SamplesAnalysis:1.0.0",
         "IsPreferredMajorVersion": false,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
@@ -22131,8 +22131,8 @@
         "PreferredKindVersion": "osdu:wks:work-product-component--SamplesAnalysis:2.0.0",
         "MaximumKindVersion": "osdu:wks:work-product-component--SamplesAnalysis:2.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 0d5b6d39.",
-        "CommitDate": "2025-10-03T03:51:05+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 81e0050e.",
+        "CommitDate": "2025-10-17T08:52:51+00:00"
       }
     },
     {
