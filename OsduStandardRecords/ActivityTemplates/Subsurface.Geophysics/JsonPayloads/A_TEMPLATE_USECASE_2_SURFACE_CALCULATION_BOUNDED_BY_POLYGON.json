@@ -1,0 +1,72 @@
+USE CASE 1: ACTIVITY TEMPLATE DATA
+
+"data": {
+    "Name": "Horizon Seed to surface Calculation Bounded by Polygon.",
+    "Description": "A simple work-step describing the inputs and the output of a seed calculation bounded by a2D Horizontal Polygone",
+    "Source": "Operator defined example activity template",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "VersionCreationReason": "Example revision",
+    "Parameters": [
+     {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": true,
+        "Title": "WPC Grouping Concept", “iso DataspaceWorkspace for seismicInterpretation",
+        "DataObjectContentType": [
+          "work-product-component—ProjectWorkspace " (which is be the group on which the SeismicTrace Data is attached and on which the Horizon (Feature, Interpretation, Seismic) and dataset will be associated.  
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+       {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Horizon seed picked",
+        "DataObjectContentType": [
+          "work-product-component--SeismicHorizon" (which should have been be created and associated with an HorizonFeature and  HorizonInterpretation plus some content data (Dataset only or Dataset Plus R DDMS entities into a specific Dataspace) with a couple of previous “ingestion” ACTIVITY_Template ) 
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": " InterpolationAlgorithm ",
+        "DataObjectContentType": [
+          "Reference-Data--CalculationMethodType" (which should have been be enriched by several Types like  “Convergent", "Zooraster": today we have AverageAngle, Balanced tangential, Constantcurvature, MinimumCurvature, but this is limited – note : PPDM provided these information  ) 
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Boolean:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": " Smoothing ",
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Horizontal 2D Polygon Boundary" IMPORTANT : Need to be defined ,
+        "DataObjectContentType": [
+          "work-product-component--PolygonBoundary" (which should have been be created and associated with an HorizonFeature and  HorizonInterpretation plus some content data (Dataset only or Dataset Plus R DDMS entities into a specific Dataspace) with a couple of previous “ingestion” ACTIVITY_Template ) 
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Horizon surface Estimated",
+        "DataObjectContentType": [
+          "work-product-component--SeismicHorizon" and/or “GenericRepresentation”  (linked to the HorizonInterpretation input and  Content Data – 1/ as ASCII Dataset with tabularData.json or 2/ associated HorizonInterpetation and Representation (“Grid2D Representation or a TriangulatedSetRepresentation ) into a  R DDMS  Dataspace previously defined by an  ACTIVITY .
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },

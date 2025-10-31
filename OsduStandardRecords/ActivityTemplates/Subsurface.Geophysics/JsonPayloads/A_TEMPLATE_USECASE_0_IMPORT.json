@@ -1,0 +1,148 @@
+"data": {
+    "Name": " Ingest seed information about Horizon in a OSDU Platform.",
+    "Description": " Gather Information to inform HorizonInterpretation and SeismicHorizon with seeds data ",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "VersionCreationReason": "Example revision",
+"Parameters": [
+                {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": true,
+        "Title": "WPC Grouping Concept", “iso DataspaceWorkspace for seismicInterpretation",
+        "DataObjectContentType": [
+          "work-product-component—ProjectWorkspace " (which is be the group on which the SeismicTrace Data is attached and on which the Horizon (Feature, Interpretation, Seismic) and dataset will be associated.  
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "SeismicTraceData",
+        "DataObjectContentType": [
+          "work-product-component--SeismicTraceData" (could be 2D or 3D : WPC and content data used to execute the picking operation)
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "SeismicBinGrid",
+        "DataObjectContentType": [
+          "work-product-component--SeismicBinGrid" (Because we could have different and more accurate information in the SeismicBinGrid than in the seismicTraceData)
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },
+
+{
+        "Title": "Horizon Feature Name",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "DefaultValue": {
+          "Title": "HorizonFeature ID",
+          "StringParameter": "HF",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:String:"
+        },
+{
+        "Title": "Local Horizon Feature Name",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "Local HorizonFeature Name",
+          "StringParameter": "LHF"
+        },
+{
+        "Title": "Horizon Interpretation Name",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "HorizonInterpretation Name",
+          "StringParameter": "HF"
+        },
+
+{
+        "Title": "seismic Horizon Name",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "DefaultValue": {
+          "Title": "SeismicHorizonName",
+          "StringParameter": "SH"
+        },
+{
+        "Title": "dataset File generic",
+        "AllowedParameterKind": "{{NAMESPACE}}:dataset--ParameterKind:dataset:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "Seed ASCII File"
+        },
+
+{
+        "Title": "HorizonFeatureID",
+        "AllowedParameterKind": "{{NAMESPACE}}:work-product-component --ParameterKind:object:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "DefaultValue": {
+          "Title": "HorizonFeatureID"
+        },
+{
+        "Title": "LocalHorizonFeature ID",
+        "AllowedParameterKind": "{{NAMESPACE}}:work-product-component --ParameterKind:object:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "LocalHorizonFeature ID"
+        },
+{
+        "Title": "Horizon Interpretation ID",
+        "AllowedParameterKind": "{{NAMESPACE}}:work-product-component --ParameterKind:object:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "HorizonInterpretation ID"
+        },
+{
+        "Title": "Seismic Horizon ID",
+         "AllowedParameterKind": "{{NAMESPACE}}:work-product-component --ParameterKind:object:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "SeismicHorizonID",
+        },
+{
+        "AllowedParameterKind": "namespace: Dataset--ParameterKind:TabularData:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Dataset TabularData for Horizon seed picked",
+        "DataObjectContentType": [
+          "Dataset Tabular data" 
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },
