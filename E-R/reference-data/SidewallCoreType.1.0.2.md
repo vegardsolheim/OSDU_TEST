@@ -145,8 +145,8 @@ DEPRECATED: Please use SampleType and SampleAcquisitionToolFamily as appropriate
 
 # Reference Values for SidewallCoreType
 
-* Status: Published by PPDM
-* Governance: FIXED, governed by PPDM
+* Status: Unknown
+* Governance: FIXED
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.json).

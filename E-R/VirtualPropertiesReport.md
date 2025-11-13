@@ -92,6 +92,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--BHARun:2.0.0](master-data/BHARun.2.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--Basin:1.1.0](master-data/Basin.1.1.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--Basin:1.2.0](master-data/Basin.1.2.0.md) |  data.SpatialLocation | data.BasinName | |
@@ -130,6 +131,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.0.0](master-data/FluidsProgram.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--FluidsReport:1.0.0](master-data/FluidsReport.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--FluidsReport:1.1.0](master-data/FluidsReport.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.md) |  data.SpatialLocation | data.Name | |
@@ -263,6 +265,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.1.0](master-data/WellPlanningWellbore.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.2.0](master-data/WellPlanningWellbore.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data/WellPlanningWellbore.1.3.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0](master-data/WellPressureTestAcquisitionJob.1.0.0.md) |  data.SpatialLocation |  | No name found|
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.md) |  data.SpatialLocation |  | No name found|
 |&rarr; [osdu:wks:master-data--WellSiteStructure:1.0.0](master-data/WellSiteStructure.1.0.0.md) | 1: data.SpatialLocation<br>2: data.WellSlots[].SlotLocation | data.FacilityName | Spatial priority as per schema<br>Not in list|

@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--FluidPropertyName:6%20rpm:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FluidPropertyName:6rpm:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidPropertyName:Type:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FluidPropertyName:Comments:"
+  }
+}

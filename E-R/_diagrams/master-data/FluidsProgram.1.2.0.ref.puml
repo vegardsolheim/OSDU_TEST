@@ -29,6 +29,16 @@ package "FluidsProgram Referenced-by View" <<rectangle>>
 class "<size:16>FluidsProgram</size>" as FluidsProgram <<master-data>>
 left to right direction
 class "FluidsProgram" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "BHARun" <<master-data>> {
+FluidsProgramReference.FluidsProgramID
+}
+class "WellPlanningWellbore" <<master-data>> {
+FluidsProgramID
+}
+}
+"MasterData" -->  "FluidsProgram"
 abstract "AbstractCommonResources" <<Abstraction>>
 "FluidsProgram" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>

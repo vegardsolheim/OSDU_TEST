@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 60 reference-value lists provide migration configurations:
+In total 61 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -19,6 +19,7 @@ In total 60 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--DurationContext](Configurations/DurationContext.json) | 1 |
 | [osdu:wks:reference-data--FacetRole](Configurations/FacetRole.json) | 16 |
 | [osdu:wks:reference-data--FluidContactType](Configurations/FluidContactType.json) | 1 |
+| [osdu:wks:reference-data--FluidPropertyName](Configurations/FluidPropertyName.json) | 2 |
 | [osdu:wks:reference-data--FluidRole](Configurations/FluidRole.json) | 11 |
 | [osdu:wks:reference-data--FluidType](Configurations/FluidType.json) | 27 |
 | [osdu:wks:reference-data--GeoPoliticalEntityType](Configurations/GeoPoliticalEntityType.json) | 1 |

@@ -213,6 +213,7 @@ The design of the Casing in a wellbore
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellPlanningWellbore.1.3.0](WellPlanningWellbore.1.3.0.md) | PlannedCasingDesigns[] | many (as array) |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](WellPlanningWellbore.1.4.0.md) | PlannedCasingDesigns[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

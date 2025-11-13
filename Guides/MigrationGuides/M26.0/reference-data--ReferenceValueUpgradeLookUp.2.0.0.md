@@ -22,6 +22,9 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:AmendReason | AmendReason | Reference value upgrade look-up table and usage references for AmendReason. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:CorePreservationType | CorePreservationType | Reference value upgrade look-up table and usage references for CorePreservationType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FacilityType | FacilityType | Reference value upgrade look-up table and usage references for FacilityType. | Value added. |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:FluidPropertyName | FluidPropertyName | Reference value upgrade look-up table and usage references for FluidPropertyName. | Value added. |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:FluidRole | FluidRole | Reference value upgrade look-up table and usage references for FluidRole. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:FluidType | FluidType | Reference value upgrade look-up table and usage references for FluidType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PlayType | PlayType | Reference value upgrade look-up table and usage references for PlayType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in UsingKinds |
@@ -40,6 +43,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SiteType | SiteType | Reference value upgrade look-up table and usage references for SiteType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:WellFluidRole | WellFluidRole | Reference value upgrade look-up table and usage references for WellFluidRole. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellFluidType | WellFluidType | Reference value upgrade look-up table and usage references for WellFluidType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellProductType | WellProductType | Reference value upgrade look-up table and usage references for WellProductType. | Changes in UsingKinds |
 

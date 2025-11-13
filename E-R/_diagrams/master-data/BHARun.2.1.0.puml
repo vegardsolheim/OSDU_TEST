@@ -1,0 +1,191 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "BHARun Outgoing Relationships View" <<rectangle>>
+{
+class "<size:48>BHARun</size>" as BHARun <<master-data>>
+class "Agreement" <<master-data>>
+"BHARun" --> "*" "Agreement" : "ContractIDs[]"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"BHARun" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "FluidsProgram" <<master-data>>
+abstract "FluidsProgramReference" <<nested>>
+"BHARun" *-- "1" "FluidsProgramReference"
+"FluidsProgramReference" --> "1" "FluidsProgram" : "FluidsProgramID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "HoleSection" <<master-data>>
+"BHARun" --> "1" "HoleSection" : "HoleSectionID"
+class "Organisation" <<master-data>>
+abstract "Contractors[]" <<nested array>>
+"BHARun" *-- "*" "Contractors[]"
+"Contractors[]" --> "1" "Organisation" : "ContractorOrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"BHARun" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+"BHARun" --> "1" "Organisation" : "Operator"
+abstract "Personnel[]" <<nested array>>
+"BHARun" *-- "*" "Personnel[]"
+"Personnel[]" --> "1" "Organisation" : "CompanyOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"BHARun" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Rig" <<master-data>>
+abstract "VerticalMeasurement" <<nested>>
+"BHARun" *-- "1" "VerticalMeasurement"
+"VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
+class "TubularAssembly" <<master-data>>
+"BHARun" --> "1" "TubularAssembly" : "TubularID"
+class "Well" <<master-data>>
+"VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
+class "Wellbore" <<master-data>>
+"VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+"BHARun" --> "1" "Wellbore" : "WellboreID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "WellboreTrajectory" <<work-product-component>>
+"VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.DrillingParams[].MudClass" → MudClass
+==
+"data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MaximumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MaximumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MinimumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MinimumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.RecommendedParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.RecommendedParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MaximumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MaximumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MinimumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MinimumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.RecommendedParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.RecommendedParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MaximumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MaximumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MinimumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MinimumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.RecommendedParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.RecommendedParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[].PointsSources[].ValueUnitID" → UnitOfMeasure
+==
+"data.RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[].ValueUnitID" → UnitOfMeasure
+==
+"data.StatusBhaID" → BhaStatus
+"data.TripReasonID" → ReasonTripType
+==
+"data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
+"data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath
+"data.VerticalMeasurement.VerticalMeasurementSourceID" → VerticalMeasurementSource
+"data.VerticalMeasurement.VerticalMeasurementTypeID" → VerticalMeasurementType
+"data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
+}
+"BHARun" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"BHARun" -right-|>  "AbstractCommonResources"
+abstract "AbstractMaster" <<Abstraction>>
+"BHARun" -right-|>  "AbstractMaster"
+abstract "AbstractProject" <<Abstraction>>
+"BHARun" -right-|>  "AbstractProject"
+}
+@enduml

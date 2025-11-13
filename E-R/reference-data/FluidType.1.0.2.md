@@ -195,6 +195,7 @@ DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or com
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidTypeID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](../master-data/FluidsProgram.1.1.0.md) | FluidIntervals[].FluidTypeID | one |  |
 | Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidTypeID | one |  |
+| Referred to by | [FluidsProgram.1.3.0](../master-data/FluidsProgram.1.3.0.md) | FluidIntervals[].FluidTypeID | one |  |
 | Referred to by | [FluidsReport.1.0.0](../master-data/FluidsReport.1.0.0.md) | Fluid[].Type | one |  |
 | Referred to by | [FluidsReport.1.1.0](../master-data/FluidsReport.1.1.0.md) | Fluid[].Type | one |  |
 | Referred to by | [FluidsReport.1.2.0](../master-data/FluidsReport.1.2.0.md) | Fluid[].Type | one |  |

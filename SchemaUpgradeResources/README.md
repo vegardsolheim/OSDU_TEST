@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 455 configurations defined.
+There are 458 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -53,6 +53,7 @@ There are 455 configurations defined.
 |[osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--BHARun:2.0.0](master-data/BHARun.2.0.0.json)|**Customized**|
+|[osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.json)|_Default_|
 |[osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.json)|_Default_|
@@ -74,6 +75,7 @@ There are 455 configurations defined.
 |[osdu:wks:master-data--Field:1.1.0](master-data/Field.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.1.0](master-data/FluidsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--GenericFacility:1.0.1](master-data/GenericFacility.1.0.1.json)|_Default_|
@@ -175,6 +177,7 @@ There are 455 configurations defined.
 |[osdu:wks:master-data--WellPlanningWellbore:1.1.0](master-data/WellPlanningWellbore.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWellbore:1.2.0](master-data/WellPlanningWellbore.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data/WellPlanningWellbore.1.3.0.json)|_Default_|
+|[osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--ActivityCode:1.0.1](reference-data/ActivityCode.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ActivityType:1.0.1](reference-data/ActivityType.1.0.1.json)|_Default_|

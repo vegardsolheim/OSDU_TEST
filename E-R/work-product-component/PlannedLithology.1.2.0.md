@@ -232,7 +232,7 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 |data.WellName| |string|optional|Well Name|Human recognizable context for the well that contains the wellbore.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreName| |string|optional|Wellbore Name|Human recognizable context for the wellbore that contains the mud log|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellID<br> &rarr; [WellPlanningWell](../master-data/WellPlanningWell.1.1.0.md)| |string|required|Well ID|Reference to the Well|<code>^[\w\-\.]+:master-data\-\-WellPlanningWell:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWell](../master-data/WellPlanningWell.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID<br> &rarr; [WellPlanningWellbore](../master-data/WellPlanningWellbore.1.3.0.md)| |string|required|Wellbore ID|Reference to the Wellbore|<code>^[\w\-\.]+:master-data\-\-WellPlanningWellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWellbore](../master-data/WellPlanningWellbore.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID<br> &rarr; [WellPlanningWellbore](../master-data/WellPlanningWellbore.1.4.0.md)| |string|required|Wellbore ID|Reference to the Wellbore|<code>^[\w\-\.]+:master-data\-\-WellPlanningWellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWellbore](../master-data/WellPlanningWellbore.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MeasuredDepthTop| |number|optional|Measured Depth Top|The minimum mdTop value for this object. This is an API "structural-range" query parameter for growing objects. See the relevant API specification for the query behavior related to this element.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MeasuredDepthBase| |number|optional|Measured Depth Base|The maximum mdTop value for this object. This is an API "structural-range" query parameter for growing objects. See the relevant API specification for the query behavior related to this element.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
@@ -278,6 +278,7 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 | Referred to by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | PlannedLithologyID | one |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | PlannedLithologyID | one |  |
 | Referred to by | [WellPlanningWellbore.1.3.0](../master-data/WellPlanningWellbore.1.3.0.md) | PlannedLithologyID | one |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](../master-data/WellPlanningWellbore.1.4.0.md) | PlannedLithologyID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
