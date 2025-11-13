@@ -10,6 +10,8 @@ Planned and/or actual bottom hole assembly run including running parameters. Thi
 * Schema status: PUBLISHED
 * First deployed with milestone M25.5, tag v0.28.5
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--BHARun:2.1.0`](BHARun.2.1.0.md)
+* **Migration Guide (M26.0)** [`osdu:wks:master-data--BHARun:2.0.0` &rarr; `osdu:wks:master-data--BHARun:2.1.0`](../../Guides/MigrationGuides/M26.0/master-data--BHARun.2.0.0.md)
 * **Migration Guide (M25.5)** [`osdu:wks:master-data--BHARun:1.2.0` &rarr; `osdu:wks:master-data--BHARun:2.0.0`](../../Guides/MigrationGuides/M25.5/master-data--BHARun.1.2.0.md)
 * Link to &rarr; Proposal workbook [BHARun.2.0.0.xlsx](../../Proposals/master-data/BHARun.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BHARun.2.0.0.json](../../Authoring/master-data/BHARun.2.0.0.json)

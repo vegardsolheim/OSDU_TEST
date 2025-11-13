@@ -134,7 +134,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 131
+Total number of schemas in this group-type: 134
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -148,6 +148,7 @@ Total number of schemas in this group-type: 131
 * [BHARun.1.0.0](master-data/BHARun.1.0.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BHARun.1.1.0](master-data/BHARun.1.1.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BHARun.1.2.0](master-data/BHARun.1.2.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
+* [BHARun.2.0.0](master-data/BHARun.2.0.0.md) &mdash; _Planned and/or actual bottom hole assembly run including running parameters. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.0.0](master-data/BoundaryFeature.1.0.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [CasingDesign.1.0.0](master-data/CasingDesign.1.0.0.md) &mdash; _The design of the Casing in a wellbore_
 * [CasingDesign.1.1.0](master-data/CasingDesign.1.1.0.md) &mdash; _The design of the Casing in a wellbore_
@@ -169,6 +170,7 @@ Total number of schemas in this group-type: 131
 * [Field.1.0.0](master-data/Field.1.0.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
 * [FluidsProgram.1.0.0](master-data/FluidsProgram.1.0.0.md) &mdash; _Description of the fluids program design_
 * [FluidsProgram.1.1.0](master-data/FluidsProgram.1.1.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
+* [FluidsProgram.1.2.0](master-data/FluidsProgram.1.2.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
 * [FluidsReport.1.0.0](master-data/FluidsReport.1.0.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [FluidsReport.1.1.0](master-data/FluidsReport.1.1.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [FluidsReport.1.2.0](master-data/FluidsReport.1.2.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
@@ -268,6 +270,7 @@ Total number of schemas in this group-type: 131
 * [WellPlanningWellbore.1.0.0](master-data/WellPlanningWellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellPlanningWellbore.1.2.0](master-data/WellPlanningWellbore.1.2.0.md) &mdash; _A planned wellbore extending from a point at the earth's surface to the maximum point of penetration (planned total depth)._
+* [WellPlanningWellbore.1.3.0](master-data/WellPlanningWellbore.1.3.0.md) &mdash; _A planned wellbore extending from a point at the earth's surface to the maximum point of penetration (planned total depth)._
 * [WellPressureTestAcquisitionJob.1.0.0](master-data/WellPressureTestAcquisitionJob.1.0.0.md) &mdash; _A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).The Acquisition String can change between two different runs - and at each station, only a subset of the "in place" string can be activated - which subset can evolve from 1 measurement to the other._
 
 ---

@@ -10,7 +10,7 @@ The planned or actual drilling fluid program per hole section or depth interval.
 * Schema status: PUBLISHED
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--FluidsProgram:1.2.0`](FluidsProgram.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--FluidsProgram:1.2.0`](FluidsProgram.1.2.0.md); **latest version**  &rarr; [`osdu:wks:master-data--FluidsProgram:1.3.0`](FluidsProgram.1.3.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--FluidsProgram:1.1.0` &rarr; `osdu:wks:master-data--FluidsProgram:1.2.0`](../../Guides/MigrationGuides/M22/master-data--FluidsProgram.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--FluidsProgram:1.0.0` &rarr; `osdu:wks:master-data--FluidsProgram:1.1.0`](../../Guides/MigrationGuides/M19/master-data--FluidsProgram.1.0.0.md)
 * Link to &rarr; Proposal workbook [FluidsProgram.1.1.0.xlsx](../../Proposals/master-data/FluidsProgram.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -241,6 +241,16 @@ The planned or actual drilling fluid program per hole section or depth interval.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FluidsProgram.1.1.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [BHARun.2.1.0](BHARun.2.1.0.md) | FluidsProgramReference.FluidsProgramID | one |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](WellPlanningWellbore.1.4.0.md) | FluidsProgramID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

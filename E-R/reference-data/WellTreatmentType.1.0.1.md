@@ -143,8 +143,8 @@ The activity to enhance the reservoir properties for fluid flow or to repair dam
 
 # Reference Values for WellTreatmentType
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Treatment Method**", PPDM Table Name "**R_TREATMENT_TYPE**"
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellTreatmentType](../../ReferenceValues/Manifests/reference-data/OPEN/WellTreatmentType.1.json).

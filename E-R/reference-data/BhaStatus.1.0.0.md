@@ -167,6 +167,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 | Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | StatusBhaID | one |  |
 | Referred to by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | StatusBhaID | one |  |
 | Referred to by | [BHARun.2.0.0](../master-data/BHARun.2.0.0.md) | StatusBhaID | one |  |
+| Referred to by | [BHARun.2.1.0](../master-data/BHARun.2.1.0.md) | StatusBhaID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

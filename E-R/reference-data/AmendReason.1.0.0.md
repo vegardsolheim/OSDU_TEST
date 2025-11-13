@@ -145,8 +145,8 @@ The reason why a production amendment was posted, such as instrument calibration
 # Reference Values for AmendReason
 
 * **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--AmendReason:1.0.1`.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Production Amendment Reason**", PPDM Table Name "**R_PDEN_AMEND_REASON**"
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AmendReason](../../ReferenceValues/Manifests/reference-data/OPEN/AmendReason.1.json).

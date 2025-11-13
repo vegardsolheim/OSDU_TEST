@@ -1023,7 +1023,7 @@
     "kind": "reference-data--FluidPropertyName:1.0.0",
     "Key": "FluidPropertyName.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyName.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-11-13T12:26:48+00:00"
   },
   {
     "kind": "reference-data--FluidResistivityMeasurementMethod:1.0.0",
@@ -1821,7 +1821,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-10-17T08:52:51+00:00"
+    "LastCommitDate": "2025-11-11T09:36:58+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -2313,13 +2313,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-10-17T08:10:43+00:00"
+    "LastCommitDate": "2025-11-11T09:23:46+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-10-17T08:10:43+00:00"
+    "LastCommitDate": "2025-11-11T09:23:46+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3207,6 +3207,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-10-17T08:10:43+00:00"
+    "LastCommitDate": "2025-11-13T12:26:48+00:00"
   }
 ]

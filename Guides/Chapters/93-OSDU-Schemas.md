@@ -152,7 +152,7 @@ the DDMSs can return the combination of the bounded and shared contexts on queri
 **Example WellPlanningWellbore**
 
 An example side-car type documentation is given in
-[`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.3.0.md).
+[`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.4.0.md).
 
 The practicalities of defining side-car schemas are discussed in
 [Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar), the actual schema decoration is discussed below in
@@ -457,7 +457,7 @@ property name holding the relationship value.
 
 </details>
 
-For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.3.0.md),
+For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.4.0.md),
 which indicates the side-car status in the overview:
 
 ![SidecarDocumentationExample.png](Illustrations/90-Appendix/SidecarDocumentationExample.png)
@@ -553,11 +553,11 @@ Deprecations are indicated by a standardised text in the reference value's `data
 governed lists these are editable in the reference value workbooks, column Description,
 under [ReferenceValues/Authoring](../../ReferenceValues/Authoring)
 and [ReferenceValues/Published](../../ReferenceValues/Published). During the manifest generation, these prefixes are
-inspected using a fixed regular expression. The hints for supersession are extracted automatically. The format is as 
+inspected using a fixed regular expression. The hints for supersession are extracted automatically. The format is as
 follows:
 
 ```text
-DEPRECATED: Please use Code="{{optional-DifferentType:}}{data.Code-value}" with Name="{data.Name-value}" instead.{optional-other-text} 
+DEPRECATED: Please use Code="{{optional-DifferentType:}}{data.Code-value}" with Name="{data.Name-value}" instead.{optional-other-text}
 ```
 
 Example for the reference-data--AdditiveType record data.Code=Accelerator, which is superseded by a value belonging to a different reference value list reference-data--AdditiveRole with data.Code=Accelerator :
@@ -572,8 +572,8 @@ All characters are relevant due to the regular expression:
 ```
 The period after instead is required as well as single blanks and exact casing.
 
-The OSDU Data Definitions manifest creation process transforms the deprecation information into upgrade look-up tables. 
-At the same time, the usage of the reference-data types is known via the schema definitions. This usage information is 
+The OSDU Data Definitions manifest creation process transforms the deprecation information into upgrade look-up tables.
+At the same time, the usage of the reference-data types is known via the schema definitions. This usage information is
 packaged together with the value look-up
 into [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) to
 feed the Schema Upgrade Service.

@@ -570,6 +570,62 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--BHARun:2.0.0](master-data/BHARun.2.0.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--BHARun:2.0.0](master-data/BHARun.2.0.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[].PointsSources[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--BHARun:2.0.0](master-data/BHARun.2.0.0.md)|data.DrillingParams[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.RecommendedParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.RecommendedParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MaximumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MaximumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MinimumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.MinimumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.RecommendedParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.SurfaceRPMGroup.RecommendedParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MaximumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MaximumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MinimumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.MinimumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.RecommendedParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRPMGroup.RecommendedParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MaximumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MaximumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MinimumParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.MinimumParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueAtSurfaceGroup.RecommendedParameter[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.md)|data.DrillingParams[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--BlowoutPreventer:1.0.0](master-data/BlowoutPreventer.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--BlowoutPreventer:1.0.0](master-data/BlowoutPreventer.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--BlowoutPreventer:1.0.0](master-data/BlowoutPreventer.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
@@ -908,6 +964,16 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.FluidIntervals[].FluidsSystem.FluidProperties[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.FluidIntervals[].FluidsSystem.BarrelFormulation[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.FluidIntervals[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.FluidIntervals[].FluidsSystem.FluidProperties[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.md)|data.FluidIntervals[].FluidsSystem.BarrelFormulation[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--FluidsReport:1.0.0](master-data/FluidsReport.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--FluidsReport:1.0.0](master-data/FluidsReport.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--FluidsReport:1.0.0](master-data/FluidsReport.1.0.0.md)|data.Fluid[]|object (default)|-|
@@ -2218,6 +2284,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data/WellPlanningWellbore.1.3.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data/WellPlanningWellbore.1.3.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data/WellPlanningWellbore.1.3.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0](master-data/WellPressureTestAcquisitionJob.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0](master-data/WellPressureTestAcquisitionJob.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0](master-data/WellPressureTestAcquisitionJob.1.0.0.md)|data.TechnicalAssurances[]|nested|-|

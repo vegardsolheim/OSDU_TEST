@@ -10,13 +10,14 @@ The planned or actual drilling fluid program per hole section or depth interval.
 * Schema status: PUBLISHED
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--FluidsProgram:1.3.0`](FluidsProgram.1.3.0.md)
+* **Migration Guide (M26.0)** [`osdu:wks:master-data--FluidsProgram:1.2.0` &rarr; `osdu:wks:master-data--FluidsProgram:1.3.0`](../../Guides/MigrationGuides/M26.0/master-data--FluidsProgram.1.2.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--FluidsProgram:1.1.0` &rarr; `osdu:wks:master-data--FluidsProgram:1.2.0`](../../Guides/MigrationGuides/M22/master-data--FluidsProgram.1.1.0.md)
 * Link to &rarr; Proposal workbook [FluidsProgram.1.2.0.xlsx](../../Proposals/master-data/FluidsProgram.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidsProgram.1.2.0.json](../../Authoring/master-data/FluidsProgram.1.2.0.json)
 * Link to &rarr; [Generated Schema FluidsProgram.1.2.0.json](../../Generated/master-data/FluidsProgram.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource FluidsProgram.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/FluidsProgram.1.2.0.json)
 * Link to &rarr; [Example Record FluidsProgram.1.2.0.json](../../Examples/master-data/FluidsProgram.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -240,6 +241,16 @@ The planned or actual drilling fluid program per hole section or depth interval.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FluidsProgram.1.2.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [BHARun.2.1.0](BHARun.2.1.0.md) | FluidsProgramReference.FluidsProgramID | one |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](WellPlanningWellbore.1.4.0.md) | FluidsProgramID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
