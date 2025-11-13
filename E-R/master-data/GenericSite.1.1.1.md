@@ -185,16 +185,35 @@ A non-facility location that can be used for energy industry related activities,
 
 ## 4. Table of GenericSite Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of GenericSite Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of this generic site.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SiteTypeID<br> &rarr; [SiteType](../reference-data/SiteType.1.0.1.md)| |string|optional|Site Type ID|The classification of the site.|<code>^[\w\-\.]+:reference-data\-\-SiteType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SiteType](../reference-data/SiteType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of GenericSite Data Properties, Section Remarks[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_An array of remarks. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remarks[].RemarkSource|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remarks[].RemarkDate|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of GenericSite Data Properties, Section LocationUncertainty
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.LocationUncertainty_|_[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)_|_object_|_optional_|_AbstractLocationUncertainty_|_Uncertainty for site location Fragment Description: A simple uncertainty quantification for a point location._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.LocationUncertainty.Radius3D|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|Radius3D|Position uncertainty refers to the radius around a given location that is likely to contain the true value of the measurement with a specified confidence level. The position is defined in three-dimensional space with x, y, and z coordinates. For instance, if the location uncertainty radius is 1.5 meters and the confidence level is 1 sigma (approximately 61% using Rayleigh distribution), it means that the actual location is expected to be within a sphere of 1.5 meters radius from the reported position 61% of the time.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5|
 |data.LocationUncertainty.ConfidenceLevel|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|ConfidenceLevel|The confidence level, expressed as sigma and using Rayleigh distribution, indicates the degree of certainty that the predicted three-dimensional location is accurate. For example, if the location uncertainty radius is 1.5 meters and the confidence level is 1 sigma, it means that the actual position is expected to fall within a sphere with a radius of 1.5 meters from the reported position 61% of the time. The radius represents the extent of this sphere, defined by the location uncertainty. For a three-dimensional position given in x, y, and z coordinates, the rule of thumb for sigma levels is as follows when using Rayleigh distribution: 1 sigma corresponds to a 61% confidence level, 2 sigma corresponds to a 99% confidence level and 3 sigma corresponds to nearly a 100% confidence level. In comparison, for a one-dimensional case assuming Gaussian distribution, these sigma levels represent: 1 sigma corresponds to a 68% confidence level, 2 sigma corresponds to a 95% confidence level and 3 sigma corresponds to a 99.7% confidence level.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|

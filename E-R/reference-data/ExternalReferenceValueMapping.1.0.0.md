@@ -124,6 +124,9 @@ This entity is used to provide a mapping of external reference values to the cur
 
 ## 4. Table of ExternalReferenceValueMapping Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of ExternalReferenceValueMapping Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -131,10 +134,26 @@ This entity is used to provide a mapping of external reference values to the cur
 |data.MapStateID<br> &rarr; [CatalogMapStateType](CatalogMapStateType.1.0.0.md)| |string|optional|Map State ID|The mapping status declaring whether the mapping is straight forward, direct (identical) or whether special treatment is required (corrected). Items, which are known not to be mappable are declared as unsupported.|<code>^[\w\-\.]+:reference-data\-\-CatalogMapStateType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CatalogMapStateType](CatalogMapStateType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|partition-id:reference-data--CatalogMapStateType:identical:|
 |data.HasGlobalScope| |boolean|optional|Has Global Scope|A flag — if true — indicating that this mapping has global scope and does not apply to specific external entity types only. If false, the Scope is required. Scope should be made part of the Code and id|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
 |data.Scope| |string|optional|Scope|The scope of the mapping — Global if HasGlobalScope is true, or the external entity type name, to which this mapping is exclusively assigned.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of ExternalReferenceValueMapping Data Properties, Section SimpleMap
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SimpleMap_| |_object_|_optional_|_Simple Map_|_The external reference value is mapped to a single OSDU reference value in the target OSDU platform instance._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SimpleMap.TargetKind| |string|optional|Target Kind|Optional, needed if the Scope is not Global: TargetKind defines the record kind in which the PropertyValue is assigned to the PropertyName. The kind does not require the specification of the full semantic version number. If specified, it denotes the first and implicitly higher versions, which are required, typically the version the PropertyValue was added.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:([0-9]+)?(\.)?([0-9]+)?(\.)?([0-9]+)?$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Wellbore:|
 |data.SimpleMap.PropertyName| |string|optional|Property Name|Optional, needed if the Scope is not Global: PropertyName defines the cumulative path (dot-separated for nested structures, [] denoting arrays), to which the PropertyValue is to be assigned in the target record of kind TargetKind.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SimpleMap.ReferenceValueID| |string|required|Reference Value ID|Mandatory: the mapped value (reference-data relationship) in the OSDU target platform instance.|<code>^[\w\-\.]+:reference-data\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of ExternalReferenceValueMapping Data Properties, Section ComplexMappings[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ComplexMappings[]_| |_object_|_optional_|_Map_|_One external reference value translates into setting multiple reference values (higher normalization in target OSDU platform instance). Fragment Description: This entity is used to provide a mapping of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values — well status and classification is an example for such complex mappings._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ComplexMappings[].TargetKind| |string|optional|Target Kind|Optional, needed if the Scope is not Global: TargetKind defines the record kind in which the PropertyValue is assigned to the PropertyName. The kind does not require the specification of the full semantic version number. If specified, it denotes the first and implicitly higher versions, which are required, typically the version the PropertyValue was added.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:([0-9]+)?(\.)?([0-9]+)?(\.)?([0-9]+)?$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Wellbore:|
 |data.ComplexMappings[].PropertyName| |string|optional|Property Name|Optional, needed if the Scope is not Global: PropertyName defines the cumulative path (dot-separated for nested structures, [] denoting arrays), to which the PropertyValue is to be assigned in the target record of kind TargetKind.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

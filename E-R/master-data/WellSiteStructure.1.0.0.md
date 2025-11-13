@@ -239,10 +239,21 @@ A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template
 
 ## 5. Table of WellSiteStructure Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of WellSiteStructure Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.StructureTypeID<br> &rarr; [WellSiteStructureType](../reference-data/WellSiteStructureType.1.0.1.md)| |string|optional|Structure Type ID|The type of Wellsite Structure|<code>^[\w\-\.]+:reference-data\-\-WellSiteStructureType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellSiteStructureType](../reference-data/WellSiteStructureType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WellSiteStructureType:Pad:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of WellSiteStructure Data Properties, Section LocationUncertainty
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.LocationUncertainty_|_[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)_|_object_|_optional_|_AbstractLocationUncertainty_|_Location Uncertainty for the WellsiteStructure location coordinates Fragment Description: A simple uncertainty quantification for a point location._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.LocationUncertainty.Radius3D|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|Radius3D|Position uncertainty refers to the radius around a given location that is likely to contain the true value of the measurement with a specified confidence level. The position is defined in three-dimensional space with x, y, and z coordinates. For instance, if the location uncertainty radius is 1.5 meters and the confidence level is 1 sigma (approximately 61% using Rayleigh distribution), it means that the actual location is expected to be within a sphere of 1.5 meters radius from the reported position 61% of the time.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5|
 |data.LocationUncertainty.ConfidenceLevel|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|ConfidenceLevel|The confidence level, expressed as sigma and using Rayleigh distribution, indicates the degree of certainty that the predicted three-dimensional location is accurate. For example, if the location uncertainty radius is 1.5 meters and the confidence level is 1 sigma, it means that the actual position is expected to fall within a sphere with a radius of 1.5 meters from the reported position 61% of the time. The radius represents the extent of this sphere, defined by the location uncertainty. For a three-dimensional position given in x, y, and z coordinates, the rule of thumb for sigma levels is as follows when using Rayleigh distribution: 1 sigma corresponds to a 61% confidence level, 2 sigma corresponds to a 99% confidence level and 3 sigma corresponds to nearly a 100% confidence level. In comparison, for a one-dimensional case assuming Gaussian distribution, these sigma levels represent: 1 sigma corresponds to a 68% confidence level, 2 sigma corresponds to a 95% confidence level and 3 sigma corresponds to a 99.7% confidence level.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
@@ -250,7 +261,7 @@ A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of WellSiteStructure Data Properties, Section Well Slots
+### 5.3. Table of WellSiteStructure Data Properties, Section WellSlots[] and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -282,7 +293,7 @@ A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 7. Table of WellSiteStructure Data Properties, Section Vertical Measurement ID
+### 5.4. Table of WellSiteStructure Data Properties, Section VerticalMeasurements[] and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -305,6 +316,14 @@ A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template
 |data.DefaultVerticalMeasurementID| |string|optional|Default Vertical Measurement ID|The default datum reference point, or zero depth point, used to determine other points vertically in a well.  References an entry in the VerticalMeasurements array.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|UniqueVerticalMeasurementID|
 |data.DefaultVerticalCRSID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Default Vertical CRS ID|The default vertical coordinate reference system used in the vertical measurements for a well or wellbore if absent from input vertical measurements and there is no other recourse for obtaining a valid CRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::8050:|
 |data.SlotSize| |number|optional|Slot Size|Diameter or Radius of the Slot|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|30 in|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.5. Table of WellSiteStructure Data Properties, Section Remarks[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_Free text remarks Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -314,7 +333,7 @@ A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 8. Table of WellSiteStructure Data Properties, Section ExtensionProperties
+## 6. Table of WellSiteStructure Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

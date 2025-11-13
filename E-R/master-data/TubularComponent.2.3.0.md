@@ -183,6 +183,9 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 ## 4. Table of TubularComponent Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of TubularComponent Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -241,6 +244,14 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |data.IsRadioActive| |boolean|optional|Is Radioactive|Is Radioactive|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
 |data.PartNumber| |string|optional|Part Number|Vendor part number|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|USST-12345|
 |data.VendorNumber| |string|optional|Vendor Number|Vendor number or other reference identifier|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|USST-ABCDEFG|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of TubularComponent Data Properties, Section Nozzles[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Nozzles[]_| |_object_|_optional_|_Nozzle_|_Description of the Size (ID) of the Nozzle used in the Tubular Component Fragment Description: number and size of nozzles / jets in a Tubular Component_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Nozzles[].NozzleID| |string|required|Nozzle Identifier|Unique identifier for this instance of Nozzle|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Nozzles[].DiameterInside| |number|required|Diameter Inside|Inside Diameter of the nozzle|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|12 1/32 in|
@@ -248,6 +259,14 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |data.Nozzles[].NozzleTypeID<br> &rarr; [TubularComponentNozzleType](../reference-data/TubularComponentNozzleType.1.0.0.md)| |string|required|Nozzle Type Identifier|Describes the Nozzle Type (such as extended; normal; blank)|<code>^[\w\-\.]+:reference-data\-\-TubularComponentNozzleType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentNozzleType](../reference-data/TubularComponentNozzleType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TubularComponentNozzleType:Normal:|
 |data.Nozzles[].Orientation| |number|required|Orientation|Nozzle Orientation|(No pattern)|(No format)|UOM:plane angle|(No indexing hint)|(Not derived)|(No natural key)|0 dega|
 |data.Nozzles[].NozzleCount| |integer|required|Nozzle Count|Number of Nozzles installed in component|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|3|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of TubularComponent Data Properties, Section Sensors[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Sensors[]_| |_object_|_optional_|_Sensor_|_Description of the type of Sensor(s) for the Tubular Components e.g. for MWD/LWD tools Fragment Description: Tubular Sensor Component Schema_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Sensors[].SensorTypeID<br> &rarr; [TubularComponentSensorType](../reference-data/TubularComponentSensorType.1.0.0.md)| |string|required|Sensor Type ID|Unique identifier for this Instance of Sensor log|<code>^[\w\-\.]+:reference-data\-\-TubularComponentSensorType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentSensorType](../reference-data/TubularComponentSensorType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TubularComponentSensorType:GR:|
 |data.Sensors[].ToolClassIDs[]<br> &rarr; [WellLogToolClass](../reference-data/WellLogToolClass.1.0.0.md)| |string|optional|Tool Class Identifiers|An array of well log generic tool types used in this Log Run.|<code>^[\w\-\.]+:reference-data\-\-WellLogToolClass:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLogToolClass](../reference-data/WellLogToolClass.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:reference-data--WellLogToolClass:GammaRay.Array:"]|
@@ -256,6 +275,14 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |data.Sensors[].OffsetBottom| |number|optional|Offset Bottom|Sensor offset from the bottom of the component|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|13.5 in|
 |data.Sensors[].Comments| |string|optional|Comments|Additional comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|BHI GR|
 |data.Sensors[].MeasurementOffset| |string|optional|Measurement Offset|Effective offset of measurement of sensor|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|11.5 in|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.4. Table of TubularComponent Data Properties, Section Connections[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Connections[]_|_[AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Connection_|_Top and/or Bottom Connection information Fragment Description: Tubular Connection specific properties. Based on WITSML Tubular  Component 'Connection' ComplexType._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Connections[].CXNOuterDiameter|[AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md)|number|optional|Connection Outer Diameter|Outside diameter (OD) of the body of the connection.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|5 in|
 |data.Connections[].CXNInnerDiameter|[AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md)|number|optional|Connection Inner Diameter|Inside diameter (ID) of the connection.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|4.276 in|

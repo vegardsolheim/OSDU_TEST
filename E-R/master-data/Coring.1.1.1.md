@@ -203,7 +203,7 @@ DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of Coring Data Properties, Section Coring
+## 5. Table of Coring Data Properties, Section Coring and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -245,11 +245,6 @@ DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version 
 
 ## 6. Table of Coring Data Properties, Section ConventionalOrSidewall
 
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
 
 ## 7. Table of Coring Data Properties, Section ConventionalCoring
 
@@ -284,6 +279,9 @@ DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version 
 
 
 ## 9. Table of Coring Data Properties, Section IndividualProperties
+
+
+### 9.1. Table of Coring Data Properties, Section data
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

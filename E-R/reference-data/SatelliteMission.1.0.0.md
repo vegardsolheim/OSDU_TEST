@@ -122,9 +122,20 @@ The reference value type defining the satellite mission and the operational peri
 
 ## 4. Table of SatelliteMission Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of SatelliteMission Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of SatelliteMission Data Properties, Section OperationalPeriod[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.OperationalPeriod[]_| |_object_|_optional_|_OperationalPeriod_|_An array which lists the start and end year of a particular satellite mission Fragment Description: Defines the start and end year of the satellite mission_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.OperationalPeriod[].StartYear| |integer|optional|Start Year|The year that the satellite mission became operational or started|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1999|
 |data.OperationalPeriod[].EndYear| |integer|optional|End Year|The year that the satellite mission ceased or ended. Leave blank if the mission is still active.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020|

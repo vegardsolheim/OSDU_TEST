@@ -152,6 +152,9 @@ Used to describe any kind of coordinate reference system. The type is identified
 
 ## 4. Table of CoordinateReferenceSystem Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of CoordinateReferenceSystem Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -161,57 +164,137 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.Kind| |string|optional|CRS Kind|The kind of CRS, e.g. bound, compound, derived, engineering, geocentric, geographic 2D, geographic 3D, projected, vertical.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CodeAsNumber| |integer|optional|Code (int32)|The code as number as opposed to the Code defined as a string.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CoordinateReferenceSystemType| |enum string|optional|CRS Type|The type of coordinate reference system. This is an enumeration of concrete sub-types.|<code>BoundCRS&#124;CompoundCRS&#124;DerivedCRS&#124;EngineeringCRS&#124;GeodeticCRS&#124;ProjectedCRS&#124;VerticalCRS</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|BoundCRS|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of CoordinateReferenceSystem Data Properties, Section HorizontalCRS
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.HorizontalCRS_| |_object_|_optional_|_Horizontal CRS_|_The horizontal CRS reference of a CompoundCRS. Only populated for CoordinateReferenceSystemType==CompoundCRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.HorizontalCRS.AuthorityCode_| |_object_|_optional_|_Horizontal CRS Authority Code_|_The HorizontalCRS authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.HorizontalCRS.AuthorityCode.Authority| |string|optional|Horizontal CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.HorizontalCRS.AuthorityCode.Code| |integer|optional|Horizontal CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|32615|
 |data.HorizontalCRS.Name| |string|optional|Horizontal CRS Name.|The name of the HorizontalCrs.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|WGS 84 / UTM zone 15N|
 |data.HorizontalCRS.HorizontalCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Horizontal CRS Reference|The relationship to the HorizontalCrs.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of CoordinateReferenceSystem Data Properties, Section VerticalCRS
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.VerticalCRS_| |_object_|_optional_|_Vertical CRS_|_The vertical CRS reference of a CompoundCRS. Only populated for CoordinateReferenceSystemType==CompoundCRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.VerticalCRS.AuthorityCode_| |_object_|_optional_|_Vertical CRS Authority Code_|_The VerticalCRS authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalCRS.AuthorityCode.Authority| |string|optional|Vertical CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.VerticalCRS.AuthorityCode.Code| |integer|optional|Vertical CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5714|
 |data.VerticalCRS.Name| |string|optional|Vertical CRS Name.|The name of the VerticalCrs.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Mean Sea Level|
 |data.VerticalCRS.VerticalCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Vertical CRS Reference|The relationship to the VerticalCrs.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.4. Table of CoordinateReferenceSystem Data Properties, Section Transformation
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Transformation_| |_object_|_optional_|_Bound Transformation_|_The Transformation bound to the BaseCRS in a BoundCRS. Only populated for CoordinateReferenceSystemType==BoundCRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Transformation.AuthorityCode_| |_object_|_optional_|_Transformation Authority Code_|_The Transformation authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Transformation.AuthorityCode.Authority| |string|optional|Transformation Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.Transformation.AuthorityCode.Code| |integer|optional|Transformation Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1613|
 |data.Transformation.Name| |string|optional|Transformation Name.|The name of the Transformation.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ED50 to WGS 84 (24)|
 |data.Transformation.TransformationID<br> &rarr; [CoordinateTransformation](CoordinateTransformation.1.1.0.md)| |string|optional|BoundCRS Transformation Reference|The relationship to the bound transformation.|<code>^[\w\-\.]+:reference-data\-\-CoordinateTransformation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateTransformation](CoordinateTransformation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateTransformation:EPSG::1613:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.5. Table of CoordinateReferenceSystem Data Properties, Section Datum
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Datum_| |_object_|_optional_|_Datum_|_The datum of this CRS. Only populated for CoordinateReferenceSystemType in [GeographicCRS, VerticalCRS, EngineeringCRS]._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Datum.AuthorityCode_| |_object_|_optional_|_Datum Authority Code_|_The Datum authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Datum.AuthorityCode.Authority| |string|optional|Datum Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.Datum.AuthorityCode.Code| |integer|optional|Datum Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|6230|
 |data.Datum.Name| |string|optional|Datum Name.|The name of the Datum.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.6. Table of CoordinateReferenceSystem Data Properties, Section DatumEnsemble
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DatumEnsemble_| |_object_|_optional_|_DatumEnsemble_|_The DatumEnsemble for the CRS's datum. Only populated for GeographicCRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.DatumEnsemble.AuthorityCode_| |_object_|_optional_|_DatumEnsemble Authority Code_|_The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DatumEnsemble.AuthorityCode.Authority| |string|optional|DatumEnsemble Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.DatumEnsemble.AuthorityCode.Code| |integer|optional|DatumEnsemble Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|6326|
 |data.DatumEnsemble.Name| |string|optional|DatumEnsemble Name.|The name of the DatumEnsemble.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|World Geodetic System 1984 ensemble|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.7. Table of CoordinateReferenceSystem Data Properties, Section Projection
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Projection_| |_object_|_optional_|_Projection_|_The projection operation of a ProjectedCRS. Only populated for CoordinateReferenceSystemType==ProjectedCRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Projection.AuthorityCode_| |_object_|_optional_|_Projection Operation Authority Code_|_The Projection Operation authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Projection.AuthorityCode.Authority| |string|optional|Projection Operation Authority|The projection operation  authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.Projection.AuthorityCode.Code| |integer|optional|Projection Operation Code|The projection operation code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|16031|
 |data.Projection.Name| |string|optional|Projection Name.|The name of the projection.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|UTM zone 31N|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.8. Table of CoordinateReferenceSystem Data Properties, Section BaseCRS
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.BaseCRS_| |_object_|_optional_|_Base CRS_|_The base geographic CRS of this projected CRS. Only populated for CoordinateReferenceSystemType==ProjectedCRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.BaseCRS.AuthorityCode_| |_object_|_optional_|_Base CRS Authority Code_|_The BaseCRS authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.BaseCRS.AuthorityCode.Authority| |string|optional|Base CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.BaseCRS.AuthorityCode.Code| |integer|optional|Base CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4230|
 |data.BaseCRS.Name| |string|optional|Base CRS Name.|The name of the base CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ED50|
 |data.BaseCRS.BaseCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|BaseCRS Reference|The relationship to the BaseCRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG:4230:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.9. Table of CoordinateReferenceSystem Data Properties, Section SourceCRS
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SourceCRS_| |_object_|_optional_|_Source CRS_|_The source CRS of a BoundCRS. Only populated for CoordinateReferenceSystemType==BoundCRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.SourceCRS.AuthorityCode_| |_object_|_optional_|_Source CRS Authority Code_|_The SourceCRS authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SourceCRS.AuthorityCode.Authority| |string|optional|Source CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.SourceCRS.AuthorityCode.Code| |integer|optional|Source CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|23031|
 |data.SourceCRS.Name| |string|optional|Source CRS Name.|The name of the Source CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ED50 / UTM zone 31N|
 |data.SourceCRS.SourceCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Source CRS Reference|The relationship to the source CoordinateRefSystem.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::23031:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.10. Table of CoordinateReferenceSystem Data Properties, Section TargetCRS
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.TargetCRS_| |_object_|_optional_|_Target CRS_|_The target CRS of this bound CRS. Only populated for CoordinateReferenceSystemType==BoundCRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.TargetCRS.AuthorityCode_| |_object_|_optional_|_Target CRS Authority Code_|_The TargetCRS authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.TargetCRS.AuthorityCode.Authority| |string|optional|Target CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.TargetCRS.AuthorityCode.Code| |integer|optional|Target CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4326|
 |data.TargetCRS.Name| |string|optional|Target CRS Name.|The name of the base CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|WGS 84|
 |data.TargetCRS.TargetCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Target CRS Reference|The relationship to the TargetCRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.11. Table of CoordinateReferenceSystem Data Properties, Section Usages[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Usages[]_| |_object_|_optional_|_Usage_|_Contextual information about scope and extent/area of use. Fragment Description: Scope and extent information about the described CRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Usages[].AuthorityCode_| |_object_|_optional_|_Usage Authority Code_|_The Usage authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Usages[].AuthorityCode.Authority| |string|optional|Usage Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
@@ -232,6 +315,14 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.Usages[].Scope.AuthorityCode.Authority| |string|optional|Scope Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.Usages[].Scope.AuthorityCode.Code| |integer|optional|Scope Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1142|
 |data.Usages[].Scope.Name| |string|optional|Scope Name.|The name of the Scope.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Engineering survey, topographic mapping.|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.12. Table of CoordinateReferenceSystem Data Properties, Section CoordinateSystem
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.CoordinateSystem_| |_object_|_optional_|_Coordinate System_|_The coordinate system defining the dimension and individual axes used by the CRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.CoordinateSystem.AuthorityCode_| |_object_|_optional_|_CoordinateSystem Authority Code_|_The CoordinateSystem authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.CoordinateSystem.AuthorityCode.Authority| |string|optional|CoordinateSystem Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
@@ -239,6 +330,14 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.CoordinateSystem.Name| |string|optional|Coordinate System Name.|The name of the Coordinate System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.|
 |data.CoordinateSystem.HorizontalAxisUnitID<br> &rarr; [UnitOfMeasure](UnitOfMeasure.1.0.0.md)| |string|optional|Horizontal Axis Unit|The horizontal unit for 2-dimensional or 3-dimensional coordinate systems. This property is not populated for 1-dimensional coordinate systems (Vertical CRSs).|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CoordinateSystem.VerticalAxisUnitID<br> &rarr; [UnitOfMeasure](UnitOfMeasure.1.0.0.md)| |string|optional|Vertical Axis Unit|The vertical unit for 1-dimensional or 3-dimensional coordinate systems.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.13. Table of CoordinateReferenceSystem Data Properties, Section PreferredUsage and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.PreferredUsage_| |_object_|_optional_|_Preferred Usage_|_Scope and extent information about the described CRS._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.PreferredUsage.AuthorityCode_| |_object_|_optional_|_Preferred Usage Authority Code_|_The PreferredUsage authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.PreferredUsage.AuthorityCode.Authority| |string|optional|Preferred Usage Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
@@ -260,6 +359,14 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.PreferredUsage.Scope.AuthorityCode.Code| |integer|optional|Preferred Scope Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1142|
 |data.PreferredUsage.Scope.Name| |string|optional|Preferred Scope Name.|The name of the Scope.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Engineering survey, topographic mapping.|
 |data.PersistableReference| |string|optional|Persistable Reference|Used for export and actionable instructions to a conversion/transformation engine. It is initially based on Esri well-known text (WKT). Eventually, when Esri WKT are convertible into ISO WKT and vice versa, the definition can be replaced by https://proj.org/schemas/v0.2/projjson.schema.json.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.14. Table of CoordinateReferenceSystem Data Properties, Section Wgs84Coordinates
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Wgs84Coordinates_|_[AbstractFeatureCollection.1.0.0](../abstract/AbstractFeatureCollection.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_GeoJSON FeatureCollection_|_The 2-dimensional bounding box derived from the extent (Polygon or MultiPolygon) based on WGS 84 (EPSG:4326). The schema of this substructure is identical to the GeoJSON FeatureCollection https://geojson.org/schema/FeatureCollection.json. The coordinate sequence follows GeoJSON standard, i.e. longitude, latitude. CoordinateReferenceSystems with an extent crossing the anti-meridian are represented by a MultiPolygon. Fragment Description: GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude first, followed by Latitude, optionally height above MSL (EPSG:5714) as third coordinate._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

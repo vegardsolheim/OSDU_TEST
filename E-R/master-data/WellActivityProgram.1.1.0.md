@@ -231,11 +231,22 @@ A complete description of an Activity Program for a unique or a set of Well(s) a
 
 ## 5. Table of WellActivityProgram Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of WellActivityProgram Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RigID<br> &rarr; [Rig](Rig.1.2.0.md)| |string|optional|Rig ID|A reference to the object that holds the information about the rig used in this drilling program|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RiskIDs[]<br> &rarr; [Risk](Risk.1.2.0.md)| |string|optional|Risk IDs|A reference to the object that holds the information about the risks that apply to this drilling program (may be too high level for this)|<code>^[\w\-\.]+:master-data\-\-Risk:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Risk](Risk.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of WellActivityProgram Data Properties, Section Phases[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Phases[]_| |_object_|_required_|_Phase_|_The set of multiple phases that compose the whole program Fragment Description: Description of an individual phase that compose the WellActivityProgram. A phase describes the key milestones and is usually based on the major sections of the well or non-well-related work. (Such as "Acces Well", "Suspend ", "Wellhead Removal "...)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Phases[].TypeID<br> &rarr; [WellActivityPhaseType](../reference-data/WellActivityPhaseType.1.0.0.md)| |string|required|Type ID|A reference to the object that holds the information about the type of phase that is described (such as Workover, Completion…)|<code>^[\w\-\.]+:reference-data\-\-WellActivityPhaseType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellActivityPhaseType](../reference-data/WellActivityPhaseType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Phases[].WellActivityPlanID<br> &rarr; [ActivityPlan](ActivityPlan.1.2.0.md)| |string|required|Well Activity Plan ID|A reference to the object that holds the information about the activity plan for this Well Activity program|<code>^[\w\-\.]+:master-data\-\-ActivityPlan:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityPlan](ActivityPlan.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

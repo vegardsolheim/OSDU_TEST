@@ -205,6 +205,9 @@ The origin of a set of wellbores.
 
 ## 5. Table of Well Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of Well Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -214,7 +217,7 @@ The origin of a set of wellbores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of Well Data Properties, Section Vertical Measurement ID
+### 5.2. Table of Well Data Properties, Section VerticalMeasurements[] and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -238,7 +241,7 @@ The origin of a set of wellbores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 7. Table of Well Data Properties, Section ExtensionProperties
+## 6. Table of Well Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

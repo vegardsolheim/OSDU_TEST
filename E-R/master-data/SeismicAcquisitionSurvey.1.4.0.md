@@ -275,6 +275,9 @@ A seismic acquisition project is a type of business project that deploys resourc
 
 ## 6. Table of SeismicAcquisitionSurvey Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of SeismicAcquisitionSurvey Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -297,6 +300,14 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.MaxOffsetDistance| |number|optional|Max Offset Distance|Horizontal distance between source and last receiver.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FoldCount| |integer|optional|Fold Count|The number of times a point in the subsurface is sampled.  It measures of the redundancy of common midpoint seismic data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |~~data.VesselNames[]~~| |~~string~~|~~optional~~|~~Vessel Names~~|~~DEPRECATED: use VesselNames in SourceConfigurations and ReceiverConfigurations. List of names of the seismic acquisition (source and streamer) vessels used (marine environment only).~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of SeismicAcquisitionSurvey Data Properties, Section SourceConfigurations[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SourceConfigurations[]_| |_object_|_optional_|_SeismicSourceConfiguration_|_The seismic source configurations used for this acquisition project. Fragment Description: Parameters characterizing the seismic source configuration._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SourceConfigurations[].VesselName| |string|optional|Vessel Name|Name of the source vessel (may be the same as the receiver).  In the case of a VSP, this may be a platform or rig.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].ShotpointSpacing| |number|optional|Shotpoint Spacing|Horizontal distance between shotpoint locations.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -312,6 +323,14 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.SourceConfigurations[].SourceWellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|optional|Source Wellbore ID|The relationship to the wellbore, in which the source or sources are located.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArrayMinDepth| |number|optional|Source Minimum Depth|Minimum depth of Sources in a wellbore. Used in conjunction with VSP acquisition.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArrayMaxDepth| |number|optional|Receiver Maximum Depth|Maximum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.3. Table of SeismicAcquisitionSurvey Data Properties, Section ReceiverConfigurations[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ReceiverConfigurations[]_| |_object_|_optional_|_SeismicReceiverConfiguration_|_The seismic receiver configurations used for this acquisition project. Fragment Description: Parameters characterizing the seismic receiver configuration._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ReceiverConfigurations[].VesselName| |string|optional|Vessel Name|Name of the receiver vessel (may be the same as the source).  In the case of a VSP, this may be a platform or rig.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverConfigurations[].CableCount| |integer|optional|Cable Count|Number of receiver arrays (lines).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -326,6 +345,14 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.ReceiverConfigurations[].WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|optional|Wellbore|The relationship to the wellbore, in which the receivers are located. Used in conjunction with VSP acquisition.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverConfigurations[].WellboreReceiverMinDepth| |number|optional|Wellbore Receiver Minimum Depth|Minimum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverConfigurations[].WellboreReceiverMaxDepth| |number|optional|Wellbore Receiver Maximum Depth|Maximum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.4. Table of SeismicAcquisitionSurvey Data Properties, Section VerticalMeasurement and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.VerticalMeasurement_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_The vertical measurement reference for VSP surveys, which defines the vertical reference datum for the measured depths. Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalMeasurement.EffectiveDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalMeasurement|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

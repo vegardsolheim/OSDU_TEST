@@ -210,6 +210,9 @@ Non Productive Time (NPT) during Well Operations is the time taken to perform al
 
 ## 5. Table of WellOpsNonProductiveTime Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of WellOpsNonProductiveTime Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -217,6 +220,14 @@ Non Productive Time (NPT) during Well Operations is the time taken to perform al
 |data.WellActivityID<br> &rarr; [WellActivity](../master-data/WellActivity.1.2.0.md)| |string|required|Well Activity ID|Identifier of the Well Activity in which the NPT occurred|<code>^[\w\-\.]+:master-data\-\-WellActivity:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellActivity](../master-data/WellActivity.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--WellActivity:110000911755DRO:|
 |data.RigID<br> &rarr; [Rig](../master-data/Rig.1.2.0.md)| |string|optional|Rig ID|Identifier of the Rig/Work Unit performing the activity at the time of the NPT|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](../master-data/Rig.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Rig:Sedco711:|
 |data.Name| |string|optional|Name|Human recognizable context/name of the NPT Event.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|20/4/2024 08:00 - Wait on Weather|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of WellOpsNonProductiveTime Data Properties, Section VerticalMeasurement and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.VerticalMeasurement_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference elevation for all measured depths within the NPT record. If this is not populated, the VerticalMeasurement is derived from the Wellbore default Vertical Measure Elevation. Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalMeasurement.EffectiveDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalMeasurement|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -283,11 +294,27 @@ Non Productive Time (NPT) during Well Operations is the time taken to perform al
 |data.EquipmentFailureLocationDescription| |string|optional|Equipment Failure Location Description|Equipment Failure Location Description|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EquipmentFailureHoursBeforeFail| |number|optional|Equipment Failure Hours Before Fail|Equipment Failure Hours Before Fail|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsInvestigationWaived| |boolean|optional|Is Investigation Waived|Is Investigation Waived|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Yes|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of WellOpsNonProductiveTime Data Properties, Section InvestigationStatus[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.InvestigationStatus[]_| |_object_|_optional_|_NPT Investigation Status_|_Investigation Status History Fragment Description: Investigation Status history of the NPT event_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.InvestigationStatus[].InvestigationStatusDateTime| |string|optional|Status Date/time|Status Date/time|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2024-06-09T09:00:00+0000|
 |data.InvestigationStatus[].InvestigationStatusTypeID<br> &rarr; [NPTInvestigationStatusType](../reference-data/NPTInvestigationStatusType.1.0.0.md)| |string|optional|NPT Investigation Status Type ID|NPT Investigation Status Type ID|<code>^[\w\-\.]+:reference-data\-\-NPTInvestigationStatusType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [NPTInvestigationStatusType](../reference-data/NPTInvestigationStatusType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--NPTInvestigationStatusType:Completed:|
 |data.InvestigationStatus[].InvestigationTeamReviewer| |string|optional|Investigation Team Reviewer|Investigation Team Reviewer|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|James Bloggs|
 |data.InvestigationStatus[].InvestigationStatusRemarks| |string|optional|Investigation Status Remarks|Investigation Status Remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Determined that Rig did not have an accurate forecast of upcoming weather forecast|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.4. Table of WellOpsNonProductiveTime Data Properties, Section NPTActions[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.NPTActions[]_| |_object_|_optional_|_Non Productive Time Action_|_NPT Actions Fragment Description: Individual Non Productive Time Action Description_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NPTActions[].ActionTitle| |string|optional|Action Title|Action Title|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Obtain live weather forecast feed|
 |data.NPTActions[].ActionDescription| |string|optional|Action Description|Action Description|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Source weather forecast data feed and make available to all rigs|

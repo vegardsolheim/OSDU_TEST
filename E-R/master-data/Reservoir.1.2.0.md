@@ -218,9 +218,20 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 
 ## 5. Table of Reservoir Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of Reservoir Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of Reservoir Data Properties, Section BusinessAssociate and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.BusinessAssociate_|_[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)_|_object_|_optional_|_Abstract Contact_|_Unique identifier for a business associate, such as a person, company, regulatory agency, government or consortium. Fragment Description: An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.BusinessAssociate.EmailAddress|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Email Address|Contact email address. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|support@company.com|
 |data.BusinessAssociate.PhoneNumber|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Phone Number|Contact phone number. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1-555-281-5555|
@@ -231,6 +242,14 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 |data.BusinessAssociate.OrganisationID<br> &rarr; [Organisation](Organisation.1.2.0.md)|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Organisation ID|Reference to the company the contact is associated with.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BusinessAssociate.Name|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Name|Name of the individual contact. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirTypeID<br> &rarr; [ReservoirType](../reference-data/ReservoirType.1.0.1.md)| |string|optional|Reservoir Type ID|The type of hydrocarbon reservoir described, such as conventional or oil sands deposit. May also indicate a reservoir created for administrative reasons or for geologic (stratigraphic) definitions.|<code>^[\w\-\.]+:reference-data\-\-ReservoirType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirType](../reference-data/ReservoirType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of Reservoir Data Properties, Section Remarks[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_Time stamped remarks associated with the reservoir. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

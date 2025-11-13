@@ -220,11 +220,22 @@ An image representation which contains a coordinate reference system or relates 
 
 ## 5. Table of GeoReferencedImage Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of GeoReferencedImage Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SourceBinGridExternalID| |string|optional|Source Bin Grid External ID|External identifier of the source bin grid as stored in a corporate database/application. This may be an integer in some systems or may be a string (e.g., the survey name if sourced from an application that does not use numbers).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SharedBinGridID<br> &rarr; [SeismicBinGrid](SeismicBinGrid.1.3.0.md)| |string|optional|Shared Bin Grid ID|Identifies the bin grid associated with the image file, typically derived from seismic.|<code>^[\w\-\.]+:work-product-component\-\-SeismicBinGrid:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGrid](SeismicBinGrid.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of GeoReferencedImage Data Properties, Section EmbeddedBinGrid
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.EmbeddedBinGrid_|_[AbstractBinGrid.1.1.0](../abstract/AbstractBinGrid.1.1.0.md)_|_object_|_optional_|_AbstractBinGrid_|_The embedded bin grid definition describing the mapping from pixel coordinate system to DataCRS ('world coordinates'). BinGrid member properties are only populated if BinGridID is absent. A populated BinGridID overrides any embedded BinGrid values. Fragment Description: The shared properties for a bin grid._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.EmbeddedBinGrid.BinGridName|[AbstractBinGrid.1.1.0](../abstract/AbstractBinGrid.1.1.0.md)|string|optional|Bin Grid Name|Name of bin grid (e.g., GEOCO_GREENCYN_PHV_2012).  Probably the name as it exists in a separate corporate store if OSDU is not main system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedBinGrid.BinGridTypeID<br> &rarr; [SeismicBinGridType](../reference-data/SeismicBinGridType.1.0.0.md)|[AbstractBinGrid.1.1.0](../abstract/AbstractBinGrid.1.1.0.md)|string|optional|Bin Grid Type Id|Type of bin grid (Acquisition, Processing, Velocity, MagGrav, Magnetics, Gravity, GeologicModel, Reprojected, etc.)|<code>^[\w\-\.]+:reference-data\-\-SeismicBinGridType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicBinGridType](../reference-data/SeismicBinGridType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -258,6 +269,14 @@ An image representation which contains a coordinate reference system or relates 
 |data.EmbeddedBinGrid.P6MapGridBearingOfBinGridJaxis|[AbstractBinGrid.1.1.0](../abstract/AbstractBinGrid.1.1.0.md)|number|optional|P6 Map Grid Bearing Of Bin Grid Jaxis|Clockwise angle from grid north (in projCRS) in degrees from 0 to 360 of the direction of increasing crosslines (constant inline), i.e., of the vector from point A to B.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedBinGrid.P6BinNodeIncrementOnIaxis|[AbstractBinGrid.1.1.0](../abstract/AbstractBinGrid.1.1.0.md)|integer|optional|P6 Bin Node Increment On Iaxis|Increment (positive integer) for the inline coordinate. If not provided then 1 is assumed.  The bin grid definition is expected to have increment 1 and the increment stored with the SeismicTraceData (“inline increment”) takes precedence over the increment set at the BinGrid.  Alternatively the increments are allowed to be defined with the BinGrid, but this should be avoided to allow for variations in sampling in trace data sets.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EmbeddedBinGrid.P6BinNodeIncrementOnJaxis|[AbstractBinGrid.1.1.0](../abstract/AbstractBinGrid.1.1.0.md)|integer|optional|P6 Bin Node Increment On Jaxis|Increment (positive integer) for the crossline coordinate. If not provided then 1 is assumed.  The bin grid definition is expected to have increment 1 and the increment stored with the SeismicTraceData (“crossline increment”) takes precedence over the increment set at the BinGrid. Alternatively the increments are allowed to be defined with the BinGrid, but this should be avoided to allow for variations in sampling in trace data sets.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of GeoReferencedImage Data Properties, Section EmbeddedReferenceLevel and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.EmbeddedReferenceLevel_|_[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)_|_object_|_optional_|_AbstractReferenceLevel_|_The explicit Vertical or Seismic Reference Datum for image file. Either EmbeddedVerticalReference or SharedVerticalReference must be populated if VerticalLevel is populated. Fragment Description: A reference level or horizontal reference surface definition, which can be used embedded in other schemas._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.EmbeddedReferenceLevel.Height|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|number|optional|Height|The height above the reference surface defined by the VerticalCoordinateReferenceSystemID positive upwards.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|0.0|
 |data.EmbeddedReferenceLevel.VerticalCoordinateReferenceSystemID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|[AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md)|string|optional|Vertical Coordinate Reference System ID|The relationship to the vertical CRS defining the absolute reference surface.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:|

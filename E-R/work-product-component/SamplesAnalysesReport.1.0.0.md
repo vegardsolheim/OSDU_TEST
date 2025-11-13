@@ -218,6 +218,9 @@ Attributes needed to find and retrieve a delivered report containing rock and/or
 
 ## 5. Table of SamplesAnalysesReport Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of SamplesAnalysesReport Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -232,6 +235,14 @@ Attributes needed to find and retrieve a delivered report containing rock and/or
 |data.ReportSampleIdentifiers[]| |string|optional|Report Sample Identifiers|The names or identifiers of the analyzed samples in this report or document. These names or identifiers are often assigned by the laboratory. This list can be used to assist in locating the appropriate OSDU Sample records or to find the dataset in the parent report.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["KK-16", "KK-17", "KK-21"]|
 |data.SampleAnalysisTypeIDs[]<br> &rarr; [SampleAnalysisType](../reference-data/SampleAnalysisType.1.0.0.md)| |string|optional|Sample Analysis Type I Ds|A list of all sample analysis types represented by this report, whether the sample analysis type relates to Rock, Fluid, or both.|<code>^[\w\-\.]+:reference-data\-\-SampleAnalysisType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleAnalysisType](../reference-data/SampleAnalysisType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:reference-data--SampleAnalysisType:Wettability.Amott-Harvey:"]|
 |data.SamplesAnalysisCategoryTagIDs[]<br> &rarr; [SamplesAnalysisCategoryTag](../reference-data/SamplesAnalysisCategoryTag.1.0.0.md)| |string|optional|Samples Analysis Category Tag I Ds|List of higher level grouping terms that are often used within organisations to search for analysis types in addition to the formal Family and Method properties, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a namespace, like the operators name, like “Shell.SCAL”. BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL.....|<code>^[\w\-\.]+:reference-data\-\-SamplesAnalysisCategoryTag:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SamplesAnalysisCategoryTag](../reference-data/SamplesAnalysisCategoryTag.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:reference-data--SamplesAnalysisCategoryTag:ExxonMobil-SCAL:"]|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of SamplesAnalysesReport Data Properties, Section Remarks[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_An array containing operational or quality comments pertaining to the sample analysis represented by this work product component. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

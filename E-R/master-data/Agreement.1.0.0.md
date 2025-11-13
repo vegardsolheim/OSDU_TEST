@@ -158,6 +158,9 @@ A contract or other covenant between Company and counterparties which is relevan
 
 ## 4. Table of Agreement Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of Agreement Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -169,11 +172,27 @@ A contract or other covenant between Company and counterparties which is relevan
 |data.AgreementTypeID<br> &rarr; [AgreementType](../reference-data/AgreementType.1.0.1.md)| |string|optional|Agreement Type Id|General purpose of agreement, such as license, purchase, trade, NDA.|<code>^[\w\-\.]+:reference-data\-\-AgreementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AgreementType](../reference-data/AgreementType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EffectiveDate| |string|optional|Effective Date|The Date when the agreement was put in force.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Counterparties[]<br> &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|Counterparties|A list of references to legal entities which are party to the agreement in addition to Company.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of Agreement Data Properties, Section Terms[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Terms[]_| |_object_|_optional_|_Terms_|_A list of obligations or allowed activities specified by the agreement that apply to stored resources.  These are translated into rules, which the Entitlement Rulebase enforces.  Each rule should reference the agreement it codifies._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Terms[].ObligationTypeID<br> &rarr; [ObligationType](../reference-data/ObligationType.1.0.1.md)| |string|optional|Obligation Type Id|Reference to the general class of obligation, such as nondisclosure, termination of use, non-assignment, export restriction, limitation on derivatives.|<code>^[\w\-\.]+:reference-data\-\-ObligationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ObligationType](../reference-data/ObligationType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Terms[].ObligationDescription| |string|optional|Obligation Description|Lengthy description of a legal restriction imposed on data governed by the agreement.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Terms[].StartDate| |string|optional|Start Date|The Date when the obligation becomes enforceable.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Terms[].EndDate| |string|optional|End Date|The Date when the obligation no longer needs to be fulfilled.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of Agreement Data Properties, Section RestrictedResources[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.RestrictedResources[]_| |_object_|_optional_|_Restricted Resources_|_A list of Resources that are governed by the agreement.  Note that different terms may apply to different resources, but that granularity is handled by the Entitlements Rulebase._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RestrictedResources[].ResourceID| |string|optional|Resource Id|Reference to an information Resource which is governed by the agreement.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 

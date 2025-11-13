@@ -241,6 +241,9 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 
 ## 6. Table of WellActivity Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of WellActivity Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -265,6 +268,14 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
 |data.StewardingCompany| |string|optional|Stewarding Company|Company or corporate division that is responsible for executing the work.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StewardingCompanyTeam| |string|optional|Stewarding Company Team|Team within a company, or corporate division that is responsible for executing the work.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Customer| |string|optional|Customer|Individual, company, or corporate division that work is being executed on behalf of.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of WellActivity Data Properties, Section RigAssignments[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.RigAssignments[]_| |_object_|_optional_|_RigAssignment_|_List of Rigs or Work Units performing the Well Activity Fragment Description: Association of a rig to a particular well and well activity._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RigAssignments[].RigID<br> &rarr; [Rig](Rig.1.2.0.md)| |string|optional|Rig ID|A link to the Rig|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RigAssignments[].StartDateTime| |string|optional|Start Date Time|The start time for this rig assignment to the well activity|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

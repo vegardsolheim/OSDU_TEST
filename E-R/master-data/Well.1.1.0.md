@@ -207,6 +207,9 @@ The origin of a set of wellbores.
 
 ## 5. Table of Well Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of Well Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -216,7 +219,7 @@ The origin of a set of wellbores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of Well Data Properties, Section Vertical Measurement ID
+### 5.2. Table of Well Data Properties, Section VerticalMeasurements[] and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -239,6 +242,14 @@ The origin of a set of wellbores.
 |data.InterestTypeID<br> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)| |string|optional|Interest Type Id|Business Interest [Well Interest Type] describes whether a company currently considers a well or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest.|<code>^[\w\-\.]+:reference-data\-\-WellInterestType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BusinessIntentionID<br> &rarr; [WellBusinessIntention](../reference-data/WellBusinessIntention.1.0.0.md)| |string|optional|Business Intention ID|Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s).|<code>^[\w\-\.]+:reference-data\-\-WellBusinessIntention:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellBusinessIntention](../reference-data/WellBusinessIntention.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RoleID<br> &rarr; [WellRole](../reference-data/WellRole.1.0.0.md)| |string|optional|Role ID|Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well's components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.|<code>^[\w\-\.]+:reference-data\-\-WellRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellRole](../reference-data/WellRole.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of Well Data Properties, Section HistoricalInterests[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.HistoricalInterests[]_| |_object_|_optional_|_HistoricalInterest_|_The list of past and present interests associated with the time period they were/are valid Fragment Description: A 'well interest' at some time period as defined by effective and termination date._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.HistoricalInterests[].InterestTypeID<br> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)| |string|optional|Interest Type ID|Business Interest [Well Interest Type] describes whether a company currently considers a well or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest.|<code>^[\w\-\.]+:reference-data\-\-WellInterestType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HistoricalInterests[].EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the well interest type becomes effective.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -254,7 +265,7 @@ The origin of a set of wellbores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 7. Table of Well Data Properties, Section ExtensionProperties
+## 6. Table of Well Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

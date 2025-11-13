@@ -60,7 +60,7 @@ A content schema defining which group-type--EntityType a given DDMS instance can
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of Ddms Footprint Data Properties, Section DdmsFootprint
+## 2. Table of Ddms Footprint Data Properties, Section DdmsFootprint and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

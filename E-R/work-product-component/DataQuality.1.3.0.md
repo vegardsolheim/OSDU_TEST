@@ -240,10 +240,21 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 
 ## 5. Table of DataQuality Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of DataQuality Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.EvaluatedRecordID| |string|optional|Evaluated Record Id|The reference to the evaluated data record. The record version number is required.|<code>^[\w\-\.]+:(master-data\-\-[\w\-\.]+&#124;reference-data\-\-[\w\-\.]+&#124;work-product-component\-\-[\w\-\.]+&#124;work-product\-\-[\w\-\.]+&#124;dataset\-\-[\w\-\.]+):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of DataQuality Data Properties, Section BusinessRules
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.BusinessRules_|_[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)_|_object_|_optional_|_AbstractBusinessRule_|_The BusinessRules on which this quality evaluation is based on combined with the run status results. Fragment Description: The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.BusinessRules.DataRuleSets[]_|_[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)_|_object_|_optional_|_DataRuleSets_|_The list of data rule sets that is relevant for this business process. Each data rule set reference is associated with a run-status._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.BusinessRules.DataRuleSets[].DataRuleSetID<br> &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.2.0.1.md)|[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)|string|optional|DataRuleSet ID|The relationship to the QualityDataRuleSet.|<code>^[\w\-\.]+:reference-data\-\-QualityDataRuleSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.2.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -251,6 +262,14 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 |_data.BusinessRules.DataRules[]_|_[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)_|_object_|_optional_|_DataRules_|_The list of individual data rules that is relevant for this business process. Each data rule reference is associated with a run-status._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.BusinessRules.DataRules[].DataRuleID<br> &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.1.1.md)|[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)|string|optional|DataRule ID|The relationship to the individual QualityDataRule.|<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BusinessRules.DataRules[].DataRuleRunStatus|[AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md)|boolean|optional|DataRule Run Status|True if data rule has passed, False if data rule did not pass.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of DataQuality Data Properties, Section QualityMetric
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.QualityMetric_|_[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)_|_object_|_optional_|_AbstractQualityMetric_|_The list of evaluated quality metrics for the evaluated data record. Fragment Description: Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.QualityMetric.RunDateTime|[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)|string|optional|Run Date Time|Run timestamp of the Business data quality ruleset.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.QualityMetric.MetadataCountTotal|[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)|number|optional|Metadata Count Total|Total number of metadata attributes for object in scope.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

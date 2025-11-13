@@ -219,12 +219,23 @@ Used to capture an analysis of the drilling mud, completion fluid or other fluid
 
 ## 5. Table of WellFluidsReport Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of WellFluidsReport Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.StartDateTime| |string|required|Report Date Time|Start DateTime of the reporting period|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EndDateTime| |string|required|Report Date Time|End DateTime of the reporting period|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NumReport| |number|optional|Report Number|Fluids report number|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of WellFluidsReport Data Properties, Section Fluid[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Fluid[]_| |_object_|_optional_|_Fluid_|_The drilling fluids that are represented on this report Fragment Description: Information regarding an individual fluid that is part of the Drilling Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Fluid[].Type<br> &rarr; [WellFluidType](../reference-data/WellFluidType.1.0.0.md)<br> &rarr; [FluidType](../reference-data/FluidType.1.0.2.md)| |string|optional|Type|Description for the type of fluid.|<code>^[\w\-\.]+:(reference-data\-\-WellFluidType&#124;reference-data\-\-FluidType):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellFluidType](../reference-data/WellFluidType.1.0.0.md) &rarr; [FluidType](../reference-data/FluidType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].BrandName| |string|optional|Brand Name|The name of the fluid as given by the supplier|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

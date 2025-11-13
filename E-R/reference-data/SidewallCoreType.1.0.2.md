@@ -124,6 +124,9 @@ DEPRECATED: Please use SampleType and SampleAcquisitionToolFamily as appropriate
 
 ## 4. Table of SidewallCoreType Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of SidewallCoreType Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -142,8 +145,8 @@ DEPRECATED: Please use SampleType and SampleAcquisitionToolFamily as appropriate
 
 # Reference Values for SidewallCoreType
 
-* Status: Unknown
-* Governance: FIXED
+* Status: Published by PPDM
+* Governance: FIXED, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.json).

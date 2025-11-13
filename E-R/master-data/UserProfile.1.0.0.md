@@ -180,6 +180,9 @@ A user profile for an individual using the OSDU data platform. This profile repr
 
 ## 4. Table of UserProfile Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of UserProfile Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -195,6 +198,14 @@ A user profile for an individual using the OSDU data platform. This profile repr
 |data.UserCompanyID<br> &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|User Company ID|Reference to the company the individual is associated with.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.UserWorkflowPersonaTypeIDs[]<br> &rarr; [WorkflowPersonaType](../reference-data/WorkflowPersonaType.1.0.1.md)| |string|optional|User Workflow Persona Type IDs|The business workflow roles in which an individual functions.|<code>^[\w\-\.]+:reference-data\-\-WorkflowPersonaType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WorkflowPersonaType](../reference-data/WorkflowPersonaType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remark| |string|optional|Remark|Additional information about the individual user.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of UserProfile Data Properties, Section UserDataGovernanceRoles[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.UserDataGovernanceRoles[]_| |_object_|_optional_|_DataGovernanceRole_|_A list of Data Governance roles held by this individual, with the ability to qualify and timebox those roles._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.UserDataGovernanceRoles[].DataGovernanceRoleIdentifier| |string|optional|Data Governance Role Identifier|Internal, unique identifier for the set of attributes describing and qualifying a specific data governance role.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.UserDataGovernanceRoles[].OrganisationID<br> &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|Organisation ID|Reference to the organisation to which this data governance role is associated. For example, a specific business unit.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

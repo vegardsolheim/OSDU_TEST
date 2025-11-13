@@ -237,6 +237,9 @@ This is used to store the result from a run of a Data Quality Metric Evaluation 
 
 ## 5. Table of DataQuality Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of DataQuality Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -245,6 +248,14 @@ This is used to store the result from a run of a Data Quality Metric Evaluation 
 |data.EvaluatedKind| |string|optional|Evaluated Kind|The EvaluatedRecordID's kind.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:([0-9]+)?(\.)?([0-9]+)?(\.)?([0-9]+)?$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:group-type--EntityType:2|
 |data.DataQualityRuleSetID<br> &rarr; [DataQualityRuleSet](../reference-data/DataQualityRuleSet.1.0.1.md)| |string|optional|Data Quality Rule Set ID|The DataQualityRuleSet aggregating other rule sets and/or individual DataQualityRule instances, individually weighted in the context of the DataQualityRuleSet.|<code>^[\w\-\.]+:reference-data\-\-DataQualityRuleSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataQualityRuleSet](../reference-data/DataQualityRuleSet.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StartDateTime| |string|optional|Start Date Time|The date-time at which the quality assessment started.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of DataQuality Data Properties, Section DataRules[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DataRules[]_| |_object_|_required_|_DataRule_|_The data rules part of this assessment. Fragment Description: The DataQualityRule and the DataQualityRule properties captured at the time of assessment._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DataRules[].DataQualityRuleID<br> &rarr; [DataQualityRule](../reference-data/DataQualityRule.1.1.0.md)| |string|required|Data Quality Rule ID|The reference to the individual DataQualityRule record ID. This is a mandatory property value.|<code>^[\w\-\.]+:reference-data\-\-DataQualityRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataQualityRule](../reference-data/DataQualityRule.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataRules[].DataRulePurposeTypeID<br> &rarr; [DataRulePurposeType](../reference-data/DataRulePurposeType.1.0.0.md)| |string|optional|Data Rule Purpose Type ID|The rule's purpose in the context of this DataQualityRule as captured during the assessment.|<code>^[\w\-\.]+:reference-data\-\-DataRulePurposeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataRulePurposeType](../reference-data/DataRulePurposeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -259,6 +270,14 @@ This is used to store the result from a run of a Data Quality Metric Evaluation 
 |data.DataRules[].AssessmentResults[].ExtensionProperties| |object|optional|Extension Properties|An extension point to add properties, which are not searchable.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MethodID<br> &rarr; [QualityAssessmentMethod](../reference-data/QualityAssessmentMethod.1.0.0.md)| |string|optional|Method ID|The reference to the assessment calculation method.|<code>^[\w\-\.]+:reference-data\-\-QualityAssessmentMethod:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityAssessmentMethod](../reference-data/QualityAssessmentMethod.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TotalScore| |number|optional|Total Score|The assessment score in % aggregated for all dimension types.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of DataQuality Data Properties, Section DimensionMetrics[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DimensionMetrics[]_| |_object_|_optional_|_DimensionMetric_|_The individual scores per dimension. Fragment Description: The assessment score per data rule dimension type and its weight._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DimensionMetrics[].DataRuleDimensionTypeID<br> &rarr; [DataRuleDimensionType](../reference-data/DataRuleDimensionType.1.0.0.md)| |string|required|Data Rule Dimension Type ID|The reference to the DataRuleDimensionType, to which score and weight are associated.|<code>^[\w\-\.]+:reference-data\-\-DataRuleDimensionType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataRuleDimensionType](../reference-data/DataRuleDimensionType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DimensionMetrics[].Score| |number|optional|Score|The assessment score in % aggregated for this dimension type.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

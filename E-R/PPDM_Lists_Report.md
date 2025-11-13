@@ -7,13 +7,13 @@ Total number of PPDM governed reference value lists: 63.
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
 * [AgreementType.1.0.1](reference-data/AgreementType.1.0.1.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._
-* [AmendReason.1.0.1](reference-data/AmendReason.1.0.1.md) &mdash; _The reason for amending a production value that was reported to a regulator or partner._
 * [ArtefactRole.1.0.1](reference-data/ArtefactRole.1.0.1.md) &mdash; _A representation of some or all of an original product adapted to a purpose._
 * [AzimuthReferenceType.1.0.0](reference-data/AzimuthReferenceType.1.0.0.md) &mdash; _The definition of north in a spatial reference survey. A reference table identifying valid north references used in surveying to define angular measurements_
 * [BasinType.1.0.0](reference-data/BasinType.1.0.0.md) &mdash; _A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust._
 * [BitType.1.0.2](reference-data/BitType.1.0.2.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey._
 * [CompressionMethodType.1.0.1](reference-data/CompressionMethodType.1.0.1.md) &mdash; _A scheme for packing data into a smaller digital space._
+* [ConventionalCoreType.1.0.2](reference-data/ConventionalCoreType.1.0.2.md) &mdash; _~~DEPRECATED: Please use SampleType, ConventionalCoreCatcherType, SampleAcquisitionToolFamily, and ConventionalCoreInnerSleeveMaterial, as appropriate. An interval of rock core extracted from the bottom of a wellbore.~~_
 * [CorePreservationType.1.0.1](reference-data/CorePreservationType.1.0.1.md) &mdash; _The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [DispositionType.1.0.1](reference-data/DispositionType.1.0.1.md) &mdash; _The result of a stage of movement, or use, of a product within the value stream of a well or facility._
@@ -51,6 +51,7 @@ Total number of PPDM governed reference value lists: 63.
 * [SeismicProcessingStageType.1.0.1](reference-data/SeismicProcessingStageType.1.0.1.md) &mdash; _A set of activities in a workflow for processing seismic data in preparation for interpretation._
 * [SeismicTraceDataDimensionalityType.1.0.1](reference-data/SeismicTraceDataDimensionalityType.1.0.1.md) &mdash; _The dimensionality of Seismic trace data sets, represent reflections of seismic waves from subsurface layers. They come in different values based on the data acquired and its representation._
 * [SeismicWaveType.1.0.1](reference-data/SeismicWaveType.1.0.1.md) &mdash; _The kind of elastic wave resulting from a seismic energy impulse._
+* [SidewallCoreType.1.0.2](reference-data/SidewallCoreType.1.0.2.md) &mdash; _~~DEPRECATED: Please use SampleType and SampleAcquisitionToolFamily as appropriate. A type of sidewall core based on the method of collection.~~_
 * [VelocityAnalysisMethod.1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.md) &mdash; _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._
 * [VelocityDirectionType.1.0.1](reference-data/VelocityDirectionType.1.0.1.md) &mdash; _The assumed direction of the stacking geometry in a velocity model._
 * [VelocityType.1.0.1](reference-data/VelocityType.1.0.1.md) &mdash; _A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data._
@@ -66,7 +67,6 @@ Total number of PPDM governed reference value lists: 63.
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md) &mdash; _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._
-* [WellTreatmentType.1.0.1](reference-data/WellTreatmentType.1.0.1.md) &mdash; _The activity to enhance the reservoir properties for fluid flow or to repair damage to the formation and/or the production string(s)._
 
 ---
 

@@ -231,6 +231,9 @@ A seismic acquisition project is a type of business project that deploys resourc
 
 ## 6. Table of SeismicAcquisitionSurvey Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of SeismicAcquisitionSurvey Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -253,6 +256,14 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.MaxOffsetDistance| |number|optional|Max Offset Distance|Horizontal distance between source and last receiver.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FoldCount| |integer|optional|Fold Count|The number of times a point in the subsurface is sampled.  It measures of the redundancy of common midpoint seismic data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |~~data.VesselNames[]~~| |~~string~~|~~optional~~|~~Vessel Names~~|~~DEPRECATED: use VesselNames in SourceConfigurations and ReceiverConfigurations. List of names of the seismic acquisition (source and streamer) vessels used (marine environment only).~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of SeismicAcquisitionSurvey Data Properties, Section SourceConfigurations[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SourceConfigurations[]_| |_object_|_optional_|_SeismicSourceConfiguration_|_The seismic source configurations used for this acquisition project. Fragment Description: Parameters characterizing the seismic source configuration._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SourceConfigurations[].VesselName| |string|optional|Vessel Name|Name of the source vessel (may be the same as the receiver).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].ShotpointSpacing| |number|optional|Shotpoint Spacing|Horizontal distance between shotpoint locations.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -265,6 +276,14 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.SourceConfigurations[].SourceArraySweepFreqMax| |number|optional|Source Array Sweep Frequency Maximum|Maximum frequency of the vibroseis source.|(No pattern)|(No format)|UOM:frequency|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArraySweepLength| |number|optional|Source Array Sweep Length|Length of the vibroseis source sweep.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].Remarks| |string|optional|Remarks|Text remarks regarding the Seismic source configuration.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.3. Table of SeismicAcquisitionSurvey Data Properties, Section ReceiverConfigurations[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ReceiverConfigurations[]_| |_object_|_optional_|_SeismicReceiverConfiguration_|_The seismic receiver configurations used for this acquisition project. Fragment Description: Parameters characterizing the seismic receiver configuration._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ReceiverConfigurations[].VesselName| |string|optional|Vessel Name|Name of the receiver vessel (may be the same as the source).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReceiverConfigurations[].CableCount| |integer|optional|Cable Count|Number of receiver arrays (lines).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

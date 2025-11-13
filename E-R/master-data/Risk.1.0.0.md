@@ -167,9 +167,20 @@ Possible risk potentially encountered during the run of a drilling program or a 
 
 ## 4. Table of Risk Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of Risk Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of Risk Data Properties, Section Preventions[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Preventions[]_| |_object_|_optional_|_Risk Response_|_A textual description of the steps to prevent this risk Fragment Description: Describe a set of action to prevent for a risk or to mitigate its consequences_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Preventions[].Name| |string|required|Name|Name of the response|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Preventions[].Description| |string|required|Description|General description of the response|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -199,6 +210,14 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |data.RiskCategoryID<br> &rarr; [RiskCategory](../reference-data/RiskCategory.1.0.1.md)| |string|optional|Risk Category ID|General category of the described risk such as "Reservoir", "Overburden", "Life of Well", "Drilling", "Completion" or "Opportunity"|<code>^[\w\-\.]+:reference-data\-\-RiskCategory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RiskCategory](../reference-data/RiskCategory.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RiskSubCategoryID<br> &rarr; [RiskSubCategory](../reference-data/RiskSubCategory.1.0.1.md)| |string|optional|Risk Sub Category ID|Detailed category of the described risk such as "BOP", "Casing", "Cementing", "Riserless"|<code>^[\w\-\.]+:reference-data\-\-RiskSubCategory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RiskSubCategory](../reference-data/RiskSubCategory.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RiskDisciplineID<br> &rarr; [RiskDiscipline](../reference-data/RiskDiscipline.1.0.1.md)| |string|optional|Risk Discipline ID|Describes the "discipline" that may be affected by the risk|<code>^[\w\-\.]+:reference-data\-\-RiskDiscipline:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RiskDiscipline](../reference-data/RiskDiscipline.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of Risk Data Properties, Section Mitigations[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Mitigations[]_| |_object_|_optional_|_Risk Response_|_Describes the measure or measures that may be applied to the risk to mitigate its consequences Fragment Description: Describe a set of action to prevent for a risk or to mitigate its consequences_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Mitigations[].Name| |string|required|Name|Name of the response|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Mitigations[].Description| |string|required|Description|General description of the response|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -219,6 +238,14 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |data.TerminationDateTime| |string|optional|Termination Date Time|Date and time that activities were completed.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TypeID<br> &rarr; [RiskType](../reference-data/RiskType.1.0.0.md)| |string|optional|Type|The type of risk.|<code>^[\w\-\.]+:reference-data\-\-RiskType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RiskType](../reference-data/RiskType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AffectedPersonnel<br> &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|Affected Personnel|Describes the entity that may be affected by the risk|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.4. Table of Risk Data Properties, Section RiskResponsibles[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.RiskResponsibles[]_|_[AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md)_|_object_|_optional_|_Abstract Contact_|_Describes the responsibles (person/role/entity) for managing the risk Fragment Description: An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RiskResponsibles[].EmailAddress|[AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md)|string|optional|Email Address|Contact email address. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|support@company.com|
 |data.RiskResponsibles[].PhoneNumber|[AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md)|string|optional|Phone Number|Contact phone number. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1-555-281-5555|

@@ -55,7 +55,7 @@ A meta data item, which allows the association of named properties or property v
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceUOM
+## 2. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceUOM and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -68,7 +68,7 @@ A meta data item, which allows the association of named properties or property v
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceCRS
+## 3. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceCRS and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -81,7 +81,7 @@ A meta data item, which allows the association of named properties or property v
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceDateTime
+## 4. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceDateTime and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,7 +93,7 @@ A meta data item, which allows the association of named properties or property v
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceAzimuthReference
+## 5. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceAzimuthReference and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

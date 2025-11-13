@@ -143,11 +143,22 @@ A standard report of all drilling, completion or well work events conducted on a
 
 ## 4. Table of OperationsReport Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of OperationsReport Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.StartDateTime| |string|required|Start Date Time|Date and time that the reporting period started. A report period is commonly 24 hours.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EndDateTime| |string|required|End Date Time|Date and time that the reporting period ended. A report period is commonly 24 hours.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of OperationsReport Data Properties, Section BitRecord[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.BitRecord[]_| |_object_|_optional_|_BitRecord_|_Information about a bit. Fragment Description: Information on the condition of the Drill Bit as recorded during an operations report_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.BitRecord[].NumBit| |string|required|Identifier|Bit number and rerun number e.g. "4.1" for the first rerun of bit 4.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].DiameterBit| |number|optional|Bit Diameter|Diameter of drilled hole.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -177,6 +188,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.BitRecord[].FinalConditionReason<br> &rarr; [BitReasonPulled](../reference-data/BitReasonPulled.1.0.0.md)| |string|optional|Final Condition Reason|Reason bit was pulled from IADC codes.|<code>^[\w\-\.]+:reference-data\-\-BitReasonPulled:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitReasonPulled](../reference-data/BitReasonPulled.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].DriveType| |string|optional|Drive Type|Bit drive type (Motor, rotary table etc).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].BitClass| |string|optional|Bit Class|N = new, U = used.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of OperationsReport Data Properties, Section DrillActivity[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |~~_data.DrillActivity[]_~~| |~~_object_~~|~~_optional_~~|~~_Drilling Activity_~~|~~_DEPRECATED: An Array of sequential operation activities descriptions performed during this reporting period. Potentially includes critical path and offline activities. Fragment Description: DEPRECATED: Use data.OperationsReport instead. Information regarding an individual activity that is part of the Drilling Report_~~|~~_(No pattern)_~~|~~_(No format)_~~|~~_(No frame of reference)_~~|~~_object (default)_~~|~~_(Not derived)_~~|~~_(No natural key)_~~|~~_(No example)_~~|
 |~~data.DrillActivity[].ActivityID~~| |~~string~~|~~optional~~|~~Activity ID~~|~~DEPRECATED: Use data.OperationsActivity.ActivityID instead. Identifier of the activity~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |~~data.DrillActivity[].StartDateTime~~| |~~string~~|~~optional~~|~~Start Date Time~~|~~DEPRECATED: Use data.OperationsActivity.StartDateTime instead. Date and time that activities started.~~|~~(No pattern)~~|~~date-time~~|~~DateTime~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
@@ -218,6 +237,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |~~data.DrillActivity[].AttachmentIDs[]<br> &rarr; [Document](../work-product-component/Document.2.0.0.md)~~| |~~string~~|~~optional~~|~~Attachment IDs~~|~~DEPRECATED: Use data.OperationsActivity.AttachmentIDs instead. Attachments associated with the activity~~|~~<code>^[\w\-\.]+:work-product-component\-\-Document:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Document](../work-product-component/Document.2.0.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |~~data.DrillActivity[].SectionDiameter~~| |~~number~~|~~optional~~|~~Section Diameter~~|~~DEPRECATED: Use data.OperationsActivity.SectionDiameter instead. The Diameter of the section in which the activity took place~~|~~(No pattern)~~|~~(No format)~~|~~UOM:length~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |~~data.DrillActivity[].ObjectReference~~| |~~string~~|~~optional~~|~~Object Reference~~|~~DEPRECATED: Use data.OperationsActivity.ObjectReference instead. link to an external object or document. For example Regulatory submission, Tour sheet.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.4. Table of OperationsReport Data Properties, Section OperationsActivity[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.OperationsActivity[]_| |_object_|_optional_|_Operations Activity_|_An array of sequential operation activities descriptions performed during this reporting period. Potentially includes critical path and offline activities. Fragment Description: Information regarding an individual activity that is part of the Operations Report_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.OperationsActivity[].ActivityID| |string|optional|Activity ID|Identifier of the activity.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].StartDateTime| |string|optional|Start Date Time|Date and time that activities started.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -261,14 +288,38 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.OperationsActivity[].ObjectReference| |string|optional|Object Reference|link to an external object or document. For example Regulatory submission, Tour sheet.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|optional|Wellbore ID|A Reference to the wellbore in which the activities take place.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|required|Wellbore ID|A link to the wellbore that was active at the end of this report period.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.5. Table of OperationsReport Data Properties, Section WellAlias
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.WellAlias_| |_object_|_optional_|_Well Alias_|_Local name defined for the Well_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellAlias.Identifier| |string|required|Identifier|Identifier property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellAlias.Description| |string|optional|Description|Description Property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellAlias.Authority| |string|required|Authority|Authority property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.6. Table of OperationsReport Data Properties, Section WellboreAlias[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.WellboreAlias[]_| |_object_|_optional_|_Object Alias_|_Local name defined for the wellbore Fragment Description: Definition of an alias_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreAlias[].Identifier| |string|required|Identifier|Identifier property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreAlias[].Description| |string|optional|Description|Description Property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreAlias[].Authority| |string|required|Authority|Authority property|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.7. Table of OperationsReport Data Properties, Section StatusInfo[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.StatusInfo[]_| |_object_|_optional_|_DrillingReportStatusInfo_|_Information regarding the status of the wellbore during this reporting period Fragment Description: Status information related to an Operations Report_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.StatusInfo[].StatusDateTime| |string|required|Status Date Time|The date and time for which the well status is reported.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StatusInfo[].ReportEndMD| |number|optional|Report End MD|Wellbore measured depth at the end of the report period.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -329,12 +380,28 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.StatusInfo[].CostDayMud| |number|optional|Daily Mud Cost|The cost per day of the mud used|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FluidsIDs[]<br> &rarr; [FluidsReport](FluidsReport.1.2.0.md)| |string|optional|Fluid IDs|References to the Fluids Reports generated during this reporting period.|<code>^[\w\-\.]+:master-data\-\-FluidsReport:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FluidsReport](FluidsReport.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PorePressure[]<br> &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.2.0.md)| |string|optional|Pore Pressure|A reference to the PPFG information for this reporting period|<code>^[\w\-\.]+:work-product-component\-\-PPFGDataset:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.8. Table of OperationsReport Data Properties, Section TimedComments[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.TimedComments[]_| |_object_|_optional_|_Timed Comment_|_A series of time stamped comments which comprise part of this operations report. Fragment Description: Information about a series of drilling activities._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.TimedComments[].Comment| |string|optional|Comment|A comment that has been recorded at a particular time|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TimedComments[].CommentTime| |string|optional|Comment Time|The time that the comment was made|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |~~data.CustomerId<br> &rarr; [Organisation](Organisation.1.2.0.md)~~| |~~string~~|~~optional~~|~~Customer ID~~|~~DEPRECATED: Reference to the Organisation that represents the Customer. With 1.1.0 or higher, please obtain the Organisation's data.Name and set it as data.Customer value in the Well Activity record (via data.WellActivityID).~~|~~<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |~~data.StewardingCompanyID<br> &rarr; [Organisation](Organisation.1.2.0.md)~~| |~~string~~|~~optional~~|~~Stewarding Company ID~~|~~DEPRECATED: Reference to the Organisation that represents the StewardingCompany. With 1.1.0 or higher, please obtain the Organisation's data.Name and set it as data.StewardingCompany value in the Well Activity record.~~|~~<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |~~data.StewardingCompanyTeamID<br> &rarr; [Organisation](Organisation.1.2.0.md)~~| |~~string~~|~~optional~~|~~Stewarding Company Team ID~~|~~DEPRECATED: Reference to the Organisation that represents the StewardingCompanyTeam. With 1.1.0 or higher, please obtain the Organisation's data.Name and set it as data.StewardingCompanyTeam value in the Well Activity record.~~|~~<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.9. Table of OperationsReport Data Properties, Section Weather[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Weather[]_| |_object_|_optional_|_Weather_|_Meteorological readings for the defined time period on an operations report_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Weather[].Agency| |string|optional|Agency|Name of company that supplied the weather data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Weather[].PrecipitationAmount| |number|optional|Precipitation Amount|Amount of precipitation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -360,6 +427,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.Weather[].WeatherType<br> &rarr; [WeatherType](../reference-data/WeatherType.1.0.0.md)| |string|optional|Weather Type|Type of weather.|<code>^[\w\-\.]+:reference-data\-\-WeatherType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WeatherType](../reference-data/WeatherType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Weather[].WindSpeed| |number|optional|Wind Speed|Wind speed.|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Weather[].Visibility| |number|optional|Horizontal Visibility|Horizontal visibility.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.10. Table of OperationsReport Data Properties, Section Personnel[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Personnel[]_| |_object_|_optional_|_Personnel_|_Snapshot of operations personnel broken down by each company on the rig at the time of the report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Personnel[].OrganizationID<br> &rarr; [Organisation](Organisation.1.2.0.md)| |string|required|Organization ID|A Reference to the organization for which have their headcount measured during this report|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Personnel[].HeadCount| |number|required|Head Count|Number of persons on board or on location for the selected company/organization. HeadCount should be reported as a non-negative integer.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|3|
@@ -367,6 +442,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.Personnel[].OrganizationRole<br> &rarr; [PersonnelOrganisationRole](../reference-data/PersonnelOrganisationRole.1.0.0.md)| |string|optional|Organization Role|Role the organization is playing for the service being provided|<code>^[\w\-\.]+:reference-data\-\-PersonnelOrganisationRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersonnelOrganisationRole](../reference-data/PersonnelOrganisationRole.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--PersonnelOrganisationRole:rig_contractor:|
 |data.Personnel[].ServiceType<br> &rarr; [PersonnelServiceType](../reference-data/PersonnelServiceType.1.0.0.md)| |string|optional|Service Type|Service provided by the company.|<code>^[\w\-\.]+:reference-data\-\-PersonnelServiceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersonnelServiceType](../reference-data/PersonnelServiceType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--PersonnelServiceType:cementing:|
 |data.Personnel[].Comments| |string|optional|Comments|Comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.11. Table of OperationsReport Data Properties, Section PumpOp[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.PumpOp[]_| |_object_|_optional_|_Pump Operations_|_Information related to pump operations on a drilling/operations report_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.PumpOp[].DateTime| |string|required|Date Time|Date and time when the pump operation occurred|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PumpOp[].LinerInnerDiameter| |number|optional|Liner Inner Diameter|Liner inside diameter.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -381,6 +464,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.PumpOp[].Comments| |string|optional|Comments|Comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PumpOp[].PumpDisplacement| |number|optional|Pump Displacement|how much fluid is moved by the pump in one cycle|(No pattern)|(No format)|UOM:volume per rotation|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PumpOp[].PumpModelName| |string|optional|Pump Model Name|The model name for the pump|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.12. Table of OperationsReport Data Properties, Section MudVolume[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.MudVolume[]_| |_object_|_optional_|_MudVolume_|_Information related to mud volumes for drilling/operations report_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MudVolume[].MudVolumeStart| |number|optional|Mud Volume Start|Volume of mud at start of report interval (including pits and hole).|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudVolume[].MudVolumeEnd| |number|optional|Mud Volume End|Volume of mud at the end of the report interval (including pits and hole).|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -401,6 +492,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.MudVolume[].TotalMudVolume| |number|optional|Total Mud Volume|Actual total mud volume that was measured|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudVolume[].ExpectedMudVolume| |number|optional|Expected Mud Volume|Total mud volume that was expected|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudVolume[].Comments| |string|optional|Comments|Comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.13. Table of OperationsReport Data Properties, Section Inventory[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Inventory[]_| |_object_|_optional_|_Inventory_|_Quantity of items inventoried during drilling and/or operations_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |~~data.Inventory[].CostItem~~| |~~string~~|~~optional~~|~~Item Cost~~|~~DEPRECATED: Cost for the product for the report interval.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.Inventory[].CostOfItem| |number|optional|Item Cost|Cost for the product for the report interval.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -417,6 +516,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.Inventory[].TotalQuantityUsed| |number|optional|Total Quantity Used|Quantity used for the report interval.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Inventory[].Comments| |string|optional|Comments|Comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Inventory[].ItemDescription| |string|optional|Item Description|Description of the inventory item|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.14. Table of OperationsReport Data Properties, Section Cost[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Cost[]_| |_object_|_optional_|_Cost_|_Cost information captured for a defined time period during operations and/or drilling_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Cost[].Comments| |string|optional|Comments|Comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Cost[].TotalCostAmount| |number|required|Total Cost Amount|Total cost for the item for this period|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -445,6 +552,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.Cost[].ActivityPhaseID<br> &rarr; [WellActivityPhaseType](../reference-data/WellActivityPhaseType.1.0.0.md)| |string|optional|Activity Phase|Activity code classification describing higher level steps in the Well Activity|<code>^[\w\-\.]+:reference-data\-\-WellActivityPhaseType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellActivityPhaseType](../reference-data/WellActivityPhaseType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WellActivityPhaseType:LCOMP:|
 |data.Cost[].InUse| |boolean|optional|In Use Flag|Used to indicate if Equipment or Service in scope for the Cost Item is being used. Can drive different Standby/In Use Rental Rates where applicable.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Cost[].ProductType<br> &rarr; [WellSiteProductType](../reference-data/WellSiteProductType.1.0.0.md)| |string|optional|Product Type|High Level cost category qualifier|<code>^[\w\-\.]+:reference-data\-\-WellSiteProductType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellSiteProductType](../reference-data/WellSiteProductType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WellSiteProductType:cement:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.15. Table of OperationsReport Data Properties, Section HSE[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.HSE[]_| |_object_|_optional_|_Health Safety Environment_|_Health Safety or Environment events that occurred since the last drilling/operation report. Captures data related to HSE events (e.g., tests, inspections, meetings, and drills), test values (e.g., pressure tested to), and/or incidents (e.g., discharges, non-compliance notices received, etc.)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.HSE[].Comments| |string|optional|Comments|Comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HSE[].DaysIncidentFree| |integer|optional|Days Incident Free|Incident free duration (commonly in days).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -474,6 +589,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.HSE[].VolumeCuttingDischarged| |number|optional|Volume Cuttings Discharge|Volume of cuttings discharged.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HSE[].VolumeOilCuttingDischarge| |number|optional|Oil Cuttings Discharge|Oil on cuttings daily discharge.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HSE[].VolumeWasteDischarged| |number|optional|Volume Waste Discharged|Volume of sanitary waste discharged.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.16. Table of OperationsReport Data Properties, Section Incident[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Incident[]_| |_object_|_optional_|_Incident_|_Description of incidents that have occurred during the last drilling/operations report_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Incident[].Comments| |string|optional|Comments|Comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Incident[].DateTime| |string|required|Date Time|Date and time that incident occurred|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -489,6 +612,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.Incident[].RemedialActionDescription| |string|optional|Remedial Action Description|Remedial action description.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Incident[].IncidentReporterName| |string|optional|Incident Reporter Name|Name of the person who prepared the incident report.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Incident[].OrganisationID<br> &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|Organisation ID|A reference to the organisation for which is the company primarily involved in managing the incident.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.17. Table of OperationsReport Data Properties, Section MudLosses[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.MudLosses[]_| |_object_|_optional_|_Mud Losses_|_Mud that has been lost during drilling / operations_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MudLosses[].Comments| |string|optional|Comments|Comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudLosses[].DateTime| |string|required|Date Time|Date and time that the mud loss occurred|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -509,6 +640,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.MudLosses[].MudLostVolumeTrippingSurface| |number|optional|Mud Lost Volume Tripping Surface|Volume of mud lost while tripping (at surface).|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudLosses[].TotalMudLostVolumeDownhole| |number|optional|Total Mud Lost Volume Downhole|Total volume of mud lost downhole.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudLosses[].TotalMudLostVolumeSurface| |number|optional|Total Mud Lost Volume Surface|Total volume of mud lost at surface.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.18. Table of OperationsReport Data Properties, Section JobContact[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.JobContact[]_|_[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)_|_object_|_optional_|_Abstract Contact_|_Operator personnel contact information on an operations report Fragment Description: An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.JobContact[].EmailAddress|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Email Address|Contact email address. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|support@company.com|
 |data.JobContact[].PhoneNumber|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Phone Number|Contact phone number. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1-555-281-5555|
@@ -518,6 +657,14 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.JobContact[].Comment|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Comment|Additional information about the contact|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.JobContact[].OrganisationID<br> &rarr; [Organisation](Organisation.1.2.0.md)|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Organisation ID|Reference to the company the contact is associated with.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.JobContact[].Name|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Name|Name of the individual contact. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.19. Table of OperationsReport Data Properties, Section GasReading[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.GasReading[]_| |_object_|_optional_|_GasReading_|_General information about a gas reading taken during the drill report period_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.GasReading[].DateTime| |string|required|Datetime|Date and time of the gas reading.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GasReading[].TotalGasMax| |number|optional|Total Gas Max|The highest gas reading.|(No pattern)|(No format)|UOM:volume per volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
