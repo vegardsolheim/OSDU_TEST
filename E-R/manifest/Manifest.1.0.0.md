@@ -86,7 +86,7 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of Load Manifest Schema Data Properties, Section AbstractReferenceType
+## 2. Table of Load Manifest Schema Data Properties, Section AbstractReferenceType and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -131,7 +131,7 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of Load Manifest Schema Data Properties, Section Abstract Master
+## 3. Table of Load Manifest Schema Data Properties, Section Abstract Master and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -230,7 +230,7 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of Load Manifest Schema Data Properties, Section AbstractWorkProductComponent
+## 5. Table of Load Manifest Schema Data Properties, Section AbstractWorkProductComponent and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -342,7 +342,7 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 7. Table of Load Manifest Schema Data Properties, Section AbstractWorkProductComponent
+## 7. Table of Load Manifest Schema Data Properties, Section AbstractWorkProductComponent and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

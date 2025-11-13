@@ -207,7 +207,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 14. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON MultiPolygon
+## 14. Table of AbstractAnyCrsFeatureCollection Data Properties, Section AnyCrsGeoJSON MultiPolygon and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

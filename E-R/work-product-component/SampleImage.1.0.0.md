@@ -220,6 +220,9 @@ An image captured of rock or fluid samples or specimens, such as core, sidewall 
 
 ## 5. Table of SampleImage Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of SampleImage Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -228,6 +231,14 @@ An image captured of rock or fluid samples or specimens, such as core, sidewall 
 |data.ImageTypeID<br> &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)| |string|optional|Image Type ID|The type of image. Examples include Photograph, Computed Tomography, Thin Section, etc.|<code>^[\w\-\.]+:reference-data\-\-RockImageType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopDepthMeasuredDepth| |number|optional|Top Depth Measured Depth|If the top depth is the same as the SampleID record top depth this is an optional property.  The measured top depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
 |data.BaseDepthMeasuredDepth| |number|optional|Base Depth Measured Depth|If the base depth is the same as the SampleID record base depth this is an optional property.  The measured base depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of SampleImage Data Properties, Section VerticalMeasurement and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.VerticalMeasurement_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_The data structure defining the zero depth point for the measured depths as well as the VerticalMeasurementSource (driller's depth or logger's depth), so that it becomes clear whether or not a depth correction is required and if so, in which direction the correction has to be performed (driller's depth to logger's depth or vice versa). Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalMeasurement.EffectiveDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalMeasurement|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

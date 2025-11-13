@@ -246,6 +246,9 @@ The origin of a set of wellbores.
 
 ## 5. Table of Well Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of Well Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -255,7 +258,7 @@ The origin of a set of wellbores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of Well Data Properties, Section Vertical Measurement ID
+### 5.2. Table of Well Data Properties, Section VerticalMeasurements[] and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -278,6 +281,14 @@ The origin of a set of wellbores.
 |data.InterestTypeID<br> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)| |string|optional|Interest Type Id|Business Interest [Well Interest Type] describes whether a company currently considers a well or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest.|<code>^[\w\-\.]+:reference-data\-\-WellInterestType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BusinessIntentionID<br> &rarr; [WellBusinessIntention](../reference-data/WellBusinessIntention.1.0.0.md)| |string|optional|Business Intention ID|Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s).|<code>^[\w\-\.]+:reference-data\-\-WellBusinessIntention:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellBusinessIntention](../reference-data/WellBusinessIntention.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RoleID<br> &rarr; [WellRole](../reference-data/WellRole.1.0.0.md)| |string|optional|Role ID|Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well's components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.|<code>^[\w\-\.]+:reference-data\-\-WellRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellRole](../reference-data/WellRole.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of Well Data Properties, Section HistoricalInterests[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.HistoricalInterests[]_| |_object_|_optional_|_HistoricalInterest_|_The list of past and present interests associated with the time period they were/are valid Fragment Description: A 'well interest' at some time period as defined by effective and termination date._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.HistoricalInterests[].InterestTypeID<br> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)| |string|optional|Interest Type ID|Business Interest [Well Interest Type] describes whether a company currently considers a well or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest.|<code>^[\w\-\.]+:reference-data\-\-WellInterestType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HistoricalInterests[].EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the well interest type becomes effective.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -289,6 +300,14 @@ The origin of a set of wellbores.
 |data.ConditionID<br> &rarr; [WellCondition](../reference-data/WellCondition.1.0.0.md)| |string|optional|ConditionID|Condition [Well Condition] is the operational state of a well component relative to the Role [Well Role].|<code>^[\w\-\.]+:reference-data\-\-WellCondition:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellCondition](../reference-data/WellCondition.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OutcomeID<br> &rarr; [WellBusinessIntentionOutcome](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)| |string|optional|OutcomeID|Outcome [Well Drilling Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention].|<code>^[\w\-\.]+:reference-data\-\-WellBusinessIntentionOutcome:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellBusinessIntentionOutcome](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StatusSummaryID<br> &rarr; [WellStatusSummary](../reference-data/WellStatusSummary.1.0.0.md)| |string|optional|StatusSummaryID|Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition.|<code>^[\w\-\.]+:reference-data\-\-WellStatusSummary:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellStatusSummary](../reference-data/WellStatusSummary.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.4. Table of Well Data Properties, Section LocationUncertainty and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.LocationUncertainty_|_[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)_|_object_|_optional_|_AbstractLocationUncertainty_|_Uncertainty for well location Fragment Description: A simple uncertainty quantification for a point location._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.LocationUncertainty.Radius3D|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|Radius3D|Position uncertainty refers to the radius around a given location that is likely to contain the true value of the measurement with a specified confidence level. The position is defined in three-dimensional space with x, y, and z coordinates. For instance, if the location uncertainty radius is 1.5 meters and the confidence level is 1 sigma (approximately 61% using Rayleigh distribution), it means that the actual location is expected to be within a sphere of 1.5 meters radius from the reported position 61% of the time.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5|
 |data.LocationUncertainty.ConfidenceLevel|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|ConfidenceLevel|The confidence level, expressed as sigma and using Rayleigh distribution, indicates the degree of certainty that the predicted three-dimensional location is accurate. For example, if the location uncertainty radius is 1.5 meters and the confidence level is 1 sigma, it means that the actual position is expected to fall within a sphere with a radius of 1.5 meters from the reported position 61% of the time. The radius represents the extent of this sphere, defined by the location uncertainty. For a three-dimensional position given in x, y, and z coordinates, the rule of thumb for sigma levels is as follows when using Rayleigh distribution: 1 sigma corresponds to a 61% confidence level, 2 sigma corresponds to a 99% confidence level and 3 sigma corresponds to nearly a 100% confidence level. In comparison, for a one-dimensional case assuming Gaussian distribution, these sigma levels represent: 1 sigma corresponds to a 68% confidence level, 2 sigma corresponds to a 95% confidence level and 3 sigma corresponds to a 99.7% confidence level.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
@@ -298,7 +317,7 @@ The origin of a set of wellbores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 7. Table of Well Data Properties, Section ExtensionProperties
+## 6. Table of Well Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

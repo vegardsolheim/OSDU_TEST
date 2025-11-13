@@ -183,6 +183,9 @@ Information on the sample container used in storing the sample.
 
 ## 4. Table of SampleContainer Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of SampleContainer Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -194,9 +197,25 @@ Information on the sample container used in storing the sample.
 |data.Capacity| |number|required|Capacity|Volume of the sample container.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|200|
 |data.OwnerID<br> &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|Owner ID|The OSDU Record ID for the organization obtained from a reference list.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Organisation:7dd54874-46de-5ec1-a358-5a0d8abf5242:|
 |data.MaterialConstruction| |string|optional|Material Construction|Material used in constructing the sample container.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Stainless Steel, Aluminium Alloy, Glass.|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of SampleContainer Data Properties, Section OperatingConditionRating
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.OperatingConditionRating_|_[AbstractPTCondition.1.0.0](../abstract/AbstractPTCondition.1.0.0.md)_|_object_|_required_|_AbstractPTCondition_|_This provides the recommended operating conditions (Pressure and Temperature) rating for the sample container. Fragment Description: The pair of absolute pressure and temperature values describing the condition for a particular volume measurement or estimation. The unit of measure context is defined via the meta[] block in the record. Search responses will return pressure in Pa (Pascal) and temperature in K (Kelvin)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.OperatingConditionRating.Pressure|[AbstractPTCondition.1.0.0](../abstract/AbstractPTCondition.1.0.0.md)|number|required|Pressure|The recorded absolute pressure condition. The unit of measure context is defined via meta[] in the Storage record while the Search responses return the value in base SI unit Pa (Pascal).|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|1 bar|
 |data.OperatingConditionRating.Temperature|[AbstractPTCondition.1.0.0](../abstract/AbstractPTCondition.1.0.0.md)|number|required|Temperature|The recorded temperature condition. The unit of measure context is defined via meta[] in the Storage record while the Search responses return the value in base SI unit K (Kelvin).|(No pattern)|(No format)|UOM:thermodynamic temperature|(No indexing hint)|(Not derived)|(No natural key)|15 degC|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of SampleContainer Data Properties, Section ContainerCertifications[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ContainerCertifications[]_| |_object_|_optional_|_Container Certification_|_List of certifications performed on the sample container over time. Fragment Description: This provides information pertaining to the certification process conducted on a fluid sample container object._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_[{"InspectionDate": "2020-02-13T09:13:15.55Z", "NextInspectionDate": "2021-02-13T09:13:15.55Z", "ValidityPeriod": 24, "TransportCertificateDocumentID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0:", "IsTransportable": true}, {"InspectionDate": "2021-02-13T09:13:15.55Z", "NextInspectionDate": "2022-02-13T09:13:15.55Z", "ValidityPeriod": 24, "TransportCertificateDocumentID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0:", "IsTransportable": true}]_|
 |data.ContainerCertifications[].InspectionDate| |string|optional|Inspection Date|This is the date of the last inspection performed on the sample container. Reference:  InspectionDate=PRODML:2.1:FluidSampleContainer.Model.LastInspectionDate|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ContainerCertifications[].NextInspectionDate| |string|optional|Next Inspection Date|This is the proposed date for the next inspection to be performed on the sample container.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -207,6 +226,14 @@ Information on the sample container used in storing the sample.
 |data.SampleContainerServiceTypeIDs[]<br> &rarr; [SampleContainerServiceType](../reference-data/SampleContainerServiceType.1.0.0.md)| |string|required|Sample Container Service Type IDs|The list of substances, certified by the manufacturer, that the sample container can hold.|<code>^[\w\-\.]+:reference-data\-\-SampleContainerServiceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleContainerServiceType](../reference-data/SampleContainerServiceType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StartDate| |string|optional|Start Date|The date the sample container was commisioned and put in service.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2023-01-01T12:00:00Z|
 |data.ExpirationDate| |string|optional|Expiration Date|The date the sample container reached end of life and should be taken out of commission.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.4. Table of SampleContainer Data Properties, Section Remarks
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Remarks_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_Remarks or comments about this sample container. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks.RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Remarks.Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

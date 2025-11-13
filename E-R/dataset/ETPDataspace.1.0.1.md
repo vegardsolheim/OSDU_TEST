@@ -114,9 +114,20 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
 
 ## 4. Table of ETPDataspace Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of ETPDataspace Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of ETPDataspace Data Properties, Section DatasetProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DatasetProperties_| |_object_|_required_|_DatasetProperties_|_The dataset specific properties for ETPDataspace._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DatasetProperties.ServerURL| |string|optional|ServerURL|The location of the ETP server over the web containing the Dataspace. Optional, only if the ETP server is located outside of an OSDU instance|(No pattern)|uri|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|http://etp_server.mylocation.com|
 |data.DatasetProperties.Path| |string|optional|Path|The unique location associated with the Dataspace, which is used to construct the Dataspace's URI. Optional|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|/folder-name/project-name|

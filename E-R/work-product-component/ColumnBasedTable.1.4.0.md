@@ -221,11 +221,22 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 
 ## 5. Table of ColumnBasedTable Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of ColumnBasedTable Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MasterDataID| |string|optional|Master Data ID|The master-data record, e.g., project or survey, which provides further context to the tabular data.|<code>^[\w\-\.]+:master-data\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WorkProductComponentID| |string|optional|Work Product Component ID|The work-product-component record, e.g., activity, which provides further context to the tabular data.|<code>^[\w\-\.]+:work-product-component\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of ColumnBasedTable Data Properties, Section KeyColumns[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.KeyColumns[]_|_[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)_|_object_|_optional_|_AbstractReferencePropertyType_|_A column whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType. Fragment Description: The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.KeyColumns[].ValueType|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)|string|optional|Value Type|The type of value to expect for this reference property, either "number" (floating point number), "integer",  "string", or "boolean".|<code>^string$&#124;^number$&#124;^integer$&#124;^boolean$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|string|
 |data.KeyColumns[].ValueCount|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)|integer|optional|Value Count|The number of values in a tuple, e.g. For coordinates. The default is 1.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
@@ -239,6 +250,14 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 |data.KeyColumns[].FacetIDs[].FacetTypeID<br> &rarr; [FacetType](../reference-data/FacetType.1.0.0.md)|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md) [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md)|string|required|Facet Type ID|FacetType: An 'enumeration' of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics).|<code>^[\w\-\.]+:reference-data\-\-FacetType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacetType](../reference-data/FacetType.1.0.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.KeyColumns[].FacetIDs[].FacetRoleID<br> &rarr; [FacetRole](../reference-data/FacetRole.1.1.0.md)|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md) [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md)|string|required|Facet Role ID|Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types.|<code>^[\w\-\.]+:reference-data\-\-FacetRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacetRole](../reference-data/FacetRole.1.1.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.KeyColumns[].ColumnName|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)|string|optional|Column Name|When describing a table column, e.g., in an associated dataset, this optional property allows the association of the record column definition(s) to dataset table column(s).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Dip|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of ColumnBasedTable Data Properties, Section Columns[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Columns[]_|_[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)_|_object_|_optional_|_AbstractReferencePropertyType_|_A common column storing values of a particular property kind. Do not use this attribute if you want to follow a given ColumnBasedTableType. Fragment Description: The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Columns[].ValueType|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)|string|optional|Value Type|The type of value to expect for this reference property, either "number" (floating point number), "integer",  "string", or "boolean".|<code>^string$&#124;^number$&#124;^integer$&#124;^boolean$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|string|
 |data.Columns[].ValueCount|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)|integer|optional|Value Count|The number of values in a tuple, e.g. For coordinates. The default is 1.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
@@ -253,6 +272,14 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 |data.Columns[].FacetIDs[].FacetRoleID<br> &rarr; [FacetRole](../reference-data/FacetRole.1.1.0.md)|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md) [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md)|string|required|Facet Role ID|Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types.|<code>^[\w\-\.]+:reference-data\-\-FacetRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacetRole](../reference-data/FacetRole.1.1.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Columns[].ColumnName|[AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)|string|optional|Column Name|When describing a table column, e.g., in an associated dataset, this optional property allows the association of the record column definition(s) to dataset table column(s).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Dip|
 |data.ColumnSize| |integer|optional|Size of columns|The count of elements in each column, i.e. the number of rows in the ColumnBasedTable. All columns must have the same size, including placeholder values for the undefined cells identified by data.ColumnValues[].UndefinedValueRows[].|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.4. Table of ColumnBasedTable Data Properties, Section ColumnValues[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ColumnValues[]_| |_object_|_optional_|_Column values_|_First column values are related to first key column, second column values are related to the second key column, etc… Column values at index KeyColumns count are related to first (non key) column, Column values at index KeyColumns count + 1 are related to second (non key) column, etc... Fragment Description: Value of the column. Generally only one of the attribute should be instantiated._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ColumnValues[].BooleanColumn[]| |boolean|optional|Boolean Column|A column of only boolean values|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[true, false, true, true, false]|
 |data.ColumnValues[].IntegerColumn[]| |integer|optional|Integer Column|A column of only integer values|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[0, 1, 2, 3, 4]|

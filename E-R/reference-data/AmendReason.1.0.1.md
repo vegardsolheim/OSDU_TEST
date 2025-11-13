@@ -122,6 +122,9 @@ The reason for amending a production value that was reported to a regulator or p
 
 ## 4. Table of AmendReason Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of AmendReason Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -140,8 +143,8 @@ The reason for amending a production value that was reported to a regulator or p
 
 # Reference Values for AmendReason
 
-* Status: Published by PPDM
-* Governance: OPEN, governed by PPDM
+* Status: Unknown
+* Governance: OPEN
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Production Amendment Reason**", PPDM Table Name "**R_PDEN_AMEND_REASON**"
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AmendReason](../../ReferenceValues/Manifests/reference-data/OPEN/AmendReason.1.json).

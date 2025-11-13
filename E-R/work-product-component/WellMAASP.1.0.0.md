@@ -221,6 +221,9 @@ Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Ann
 
 ## 5. Table of WellMAASP Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of WellMAASP Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -230,6 +233,14 @@ Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Ann
 |data.MAASPB| |number|optional|MAASP B|2nd inner-most maximum allowable surface pressure.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|86 psi|
 |data.MAASPC| |number|optional|MAASP C|3rd inner-most annulus maximum allowable surface pressure.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|81 psi|
 |data.MAASPD| |number|optional|MAASP D|4th inner-most annulus maximum allowable surface pressure.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|25 psi|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of WellMAASP Data Properties, Section Remarks[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_Remarks Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

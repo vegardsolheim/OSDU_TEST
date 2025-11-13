@@ -224,6 +224,9 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 
 ## 5. Table of WellPressureTestRawMeasurement Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of WellPressureTestRawMeasurement Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -232,6 +235,14 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 |data.AcquisitionStringToolFace| |number|optional|Acquisition String ToolFace|Angle of rotation of the Acquisition String while running this test|(No pattern)|(No format)|CRS|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PressureTestStartDate| |string|optional|Pressure Test Start Date|The date (and time) at which the test started|(No pattern)|(No format)|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ClosedInDate| |string|optional|Closed In Date|Date that the production string has been closed in prior to the pressure test.|(No pattern)|(No format)|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of WellPressureTestRawMeasurement Data Properties, Section Measurements[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Measurements[]_| |_object_|_optional_|_Measurement_|_Array of comprehensive description of the well test raw measurement (one entry per gauge's depth) Fragment Description: Unitary Measurement Serie Description_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Measurements[].WellPressureTestAcquisitionStationIdentifier| |integer|optional|Well Pressure Test Acquisition Station Identifier|Identifier of the Station within the acquisition job captured in the unitary serie|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Measurements[].PressurePointMeasuredDepth| |number|optional|Pressure Point Measured Depth|Measured Depth of the station for Stationary Tests - mutually exclusive with (PressureTestTop/bottom measuredDepth|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -260,6 +271,14 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 |data.Measurements[].DepthReference.VerticalReferenceEntityID<br> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)<br> &rarr; [Well](../master-data/Well.1.4.0.md)<br> &rarr; [Rig](../master-data/Rig.1.2.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Reference Entity Id|This relationship identifies the entity (aka record) in which the VerticalReferenceID is found; It could be a different OSDU entity or a self-reference. For example, a Wellbore VerticalMeasurement may reference a member of a VerticalMeasurements[] array in its parent Well record. Alternatively, VerticalReferenceEntityID may be populated with the ID of its own Wellbore record to make explicit that VerticalReferenceID is intended to be found in this record, not another.|<code>^[\w\-\.]+:(master-data\-\-Wellbore&#124;master-data\-\-Well&#124;master-data\-\-Rig):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md) &rarr; [Well](../master-data/Well.1.4.0.md) &rarr; [Rig](../master-data/Rig.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Measurements[].DepthReference.VerticalMeasurementDescription|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Description|Text which describes a vertical measurement in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Measurements[].TestReliabilityID<br> &rarr; [WellPressureTestValidityStatus](../reference-data/WellPressureTestValidityStatus.1.0.0.md)| |string|optional|Test Reliability ID|Identifier of the reference data record indicating the reliability of the tests. This encapsulates the common "TestSuccess" notion - but allows for more flexibility|<code>^[\w\-\.]+:reference-data\-\-WellPressureTestValidityStatus:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPressureTestValidityStatus](../reference-data/WellPressureTestValidityStatus.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of WellPressureTestRawMeasurement Data Properties, Section Curves[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Curves[]_| |_object_|_optional_|_Curve_|_Array of unitary Curve (Pressure against Time) description Fragment Description: Describing the characteristics of the "Pressure against Time" recorded curves._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Curves[].CurveID| |string|optional|Curve ID|The ID of the Well Log Curve|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Curves[].NullValue| |boolean|optional|Null Value|Indicates that there is no measurement within the curve|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

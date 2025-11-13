@@ -231,9 +231,20 @@ A portion of a reservoir rock which is differentiated laterally from other porti
 
 ## 6. Table of ReservoirCompartmentInterpretation Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of ReservoirCompartmentInterpretation Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of ReservoirCompartmentInterpretation Data Properties, Section ReservoirCompartmentUnits[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ReservoirCompartmentUnits[]_| |_object_|_optional_|_ReservoirCompartmentUnit_|_A collection of subdivisions of a reservoir compartment generally corresponding to one geologic unit. Fragment Description: A subdivision of a reservoir compartment generally corresponding to one geologic unit._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ReservoirCompartmentUnits[].GeologicUnitID<br> &rarr; [GeobodyInterpretation](GeobodyInterpretation.1.3.0.md)<br> &rarr; [StratigraphicUnitInterpretation](StratigraphicUnitInterpretation.1.3.0.md)| |string|optional|GeologicUnit Identifier|The stratigraphic or the geobody associated to this Reservoir compartment unit.|<code>^[\w\-\.]+:(work-product-component\-\-GeobodyInterpretation&#124;work-product-component\-\-StratigraphicUnitInterpretation):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeobodyInterpretation](GeobodyInterpretation.1.3.0.md) &rarr; [StratigraphicUnitInterpretation](StratigraphicUnitInterpretation.1.3.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--StratigraphicUnitInterpretation:6a11bad8-2db0-4cfd-9828-049c0899ba79:|
 |data.ReservoirCompartmentUnits[].RockFluidUnitIDs[]<br> &rarr; [RockFluidUnitInterpretation](RockFluidUnitInterpretation.1.3.0.md)| |string|optional|Rock Fluid Unit Identifiers|The rock fluid unit which are associated to this Reservoir compartment unit.|<code>^[\w\-\.]+:work-product-component\-\-RockFluidUnitInterpretation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockFluidUnitInterpretation](RockFluidUnitInterpretation.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:work-product-component--RockFluidUnitInterpretation:2c4d5363-89df-4541-b513-59bac0cdddc4:", "namespace:work-product-component--RockFluidUnitInterpretation:3ba4cbbd-3aaf-461f-9865-5023350a75f0:"]|

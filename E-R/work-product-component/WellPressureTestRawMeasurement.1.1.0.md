@@ -224,6 +224,9 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 
 ## 5. Table of WellPressureTestRawMeasurement Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of WellPressureTestRawMeasurement Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -232,6 +235,14 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 |data.AcquisitionStringToolFace| |number|optional|Acquisition String ToolFace|Angle of rotation of the Acquisition String while running this test|(No pattern)|(No format)|CRS|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PressureTestStartDate| |string|optional|Pressure Test Start Date|The date (and time) at which the test started|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ClosedInDate| |string|optional|Closed In Date|Date that the production string has been closed in prior to the pressure test.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of WellPressureTestRawMeasurement Data Properties, Section Measurements[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Measurements[]_| |_object_|_optional_|_Measurement_|_Array of comprehensive description of the well test raw measurement (one entry per gauge's depth) Fragment Description: Unitary Measurement Serie Description_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Measurements[].WellPressureTestAcquisitionStationIdentifier| |integer|optional|Well Pressure Test Acquisition Station Identifier|Identifier of the Station within the acquisition job captured in the unitary serie|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Measurements[].IsStationary| |boolean|optional|Is Stationary|Boolean describing if the test serie is run at constant depth (as opposed as at different stations)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -302,6 +313,14 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 |data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.ColumnValues[].UndefinedValueRows[]|[AbstractColumnBasedTable.1.2.1](../abstract/AbstractColumnBasedTable.1.2.1.md)|integer|optional|Undefined value rows|The row indexes for which the values are flagged as undefined. The first element has index 0.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[3, 4]|
 |data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.ColumnBasedTableType<br> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.1.md)|[AbstractColumnBasedTable.1.2.1](../abstract/AbstractColumnBasedTable.1.2.1.md)|string|optional|The type of the column based table|Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.|<code>^[\w\-\.]+:reference-data\-\-ColumnBasedTableType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.1.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ColumnBasedTableType:Facies:|
 |data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.1.md)|[AbstractColumnBasedTable.1.2.1](../abstract/AbstractColumnBasedTable.1.2.1.md)|string|optional|ID of the column based table template used|Optional relationship to a ColumnBasedTableTemplate record, which defines the KeyColumn and Column definitions. Some columns defined in the template may be omitted if not contained in the ColumnValues, but the ones used must be exactly identical to the template's column definitions. If the ColumnBasedTableTemplateID is populated, the ColumnBasedTableType is expected to be ColumnBasedTableTemplateControlled.|<code>^[\w\-\.]+:master-data\-\-ColumnBasedTableTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of WellPressureTestRawMeasurement Data Properties, Section Curves[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Curves[]_| |_object_|_optional_|_Curve_|_Array of unitary Curve (Pressure against Time) description Fragment Description: Describing the characteristics of the "Pressure against Time" recorded curves._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Curves[].CurveID| |string|optional|Curve ID|The ID of the Well Log Curve|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Curves[].NullValue| |boolean|optional|Null Value|Indicates that there is no measurement within the curve|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

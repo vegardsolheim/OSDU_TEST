@@ -171,7 +171,7 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of Coring Data Properties, Section Coring
+## 5. Table of Coring Data Properties, Section Coring and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -213,11 +213,6 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 
 ## 6. Table of Coring Data Properties, Section ConventionalOrSidewall
 
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
 
 ## 7. Table of Coring Data Properties, Section ConventionalCoring
 
@@ -252,6 +247,9 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 
 
 ## 9. Table of Coring Data Properties, Section IndividualProperties
+
+
+### 9.1. Table of Coring Data Properties, Section data
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

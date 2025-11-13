@@ -142,13 +142,32 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 
 ## 4. Table of SchemaUpgradeSpecification Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of SchemaUpgradeSpecification Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SourceKind| |string|required|Source Kind|The source schema kind specification, i.e., the kind to be migrated from.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TargetKind| |string|required|Target Kind|The target schema kind specification, i.e., the kind to be migrated to.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of SchemaUpgradeSpecification Data Properties, Section JoltConfigurations[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.JoltConfigurations[]_| |_object_|_required_|_JOLT Configurations_|_The array of JOLT operations to apply to the record of kind SourceKind._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.JoltConfigurations[]| |object|required|JOLT Configurations|The array of JOLT operations to apply to the record of kind SourceKind.|(No pattern)|(No format)|(No frame of reference)|object (default)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of SchemaUpgradeSpecification Data Properties, Section ExpectedResults
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ExpectedResults_| |_object_|_optional_|_Expected Results_|_An optional dictionary of expected "PropertyName": "Value" for testing the configuration._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ExpectedResults| |object|optional|Expected Results|An optional dictionary of expected "PropertyName": "Value" for testing the configuration.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 

@@ -277,11 +277,22 @@ The Acquisition String can change between two different runs - and at each stati
 
 ## 6. Table of WellPressureTestAcquisitionJob Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of WellPressureTestAcquisitionJob Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.AcquisitionProgramExternalID| |string|optional|Acquisition Program External Identifier|The Identifier (from any external system) of the Acquisition Program, this specific acquisition job is derived from|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remarks| |string|optional|Remarks|Time stamped remarks associated with the pressure test acquisition activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of WellPressureTestAcquisitionJob Data Properties, Section PressureTestsAcquisitionRuns[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.PressureTestsAcquisitionRuns[]_| |_object_|_required_|_Acquisition Run_|_Array of unitary Acquisition Runs - eg. Period of the job included between two consecutive extraction of the acquisition string from the ground. Fragment Description: A Run is defined between two consecutive "extractions" from the ground" from acquisition string - meaning a single run has necessarily the same probes and gauges installed. A run is made of multiple (at least 2) passes._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.PressureTestsAcquisitionRuns[].RunIdentifier| |integer|optional|Run Identifier|Identifier of this specific run within the Job. (Can be a Sequential Number, a GUID,… but must be unique)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PressureTestsAcquisitionRuns[].RunName| |string|optional|Run Name|Alphanumeric Name of the Run as captured in the acquisition report|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

@@ -122,6 +122,9 @@ The activity to enhance the reservoir properties for fluid flow or to repair dam
 
 ## 4. Table of WellTreatmentType Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of WellTreatmentType Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -140,8 +143,8 @@ The activity to enhance the reservoir properties for fluid flow or to repair dam
 
 # Reference Values for WellTreatmentType
 
-* Status: Published by PPDM
-* Governance: OPEN, governed by PPDM
+* Status: Unknown
+* Governance: OPEN
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Treatment Method**", PPDM Table Name "**R_TREATMENT_TYPE**"
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellTreatmentType](../../ReferenceValues/Manifests/reference-data/OPEN/WellTreatmentType.1.json).

@@ -274,6 +274,9 @@ System-level object containing business and technical metadata for an external O
 
 ## 6. Table of ConnectedSourceRegistryEntry Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of ConnectedSourceRegistryEntry Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -281,6 +284,14 @@ System-level object containing business and technical metadata for an external O
 |data.Description| |string|optional|Description|Additional information/description about the data source|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Connectivity information for TGS supplier endpoints serving well logs.|
 |data.FullOSDUImplementationIndicator| |boolean|optional|OSDU Implementation Type|Flag that determines whether the external source has a full OSDU implementation (true) or a wrapper facade over proprietary APIs (false)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Yes|
 |data.AgreementIDs[]<br> &rarr; [Agreement](Agreement.1.1.0.md)| |string|optional|Agreement IDs|References to applicable agreements governing the use of the data source|<code>^[\w\-\.]+:master-data\-\-Agreement:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Agreement](Agreement.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of ConnectedSourceRegistryEntry Data Properties, Section SecuritySchemes[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SecuritySchemes[]_| |_object_|_required_|_SecurityScheme_|_List of security schemes available for use in authorizing against OSDU-compliant APIs of a connected data source. Fragment Description: Metadata used to retrieve or generate credentials needed for authorization._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SecuritySchemes[].Name| |string|required|Security scheme name|Unique name given to a security scheme|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TGS account|
 |data.SecuritySchemes[].TypeID<br> &rarr; [SecuritySchemeType](../reference-data/SecuritySchemeType.1.0.0.md)| |string|required|Scheme Type Identifier|Type of security schema|<code>^[\w\-\.]+:reference-data\-\-SecuritySchemeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SecuritySchemeType](../reference-data/SecuritySchemeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SecuritySchemeType:OAuth2:|
@@ -299,6 +310,14 @@ System-level object containing business and technical metadata for an external O
 |data.SecuritySchemes[].PasswordKeyName| |string|optional|Secret key for Password|Key for obtaining Password from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_password|
 |data.SecuritySchemes[].SecretRepoUrl| |string|optional|Secret repository Url|Url of the secret repository containing secrets for this security scheme|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://myvault.vault.azure.net/secrets/|
 |data.SecuritySchemes[].ClientIDKeyName| |string|optional|Secret Key for Client ID|Key for obtaining the client id for use in the OAuth2 flows from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_client_id|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.3. Table of ConnectedSourceRegistryEntry Data Properties, Section SmtpSchemes[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SmtpSchemes[]_| |_object_|_optional_|_SmtpScheme_|_List of SMTP server schemes available for use in mailing the detailed EDS's report. Fragment Description: Metadata used to mail the EDS's Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SmtpSchemes[].Name| |string|required|SMTP Server scheme name|Unique name given to a SMTP scheme.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TGS account|
 |data.SmtpSchemes[].SmtpUserKeyName| |string|optional|SMTP User|Key for the SMTP user.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_smtp_username|
@@ -316,6 +335,14 @@ System-level object containing business and technical metadata for an external O
 |data.SmtpSchemes[].EmailTriggerFrequency| |string|optional|Email Trigger Frequency|Email Trigger Frequency for the EDS report, cron job format|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2 4 1 * wed|
 |data.AirflowStableAPIUrl| |string|optional|AirflowStableAPIUrl|Connectivity information for Airflow endpoints to get more information of Manifest Ingestion.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://osdu-gcz.com/api/airflow/api/v1|
 |data.SourceOrganisationID<br> &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|Source Organisation ID|Identifier of the organisation that the registered source belongs to.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.4. Table of ConnectedSourceRegistryEntry Data Properties, Section ReferenceValueMappings and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ReferenceValueMappings_| |_object_|_optional_|_Reference Value Mappings_|_DEPRECATED: Please use reference-data--ExternalReferenceValueMapping reference catalog items instead. Temporary property awaiting a external reference-value mapping framework. A generic dictionary of string reference-data as keys mapping to reference-value as string value. Only predefined reference-data and its values are permitted._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_{}_|
 |~~data.ReferenceValueMappings~~| |~~object~~|~~optional~~|~~Reference Value Mappings~~|~~DEPRECATED: Please use reference-data--ExternalReferenceValueMapping reference catalog items instead. Temporary property awaiting a external reference-value mapping framework. A generic dictionary of string reference-data as keys mapping to reference-value as string value. Only predefined reference-data and its values are permitted.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~{}~~|
 |data.DatasetURL| |string|optional|Dataset URL|A placeholder to keep the data provider Dataset URL.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://ww.api.enterprise.com/api/dataset/v2/|

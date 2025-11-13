@@ -115,9 +115,20 @@ The dataset linked to a connected source.
 
 ## 4. Table of ConnectedSource.Generic Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of ConnectedSource.Generic Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of ConnectedSource.Generic Data Properties, Section DatasetProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DatasetProperties_| |_object_|_required_|_Dataset Properties_|_Properties specific to a dataset via a connected source._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DatasetProperties.ConnectedSourceRegistryEntryID<br> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.4.0.md)| |string|required|Connected Source Registry Entity ID|The relationship to the OSDU -compliant external, connected data source.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceRegistryEntry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DatasetProperties.ConnectedSourceDataJobID<br> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.7.0.md)| |string|required|Connected Source Data Job ID|The relationship to the scheduling, fetch and ingestion configuration.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceDataJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.7.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

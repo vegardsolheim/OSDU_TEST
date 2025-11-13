@@ -123,6 +123,9 @@ A reference value type for Conventional Cores.
 
 ## 4. Table of ConventionalCoreType Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of ConventionalCoreType Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -142,8 +145,8 @@ A reference value type for Conventional Cores.
 # Reference Values for ConventionalCoreType
 
 * **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ConventionalCoreType:1.0.2`.
-* Status: Unknown
-* Governance: FIXED
+* Status: Published by PPDM
+* Governance: FIXED, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Conventional Core Type**", PPDM Table Name "**R_CORE_TYPE**"
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.json).

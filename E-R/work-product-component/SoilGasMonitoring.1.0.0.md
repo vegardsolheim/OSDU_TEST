@@ -201,6 +201,9 @@ Soil Gas Monitoring is a type of environmental monitoring. Environment monitorin
 
 ## 5. Table of SoilGasMonitoring Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of SoilGasMonitoring Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -213,6 +216,14 @@ Soil Gas Monitoring is a type of environmental monitoring. Environment monitorin
 |data.ApplicationID<br> &rarr; [SoilGasApplication](../reference-data/SoilGasApplication.1.0.0.md)| |string|optional|ApplicationID|What the application or situational setting that the data is being used for or acquired within, for example; carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc|<code>^[\w\-\.]+:reference-data\-\-SoilGasApplication:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SoilGasApplication](../reference-data/SoilGasApplication.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SamplingMethodID<br> &rarr; [SoilGasSamplingMethod](../reference-data/SoilGasSamplingMethod.1.0.0.md)| |string|optional|Sampling Method ID|Methodology for how the sample was acquired|<code>^[\w\-\.]+:reference-data\-\-SoilGasSamplingMethod:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SoilGasSamplingMethod](../reference-data/SoilGasSamplingMethod.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsBaseline| |boolean|optional|Is Baseline|Is this the baseline measurements|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of SoilGasMonitoring Data Properties, Section AcquisitionDateRanges[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.AcquisitionDateRanges[]_| |_object_|_optional_|_Acquisition Date Ranges_|_An array which lists the start and end date of the acquisition data Fragment Description: Defines the start and end date of data acquisition with a remark_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.AcquisitionDateRanges[].StartDate| |string|optional|Start Date|Start date of the data acquisition|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2022-12-12|
 |data.AcquisitionDateRanges[].EndDate| |string|optional|End Date|End date of the data acquisition|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2022-12-12|

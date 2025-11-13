@@ -203,9 +203,20 @@ A planned evaluation on a drilling operation
 
 ## 5. Table of EvaluationPlan Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of EvaluationPlan Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of EvaluationPlan Data Properties, Section FormationIntegrityEvaluations[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.FormationIntegrityEvaluations[]_| |_object_|_optional_|_Formation Integrity Evaluation_|_A collection of integrity evaluations made on a formation Fragment Description: A test performed to determine the integrity of a formation_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.FormationIntegrityEvaluations[].PressureTestType<br> &rarr; [FormationPressureTestType](../reference-data/FormationPressureTestType.1.0.0.md)| |string|optional|Pressure Test Type|The type of pressure test used in the evaluation of the formation|<code>^[\w\-\.]+:reference-data\-\-FormationPressureTestType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FormationPressureTestType](../reference-data/FormationPressureTestType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationIntegrityEvaluations[].DesignKickTolerance| |number|optional|Design Kick Tolerance|The designed maximum gas volume for a given degree of underbalance which the circulation can be performed without exceeding the weakest formation in the wellbore|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -222,6 +233,14 @@ A planned evaluation on a drilling operation
 |data.FormationIntegrityEvaluations[].LeakOffPressure| |number|optional|LeakOff Pressure|The pressure observed from the LeakOff|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationIntegrityEvaluations[].VolumePumped| |number|optional|Volume Pumped|Amount of fluid pumped during the test|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationIntegrityEvaluations[].FormationName| |string|optional|Formation Name|The name of the formation on which the integrity test has been run.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of EvaluationPlan Data Properties, Section FormationEvaluationCorings[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.FormationEvaluationCorings[]_| |_object_|_optional_|_Core_|_Information regarding any evaluation made on the formation by analyzing cores Fragment Description: A rock sample obtained by drilling into the earth with a pipe conveyed hollow bit and core barrel_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.FormationEvaluationCorings[].FormationName| |string|optional|Formation Name|The name of the formation from which the core was extracted|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationEvaluationCorings[].CoreNumber| |string|optional|Core Number|An identifier, assigned by the well operator, that uniquely identifies the sample.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -230,6 +249,14 @@ A planned evaluation on a drilling operation
 |data.FormationEvaluationCorings[].CoreDiameter| |number|optional|Core Diameter|A measurement that represents the diameter of the recovered core.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationEvaluationCorings[].Comments| |string|optional|Comments|A description of the core|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationEvaluationCorings[].MeasuredDepthBase| |number|optional|Measured Depth Base|The base depth of the interval to which the coring activity refers. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.4. Table of EvaluationPlan Data Properties, Section ReservoirEvaluations[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ReservoirEvaluations[]_| |_object_|_optional_|_DST Run_|_Information regarding the evaluation of the reservoir Fragment Description: A test performed on a drillstem_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ReservoirEvaluations[].FormationName| |string|optional|Formation Name|The name of the formation in which the test was performed.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].MinimumDepthTestStart| |number|optional|Minimum Depth Test Start|The minimum start depth for the drillstem test. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

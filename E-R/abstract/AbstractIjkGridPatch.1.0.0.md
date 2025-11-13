@@ -64,7 +64,7 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of AbstractIjkGridPatch Data Properties, Section AbstractIjkGridPatch
+## 2. Table of AbstractIjkGridPatch Data Properties, Section AbstractIjkGridPatch and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

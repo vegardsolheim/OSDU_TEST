@@ -201,7 +201,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 14. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPolygon
+## 14. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPolygon and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

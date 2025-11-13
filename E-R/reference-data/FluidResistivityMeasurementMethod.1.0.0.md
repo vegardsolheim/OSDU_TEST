@@ -122,6 +122,9 @@ The method of measuring a fluid sample's resistance when exposed to an electrica
 
 ## 4. Table of FluidResistivityMeasurementMethod Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of FluidResistivityMeasurementMethod Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|

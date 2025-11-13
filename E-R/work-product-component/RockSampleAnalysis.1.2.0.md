@@ -249,6 +249,9 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 
 ## 6. Table of RockSampleAnalysis Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of RockSampleAnalysis Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -256,6 +259,14 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 |data.CoringID<br> &rarr; [Coring](../master-data/Coring.1.1.1.md)| |string|optional|Coring ID|Identifies the Core on which this batch of analysis was performed.|<code>^[\w\-\.]+:master-data\-\-Coring:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Coring](../master-data/Coring.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RockSampleID<br> &rarr; [RockSample](../master-data/RockSample.1.1.1.md)| |string|optional|Rock Sample ID|Identifies the RockSample on which this batch of analysis was performed.|<code>^[\w\-\.]+:master-data\-\-RockSample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockSample](../master-data/RockSample.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LabSampleIdentifier| |string|optional|Laboratory Sample Identifier|The name or sample identifier assigned to the sample by the laboratory. This name or identifier is used to key into the associated content (e.g., document) to find the portion of the content dealing with the specific sample.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|KK-16|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of RockSampleAnalysis Data Properties, Section VerticalMeasurement and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.VerticalMeasurement_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the RockSample record. If this is not populated, the VerticalMeasurement is derived from the Coring. Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalMeasurement.EffectiveDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalMeasurement|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -273,6 +284,14 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 |data.TopDepth| |number|optional|Top Depth|The first depth index from the analysis result.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BottomDepth| |number|optional|Bottom Depth|The last depth index from the analysis result.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DepthShiftsID<br> &rarr; [WellLog](WellLog.1.5.0.md)| |string|optional|Depth Shifts ID|The WellLog representation carrying the core-depth to logging-depth correction or mapping used or to be used with this analysis.|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](WellLog.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.3. Table of RockSampleAnalysis Data Properties, Section RoutineCoreAnalysis
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.RoutineCoreAnalysis_| |_object_|_optional_|_Routine Core Analysis_|_If populated RoutineCoreAnalysis contains conditions and results of a routine core analysis. The array AnalysisTypeIDs must then contain a value of RoutineCoreAnalysis._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.RoutineCoreAnalysis.RCAMeasurements[]_| |_object_|_optional_|_RCAMeasurement_|_The conditions under which this analysis has been carried out Fragment Description: A Routine Core Analysis Measurement._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.RoutineCoreAnalysis.RCAMeasurements[].Conditions_| |_object_|_optional_|_Conditions_|_The conditions under which this analysis has been carried out_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -307,6 +326,14 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 |data.RoutineCoreAnalysis.SaturationGas| |number|optional|Saturation Gas|The fraction of gas volume compared to the total pore volume.|(No pattern)|(No format)|UOM:volume per volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RoutineCoreAnalysis.SaturationMethodTypeID<br> &rarr; [SaturationMethodType](../reference-data/SaturationMethodType.1.0.1.md)| |string|optional|Saturation Method Type ID|The saturation method type, like Dean Stark, Retort, Karl Fischer.|<code>^[\w\-\.]+:reference-data\-\-SaturationMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SaturationMethodType](../reference-data/SaturationMethodType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RoutineCoreAnalysis.WeightOfSalt| |number|optional|Weight Of Salt|The weight of salt in the brine, needed in conjunction with SaturationWater.|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.4. Table of RockSampleAnalysis Data Properties, Section GrainSizeAnalysis and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.GrainSizeAnalysis_| |_object_|_optional_|_Grain Size Analysis_|_If populated, it contains information that additional content is available containing grain size analysis results. The array AnalysisTypeIDs must then contain a value of GrainSizeAnalysis._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.GrainSizeAnalysis.GrainSizeMethodTypeID<br> &rarr; [GrainSizeAnalysisMethod](../reference-data/GrainSizeAnalysisMethod.1.0.0.md)| |string|optional|Grain Size Method ID|The type of grain size analysis carried out during this analysis.|<code>^[\w\-\.]+:reference-data\-\-GrainSizeAnalysisMethod:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GrainSizeAnalysisMethod](../reference-data/GrainSizeAnalysisMethod.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GrainSizeAnalysis.GrainSizeClassificationSchemeID<br> &rarr; [GrainSizeClassificationScheme](../reference-data/GrainSizeClassificationScheme.1.0.0.md)| |string|optional|Grain Size Classification Scheme ID|The relationship to the GrainSizeClassificationScheme reference value record, which defined the grain size interval to GrainSizeClassification mapping. It provides the detailed context to the MeanGrainSizeDescription.|<code>^[\w\-\.]+:reference-data\-\-GrainSizeClassificationScheme:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GrainSizeClassificationScheme](../reference-data/GrainSizeClassificationScheme.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -315,6 +342,14 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 |data.LaboratoryName| |string|optional|Laboratory Name|Name or branch of the laboratory performing the analysis.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AnalysisOrganisationID<br> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)| |string|optional|Analysis Organisation ID|Identifies the Organisation that produces/produced this analysis.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleOrientationID<br> &rarr; [SampleOrientationType](../reference-data/SampleOrientationType.1.0.1.md)| |string|optional|Sample Orientation ID|The de-normalized Sample Orientation derived from the RockSample.|<code>^[\w\-\.]+:reference-data\-\-SampleOrientationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleOrientationType](../reference-data/SampleOrientationType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "RockSampleID", "TargetPropertyName": "SampleOrientationID"}|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.5. Table of RockSampleAnalysis Data Properties, Section Remarks[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Remarks[]_| |_object_|_optional_|_Remark_|_An array containing operational or quality comments pertaining to a rock sample analysis. Fragment Description: An array containing narrative remarks pertaining to a rock sample analysis._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks[].RemarkID| |string|optional|Remark ID|A unique identifier for each remark record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remarks[].Remark| |string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

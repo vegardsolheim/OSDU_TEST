@@ -114,9 +114,20 @@ A dataset record representing physical (non-digital) media, for example tape ree
 
 ## 4. Table of PhysicalMedia Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of PhysicalMedia Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of PhysicalMedia Data Properties, Section DatasetProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DatasetProperties_| |_object_|_required_|_Dataset Properties_|_Properties specific to physical tapes, prints, etc._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.DatasetProperties.CurrentStorageLocation_|_[AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md)_|_object_|_optional_|_AbstractStorageLocation_|_The current or last known storage location. Fragment Description: A record about the storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DatasetProperties.CurrentStorageLocation.StorageLocationDescription|[AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md)|string|optional|Storage Location Description|The name of the location where the item is stored. It can be stored in more than one location over time.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

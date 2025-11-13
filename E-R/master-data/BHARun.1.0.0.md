@@ -200,6 +200,9 @@ A single bottom hole assembly run. This represents the period beginning when the
 
 ## 5. Table of BHARun Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of BHARun Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -218,6 +221,14 @@ A single bottom hole assembly run. This represents the period beginning when the
 |data.StringRunNumber| |number|optional|String Run Number|The BHA (drilling string) run number.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TripReasonID<br> &rarr; [ReasonTripType](../reference-data/ReasonTripType.1.0.0.md)| |string|optional|Trip Reason ID|Reason for trip.|<code>^[\w\-\.]+:reference-data\-\-ReasonTripType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReasonTripType](../reference-data/ReasonTripType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ObjectiveBha| |string|optional|Objective Bha|Objective of bottom hole assembly.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of BHARun Data Properties, Section RunParameterPlans[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.RunParameterPlans[]_| |_object_|_optional_|_Run Parameter Plan_|_Identifiers of the associated run parameter plans. Fragment Description: Operating parameters of a drill string run_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RunParameterPlans[].RunStartHoleMeasuredDepth| |number|optional|Run-Start Hole Measured-Depth|The start measured depth of the hole section at the start of the run. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RunParameterPlans[].RunEndHoleMeasuredDepth| |number|optional|Run-End Hole Measured-Depth|The end measured depth of the hole section at the end of the run. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -404,6 +415,14 @@ A single bottom hole assembly run. This represents the period beginning when the
 |data.HoleDiameter| |number|optional|Hole Diameter|Diameter of the hole|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WtAboveJar| |number|optional|Weight Above Jar|Desired weight to be placed above the Jar - to optimize its efficiency|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WtBelowJar| |number|optional|Weight Below Jar|Desired weight to be placed blow the Jar - to optimize its efficiency|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of BHARun Data Properties, Section DrillingParams[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DrillingParams[]_| |_object_|_optional_|_Drilling Parameters_|_The parameters that were used during the BHA run Fragment Description: The bottomhole assembly drilling parameters schema, which contains statistical and calculated operations data for the run, related to depths, activities, temperature, pressure, flow rates, torque, etc._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DrillingParams[].BitRunTIme| |string|optional|Operating Time Bit|Operating time spent by bit for run.  BUSINESS RULE: When reporting an actual as opposed to design, this is required.|(No pattern)|date-time|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DrillingParams[].RunStartHoleMeasuredDepth| |number|optional|Measured Depth Hole Start|Measured depth at start of the run.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

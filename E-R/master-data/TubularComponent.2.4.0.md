@@ -181,6 +181,9 @@ Well Tubular data contains information on the tubular assemblies installed into 
 
 ## 4. Table of TubularComponent Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of TubularComponent Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -239,6 +242,14 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |data.IsRadioActive| |boolean|optional|Is Radioactive|Is Radioactive|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
 |data.PartNumber| |string|optional|Part Number|Vendor part number|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|USST-12345|
 |data.VendorNumber| |string|optional|Vendor Number|Vendor number or other reference identifier|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|USST-ABCDEFG|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of TubularComponent Data Properties, Section Nozzles[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Nozzles[]_| |_object_|_optional_|_Nozzle_|_Description of the Size (ID) of the Nozzle (Jet) used in the Tubular Component Fragment Description: number and size of nozzles / jets in a Tubular Component_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Nozzles[].NozzleID| |string|required|Nozzle Identifier|Unique identifier for this instance of Nozzle|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Nozzles[].DiameterInside| |number|required|Diameter Inside|Inside Diameter of the nozzle|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|12 1/32 in|
@@ -246,6 +257,14 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |data.Nozzles[].NozzleTypeID<br> &rarr; [TubularComponentNozzleType](../reference-data/TubularComponentNozzleType.1.0.0.md)| |string|required|Nozzle Type Identifier|Describes the Nozzle Type (such as extended; normal; blank)|<code>^[\w\-\.]+:reference-data\-\-TubularComponentNozzleType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentNozzleType](../reference-data/TubularComponentNozzleType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TubularComponentNozzleType:Normal:|
 |data.Nozzles[].Orientation| |number|required|Orientation|Nozzle Orientation|(No pattern)|(No format)|UOM:plane angle|(No indexing hint)|(Not derived)|(No natural key)|0 dega|
 |data.Nozzles[].NozzleCount| |integer|required|Nozzle Count|Number of Nozzles installed in component|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|3|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of TubularComponent Data Properties, Section Sensors[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Sensors[]_| |_object_|_optional_|_Sensor_|_Description of the type of Sensor(s) for the Tubular Components e.g. for MWD/LWD tools Fragment Description: Tubular Sensor Component Schema_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Sensors[].SensorTypeID<br> &rarr; [TubularComponentSensorType](../reference-data/TubularComponentSensorType.1.0.0.md)| |string|required|Sensor Type ID|Unique identifier for this Instance of Sensor log|<code>^[\w\-\.]+:reference-data\-\-TubularComponentSensorType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentSensorType](../reference-data/TubularComponentSensorType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TubularComponentSensorType:GR:|
 |data.Sensors[].ToolClassIDs[]<br> &rarr; [WellLogToolClass](../reference-data/WellLogToolClass.1.0.0.md)| |string|optional|Tool Class Identifiers|An array of well log generic tool types used in this Log Run.|<code>^[\w\-\.]+:reference-data\-\-WellLogToolClass:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLogToolClass](../reference-data/WellLogToolClass.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:reference-data--WellLogToolClass:GammaRay.Array:"]|
@@ -254,6 +273,14 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |data.Sensors[].OffsetBottom| |number|optional|Offset Bottom|Sensor offset from the bottom of the component|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|13.5 in|
 |data.Sensors[].Comments| |string|optional|Comments|Additional comments and remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|BHI GR|
 |data.Sensors[].MeasurementOffset| |string|optional|Measurement Offset|Effective offset of measurement of sensor|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|11.5 in|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.4. Table of TubularComponent Data Properties, Section Connections[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Connections[]_|_[AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Connection_|_Top and/or Bottom Connection information Fragment Description: Tubular Connection specific properties. Based on WITSML Tubular  Component 'Connection' ComplexType._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Connections[].CXNOuterDiameter|[AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md)|number|optional|Connection Outer Diameter|Outside diameter (OD) of the body of the connection.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|5 in|
 |data.Connections[].CXNInnerDiameter|[AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md)|number|optional|Connection Inner Diameter|Inside diameter (ID) of the connection.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|4.276 in|
@@ -268,9 +295,25 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |data.Connections[].LeakPressure|[AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md)|number|optional|Leak Pressure|Leak Pressure|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Connections[].MakeUpTorque|[AbstractTubularComponentConnection.1.0.0](../abstract/AbstractTubularComponentConnection.1.0.0.md)|number|optional|Make Up Torque|Make Up Torque|(No pattern)|(No format)|UOM:moment of force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TotalFlowArea| |number|optional|Total Flow Area|TFA of all Nozzles|(No pattern)|(No format)|UOM:area|(No indexing hint)|(Not derived)|(No natural key)|0.3313 in2|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.5. Table of TubularComponent Data Properties, Section Bend
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Bend_|_[AbstractTubularComponentBend.1.0.0](../abstract/AbstractTubularComponentBend.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Bend_|_Bend specific information Fragment Description: Tubular Component Bend specific properties. Based on WITSML Tubular  Component 'Bend' ComplexType._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Bend.BendAngle|[AbstractTubularComponentBend.1.0.0](../abstract/AbstractTubularComponentBend.1.0.0.md)|number|optional|Bend Angle|Bend Angle|(No pattern)|(No format)|UOM:plane angle|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Bend.BendOffset|[AbstractTubularComponentBend.1.0.0](../abstract/AbstractTubularComponentBend.1.0.0.md)|number|optional|Bend Offset|Offset distance from the bottom connection to the bend|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.6. Table of TubularComponent Data Properties, Section BitRecord
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.BitRecord_|_[AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md)_|_object_|_optional_|_Abstract Tubular Component Bit Record_|_Bit Record specific information Fragment Description: Tubular Component Bit Record specific properties. Based on WITSML Tubular  Component 'BitRecord' ComplexType._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.BitRecord.NumBit|[AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md)|string|optional|Identifier|Bit number and rerun number e.g. "4.1" for the first rerun of bit 4.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4.1|
 |data.BitRecord.DiameterBit|[AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md)|number|optional|Bit Diameter|Diameter of drilled hole.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|8.5 in|
@@ -303,6 +346,14 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |data.BitRecord.HardAbrasiveFormationID<br> &rarr; [BitFormationType](../reference-data/BitFormationType.1.0.0.md)|[AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md)|string|optional|Hard/Abrasive Formation Identifier|Hard/Abrasive Formation|<code>^[\w\-\.]+:reference-data\-\-BitFormationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitFormationType](../reference-data/BitFormationType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--BitFormationType:Hard:|
 |data.BitRecord.HoursOnBit|[AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md)|number|optional|Hours On Bit|Cumulative Hours on Bit|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|266|
 |data.BitRecord.Remarks|[AbstractTubularComponentBitRecord.1.1.0](../abstract/AbstractTubularComponentBitRecord.1.1.0.md)|string|optional|Remarks|Remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Bit 4.1 pulled at 8-1/2 section TD. Bit was clean at surface graded by tool hand.|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.7. Table of TubularComponent Data Properties, Section HoleOpener
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.HoleOpener_|_[AbstractTubularComponentHoleOpener.1.0.0](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Hole Opener_|_Hole Opener specific information Fragment Description: Hole Opener Component Schema. Describes the hole-opener tool (often called a ‘reamer’) used on the tubular string. Based on the WITSML Tubular 'HoleOpener' ComplexType_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.HoleOpener.HoleOpenerTypeID<br> &rarr; [HoleOpenerType](../reference-data/HoleOpenerType.1.0.0.md)|[AbstractTubularComponentHoleOpener.1.0.0](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)|string|optional|Hole Opener Type Identifier|Type of hole opener - Under reamer or fixed blade.|<code>^[\w\-\.]+:reference-data\-\-HoleOpenerType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleOpenerType](../reference-data/HoleOpenerType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HoleOpener.NumCutters|[AbstractTubularComponentHoleOpener.1.0.0](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)|integer|optional|Number of Cutters|Number of cutters on the tool.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -312,6 +363,14 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |data.HoleOpener.FlowRatePercent|[AbstractTubularComponentHoleOpener.1.0.0](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)|number|optional|Flow Rate Percent|Flow rate percent across the tool|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HoleOpener.TotalFlowArea|[AbstractTubularComponentHoleOpener.1.0.0](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)|number|optional|Total Flow Area|Total Flow Area across the nozzles (jets)|(No pattern)|(No format)|UOM:area|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HoleOpener.PluggedPercent|[AbstractTubularComponentHoleOpener.1.0.0](../abstract/AbstractTubularComponentHoleOpener.1.0.0.md)|number|optional|Plugged Percent|% of the Hole Opener Nozzles plugged on retrieval of the tool|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.8. Table of TubularComponent Data Properties, Section Jar
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Jar_|_[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Jar_|_Drilling Jar specific information Fragment Description: Captures information about drilling jars, which are mechanical or hydraulic devices used in the drill stem to deliver an impact load to another component of the drill stem, especially when that component is stuck._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Jar.UpSetForce|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|number|optional|Up Set Force|Specifies the force required to set the springs inside a mechanical jar into a position to trip the jar in an upward direction.|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Jar.DownSetForce|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|number|optional|Down Set Force|Specifies the force required to set the springs inside a mechanical jar into a position to trip the jar in a downward direction.|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -321,6 +380,14 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |data.Jar.SealFrictionForce|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|number|optional|Seal Friction Force|Specifies the force required to move a hydraulic jar from the tripped position to the reset position so it can be tripped again. .|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Jar.JarTypeID<br> &rarr; [JarType](../reference-data/JarType.1.0.0.md)|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|string|optional|Jar Type ID|Specifies the type of jar.|<code>^[\w\-\.]+:reference-data\-\-JarType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [JarType](../reference-data/JarType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Jar.JarActionTypeID<br> &rarr; [JarActionType](../reference-data/JarActionType.1.0.0.md)|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|string|optional|Jar Action Type ID|Specifies the type of jar action.|<code>^[\w\-\.]+:reference-data\-\-JarActionType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [JarActionType](../reference-data/JarActionType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.9. Table of TubularComponent Data Properties, Section Motor
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Motor_|_[AbstractTubularComponentMotor.1.0.0](../abstract/AbstractTubularComponentMotor.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Motor_|_Mud Motor specific information Fragment Description: Mud Motor Tubular Component specific properties. Based on WITSML Tubular  Component 'Motor' ComplexType._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Motor.ToolOffset|[AbstractTubularComponentMotor.1.0.0](../abstract/AbstractTubularComponentMotor.1.0.0.md)|number|optional|Tool Offset|Tool offset distance from bottom of Tubular Assembly.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Motor.PressureLossFactor|[AbstractTubularComponentMotor.1.0.0](../abstract/AbstractTubularComponentMotor.1.0.0.md)|number|optional|Pressure Loss Factor|Pressure drop across the tool.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -341,6 +408,14 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |_data.Motor.PressureLossCurve[]_|_[AbstractTubularComponentMotor.1.0.0](../abstract/AbstractTubularComponentMotor.1.0.0.md) [AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Pressure Loss_|_Array of one or more flow rate versus measured pressure loss points used to interpolate pressure loss across the MWD/LWD tool for a given flowrate Fragment Description: Tubular Component Measured Pressure Losses - Flow rate versus Pressure_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Motor.PressureLossCurve[].FlowRate|[AbstractTubularComponentMotor.1.0.0](../abstract/AbstractTubularComponentMotor.1.0.0.md) [AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)|number|optional|Flow Rate|Flow rate when pressure loss measured.|(No pattern)|(No format)|UOM:volume per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Motor.PressureLossCurve[].PressureLoss|[AbstractTubularComponentMotor.1.0.0](../abstract/AbstractTubularComponentMotor.1.0.0.md) [AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)|number|optional|Pressure Loss|Measured pressure loss for corresponding flow rate.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.10. Table of TubularComponent Data Properties, Section MWDTool
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.MWDTool_|_[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Jar_|_MWD Tool specific information Fragment Description: Captures information about drilling jars, which are mechanical or hydraulic devices used in the drill stem to deliver an impact load to another component of the drill stem, especially when that component is stuck._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MWDTool.UpSetForce|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|number|optional|Up Set Force|Specifies the force required to set the springs inside a mechanical jar into a position to trip the jar in an upward direction.|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MWDTool.DownSetForce|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|number|optional|Down Set Force|Specifies the force required to set the springs inside a mechanical jar into a position to trip the jar in a downward direction.|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -350,9 +425,25 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |data.MWDTool.SealFrictionForce|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|number|optional|Seal Friction Force|Specifies the force required to move a hydraulic jar from the tripped position to the reset position so it can be tripped again. .|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MWDTool.JarTypeID<br> &rarr; [JarType](../reference-data/JarType.1.0.0.md)|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|string|optional|Jar Type ID|Specifies the type of jar.|<code>^[\w\-\.]+:reference-data\-\-JarType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [JarType](../reference-data/JarType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MWDTool.JarActionTypeID<br> &rarr; [JarActionType](../reference-data/JarActionType.1.0.0.md)|[AbstractTubularComponentJar.1.0.0](../abstract/AbstractTubularComponentJar.1.0.0.md)|string|optional|Jar Action Type ID|Specifies the type of jar action.|<code>^[\w\-\.]+:reference-data\-\-JarActionType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [JarActionType](../reference-data/JarActionType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.11. Table of TubularComponent Data Properties, Section PressureLoss
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.PressureLoss_|_[AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Pressure Loss_|_Pressure v flow rate curve data for Hydraulics Pressure Loss calculations Fragment Description: Tubular Component Measured Pressure Losses - Flow rate versus Pressure_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.PressureLoss.FlowRate|[AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)|number|optional|Flow Rate|Flow rate when pressure loss measured.|(No pattern)|(No format)|UOM:volume per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PressureLoss.PressureLoss|[AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)|number|optional|Pressure Loss|Measured pressure loss for corresponding flow rate.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.12. Table of TubularComponent Data Properties, Section RotarySteerableSystem
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.RotarySteerableSystem_|_[AbstractTubularComponentRSS.1.0.0](../abstract/AbstractTubularComponentRSS.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component RSS_|_Rotary Steerable System (RSS) tool specific information Fragment Description: Rotary Steerable Tool Tubular Component specific properties. Based on WITSML Tubular  Component 'RotarySteerableTool' ComplexType._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RotarySteerableSystem.BendAngle|[AbstractTubularComponentRSS.1.0.0](../abstract/AbstractTubularComponentRSS.1.0.0.md)|number|optional|Bend Angle|Bend Angle.|(No pattern)|(No format)|UOM:plane angle|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RotarySteerableSystem.BendOffset|[AbstractTubularComponentRSS.1.0.0](../abstract/AbstractTubularComponentRSS.1.0.0.md)|number|optional|Bend Offset|Offset distance from the bottom connection to the bend,|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -376,6 +467,14 @@ Well Tubular data contains information on the tubular assemblies installed into 
 |_data.RotarySteerableSystem.PressureLossCurve[]_|_[AbstractTubularComponentRSS.1.0.0](../abstract/AbstractTubularComponentRSS.1.0.0.md) [AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Pressure Loss_|_Array of one or more pressure loss versus flowrate points used to interpolate pressure loss across the MWD/LWD tool. Fragment Description: Tubular Component Measured Pressure Losses - Flow rate versus Pressure_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RotarySteerableSystem.PressureLossCurve[].FlowRate|[AbstractTubularComponentRSS.1.0.0](../abstract/AbstractTubularComponentRSS.1.0.0.md) [AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)|number|optional|Flow Rate|Flow rate when pressure loss measured.|(No pattern)|(No format)|UOM:volume per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RotarySteerableSystem.PressureLossCurve[].PressureLoss|[AbstractTubularComponentRSS.1.0.0](../abstract/AbstractTubularComponentRSS.1.0.0.md) [AbstractTubularComponentPressureLoss.1.0.0](../abstract/AbstractTubularComponentPressureLoss.1.0.0.md)|number|optional|Pressure Loss|Measured pressure loss for corresponding flow rate.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.13. Table of TubularComponent Data Properties, Section Stabiliser
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Stabiliser_|_[AbstractTubularComponentStabiliser.1.0.0](../abstract/AbstractTubularComponentStabiliser.1.0.0.md)_|_object_|_optional_|_Abstract Tubular Component Stabiliser_|_Stabiliser specific information Fragment Description: Stabiliser Tubular Component specific properties. Based on the WITSML Tubular schema 'Stabiliser' ComplexType._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Stabiliser.StabiliserTypeID<br> &rarr; [StabiliserType](../reference-data/StabiliserType.1.0.0.md)|[AbstractTubularComponentStabiliser.1.0.0](../abstract/AbstractTubularComponentStabiliser.1.0.0.md)|string|optional|Stabiliser Type ID|Stabiliser design classification.|<code>^[\w\-\.]+:reference-data\-\-StabiliserType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StabiliserType](../reference-data/StabiliserType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--StabiliserType:IntegralBladeStabilizer:|
 |data.Stabiliser.StabiliserBladeDesignTypeID<br> &rarr; [StabiliserBladeDesignType](../reference-data/StabiliserBladeDesignType.1.0.0.md)|[AbstractTubularComponentStabiliser.1.0.0](../abstract/AbstractTubularComponentStabiliser.1.0.0.md)|string|optional|Stabiliser Blade Design Type ID|Blade type classification.|<code>^[\w\-\.]+:reference-data\-\-StabiliserBladeDesignType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StabiliserBladeDesignType](../reference-data/StabiliserBladeDesignType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--StabiliserBladeDesignType:SpiralBlade:|
