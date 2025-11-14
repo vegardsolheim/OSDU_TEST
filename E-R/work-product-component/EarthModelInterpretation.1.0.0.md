@@ -254,6 +254,7 @@ A single, consistent interpretation of an entire earth model.
 | Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [ReservoirModelScenario.1.0.0](ReservoirModelScenario.1.0.0.md) | EarthModelID | one |  |
+| Referred to by | [ReservoirSimulationModel.1.0.0](ReservoirSimulationModel.1.0.0.md) | EarthModelInterpretationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

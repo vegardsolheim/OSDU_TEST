@@ -282,6 +282,7 @@ PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy o
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractPropertyType.1.0.0](../abstract/AbstractPropertyType.1.0.0.md) | PropertyTypeID | one |  |
+| Referred to by | [ReservoirSimulationPropertyType.1.0.0](ReservoirSimulationPropertyType.1.0.0.md) | PropertyTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

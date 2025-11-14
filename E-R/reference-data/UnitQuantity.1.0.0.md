@@ -295,6 +295,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 | Referred to by | [LogCurveType.1.1.0](LogCurveType.1.1.0.md) | UnitQuantityID | one |  |
 | Referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | QuantityTypeID | one |  |
 | Referred to by | [PropertyType.1.0.0](PropertyType.1.0.0.md) | UnitQuantityID | one |  |
+| Referred to by | [ReservoirSimulationPropertyType.1.0.0](ReservoirSimulationPropertyType.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [UnitOfMeasure.1.0.0](UnitOfMeasure.1.0.0.md) | UnitQuantityID | one |  |
 | Referred to by | [UnitOfMeasureConfiguration.1.0.0](UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].UnitQuantityID | one |  |
 

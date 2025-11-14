@@ -3050,6 +3050,9 @@
   "osdu:wks:reference-data--BitType:1.0.2": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--BlackOilFlashMechanismApplied:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--BlowoutPreventerComponentType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3210,6 +3213,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--CompressibilityMeasurementType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--CompressibilityModelType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--CompressionMethodType:1.0.0": {
@@ -3416,6 +3422,9 @@
   "osdu:wks:reference-data--EndFaceEstimationMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--EquilibriumModelSaturationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ExistenceKind:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3484,6 +3493,24 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FluidModelPropertyFormulationMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FluidModelPropertyPhase:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FluidModelPropertyType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FluidModelSaturationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FluidModelSurfaceSeparationProcessType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FluidModelType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FluidPhaseType:1.0.0": {
@@ -4008,6 +4035,9 @@
   "osdu:wks:reference-data--PropertyType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--PropertyTypeClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ProspectType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -4084,6 +4114,9 @@
   "osdu:wks:reference-data--RepresentationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ReservoirComponentCompositionType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -4100,6 +4133,30 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSimulationInitialisationDataType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSimulationInitialisationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSimulationPhase:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSimulationPropertyFacetType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSimulationPropertyType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSimulationRockModelMappingType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSimulationTypeTag:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSimulationTypeTagCategory:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReservoirStatusType:1.0.0": {
@@ -4169,6 +4226,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RockImageType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--RockModelCapillaryPressurePhase:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--RockModelRelativePermeabilityPhase:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0": {
@@ -4291,6 +4354,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SaturationFluidType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SaturationFunctionUsageType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SaturationMeasurementLocation:1.0.0": {
@@ -4547,6 +4613,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--TestType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ThermalModelType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ThreePhaseRelativePermeabilityModelType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0": {
@@ -5462,6 +5534,19 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened"
   },
+  "osdu:wks:work-product-component--FluidModel:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.BasisOfModelling.ModelPropertyFormulationMethods[]": "nested",
+    "data.ModellingContacts[]": "object",
+    "data.Remarks[]": "flattened"
+  },
   "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
@@ -6336,6 +6421,53 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened"
   },
+  "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.FluidContacts[]": "object",
+    "data.CompositionsAtDepth[]": "object"
+  },
+  "osdu:wks:work-product-component--ReservoirSimulationModel:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.ReservoirSimulationPropertySets[]": "object",
+    "data.RockModelAssignments[]": "object",
+    "data.FluidModelAssignments[]": "object",
+    "data.EquilibriumModelAssignments[]": "object"
+  },
+  "osdu:wks:work-product-component--ReservoirSimulationRockPhysicsModel:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Remarks[]": "flattened"
+  },
+  "osdu:wks:work-product-component--ReservoirSimulationRunConfiguration:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
+  },
   "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
@@ -6603,6 +6735,19 @@
     "data.ActivityStates[]": "flattened",
     "data.Remarks[]": "flattened",
     "data.ParentSamplesAnalysesReports[]": "object"
+  },
+  "osdu:wks:work-product-component--SaturationFunctionSet:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.SaturationFunctions[]": "nested",
+    "data.SaturationFunctions[].ModellingContacts[]": "nested",
+    "data.Remarks[]": "flattened"
   },
   "osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0": {
     "data.Artefacts[]": "flattened",

@@ -1,0 +1,255 @@
+{
+  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.ReservoirManagement--ReservoirSimulationRun.1",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
+  "version": 1,
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "meta": [],
+  "data": {
+    "Name": "Reservoir Simulation Run",
+    "Description": "The Reservoir Simulation Run Activity Template captures both relevant computation details of the simulation run, and business data resulting from the Reservoir Simulation run.",
+    "Source": "OSDU Forum",
+    "VersionCreationReason": "Standardised Activity Template delivered by the OSDU Forum",
+    "Parameters": [
+      {
+        "Title": "ReservoirModelScenarioID",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "work-product-component--ReservoirModelScenario"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "ReservoirSimulationModelID",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "work-product-component--ReservoirSimulationModel"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "ReservoirSimulationRunConfigurationID",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "work-product-component--ReservoirSimulationRunConfiguration"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "SimulationStartDateTime",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "SimulationSubmitDateTime",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "IsRestart",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Boolean:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "RestartFromDateTime",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "RestartParentJobIdentifier",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "work-product-component--Activity"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "User",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "InputFiles",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "InputFilesSize",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:digital%20storage:"
+      },
+      {
+        "Title": "ProductionValuesID",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "DataObjectContentType": [
+          "work-product-component--ProductionValues"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "ReservoirEstimatedVolumeID",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "DataObjectContentType": [
+          "work-product-component--ReservoirEstimatedVolume"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "WallTime",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+      },
+      {
+        "Title": "CPUTime",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+      },
+      {
+        "Title": "PeakMemoryUsed",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:digital%20storage:"
+      },
+      {
+        "Title": "AverageMemoryUsed",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:digital%20storage:"
+      },
+      {
+        "Title": "ErrorMessages",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": -1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "SimulationEndDateTime",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "SimulationStatus",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "SimulationResult",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "SimulationExitCode",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": -1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "OutputFiles",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      },
+      {
+        "Title": "OutputFilesSize",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:digital%20storage:"
+      },
+      {
+        "Title": "QueueJobID",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}

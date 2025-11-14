@@ -532,6 +532,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [File.OGC.GeoTIFF.1.1.0](../dataset/File.OGC.GeoTIFF.1.1.0.md) | CoordinateReferenceSystemID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.1.0](../dataset/File.OGC.GeoTIFF.1.1.0.md) | VerticalCoordinateReferenceSystemID | one |  |
 | Referred to by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | MovingPlatform.FlyingHeightParameters.VerticalCoordinateReferenceSystemID | one |  |
+| Referred to by | [ReservoirSimulationEquilibriumModel.1.0.0](../work-product-component/ReservoirSimulationEquilibriumModel.1.0.0.md) | VerticalCRSID | one |  |
 | Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | HorizontalCRSID | one |  |

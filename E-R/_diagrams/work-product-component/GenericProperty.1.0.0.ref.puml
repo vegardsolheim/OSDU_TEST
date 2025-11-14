@@ -29,6 +29,13 @@ package "GenericProperty Referenced-by View" <<rectangle>>
 class "<size:16>GenericProperty</size>" as GenericProperty <<work-product-component>>
 left to right direction
 class "GenericProperty" <<work-product-component>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "ReservoirSimulationModel" <<work-product-component>> {
+ReservoirSimulationPropertySets[].PropertyID
+}
+}
+"WorkProductComponent" -->  "GenericProperty"
 abstract "AbstractCommonResources" <<Abstraction>>
 "GenericProperty" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>

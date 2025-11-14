@@ -87,6 +87,9 @@ QuantityTypeID
 class "PropertyType" <<reference-data>> {
 UnitQuantityID
 }
+class "ReservoirSimulationPropertyType" <<reference-data>> {
+UnitQuantityID
+}
 class "UnitOfMeasure" <<reference-data>> {
 UnitQuantityID
 }

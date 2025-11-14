@@ -32,10 +32,12 @@ class "DataGovernanceRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
+FluidModel  →  ModellingContacts[].DataGovernanceRoleTypeID
 Reservoir  →  BusinessAssociate.DataGovernanceRoleTypeID
 Risk  →  Mitigations[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  Preventions[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  RiskResponsibles[].DataGovernanceRoleTypeID
+SaturationFunctionSet  →  SaturationFunctions[].ModellingContacts[].DataGovernanceRoleTypeID
 WellOperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {

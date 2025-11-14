@@ -26,7 +26,7 @@ skinparam class {
 }
 package "Field Referenced-by View" <<rectangle>>
 {
-class "<size:24>Field</size>" as Field <<master-data>>
+class "<size:36>Field</size>" as Field <<master-data>>
 left to right direction
 class "Field" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -54,6 +54,9 @@ ReportingEntityID
 class "FlowTest" <<work-product-component>> {
 ReportingEntityID
 }
+class "FluidModel" <<work-product-component>> {
+ModelAreaOfInterestIDs[]
+}
 class "GeoLabelSet" <<work-product-component>> {
 LabelledEntityID
 }
@@ -62,6 +65,9 @@ ReportingEntityID
 }
 class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
+}
+class "SaturationFunctionSet" <<work-product-component>> {
+SaturationFunctions[].ModelAreaOfInterestIDs[]
 }
 }
 "Abstract" -->  "Field"

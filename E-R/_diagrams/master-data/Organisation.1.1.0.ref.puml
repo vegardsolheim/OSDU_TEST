@@ -39,10 +39,12 @@ Manifest  →  ReferenceData[].data.NameAlias[].DefinitionOrganisationID
 PhysicalMedia  →  DatasetProperties.NameAliases[].DefinitionOrganisationID
 }
 abstract "AbstractContact" <<abstract>> {
+FluidModel  →  ModellingContacts[].OrganisationID
 Reservoir  →  BusinessAssociate.OrganisationID
 Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
+SaturationFunctionSet  →  SaturationFunctions[].ModellingContacts[].OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {

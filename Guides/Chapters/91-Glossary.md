@@ -263,6 +263,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Bit Type**<br>
   (OSDU entity type **BitType** in group-type reference-data) Description: _The general type of drilling bit used to create a wellbore interval._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.2.md)
+<a name="Black-Oil-Flash-Mechanism-Applied"></a>
+* **Black Oil Flash Mechanism Applied**<br>
+  (OSDU entity type **BlackOilFlashMechanismApplied** in group-type reference-data) Description: _List of the liberation or flash processes that can represent the depletion in the reservoir, and therefore applied to create the Black Oil model. This is only applicable for Black Oil models._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BlackOilFlashMechanismApplied](../../E-R/reference-data/BlackOilFlashMechanismApplied.1.0.0.md)
 <a name="Blowout-Preventer"></a>
 * **Blowout Preventer**<br>
   (OSDU entity type **BlowoutPreventer** in group-type master-data) Description: _Information related to a Blowout Preventer actually or planned to be installed during well operations._<br>
@@ -562,6 +566,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Compressibility Measurement Type**<br>
   (OSDU entity type **CompressibilityMeasurementType** in group-type reference-data) Description: _Identifies the type of stress condition applied when measuring rock compressibility._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CompressibilityMeasurementType](../../E-R/reference-data/CompressibilityMeasurementType.1.0.0.md)
+<a name="Compressibility-Model-Type"></a>
+* **Compressibility Model Type**<br>
+  (OSDU entity type **CompressibilityModelType** in group-type reference-data) Description: _List of the compressibility model types for the rock physics model._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CompressibilityModelType](../../E-R/reference-data/CompressibilityModelType.1.0.0.md)
 <a name="Compression-Method-Type"></a>
 * **Compression Method Type**<br>
   (OSDU entity type **CompressionMethodType** in group-type reference-data) Description: _A scheme for packing data into a smaller digital space._<br>
@@ -967,6 +975,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   * **Entity**<br>
     (GeoPoliticalEntityType) Area governed by a Entity-like related system. Entity is represented as GeoPoliticalEntityType in OSDU.<br>
       &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="Equilibrium-Model-Saturation-Type"></a>
+* **Equilibrium Model Saturation Type**<br>
+  (OSDU entity type **EquilibriumModelSaturationType** in group-type reference-data) Description: _List of types of fluid saturation systems applicable to reservoir simulation equilibrium models._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--EquilibriumModelSaturationType](../../E-R/reference-data/EquilibriumModelSaturationType.1.0.0.md)
 <a name="ETP-Dataspace"></a>
 * **ETP Dataspace**<br>
   (OSDU entity type **ETPDataspace** in group-type dataset) Description: _Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above_<br>
@@ -1232,6 +1244,34 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Density Measurement Method**<br>
   (OSDU entity type **FluidDensityMeasurementMethod** in group-type reference-data) Description: _Fluid density measurement methods whether downhole or surface, automatic or manual._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidDensityMeasurementMethod](../../E-R/reference-data/FluidDensityMeasurementMethod.1.0.0.md)
+<a name="Fluid-Model"></a>
+* **Fluid Model**<br>
+  (OSDU entity type **FluidModel** in group-type work-product-component) Description: _A Fluid Model is a mathematical model which describes the fluid behaviour. It is often derived from sources such as laboratory fluid sample analysis. Fluid models typically contain properties that can be defined using tables (e.g. Black Oil Table), using Equation of State formulation methods, using correlations, or a combination of the above. Fluid models are frequently an input for reservoir simulation._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--FluidModel](../../E-R/work-product-component/FluidModel.1.0.0.md)
+<a name="Fluid-Model-Property-Formulation-Method"></a>
+* **Fluid Model Property Formulation Method**<br>
+  (OSDU entity type **FluidModelPropertyFormulationMethod** in group-type reference-data) Description: _List of formulation methods, such as Peng-Robinson equation of state, used in generating the numerical values assigned to Fluid Model properties._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidModelPropertyFormulationMethod](../../E-R/reference-data/FluidModelPropertyFormulationMethod.1.0.0.md)
+<a name="Fluid-Model-Property-Phase"></a>
+* **Fluid Model Property Phase**<br>
+  (OSDU entity type **FluidModelPropertyPhase** in group-type reference-data) Description: _The phase of the fluid model property identified._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidModelPropertyPhase](../../E-R/reference-data/FluidModelPropertyPhase.1.0.0.md)
+<a name="Fluid-Model-Property-Type"></a>
+* **Fluid Model Property Type**<br>
+  (OSDU entity type **FluidModelPropertyType** in group-type reference-data) Description: _List of fluid model property types that may be represented in a Fluid Model, such as phase equilibrium, densities, and viscosities._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidModelPropertyType](../../E-R/reference-data/FluidModelPropertyType.1.0.0.md)
+<a name="Fluid-Model-Saturation-Type"></a>
+* **Fluid Model Saturation Type**<br>
+  (OSDU entity type **FluidModelSaturationType** in group-type reference-data) Description: _The list of the phase behavior systems, assigned to the saturation type, that are used by the simulator to equilibrate the model (e.g. bubble point, etc)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidModelSaturationType](../../E-R/reference-data/FluidModelSaturationType.1.0.0.md)
+<a name="Fluid-Model-Surface-Separation-Process-Type"></a>
+* **Fluid Model Surface Separation Process Type**<br>
+  (OSDU entity type **FluidModelSurfaceSeparationProcessType** in group-type reference-data) Description: _List of the types of processes used to separate the produced fluid into a gas and liquid stream at the surface._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidModelSurfaceSeparationProcessType](../../E-R/reference-data/FluidModelSurfaceSeparationProcessType.1.0.0.md)
+<a name="Fluid-Model-Type"></a>
+* **Fluid Model Type**<br>
+  (OSDU entity type **FluidModelType** in group-type reference-data) Description: _List of types of fluid models, which are approaches used to describe the behavior and characteristics of fluids. They vary in complexity of approach and physical processes modelled._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidModelType](../../E-R/reference-data/FluidModelType.1.0.0.md)
 <a name="Fluid-Phase-Type"></a>
 * **Fluid Phase Type**<br>
   (OSDU entity type **FluidPhaseType** in group-type reference-data) Description: _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._<br>
@@ -2350,6 +2390,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Property Type**<br>
   (OSDU entity type **PropertyType** in group-type reference-data) Description: _PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy of properties linked to the Energistics UnitQuantity/UnitOfMeasure._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--PropertyType](../../E-R/reference-data/PropertyType.1.0.0.md)
+<a name="Property-Type-Class"></a>
+* **Property Type Class**<br>
+  (OSDU entity type **PropertyTypeClass** in group-type reference-data) Description: _The classification of the nature of a property type (e.g., discrete, continuous, or categorical)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PropertyTypeClass](../../E-R/reference-data/PropertyTypeClass.1.0.0.md)
 <a name="Prospect"></a>
 * **Prospect**<br>
   (OSDU entity type **Prospect** in group-type master-data) Description: _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._<br>
@@ -2479,6 +2523,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reservoir Compartment Interpretation**<br>
   (OSDU entity type **ReservoirCompartmentInterpretation** in group-type work-product-component) Description: _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirCompartmentInterpretation](../../E-R/work-product-component/ReservoirCompartmentInterpretation.1.2.0.md)
+<a name="Reservoir-Component-Composition-Type"></a>
+* **Reservoir Component Composition Type**<br>
+  (OSDU entity type **ReservoirComponentCompositionType** in group-type reference-data) Description: _List of phases which specify the composition/ component mole fractions versus depth._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirComponentCompositionType](../../E-R/reference-data/ReservoirComponentCompositionType.1.0.0.md)
 <a name="Reservoir-Drive-Mechanism-Type"></a>
 * **Reservoir Drive Mechanism Type**<br>
   (OSDU entity type **ReservoirDriveMechanismType** in group-type reference-data) Description: _A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery._<br>
@@ -2508,6 +2556,54 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **ReservoirSegment** in group-type master-data) Description: _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.<br>
   A comprehensive set of Segments can be built with a PersistedCollection._<br>
     &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.2.0.0.md)
+<a name="Reservoir-Simulation-Equilibrium-Model"></a>
+* **Reservoir Simulation Equilibrium Model**<br>
+  (OSDU entity type **ReservoirSimulationEquilibriumModel** in group-type work-product-component) Description: _Description of the gravity and thermodynamic equilibrium assumed to be reached between all phases for the simulation run or set of runs for a specific Reservoir Simulation Model_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirSimulationEquilibriumModel](../../E-R/work-product-component/ReservoirSimulationEquilibriumModel.1.0.0.md)
+<a name="Reservoir-Simulation-Initialisation-Data-Type"></a>
+* **Reservoir Simulation Initialisation Data Type**<br>
+  (OSDU entity type **ReservoirSimulationInitialisationDataType** in group-type reference-data) Description: _Describes the type of initialisation in the context of Reservoir Simulation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSimulationInitialisationDataType](../../E-R/reference-data/ReservoirSimulationInitialisationDataType.1.0.0.md)
+<a name="Reservoir-Simulation-Initialisation-Type"></a>
+* **Reservoir Simulation Initialisation Type**<br>
+  (OSDU entity type **ReservoirSimulationInitialisationType** in group-type reference-data) Description: _Describes the type of initialisation applied for a specific reservoir simulation model. I.e., enumerated, equilibrium, or mixed._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSimulationInitialisationType](../../E-R/reference-data/ReservoirSimulationInitialisationType.1.0.0.md)
+<a name="Reservoir-Simulation-Model"></a>
+* **Reservoir Simulation Model**<br>
+  (OSDU entity type **ReservoirSimulationModel** in group-type work-product-component) Description: _A Reservoir Simulation Model assembles models of the static and dynamic characteristics for use in mathematical modelling of the reservoir._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirSimulationModel](../../E-R/work-product-component/ReservoirSimulationModel.1.0.0.md)
+<a name="Reservoir-Simulation-Phase"></a>
+* **Reservoir Simulation Phase**<br>
+  (OSDU entity type **ReservoirSimulationPhase** in group-type reference-data) Description: _Identifies the potential phase (e.g., oil, gas, water) present in a reservoir simulation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSimulationPhase](../../E-R/reference-data/ReservoirSimulationPhase.1.0.0.md)
+<a name="Reservoir-Simulation-Property-Facet-Type"></a>
+* **Reservoir Simulation Property Facet Type**<br>
+  (OSDU entity type **ReservoirSimulationPropertyFacetType** in group-type reference-data) Description: _In compositional fluid model only (reservoir simulation context), describes the type of gridded property used for assignment - and the facet of this property assignment_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSimulationPropertyFacetType](../../E-R/reference-data/ReservoirSimulationPropertyFacetType.1.0.0.md)
+<a name="Reservoir-Simulation-Property-Type"></a>
+* **Reservoir Simulation Property Type**<br>
+  (OSDU entity type **ReservoirSimulationPropertyType** in group-type reference-data) Description: _List of types of attributes that specific reservoir simulation model properties capture (e.g., specific regions, permeabilities, porosities, saturations, ratios, production rates, pressures, indicators, etc.)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSimulationPropertyType](../../E-R/reference-data/ReservoirSimulationPropertyType.1.0.0.md)
+<a name="Reservoir-Simulation-Rock-Model-Mapping-Type"></a>
+* **Reservoir Simulation Rock Model Mapping Type**<br>
+  (OSDU entity type **ReservoirSimulationRockModelMappingType** in group-type reference-data) Description: _A list of aspects of the Reservoir Simulation Rock Model considered for a specific region-to-model assignment (e.g., Saturation Function, Rock Physics)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSimulationRockModelMappingType](../../E-R/reference-data/ReservoirSimulationRockModelMappingType.1.0.0.md)
+<a name="Reservoir-Simulation-Rock-Physics-Model"></a>
+* **Reservoir Simulation Rock Physics Model**<br>
+  (OSDU entity type **ReservoirSimulationRockPhysicsModel** in group-type work-product-component) Description: _A reservoir simulation rock physics model describes the rock compressibility (AKA compaction) of rock, its thermal properties and additional rock physics properties needed for reservoir simulation. It is an input for the task of reservoir simulation (AKA dynamic reservoir modeling). In OSDU, a reservoir simulation rock physics model and a saturation function set are associated to the ReservoirSimulationModel and assigned to the regions defining the rock properties. This rock physics model data object is only intended to support reservoir simulation, not to capture other rock physics data such as acoustic and elastic properties._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirSimulationRockPhysicsModel](../../E-R/work-product-component/ReservoirSimulationRockPhysicsModel.1.0.0.md)
+<a name="Reservoir-Simulation-Run-Configuration"></a>
+* **Reservoir Simulation Run Configuration**<br>
+  (OSDU entity type **ReservoirSimulationRunConfiguration** in group-type work-product-component) Description: _A reservoir simulation run configuration captures parameters used to execute an actual iteration of reservoir simulation with focus on compute (HPC) configuration. It is meant to ensure reproducible outcomes. It can be shared across multiple models._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirSimulationRunConfiguration](../../E-R/work-product-component/ReservoirSimulationRunConfiguration.1.0.0.md)
+<a name="Reservoir-Simulation-Type-Tag"></a>
+* **Reservoir Simulation Type Tag**<br>
+  (OSDU entity type **ReservoirSimulationTypeTag** in group-type reference-data) Description: _List of higher level grouping terms that are used to search for reservoir simulation models based on various aspects of model type (e.g., purpose)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSimulationTypeTag](../../E-R/reference-data/ReservoirSimulationTypeTag.1.0.0.md)
+<a name="Reservoir-Simulation-Type-Tag-Category"></a>
+* **Reservoir Simulation Type Tag Category**<br>
+  (OSDU entity type **ReservoirSimulationTypeTagCategory** in group-type reference-data) Description: _Categories that classify reservoir simulation type tags more broadly for filtering purposes._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirSimulationTypeTagCategory](../../E-R/reference-data/ReservoirSimulationTypeTagCategory.1.0.0.md)
 <a name="Reservoir-Trapping-Mechanism-Type"></a>
 * **Reservoir Trapping Mechanism Type**<br>
   (OSDU entity type **ReservoirTrappingMechanismType** in group-type reference-data) Description: _A reservoir trapping mechanism refers to the geological processes and conditions that lead to the retention of hydrocarbons (oil and gas) within a subsurface reservoir. The presence of an effective trapping mechanism enhances the chances of discovering and exploiting economically viable hydrocarbon reserves._<br>
@@ -2635,6 +2731,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Rock Image Type**<br>
   (OSDU entity type **RockImageType** in group-type reference-data) Description: _The type of image taken of a rock sample. For example a photograph or CT image_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--RockImageType](../../E-R/reference-data/RockImageType.1.0.0.md)
+<a name="Rock-Model-Capillary-Pressure-Phase"></a>
+* **Rock Model Capillary Pressure Phase**<br>
+  (OSDU entity type **RockModelCapillaryPressurePhase** in group-type reference-data) Description: _List of values that indicate the phases of a capillary pressure curve_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--RockModelCapillaryPressurePhase](../../E-R/reference-data/RockModelCapillaryPressurePhase.1.0.0.md)
+<a name="Rock-Model-Relative-Permeability-Phase"></a>
+* **Rock Model Relative Permeability Phase**<br>
+  (OSDU entity type **RockModelRelativePermeabilityPhase** in group-type reference-data) Description: _List of values that indicate the phases of a relative permeability curve in a two-phase or three-phase system._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--RockModelRelativePermeabilityPhase](../../E-R/reference-data/RockModelRelativePermeabilityPhase.1.0.0.md)
 <a name="Rock-Sample-Analysis-Type"></a>
 * **Rock Sample Analysis Type**<br>
   (OSDU entity type **RockSampleAnalysisType** in group-type reference-data) Description: _A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU._<br>
@@ -2831,6 +2935,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Saturation Fluid Type**<br>
   (OSDU entity type **SaturationFluidType** in group-type reference-data) Description: _The type of fluid used to saturate (fill the pore spaces) of the rock sample during lab analysis; e.g. water, gas, or oil._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SaturationFluidType](../../E-R/reference-data/SaturationFluidType.1.0.0.md)
+<a name="Saturation-Function-Set"></a>
+* **Saturation Function Set**<br>
+  (OSDU entity type **SaturationFunctionSet** in group-type work-product-component) Description: _A saturation function set is used to describe the relationship between fluid saturations and other properties such as relative permeability and capillary pressure in porous media, which are key factors in determining fluid flow in reservoir rocks. It is an input for the task of reservoir simulation (AKA dynamic reservoir modeling). In OSDU, a reservoir simulation rock physics model and a saturation function set are associated to the ReservoirSimulationModel and assigned to the regions defining the rock properties._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SaturationFunctionSet](../../E-R/work-product-component/SaturationFunctionSet.1.0.0.md)
+<a name="Saturation-Function-Usage-Type"></a>
+* **Saturation Function Usage Type**<br>
+  (OSDU entity type **SaturationFunctionUsageType** in group-type reference-data) Description: _How a saturation function may be used, such as drainage (relevant to reservoir depletion or gas injection) or imbibition (relevant to water-flooding)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SaturationFunctionUsageType](../../E-R/reference-data/SaturationFunctionUsageType.1.0.0.md)
 <a name="Saturation-Measurement-Location"></a>
 * **Saturation Measurement Location**<br>
   (OSDU entity type **SaturationMeasurementLocation** in group-type reference-data) Description: _Identifies the area of focus for this saturation measurement in rock sample analysis._<br>
@@ -3304,6 +3416,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Test Type**<br>
   (OSDU entity type **TestType** in group-type reference-data) Description: _Well Barrier Element test types._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TestType](../../E-R/reference-data/TestType.1.0.1.md)
+<a name="Thermal-Model-Type"></a>
+* **Thermal Model Type**<br>
+  (OSDU entity type **ThermalModelType** in group-type reference-data) Description: _List of the thermal model types for the rock physics model._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ThermalModelType](../../E-R/reference-data/ThermalModelType.1.0.0.md)
+<a name="Three-Phase-Relative-Permeability-Model-Type"></a>
+* **Three Phase Relative Permeability Model Type**<br>
+  (OSDU entity type **ThreePhaseRelativePermeabilityModelType** in group-type reference-data) Description: _A list of the types of specific computational approaches or methods used to calculate the relative permeability relationships between oil, water, and gas phases as a function of their saturations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ThreePhaseRelativePermeabilityModelType](../../E-R/reference-data/ThreePhaseRelativePermeabilityModelType.1.0.0.md)
 <a name="Tiered-Storage"></a>
 * **Tiered Storage**<br>
   Tiered storage is the assignment of different categories of data to different types of storage media in order to reduce total storage cost. Categories may be based on levels of protection needed, performance requirements, frequency of use, and other considerations.

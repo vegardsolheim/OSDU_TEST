@@ -56,6 +56,9 @@ ReportingEntityID
 class "FlowTest" <<work-product-component>> {
 ReportingEntityID
 }
+class "FluidModel" <<work-product-component>> {
+ModelAreaOfInterestIDs[]
+}
 class "GeoLabelSet" <<work-product-component>> {
 LabelledEntityID
 }
@@ -64,6 +67,9 @@ ReportingEntityID
 }
 class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
+}
+class "SaturationFunctionSet" <<work-product-component>> {
+SaturationFunctions[].ModelAreaOfInterestIDs[]
 }
 class "StimulationStage" <<work-product-component>> {
 ReservoirSegmentID
