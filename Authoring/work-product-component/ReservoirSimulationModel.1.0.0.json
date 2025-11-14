@@ -1,0 +1,259 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirSimulationModel.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Reservoir Simulation Model",
+  "description": "A Reservoir Simulation Model assembles models of the static and dynamic characteristics for use in mathematical modelling of the reservoir.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "GridID": {
+          "type": "string",
+          "title": "Grid ID",
+          "description": "Identifies the specific 3D grid from the earth model/static geologic model, which is used in this reservoir simulation. This grid will define both the horizontal and vertical C.R.S.",
+          "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-IjkGridRepresentation|work-product-component\\-\\-UnstructuredGrid|work-product-component\\-\\-UnstructuredColumnLayerGridRepresentation|work-product-component\\-\\-GpGridRepresentation):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReservoirSimulationInitialisationTypeID": {
+          "type": "string",
+          "title": "Reservoir Simulation Initialisation Type ID",
+          "description": "Identifies the initialisation method used for this reservoir simulation, whether enumeration, equilibrium, or mixed.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirSimulationInitialisationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReservoirSimulationPropertySets": {
+          "type": "array",
+          "title": "Reservoir Simulation Property Sets",
+          "description": "Identifies the grid properties within the associated 3D geologic model that are inputs to the reservoir simulation.",
+          "items": {
+            "type": "object",
+            "title": "Property",
+            "description": "Identifies a grid property from the associated 3D geologic model that is an input to the reservoir simulation.",
+            "properties": {
+              "PropertyIndex": {
+                "type": "integer",
+                "title": "Property Index",
+                "description": "Incremental Number identifying the property in this specific Simulation Model Array"
+              },
+              "ReservoirSimulationPropertyTypeID": {
+                "type": "string",
+                "title": "Reservoir Simulation Property Type ID",
+                "description": "Identifies the specific type of modelling this property is capturing.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirSimulationPropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "PropertyID": {
+                "type": "string",
+                "title": "Property ID",
+                "description": "Identifies the generic property capturing the region split of this specific property.",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-GenericProperty:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              }
+            },
+            "required": [
+              "PropertyIndex",
+              "ReservoirSimulationPropertyTypeID",
+              "PropertyID"
+            ]
+          }
+        },
+        "RockModelAssignments": {
+          "type": "array",
+          "title": "Rock Model Assignments",
+          "description": "Identifies the rock model components (e.g. rock physics model, saturation functions) used as inputs to reservoir simulation and mapped to 3D model regions.",
+          "items": {
+            "type": "object",
+            "title": "Rock Model Assignment",
+            "description": "Describes the association between one rock model component (e.g. rock physics model, saturation functions) and its corresponding allocated region(s) in the 3D static model.",
+            "properties": {
+              "PropertyIndex": {
+                "type": "integer",
+                "title": "Property Index",
+                "description": "Index of the property, in the property array, this assignment is describing."
+              },
+              "RegionCodes": {
+                "type": "array",
+                "title": "Region Codes",
+                "description": "Code or set of codes defining the region(s) to be assigned - in the corresponding 3D Property - with this specific rock model.",
+                "format": "integer",
+                "pattern": "^[0-9]+$",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "ModelID": {
+                "type": "string",
+                "title": "Model ID",
+                "description": "Identifies the rock model associated to the specific region(s).",
+                "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-ReservoirModelRockPhysicsModel|work-product-component\\-\\-SaturationFunctionSet):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "MappingTypeID": {
+                "type": "string",
+                "title": "Mapping Type ID",
+                "description": "Identifies the subset of the Rock Model this mapping is describing",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirSimulationRockModelMappingType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              }
+            },
+            "required": [
+              "PropertyIndex",
+              "RegionCodes",
+              "ModelID",
+              "MappingTypeID"
+            ]
+          }
+        },
+        "FluidModelAssignments": {
+          "type": "array",
+          "title": "Fluid Model Assignments",
+          "description": "Identifies the fluid models (e.g. black oil, compositional) used as inputs to reservoir simulation and mapped to 3D model regions.",
+          "items": {
+            "type": "object",
+            "title": "Fluid Model Assignment",
+            "description": "Describes the association between one fluid model and its corresponding allocated region(s) in the 3D static model.",
+            "properties": {
+              "PropertyIndex": {
+                "type": "integer",
+                "title": "Property Index",
+                "description": "Index of the property, in the property array, this assignment is describing."
+              },
+              "RegionCodes": {
+                "type": "array",
+                "title": "Region Codes",
+                "description": "Code or set of codes defining the region(s) to be assigned with this specific fluid model.",
+                "format": "integer",
+                "pattern": "^[0-9]+$",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "ModelID": {
+                "type": "string",
+                "title": "Model ID",
+                "description": "Identifies the fluid model associated to the specific region(s).",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FluidModel:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              }
+            },
+            "required": [
+              "PropertyIndex",
+              "RegionCodes",
+              "ModelID"
+            ]
+          }
+        },
+        "EquilibriumModelAssignments": {
+          "type": "array",
+          "title": "Equilibrium Model Assignments",
+          "description": "Identifies the reservoir equilibrium models used as inputs to reservoir simulation and mapped to 3D model regions.",
+          "items": {
+            "type": "object",
+            "title": "Equilibrium Model Assignment",
+            "description": "Describes the association between one equilibrium model and its corresponding allocated region(s) in the 3D static model.",
+            "properties": {
+              "PropertyIndex": {
+                "type": "integer",
+                "title": "Property Index",
+                "description": "Index of the property, in the property array, this assignment is describing."
+              },
+              "RegionCodes": {
+                "type": "array",
+                "title": "Region Codes",
+                "description": "Code or set of codes defining the region(s) to be assigned with this specific equilibrium model.",
+                "format": "integer",
+                "pattern": "^[0-9]+$",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "ModelID": {
+                "type": "string",
+                "title": "Model ID",
+                "description": "Identifies the equilibrium model associated to the specific region(s).",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ReservoirSimulationEquilibriumModel:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              }
+            },
+            "required": [
+              "PropertyIndex",
+              "RegionCodes",
+              "ModelID"
+            ]
+          }
+        },
+        "EarthModelInterpretationID": {
+          "type": "string",
+          "title": "Earth Model Interpretation ID",
+          "description": "Identifies the Earth Model Interpretation holding the geological model and its whole set of representations. This direct relationship to Earth Model is not always necessary, but may be useful in rare cases where a gridless model is used or to more quickly navigate to a version of the 3D Grid at a different resolution.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-EarthModelInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReservoirSimulationTypeTagIDs": {
+          "type": "array",
+          "title": "Reservoir Simulation Type Tag IDs",
+          "description": "List of higher level grouping terms that are used to search for reservoir simulation models, based on various aspects of model type, such as purpose of the model, model scale, and more.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReservoirSimulationTypeTag:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "BasisOfModelling": {
+          "type": "object",
+          "title": "Basis Of Modelling",
+          "description": "This set of attributes represents the context surrounding the processes used in running through model characterization.",
+          "properties": {
+            "InputDataCollectionID": {
+              "type": "string",
+              "title": "Input Data Collection ID",
+              "description": "Identifies the Persisted Collection containing relevant data used to derive this model.",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "ModellingApplicationsUsed": {
+              "type": "array",
+              "title": "Modelling Applications Used",
+              "description": "The software applications used in creating this data. Best practice is to also capture the application version.",
+              "items": {
+                "type": "string"
+              }
+            },
+            "IntendedWorkflowUsageIDs": {
+              "type": "array",
+              "title": "Intended Workflow Usage IDs",
+              "description": "Identifies the subsequent business workflows for which this data is intended to be used.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowUsageType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

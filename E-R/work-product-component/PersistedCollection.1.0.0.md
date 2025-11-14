@@ -241,15 +241,21 @@ A persisted collection of objects ingested in the data platform. The collection 
 | Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | WellboreCollectionIDs[] | many (as array) |  |
 | Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | WellboreCollectionIDs[] | many (as array) |  |
 | Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | WellboreCollectionIDs[] | many (as array) |  |
+| Referred to by | [FluidModel.1.0.0](FluidModel.1.0.0.md) | BasisOfModelling.InputDataCollectionID | one |  |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | ParentCollectionID | one |  |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | ParentCollectionID | one |  |
 | Referred to by | [ReservoirModelScenario.1.0.0](ReservoirModelScenario.1.0.0.md) | ReservoirSegmentCollectionID | one |  |
 | Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | SectorID | one |  |
 | Referred to by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | SectorID | one |  |
 | Referred to by | [ReservoirSegment.2.0.0](../master-data/ReservoirSegment.2.0.0.md) | SectorID | one |  |
+| Referred to by | [ReservoirSimulationModel.1.0.0](ReservoirSimulationModel.1.0.0.md) | BasisOfModelling.InputDataCollectionID | one |  |
+| Referred to by | [ReservoirSimulationRockPhysicsModel.1.0.0](ReservoirSimulationRockPhysicsModel.1.0.0.md) | BasisOfModelling.CompressibilityModelInputDataCollectionID | one |  |
+| Referred to by | [ReservoirSimulationRockPhysicsModel.1.0.0](ReservoirSimulationRockPhysicsModel.1.0.0.md) | BasisOfModelling.ThermalModelInputDataCollectionID | one |  |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RelatedRiskSetID | one |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RelatedRiskSetID | one |  |
 | Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RelatedRiskSetID | one |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].BasisOfModelling.CapillaryPressureInputDataCollectionID | one |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].BasisOfModelling.RelativePermeabilityInputDataCollectionID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | MarkerSetCollectionID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | MarkerSetCollectionID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | MarkerSetCollectionID | one |  |

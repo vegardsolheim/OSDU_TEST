@@ -26,7 +26,7 @@ skinparam class {
 }
 package "EarthModelInterpretation Referenced-by View" <<rectangle>>
 {
-class "<size:16>EarthModelInterpretation</size>" as EarthModelInterpretation <<work-product-component>>
+class "<size:24>EarthModelInterpretation</size>" as EarthModelInterpretation <<work-product-component>>
 left to right direction
 class "EarthModelInterpretation" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
@@ -56,6 +56,9 @@ InterpretationIDs[]
 }
 class "ReservoirModelScenario" <<work-product-component>> {
 EarthModelID
+}
+class "ReservoirSimulationModel" <<work-product-component>> {
+EarthModelInterpretationID
 }
 }
 "Abstract" -->  "EarthModelInterpretation"

@@ -35,7 +35,17 @@ class "WellPressureTestAcquisitionJob" <<master-data>> {
 PrognosedInterpretationSetID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FluidModel" <<work-product-component>> {
+ModelAreaOfInterestIDs[]
+}
+class "SaturationFunctionSet" <<work-product-component>> {
+SaturationFunctions[].ModelAreaOfInterestIDs[]
+}
+}
 "MasterData" -->  "WellboreIntervalSet"
+"WorkProductComponent" -->  "WellboreIntervalSet"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellboreIntervalSet" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>

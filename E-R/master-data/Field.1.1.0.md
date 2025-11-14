@@ -235,6 +235,7 @@ A mineral deposit that has been exploited for commercial purposes.
 | Referred to by | [AbstractGeoFieldContext.1.0.0](../abstract/AbstractGeoFieldContext.1.0.0.md) | FieldID | one |  |
 | Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [FluidModel.1.0.0](../work-product-component/FluidModel.1.0.0.md) | ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |
 | Referred to by | [GeoLabelSet.1.1.0](../work-product-component/GeoLabelSet.1.1.0.md) | LabelledEntityID | one |  |
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
@@ -243,6 +244,7 @@ A mineral deposit that has been exploited for commercial purposes.
 | Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | ParentObjectID | one |  |
 | Referred to by | [ReservoirEstimatedVolumes.1.1.0](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md) | ParentObjectID | one |  |
 | Referred to by | [ReservoirEstimatedVolumes.1.1.1](../work-product-component/ReservoirEstimatedVolumes.1.1.1.md) | ParentObjectID | one |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].ModelAreaOfInterestIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

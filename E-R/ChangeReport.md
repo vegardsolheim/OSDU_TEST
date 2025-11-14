@@ -2546,7 +2546,44 @@ Detailed report of changes _after_ [2025-09-29](./_ChangeReports/ChangeReport-20
       3. `master-data--SampleChainOfCustodyEvent` was updated to use more current abstract schema fragments. 
       4. The SampleAnalysis WorkedExample page is updated with guidance
    2. **Geophysics**
-      1. Created an Activity templates [folder](../OsduStandardRecords/ActivityTemplates/Subsurface.Geophysics) for future Geophysical Activity Templates 
+      1. Created an Activity templates [folder](../OsduStandardRecords/ActivityTemplates/Subsurface.Geophysics) for future Geophysical Activity Templates
+   3. **Reservoir**
+      1. Delivery of Dynamc Reservoir Modeling MVP1 "Enabling Reservoir Simulation Initialization from OSDU". 
+         1. Adding the following Work Product Components:
+            1. FluidModel (to index Fluid Models)
+            2. SaturationFunctionSet (indexing Saturation Description of Rock Models)
+            3. ReservoirSimulationRockPhysicsModel (indexing Rock Physics Description of Rock Models as required for simulation)
+            4. ReservoirSimulationEquilibriumModel (indexing Equilibrium Model Description as required for Simulation)
+            5. ReservoirSimulationModel (The entity building the complete simulation model - aggregating and assigning different Static & Dynamic Properties in their related region in the 3D Grid Property Set)
+            6. ReservoirSimulationRunConfiguration (Capturing the "IT parameters" applied for a specific run)
+         2. Adding reference objects:
+            1. BlackOilFlashMechanismApplied and its child reference values list 
+            2. CompressibilityModelType and its child reference values list
+            3. EquilibriumModelSaturationType and its child reference values list
+            4. FluidModelPropertyFormulationMethod and its child reference values list
+            5. FluidModelPropertyPhase and its child reference values list
+            6. FluidModelPropertyType and its child reference values list
+            7. FluidModelSaturationType and its child reference values list
+            8. FluidModelSurfaceSeparationProcessType and its child reference values list
+            9. FluidModelType and its child reference values list
+            10. PropertyTypeClass and its child reference values list
+            11. ReservoirComponentCompositionType and its child reference values list
+            12. ReservoirSimulationInitialisationDataType and its child reference values list
+            13. ReservoirSimulationInitialisationType and its child reference values list
+            14. ReservoirSimulationPhase and its child reference values list
+            15. ReservoirSimulationPropertyFacetType and its child reference values list
+            16. ReservoirSimulationPropertyType and its child reference values list
+            17. ReservoirSimulationRockModelMappingType and its child reference values list
+            18. ReservoirSimulationTypeTag and its child reference values list
+            19. ReservoirSimulationTypeTagCategory and its child reference values list
+            20. RockModelCapillaryPressurePhase and its child reference values list
+            21. RockModelRelativePermeabilityPhase and its child reference values list
+            22. SaturationFunctionUsageType and its child reference values list
+            23. ThermalModelType and its child reference values list
+            24. ThreePhaseRelativePermeabilityModelType and its child reference values list
+         3.	Providing Standardized Activity Template to describe a specific simulation run (input, output, parameters, errors,...)
+            1.	Created an Activity templates folder for future Reservoir Management related Activity Templates
+            2.	Added Template ReservoirSimulationRun.json
 3. **Well**
    1. [WellPlanningWellbore.1.4.0](../E-R/master-data/WellPlanningWellbore.1.4.0.md) support added to reference to the FluidsProgram in the Well Planning workflow 
    2. [FluidsProgram.1.3.0](../E-R/master-data/FluidsProgram.1.3.0.md) updated to include:

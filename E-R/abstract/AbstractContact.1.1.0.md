@@ -70,6 +70,7 @@ An object with properties that describe a specific person or other point-of-cont
 | Included by | [AbstractContactUserProfile.1.0.0](AbstractContactUserProfile.1.0.0.md) | allOf | one |  |
 | Included by | [AbstractTechnicalAssurance.1.1.0](AbstractTechnicalAssurance.1.1.0.md) | Reviewers[] | many (as array) |  |
 | Included by | [AbstractTechnicalAssurance.1.2.0](AbstractTechnicalAssurance.1.2.0.md) | Reviewers[] | many (as array) |  |
+| Included by | [FluidModel.1.0.0](../work-product-component/FluidModel.1.0.0.md) | ModellingContacts[] | many (as array) |  |
 | Included by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | JobContact[] | many (as array) |  |
 | Included by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | JobContact[] | many (as array) |  |
 | Included by | [Reservoir.1.1.0](../master-data/Reservoir.1.1.0.md) | BusinessAssociate | one |  |
@@ -81,6 +82,7 @@ An object with properties that describe a specific person or other point-of-cont
 | Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | Preventions[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | Mitigations[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RiskResponsibles[] | many (as array) |  |
+| Included by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].ModellingContacts[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -277,6 +277,15 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# GenericProperty.1.2.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [ReservoirSimulationModel.1.0.0](ReservoirSimulationModel.1.0.0.md) | ReservoirSimulationPropertySets[].PropertyID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # GenericProperty.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

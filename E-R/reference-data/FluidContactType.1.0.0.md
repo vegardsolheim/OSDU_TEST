@@ -170,6 +170,7 @@ Describes the kind of contact of this boundary.
 | Referred to by | [FluidBoundaryInterpretation.1.0.0](../work-product-component/FluidBoundaryInterpretation.1.0.0.md) | FluidContactTypeID | one |  |
 | Referred to by | [FluidBoundaryInterpretation.1.1.0](../work-product-component/FluidBoundaryInterpretation.1.1.0.md) | FluidContactTypeID | one |  |
 | Referred to by | [FluidBoundaryInterpretation.1.2.0](../work-product-component/FluidBoundaryInterpretation.1.2.0.md) | FluidContactTypeID | one |  |
+| Referred to by | [ReservoirSimulationEquilibriumModel.1.0.0](../work-product-component/ReservoirSimulationEquilibriumModel.1.0.0.md) | FluidContacts[].FluidContactTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -23,18 +23,6 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## Data Domain for master-data--RockSample
-
-* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
-* Consuming Domains:
-  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
-  * &rarr; [Well](../_SubDomains/Domain-Well.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
 # E-R Diagrams RockSample
 
 

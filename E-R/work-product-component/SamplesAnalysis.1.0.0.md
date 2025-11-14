@@ -325,6 +325,18 @@ Attributes needed to find and retrieve the analysis of one particular rock or fl
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# SamplesAnalysis.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [ReservoirSimulationRockPhysicsModel.1.0.0](ReservoirSimulationRockPhysicsModel.1.0.0.md) | BasisOfModelling.CompressibilityModelInputSampleAnalysisIDs[] | many (as array) |  |
+| Referred to by | [ReservoirSimulationRockPhysicsModel.1.0.0](ReservoirSimulationRockPhysicsModel.1.0.0.md) | BasisOfModelling.ThermalModelInputSampleAnalysisIDs[] | many (as array) |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].BasisOfModelling.CapillaryPressureInputSampleAnalysisIDs[] | many (as array) |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].BasisOfModelling.RelativePermeabilityInputSampleAnalysisIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SamplesAnalysis.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

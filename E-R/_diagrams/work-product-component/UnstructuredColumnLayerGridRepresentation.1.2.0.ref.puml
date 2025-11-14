@@ -46,6 +46,9 @@ PropertyTopologyID
 class "GridConnectionSetRepresentation" <<work-product-component>> {
 GridRepresentationIDs[]
 }
+class "ReservoirSimulationModel" <<work-product-component>> {
+GridID
+}
 }
 "Abstract" -->  "UnstructuredColumnLayerGridRepresentation"
 "WorkProductComponent" -->  "UnstructuredColumnLayerGridRepresentation"

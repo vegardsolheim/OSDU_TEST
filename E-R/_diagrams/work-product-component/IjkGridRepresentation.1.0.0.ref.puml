@@ -52,6 +52,9 @@ GridRepresentationIDs[]
 class "IjkGridNumericalAquiferRepresentation" <<work-product-component>> {
 SingleCellAquiferSet[].SupportingGridID
 }
+class "ReservoirSimulationModel" <<work-product-component>> {
+GridID
+}
 }
 "Abstract" -->  "IjkGridRepresentation"
 "WorkProductComponent" -->  "IjkGridRepresentation"

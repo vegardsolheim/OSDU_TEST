@@ -351,6 +351,8 @@ Define the geologic unit (including stratigraphic units) or fluid intervals alon
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [FluidModel.1.0.0](FluidModel.1.0.0.md) | ModelAreaOfInterestIDs[] | many (as array) |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PrognosedInterpretationSetID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | PrognosedInterpretationSetID | one |  |
 
