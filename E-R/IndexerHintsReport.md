@@ -2324,6 +2324,23 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.md)|data.ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.md)|data.PressureTestsAcquisitionRuns[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.md)|data.PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.PressureTestsAcquisitionRuns[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md)|data.PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellSiteStructure:1.0.0](master-data/WellSiteStructure.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellSiteStructure:1.0.0](master-data/WellSiteStructure.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellSiteStructure:1.0.0](master-data/WellSiteStructure.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
@@ -2737,6 +2754,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0](reference-data/PPFGCurveProcessingType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0](reference-data/PPFGCurveTransformModelType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data/PreferredSchemaVersion.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0](reference-data/PressureGradientCalculationMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PressureMeasurementType:1.0.0](reference-data/PressureMeasurementType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PressureMeasurementType:1.0.1](reference-data/PressureMeasurementType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ProcessingParameterType:1.0.0](reference-data/ProcessingParameterType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -5706,6 +5724,30 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0](work-product-component/WellOpsNonProductiveTime.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0](work-product-component/WellOpsNonProductiveTime.1.0.0.md)|data.InvestigationStatus[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0](work-product-component/WellOpsNonProductiveTime.1.0.0.md)|data.NPTActions[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationAnalysts[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.Remarks[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[].InterpretationInput.PressureGradients[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[].InterpretationInput.Parameters[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[].InterpretationInput.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[].InterpretationInput.Remarks[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[].AppliedPressureCorrections[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[].AppliedPressureCorrections[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResults[].Remarks[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResultProperties.KeyColumns[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResultProperties.KeyColumns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResultProperties.Columns[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResultProperties.Columns[].FacetIDs[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md)|data.InterpretationResultProperties.ColumnValues[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0](work-product-component/WellPressureTestRawMeasurement.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0](work-product-component/WellPressureTestRawMeasurement.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0](work-product-component/WellPressureTestRawMeasurement.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|

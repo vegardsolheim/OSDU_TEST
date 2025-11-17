@@ -36,6 +36,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitQuan
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitQuantityID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitQuantityID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitQuantityID
+WellPressureTestInterpretation  →  InterpretationResultProperties.Columns[].UnitQuantityID
+WellPressureTestInterpretation  →  InterpretationResultProperties.KeyColumns[].UnitQuantityID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].UnitQuantityID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].UnitQuantityID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitQuantityID

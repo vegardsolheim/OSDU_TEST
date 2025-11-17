@@ -12,6 +12,7 @@ Describes the specific type of gauge installed in an acquisition string and usab
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellPressureTestGaugeType.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestGaugeType.1.xlsx)
+* **Migration Guide (M26.0)** [`osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0`](../../Guides/MigrationGuides/M26.0/reference-data--WellPressureTestGaugeType.1.0.0.md)
 * **Migration Guide (M25.5)** [`osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0`](../../Guides/MigrationGuides/M25.5/reference-data--WellPressureTestGaugeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellPressureTestGaugeType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureTestGaugeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestGaugeType.1.0.0.json](../../Authoring/reference-data/WellPressureTestGaugeType.1.0.0.json)
@@ -186,6 +187,7 @@ Describes the specific type of gauge installed in an acquisition string and usab
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](../master-data/WellPressureTestAcquisitionJob.1.2.0.md) | PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Measurements[].ActiveGaugeID | one |  |
 | Referred to by | [WellPressureTestRawMeasurement.1.1.0](../work-product-component/WellPressureTestRawMeasurement.1.1.0.md) | Measurements[].ActiveGaugeID | one |  |
 

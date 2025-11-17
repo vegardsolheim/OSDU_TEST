@@ -273,6 +273,9 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](WellPressureTestAcquisitionJob.1.2.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].DominantReservoirEntityID | one |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].CommingledReservoirEntityIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

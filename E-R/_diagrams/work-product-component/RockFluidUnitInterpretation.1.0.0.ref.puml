@@ -63,6 +63,9 @@ ReservoirCompartmentUnits[].RockFluidUnitIDs[]
 class "RockFluidOrganizationInterpretation" <<work-product-component>> {
 MemberIDs[]
 }
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].GeologicUnitInterpretationIDs[]
+}
 class "WellboreIntervalSet" <<work-product-component>> {
 Intervals[].GeologicUnitInterpretationIDs[]
 }

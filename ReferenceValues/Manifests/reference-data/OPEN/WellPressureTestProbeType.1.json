@@ -1462,7 +1462,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dp",
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dps",
       "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
       "acl": {
         "owners": [
@@ -1487,15 +1487,15 @@
             "AliasName": "Dual Probe"
           }
         ],
-        "ID": "rdt-dp",
+        "ID": "rdt-dps",
         "Description": "Reservoir Description Tool (RDT) tool collects-in a single deployment / formation pressure, fluid ID, and samples. Installed with Dual Probe (Probe type specific from and trademark from Haliburton)",
-        "Code": "RDT-DP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RDT-DPS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-op",
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ops",
       "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
       "acl": {
         "owners": [
@@ -1520,15 +1520,15 @@
             "AliasName": "Oval Probe"
           }
         ],
-        "ID": "rdt-op",
+        "ID": "rdt-ops",
         "Description": "Reservoir Description Tool (RDT) tool collects-in a single deployment / formation pressure, fluid ID, and samples. Installed with Oval Pad Probe (Probe type specific from and trademark from Haliburton)",
-        "Code": "RDT-OP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RDT-OPS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laop",
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laops",
       "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
       "acl": {
         "owners": [
@@ -1553,15 +1553,15 @@
             "AliasName": "Large Area Oval probe"
           }
         ],
-        "ID": "rdt-laop",
+        "ID": "rdt-laops",
         "Description": "Reservoir Description Tool (RDT) tool collects-in a single deployment / formation pressure, fluid ID, and samples. Installed with Oval Large Pad Probe (Probe type specific from and trademark from Haliburton)",
-        "Code": "RDT-LAOP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RDT-LAOPS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fs",
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fss",
       "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
       "acl": {
         "owners": [
@@ -1586,15 +1586,48 @@
             "AliasName": "Focused Sampling"
           }
         ],
-        "ID": "rdt-fs",
+        "ID": "rdt-fss",
         "Description": "Reservoir Description Tool (RDT) tool collects-in a single deployment / formation pressure, fluid ID, and samples. Installed with Focused Oval Pad Probe (Probe type specific from and trademark from Haliburton)",
-        "Code": "RDT-FS",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RDT-FSS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ep",
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-efs",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reservoir Description Tool - Enhanced Focused Sampling",
+        "NameAlias": [
+          {
+            "AliasName": "Enhanced Focused Sampling"
+          }
+        ],
+        "ID": "rdt-efs",
+        "Description": "Reservoir Description Tool (RDT) tool collects-in a single deployment / formation pressure, fluid ID, and samples. Installed with Enhanced Focused Sampling Probe (Probe type specific from and trademark from Haliburton)",
+        "Code": "RDT-EFS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rx-ep",
       "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
       "acl": {
         "owners": [
@@ -1619,11 +1652,11 @@
             "AliasName": "Enhanced Probe"
           }
         ],
-        "ID": "rdt-ep",
+        "ID": "rx-ep",
         "Description": "Reservoir Xaminer Formation Testing Service - Standard Probe (Probe type specific from and trademark from Haliburton)",
-        "Code": "RX-EP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RX-EPS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     },
     {
@@ -1654,9 +1687,9 @@
         ],
         "ID": "rx-eop",
         "Description": "Reservoir Xaminer Formation Testing Service with Oval Pad Probe (Probe type specific from and trademark from Haliburton)",
-        "Code": "RX-EOP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RX-EOPS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     },
     {
@@ -1687,9 +1720,9 @@
         ],
         "ID": "rx-efp",
         "Description": "Reservoir Xaminer Formation Testing Service with Focused Oval Pad Probe (Probe type specific from and trademark from Haliburton)",
-        "Code": "RX-EFP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RX-EFPS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     },
     {
@@ -1720,9 +1753,9 @@
         ],
         "ID": "rdt-sp",
         "Description": "Reservoir Description Tool (RDT) tool collects-in a single deployment / formation pressure, fluid ID, and samples. Installed with Dual-Port Straddle Packer\u2013High Strength (Probe type specific from and trademark from Haliburton)",
-        "Code": "RDT-SP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RDT-SPS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     },
     {
@@ -1753,9 +1786,314 @@
         ],
         "ID": "rdt-vp",
         "Description": "Reservoir Description Tool (RDT) tool collects-in a single deployment / formation pressure, fluid ID, and samples. Installed with Vest Probe (Probe type specific from and trademark from Haliburton)",
-        "Code": "RDT-VP",
-        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA a59ec04f.",
-        "CommitDate": "2025-03-28T16:07:07+00:00"
+        "Code": "RDT-VPS",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:gtp",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoTap",
+        "ID": "gtp",
+        "Description": "Haliburton Specific LWD Real Time Formation Tester",
+        "Code": "GTP",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:gtp905",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoTap 9-1/2\"",
+        "ID": "gtp905",
+        "Description": "Haliburton Specific LWD Real Time Formation Tester - with a 9.5 diameter inches probe",
+        "Code": "GTP-905",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:gtp800",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoTap 8\"",
+        "ID": "gtp800",
+        "Description": "Haliburton Specific LWD Real Time Formation Tester - with a 8  diameter inches probe",
+        "Code": "GTP-800",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:gtp675",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoTap 6\u20103/4\"",
+        "ID": "gtp675",
+        "Description": "Haliburton Specific LWD Real Time Formation Tester - with a 6.75  diameter inches probe",
+        "Code": "GTP-675",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:Unknown",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "ID": "Unknown",
+        "Description": "Unknown Probe Name",
+        "Code": "Unknown",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dp",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reservoir Description Tool - Dual Probe",
+        "NameAlias": [
+          {
+            "AliasName": "Dual Probe"
+          }
+        ],
+        "ID": "rdt-dp",
+        "Description": "DEPRECATED: Please use Code=\"rdt-dps\" with Name=\"Reservoir Description Tool - Dual Probe\" instead. ",
+        "Code": "Reservoir Description Tool - Dual Probe",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-op",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reservoir Description Tool - Oval Probe",
+        "NameAlias": [
+          {
+            "AliasName": "Oval Probe"
+          }
+        ],
+        "ID": "rdt-op",
+        "Description": "DEPRECATED: Please use Code=\"rdt-ops\" with Name=\"Reservoir Description Tool - Oval Probe\" instead. ",
+        "Code": "Reservoir Description Tool - Oval Probe",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laop",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reservoir Description Tool - Large Area Oval probe",
+        "NameAlias": [
+          {
+            "AliasName": "Large Area Oval probe"
+          }
+        ],
+        "ID": "rdt-laop",
+        "Description": "DEPRECATED: Please use Code=\"rdt-laops\" with Name=\"Reservoir Description Tool - Large Area Oval probe\" instead. ",
+        "Code": "Reservoir Description Tool - Large Area Oval probe",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fs",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reservoir Description Tool - Focused Sampling",
+        "NameAlias": [
+          {
+            "AliasName": "Focused Sampling"
+          }
+        ],
+        "ID": "rdt-fs",
+        "Description": "DEPRECATED: Please use Code=\"rdt-fss\" with Name=\"Reservoir Description Tool - Focused Sampling\" instead. ",
+        "Code": "Reservoir Description Tool - Focused Sampling",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ep",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reservoir Xaminer - Enhanced Probe",
+        "NameAlias": [
+          {
+            "AliasName": "Enhanced Probe"
+          }
+        ],
+        "ID": "rdt-ep",
+        "Description": "DEPRECATED: Please use Code=\"rdt-efs\" with Name=\"Reservoir Description Tool - Enhanced Focused Probe\" instead. ",
+        "Code": "Reservoir Xaminer - Enhanced Probe",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 092f829e.",
+        "CommitDate": "2025-11-16T08:27:15+00:00"
       }
     }
   ]

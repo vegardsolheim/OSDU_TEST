@@ -269,6 +269,15 @@ The GeoLabelSet acts as an object for collecting consolidated geological propert
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# GeoLabelSet.1.1.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellPressureTestInterpretation.1.0.0](WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].InterpretationInput.GeoLabelSetID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # GeoLabelSet.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

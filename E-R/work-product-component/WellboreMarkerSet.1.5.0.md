@@ -390,6 +390,8 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 | Referred to by | [WellPlanningWellbore.1.4.0](../master-data/WellPlanningWellbore.1.4.0.md) | WellboreMarkerSetID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PrognosedInterpretationSetID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | PrognosedInterpretationSetID | one |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](../master-data/WellPressureTestAcquisitionJob.1.2.0.md) | PrognosedInterpretationSetID | one |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].InterpretationInput.WellboreMarkerSetID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

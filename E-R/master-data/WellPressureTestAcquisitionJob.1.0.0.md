@@ -11,7 +11,7 @@ The Acquisition String can change between two different runs - and at each stati
 * Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](WellPressureTestAcquisitionJob.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](WellPressureTestAcquisitionJob.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0`](WellPressureTestAcquisitionJob.1.2.0.md)
 * **Migration Guide (M25.5)** [`osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0` &rarr; `osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0`](../../Guides/MigrationGuides/M25.5/master-data--WellPressureTestAcquisitionJob.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellPressureTestAcquisitionJob.1.0.0.xlsx](../../Proposals/master-data/WellPressureTestAcquisitionJob.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestAcquisitionJob.1.0.0.json](../../Authoring/master-data/WellPressureTestAcquisitionJob.1.0.0.json)

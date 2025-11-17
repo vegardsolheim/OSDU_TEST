@@ -46,6 +46,7 @@ Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
 SaturationFunctionSet  →  SaturationFunctions[].ModellingContacts[].OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
+WellPressureTestInterpretation  →  InterpretationAnalysts[].OrganisationID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Addresses[].PrimaryContact.OrganisationID

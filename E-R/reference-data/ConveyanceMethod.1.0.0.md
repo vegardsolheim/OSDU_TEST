@@ -172,6 +172,7 @@ The conveyance method captures the method used to acquire and convey the log inf
 | Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].ConveyanceMethodID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].ConveyanceMethodIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].ConveyanceMethodIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](../master-data/WellPressureTestAcquisitionJob.1.2.0.md) | PressureTestsAcquisitionRuns[].ConveyanceMethodIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

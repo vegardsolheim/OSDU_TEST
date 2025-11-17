@@ -14,6 +14,7 @@
 * [Migration from osdu:wks:master-data--Sample:2.1.0 &rarr; osdu:wks:master-data--Sample:3.0.0](master-data--Sample.2.1.0.md)
 * [Migration from osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0 &rarr; osdu:wks:master-data--SampleChainOfCustodyEvent:1.1.0](master-data--SampleChainOfCustodyEvent.1.0.0.md)
 * [Migration from osdu:wks:master-data--WellPlanningWellbore:1.3.0 &rarr; osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data--WellPlanningWellbore.1.3.0.md)
+* [Migration from osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0 &rarr; osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data--WellPressureTestAcquisitionJob.1.1.0.md)
 
 ---
 
@@ -41,6 +42,9 @@
 * [Migration from osdu:wks:reference-data--SidewallCoreType:1.0.1 &rarr; osdu:wks:reference-data--SidewallCoreType:1.0.2](reference-data--SidewallCoreType.1.0.1.md)
 * [Migration from osdu:wks:reference-data--SiteType:1.0.0 &rarr; osdu:wks:reference-data--SiteType:1.0.1](reference-data--SiteType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data--StandardsOrganisation.1.0.0.md)
+* [Content change in osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0](reference-data--WellPressureTestGaugeType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--WellPressureTestProbeType:1.0.0](reference-data--WellPressureTestProbeType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--WellPressureTestToolName:1.0.0](reference-data--WellPressureTestToolName.1.0.0.md)
 * [Migration from osdu:wks:reference-data--WellTreatmentType:1.0.0 &rarr; osdu:wks:reference-data--WellTreatmentType:1.0.1](reference-data--WellTreatmentType.1.0.0.md)
 
 ---

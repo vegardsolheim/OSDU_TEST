@@ -21,6 +21,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:AmendReason | AmendReason | Reference value upgrade look-up table and usage references for AmendReason. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:CorePreservationType | CorePreservationType | Reference value upgrade look-up table and usage references for CorePreservationType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:FacetRole | FacetRole | Reference value upgrade look-up table and usage references for FacetRole. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FacilityType | FacilityType | Reference value upgrade look-up table and usage references for FacilityType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FluidContactType | FluidContactType | Reference value upgrade look-up table and usage references for FluidContactType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FluidPropertyName | FluidPropertyName | Reference value upgrade look-up table and usage references for FluidPropertyName. | Value added. |
@@ -46,6 +47,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellFluidRole | WellFluidRole | Reference value upgrade look-up table and usage references for WellFluidRole. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellFluidType | WellFluidType | Reference value upgrade look-up table and usage references for WellFluidType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:WellPressureTestGaugeType | WellPressureTestGaugeType | Reference value upgrade look-up table and usage references for WellPressureTestGaugeType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:WellPressureTestProbeType | WellPressureTestProbeType | Reference value upgrade look-up table and usage references for WellPressureTestProbeType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellProductType | WellProductType | Reference value upgrade look-up table and usage references for WellProductType. | Changes in UsingKinds |
 
 # Value Spreadsheet and Manifest

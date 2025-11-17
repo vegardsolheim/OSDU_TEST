@@ -83,6 +83,7 @@ An object with properties that describe a specific person or other point-of-cont
 | Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | Mitigations[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RiskResponsibles[] | many (as array) |  |
 | Included by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].ModellingContacts[] | many (as array) |  |
+| Included by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationAnalysts[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

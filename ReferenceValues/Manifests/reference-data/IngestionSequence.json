@@ -3,7 +3,7 @@
     "kind": "Multiple kinds merged in this file",
     "Key": "ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json",
-    "LastCommitDate": "2025-11-14T03:23:26+00:00"
+    "LastCommitDate": "2025-11-14T14:14:23+00:00"
   },
   {
     "kind": "reference-data--ActivityLevel:1.0.0",
@@ -1875,7 +1875,13 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-11-14T04:45:06+00:00"
+    "LastCommitDate": "2025-11-17T03:50:38+00:00"
+  },
+  {
+    "kind": "reference-data--PressureGradientCalculationMethod:1.0.0",
+    "Key": "PressureGradientCalculationMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PressureGradientCalculationMethod.1.json",
+    "LastCommitDate": "2025-11-15T18:27:41+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -2439,13 +2445,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-11-13T14:21:59+00:00"
+    "LastCommitDate": "2025-11-15T15:06:29+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-11-13T14:21:59+00:00"
+    "LastCommitDate": "2025-11-15T15:06:29+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3219,13 +3225,13 @@
     "kind": "reference-data--WellPressureTestProbeType:1.0.0",
     "Key": "WellPressureTestProbeType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestProbeType.1.json",
-    "LastCommitDate": "2025-03-28T16:07:07+00:00"
+    "LastCommitDate": "2025-11-16T08:27:15+00:00"
   },
   {
     "kind": "reference-data--WellPressureTestToolName:1.0.0",
     "Key": "WellPressureTestToolName.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestToolName.1.json",
-    "LastCommitDate": "2025-03-28T10:30:05+00:00"
+    "LastCommitDate": "2025-11-15T15:06:29+00:00"
   },
   {
     "kind": "reference-data--WellPressureTestValidityStatus:1.0.0",
@@ -3345,6 +3351,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-11-14T03:38:01+00:00"
+    "LastCommitDate": "2025-11-16T10:32:25+00:00"
   }
 ]

@@ -33,6 +33,7 @@ package "master-data Entities" as MasterData <<frame>>
 {
 class "WellPressureTestAcquisitionJob" <<master-data>> {
 PressureTestsAcquisitionRuns[].PressureTestCategoryID[]
+PressureTestsAcquisitionRuns[].PressureTestCategoryIDs[]
 }
 }
 "MasterData" -->  "WellPressureTestCategory"

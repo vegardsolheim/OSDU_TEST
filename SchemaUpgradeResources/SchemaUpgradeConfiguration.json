@@ -626,6 +626,10 @@
   "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
     "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0"
   ],
+  "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+    "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0",
+    "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0"
+  ],
   "osdu:wks:master-data--Wellbore:1.1.0": [
     "osdu:wks:master-data--Wellbore:1.0.0"
   ],

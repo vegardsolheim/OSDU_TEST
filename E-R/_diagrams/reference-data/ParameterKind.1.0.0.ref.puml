@@ -33,6 +33,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractActivityParameter" <<abstract>> {
 ActivityTemplate  →  Parameters[].DefaultValue.ParameterKindID
+WellPressureTestInterpretation  →  InterpretationResults[].InterpretationInput.Parameters[].ParameterKindID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
 All Entities including AbstractProjectActivity  →  Parameters[].ParameterKindID

@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--WellPressureTestAcquisitionJob:586a50bb-c5fb-5498-82fa-1ea1b2af9907",
-  "kind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0",
+  "kind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "viewers": [
@@ -43,44 +43,17 @@
   "data": {
     "Source": "TotalEnergiesHQ-MDM",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "WellboreID": "namespace:master-data--Wellbore:WB15-9-F-1:",
     "GeoContexts": [
       {
-        "GeoPoliticalEntityID": "osduprod-opendes:master-data--GeoPoliticalEntity:COR:",
-        "GeoTypeID": "osduprod-opendes:reference-data--GeoPoliticalEntityType:Country:"
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:NOR:",
+        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Country:"
       },
       {
-        "BasinID": "osduprod-opendes:master-data--Basin:BA001023:",
-        "GeoTypeID": "osduprod-opendes:reference-data--BasinType:Rifts:"
-      },
-      {
-        "GeoPoliticalEntityID": "osduprod-opendes:master-data--GeoPoliticalEntity:CORD2C3POR2:",
-        "GeoTypeID": "osduprod-opendes:reference-data--GeoPoliticalEntityType:LicenseBlock:"
-      },
-      {
-        "FieldID": "osduprod-opendes:master-data--Field:100000031400:",
+        "FieldID": "namespace:master-data--Field:Volve:",
         "GeoTypeID": "Field"
       }
     ],
-    "SpatialLocation": {
-      "QuantitativeAccuracyBandID": "osduprod-opendes:reference-data--QuantitativeAccuracyBand:TOPO-I:",
-      "QualitativeSpatialAccuracyTypeID": "osduprod-opendes:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
-      "Wgs84Coordinates": {
-        "type": "FeatureCollection",
-        "features": [
-          {
-            "type": "Feature",
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                123456,
-                555666
-              ]
-            },
-            "properties": {}
-          }
-        ]
-      }
-    },
     "ProjectID": "Example External Project Identifier",
     "ProjectName": "WellPressureTestAcquisition 15_9-F-1",
     "Purpose": "Example Purpose",
@@ -151,7 +124,6 @@
         }
       }
     ],
-    "WellboreID": "namespace:master-data--Wellbore:WB15-9-F-1:",
     "ExtensionProperties": {}
   }
 }

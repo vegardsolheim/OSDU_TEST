@@ -52,6 +52,9 @@ WellboreMarketSetID
 class "WellOpsNonProductiveTime" <<work-product-component>> {
 WellboreMarkerSetID
 }
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].InterpretationInput.WellboreMarkerSetID
+}
 class "WellboreIntervalSet" <<work-product-component>> {
 Intervals[].StartMarkerSetID
 Intervals[].StopMarkerSetID

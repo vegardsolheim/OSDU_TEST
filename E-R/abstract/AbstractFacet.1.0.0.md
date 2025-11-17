@@ -68,6 +68,8 @@ FacetRole: Additional context about the nature of a property type. The purpose o
 | Included by | [AbstractReferencePropertyType.1.2.0](AbstractReferencePropertyType.1.2.0.md) | FacetIDs[] | many (as array) |  |
 | Included by | [AbstractReferencePropertyType.1.2.1](AbstractReferencePropertyType.1.2.1.md) | FacetIDs[] | many (as array) |  |
 | Included by | [AbstractReferencePropertyType.1.2.2](AbstractReferencePropertyType.1.2.2.md) | FacetIDs[] | many (as array) |  |
+| Included by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[] | many (as array) |  |
+| Included by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].AppliedPressureCorrections[].FacetIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -4945,10 +4945,12 @@ efitvolmeth
 efnf
 efno
 efp
+efps
 efpu
 efr
 efra
 efri
+efs
 efsi
 egauss
 egcf
@@ -5143,6 +5145,7 @@ eonothem
 eonothems
 eop
 eopf
+eops
 eor
 eosd
 eosnum
@@ -8893,6 +8896,7 @@ langmuir
 lanthanide
 lanthanides
 laop
+laops
 lapath
 lapcur
 lapguid

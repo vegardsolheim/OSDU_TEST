@@ -39,6 +39,7 @@ Risk  →  Preventions[].Responsibles[].WorkflowPersonaTypeID
 Risk  →  RiskResponsibles[].WorkflowPersonaTypeID
 SaturationFunctionSet  →  SaturationFunctions[].ModellingContacts[].WorkflowPersonaTypeID
 WellOperationsReport  →  JobContact[].WorkflowPersonaTypeID
+WellPressureTestInterpretation  →  InterpretationAnalysts[].WorkflowPersonaTypeID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Addresses[].PrimaryContact.WorkflowPersonaTypeID

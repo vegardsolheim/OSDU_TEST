@@ -293,6 +293,7 @@ One of potentially many geobody interpretations as a single consistent descripti
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -2584,6 +2584,14 @@ Detailed report of changes _after_ [2025-09-29](./_ChangeReports/ChangeReport-20
          3.	Providing Standardized Activity Template to describe a specific simulation run (input, output, parameters, errors,...)
             1.	Created an Activity templates folder for future Reservoir Management related Activity Templates
             2.	Added Template ReservoirSimulationRun.json
+      2. Well Pressure Test MVP1 Extension 
+         1. Adding New WPC WellPressureTestInterpretation
+         2. Correcting Existing Schemas from last versions generation issues
+            3. Master Data WellPressureTestAcquisition v1.2.0
+            4. WPC WellPressureTestRawMeasurement v1.1.0
+         3. Reference Values Upgrades
+            1. New Ref Data Object PressureGradientCalculationMethod with basic list (to be extended with MVP2)
+            2. Revised Lists for WellPressureTestToolName, WellPressureTestProbeType, WellPressureTestGaugeType
 3. **Well**
    1. [WellPlanningWellbore.1.4.0](../E-R/master-data/WellPlanningWellbore.1.4.0.md) support added to reference to the FluidsProgram in the Well Planning workflow 
    2. [FluidsProgram.1.3.0](../E-R/master-data/FluidsProgram.1.3.0.md) updated to include:

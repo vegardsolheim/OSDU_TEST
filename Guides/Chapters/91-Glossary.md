@@ -2338,6 +2338,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Preferred Schema Version**<br>
   (OSDU entity type **PreferredSchemaVersion** in group-type reference-data) Description: _A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md)
+<a name="Pressure-Gradient-Calculation-Method"></a>
+* **Pressure Gradient Calculation Method**<br>
+  (OSDU entity type **PressureGradientCalculationMethod** in group-type reference-data) Description: _Describes the different potential methods to determine or compute a Pressure Gradient_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PressureGradientCalculationMethod](../../E-R/reference-data/PressureGradientCalculationMethod.1.0.0.md)
 <a name="Pressure-Measurement-Type"></a>
 * **Pressure Measurement Type**<br>
   (OSDU entity type **PressureMeasurementType** in group-type reference-data) Description: _The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment._<br>
@@ -3916,7 +3920,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Pressure Test Acquisition Job**<br>
   (OSDU entity type **WellPressureTestAcquisitionJob** in group-type master-data) Description: _A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).<br>
   The Acquisition String can change between two different runs - and at each station, only a subset of the "in place" string can be activated - which subset can evolve from 1 measurement to the other._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--WellPressureTestAcquisitionJob](../../E-R/master-data/WellPressureTestAcquisitionJob.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--WellPressureTestAcquisitionJob](../../E-R/master-data/WellPressureTestAcquisitionJob.1.2.0.md)
 <a name="Well-Pressure-Test-Category"></a>
 * **Well Pressure Test Category**<br>
   (OSDU entity type **WellPressureTestCategory** in group-type reference-data) Description: _Main Type of Well Pressure Test - as agreed per OSDU work group April 2024_<br>
@@ -3925,6 +3929,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Pressure Test Gauge Type**<br>
   (OSDU entity type **WellPressureTestGaugeType** in group-type reference-data) Description: _Describes the specific type of gauge installed in an acquisition string and usable to run WellPressureTests_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestGaugeType](../../E-R/reference-data/WellPressureTestGaugeType.1.0.0.md)
+<a name="Well-Pressure-Test-Interpretation"></a>
+* **Well Pressure Test Interpretation**<br>
+  (OSDU entity type **WellPressureTestInterpretation** in group-type work-product-component) Description: _Entity aiming to capture the results of interpretations carried out on the results of a well test activity. Intended to be partnered with a WellPressureTestRawMeasurement WPC that captures raw measurements before any kind of processing, composing, interpretation or analysis_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellPressureTestInterpretation](../../E-R/work-product-component/WellPressureTestInterpretation.1.0.0.md)
 <a name="Well-Pressure-Test-Measurement-Period-Kind"></a>
 * **Well Pressure Test Measurement Period Kind**<br>
   (OSDU entity type **WellPressureTestMeasurementPeriodKind** in group-type reference-data) Description: _In Well Pressure Test - records can be splitted in small individual, discrete events or periods. This captures the type of period/events_<br>

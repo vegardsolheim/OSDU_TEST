@@ -78,6 +78,10 @@ SaturationFunctions[].ModelAreaOfInterestIDs[]
 class "StimulationStage" <<work-product-component>> {
 ReservoirID
 }
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].CommingledReservoirEntityIDs[]
+InterpretationResults[].DominantReservoirEntityID
+}
 }
 "Abstract" -->  "Reservoir"
 "MasterData" -->  "Reservoir"
