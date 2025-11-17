@@ -173,6 +173,7 @@ The type of fluid present in the wellbore at the time of the wellbore activity, 
 | Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].WellboreFluidTypeID | one |  |
 | Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].LogPasses[].WellboreFluidTypeID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].WellboreFluidTypeID | one |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](../master-data/WellPressureTestAcquisitionJob.1.2.0.md) | PressureTestsAcquisitionRuns[].WellboreFluidTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

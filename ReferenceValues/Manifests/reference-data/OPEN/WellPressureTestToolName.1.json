@@ -306,6 +306,63 @@
         "Source": "Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.",
         "CommitDate": "2025-03-28T10:30:05+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestToolName:gtp",
+      "kind": "osdu:wks:reference-data--WellPressureTestToolName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoTap",
+        "ID": "gtp",
+        "Description": "Real Time LWD Formation Pressure Measurement Tool from HAL",
+        "Code": "gtp",
+        "AttributionAuthority": "Haliburton",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA adec3381.",
+        "CommitDate": "2025-11-15T15:06:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestToolName:Unknown",
+      "kind": "osdu:wks:reference-data--WellPressureTestToolName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "ID": "Unknown",
+        "Description": "Unknown Tool Name",
+        "Code": "Unknown",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA adec3381.",
+        "CommitDate": "2025-11-15T15:06:29+00:00"
+      }
     }
   ]
 }

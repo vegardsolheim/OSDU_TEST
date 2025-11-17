@@ -34,6 +34,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "WellLogAcquisition" <<master-data>> {
 LogRuns[].LogPasses[].HoleTypeIDs[]
 }
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].HoleConditionTypeID
+}
 }
 "MasterData" -->  "WellLogHoleType"
 abstract "AbstractCommonResources" <<Abstraction>>

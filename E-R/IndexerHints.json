@@ -2728,6 +2728,25 @@
     "data.PressureTestsAcquisitionRuns[]": "nested",
     "data.PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[]": "nested"
   },
+  "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.PressureTestsAcquisitionRuns[]": "nested",
+    "data.PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[]": "nested"
+  },
   "osdu:wks:master-data--WellSiteStructure:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -4000,6 +4019,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--PressureMeasurementType:1.0.0": {
@@ -7898,6 +7920,32 @@
     "data.LineageAssertions[]": "flattened",
     "data.InvestigationStatus[]": "object",
     "data.NPTActions[]": "object"
+  },
+  "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.InterpretationAnalysts[]": "object",
+    "data.Remarks[]": "flattened",
+    "data.InterpretationResults[]": "nested",
+    "data.InterpretationResults[].InterpretationInput.PressureGradients[]": "object",
+    "data.InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[]": "object",
+    "data.InterpretationResults[].InterpretationInput.Parameters[]": "nested",
+    "data.InterpretationResults[].InterpretationInput.Parameters[].Keys[]": "object",
+    "data.InterpretationResults[].InterpretationInput.Remarks[]": "flattened",
+    "data.InterpretationResults[].AppliedPressureCorrections[]": "nested",
+    "data.InterpretationResults[].AppliedPressureCorrections[].FacetIDs[]": "object",
+    "data.InterpretationResults[].Remarks[]": "flattened",
+    "data.InterpretationResultProperties.KeyColumns[]": "nested",
+    "data.InterpretationResultProperties.KeyColumns[].FacetIDs[]": "object",
+    "data.InterpretationResultProperties.Columns[]": "nested",
+    "data.InterpretationResultProperties.Columns[].FacetIDs[]": "object",
+    "data.InterpretationResultProperties.ColumnValues[]": "object"
   },
   "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": {
     "data.Artefacts[]": "flattened",

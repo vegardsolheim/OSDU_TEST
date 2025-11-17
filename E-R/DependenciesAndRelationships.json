@@ -26500,7 +26500,7 @@
       }
     ],
     "superseded_by": "master-data--WellPressureTestAcquisitionJob.1.1.0",
-    "superseded_by_latest": "master-data--WellPressureTestAcquisitionJob.1.1.0"
+    "superseded_by_latest": "master-data--WellPressureTestAcquisitionJob.1.2.0"
   },
   "master-data--WellPressureTestAcquisitionJob.1.1.0": {
     "dependencies": [
@@ -26599,6 +26599,180 @@
         "name": "PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].CompletionID",
         "targetEntity": "IsolatedInterval",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].ToolNameID",
+        "targetEntity": "WellPressureTestToolName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].DepthReferenceSystem",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].RunAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].WellboreFluidTypeID",
+        "targetEntity": "WellboreFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrognosedInterpretationSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrognosedInterpretationSetID",
+        "targetEntity": "WellboreIntervalSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePressureProcessedLogID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--WellPressureTestAcquisitionJob.1.2.0",
+    "superseded_by_latest": "master-data--WellPressureTestAcquisitionJob.1.2.0"
+  },
+  "master-data--WellPressureTestAcquisitionJob.1.2.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "WellPressureTestAcquisitionJob",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+        "targetEntity": "WellPressureTestProbeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[]",
+        "targetEntity": "WellPressureTestGaugeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].ConveyanceMethodIDs[]",
+        "targetEntity": "ConveyanceMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
+        "name": "PressureTestsAcquisitionRuns[].PressureTestCategoryID[]",
+        "targetEntity": "WellPressureTestCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestCategoryIDs[]",
+        "targetEntity": "WellPressureTestCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[]",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[]",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].CompletionID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].HoleConditionTypeID",
+        "targetEntity": "WellLogHoleType",
+        "targetGroup": "reference-data",
         "type": "relation"
       },
       {
@@ -40548,6 +40722,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--PressureGradientCalculationMethod.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PressureGradientCalculationMethod",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -77785,6 +77990,212 @@
         "targetEntity": "NPTRootCauseType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "work-product-component--WellPressureTestInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractContact.1.1.0",
+      "AbstractRemark.1.0.0",
+      "AbstractPropertyType.1.0.0",
+      "AbstractFacet.1.0.0",
+      "AbstractActivityParameter.1.1.0",
+      "AbstractColumnBasedTable.1.2.0"
+    ],
+    "entity_name": "WellPressureTestInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellPressureTestRawMeasurementID",
+        "targetEntity": "WellPressureTestRawMeasurement",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationSubjectiveClassificationRatingID",
+        "targetEntity": "SubjectiveClassificationRating",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationAnalysts[]",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResults[].InterpretationInput.WellboreMarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResults[].InterpretationInput.GeoLabelSetID",
+        "targetEntity": "GeoLabelSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResults[].InterpretationInput.PressureGradients[].PressureGradientCalculationMethodID",
+        "targetEntity": "PressureGradientCalculationMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResults[].InterpretationInput.PressureGradients[].PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[]",
+        "targetEntity": "AbstractFacet.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResults[].InterpretationInput.PressureGradients[].GradientsUOMID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].InterpretationInput.Parameters[]",
+        "targetEntity": "AbstractActivityParameter.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].InterpretationInput.Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResults[].DominantReservoirEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResults[].DominantReservoirEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].CommingledReservoirEntityIDs[]",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].CommingledReservoirEntityIDs[]",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].GeologicUnitInterpretationIDs[]",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].GeologicUnitInterpretationIDs[]",
+        "targetEntity": "GeobodyInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].GeologicUnitInterpretationIDs[]",
+        "targetEntity": "RockFluidUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResults[].ReservoirDatumCalculationSubjectiveClassificationRatingID",
+        "targetEntity": "SubjectiveClassificationRating",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].AppliedPressureCorrections[].FacetIDs[]",
+        "targetEntity": "AbstractFacet.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationResults[].Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationResultProperties",
+        "targetEntity": "AbstractColumnBasedTable.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

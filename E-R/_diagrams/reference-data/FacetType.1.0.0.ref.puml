@@ -36,12 +36,18 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].FacetIDs
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].FacetIDs[].FacetTypeID
+WellPressureTestInterpretation  →  InterpretationResultProperties.Columns[].FacetIDs[].FacetTypeID
+WellPressureTestInterpretation  →  InterpretationResultProperties.KeyColumns[].FacetIDs[].FacetTypeID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].FacetIDs[].FacetTypeID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].FacetIDs[].FacetTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetTypeID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].FacetIDs[].FacetTypeID
 WellboreMarkerSet  →  MarkerProperties.Columns[].FacetIDs[].FacetTypeID
 WellboreMarkerSet  →  MarkerProperties.KeyColumns[].FacetIDs[].FacetTypeID
+}
+abstract "AbstractFacet" <<abstract>> {
+WellPressureTestInterpretation  →  InterpretationResults[].AppliedPressureCorrections[].FacetIDs[].FacetTypeID
+WellPressureTestInterpretation  →  InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[].FacetTypeID
 }
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].FacetIDs[].FacetTypeID

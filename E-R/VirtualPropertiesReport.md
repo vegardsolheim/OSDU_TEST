@@ -268,6 +268,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0](master-data/WellPressureTestAcquisitionJob.1.0.0.md) |  data.SpatialLocation |  | No name found|
 |&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.md) |  data.SpatialLocation |  | No name found|
+|&rarr; [osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.md) |  data.SpatialLocation |  | No name found|
 |&rarr; [osdu:wks:master-data--WellSiteStructure:1.0.0](master-data/WellSiteStructure.1.0.0.md) | 1: data.SpatialLocation<br>2: data.WellSlots[].SlotLocation | data.FacilityName | Spatial priority as per schema<br>Not in list|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
 |&rarr; [osdu:wks:master-data--Wellbore:1.1.0](master-data/Wellbore.1.1.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
@@ -646,6 +647,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--PorosityMeasurementType:1.0.0](reference-data/PorosityMeasurementType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PorosityMeasurementType:1.0.1](reference-data/PorosityMeasurementType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data/PreferredSchemaVersion.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0](reference-data/PressureGradientCalculationMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PressureMeasurementType:1.0.0](reference-data/PressureMeasurementType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--PressureMeasurementType:1.0.1](reference-data/PressureMeasurementType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ProcessingParameterType:1.0.0](reference-data/ProcessingParameterType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -1233,6 +1235,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.1.0](work-product-component/WellOperationsReport.2.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0](work-product-component/WellOpsNonProductiveTime.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
+|&rarr; [osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0](work-product-component/WellPressureTestInterpretation.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0](work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0](work-product-component/WellPressureTestRawMeasurement.1.1.0.md) | 1: data.SpatialPoint<br>2: data.SpatialArea | data.Name | Not in list|
 |&rarr; [osdu:wks:work-product-component--WellboreIntervalSet:1.0.0](work-product-component/WellboreIntervalSet.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

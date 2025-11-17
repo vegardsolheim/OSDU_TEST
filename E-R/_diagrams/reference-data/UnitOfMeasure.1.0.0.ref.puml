@@ -33,6 +33,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractActivityParameter" <<abstract>> {
 ActivityTemplate  →  Parameters[].DefaultValue.DataQuantityParameterUOMID
+WellPressureTestInterpretation  →  InterpretationResults[].InterpretationInput.Parameters[].DataQuantityParameterUOMID
 }
 abstract "AbstractBinGrid" <<abstract>> {
 GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -43,6 +44,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitOfMe
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
+WellPressureTestInterpretation  →  InterpretationResultProperties.Columns[].UnitOfMeasureID
+WellPressureTestInterpretation  →  InterpretationResultProperties.KeyColumns[].UnitOfMeasureID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].UnitOfMeasureID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
@@ -303,6 +306,9 @@ SeismicDomainUOM
 class "WellLog" <<work-product-component>> {
 Curves[].CurveUnit
 Curves[].DepthUnit
+}
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].InterpretationInput.PressureGradients[].GradientsUOMID
 }
 class "WellPressureTestRawMeasurement" <<work-product-component>> {
 Curves[].CurveUnitID

@@ -72,6 +72,7 @@ A nested object holding the relationship to a PropertyType by id (uuid) and a de
 | Included by | [LogCurveType.1.1.0](../reference-data/LogCurveType.1.1.0.md) | PropertyType | one |  |
 | Included by | [ProductionPropertyType.1.0.0](../reference-data/ProductionPropertyType.1.0.0.md) | PropertyType | one |  |
 | Included by | [UnitOfMeasureConfiguration.1.0.0](../reference-data/UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].PropertyType | one |  |
+| Included by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].InterpretationInput.PressureGradients[].PropertyType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -230,7 +230,7 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellPressureTestAcquisitionJobID<br> &rarr; [WellPressureTestAcquisitionJob](../master-data/WellPressureTestAcquisitionJob.1.1.0.md)| |string|required|Well Pressure Test Acquisition Job ID|Identifier of the acquisition job master data.|<code>^[\w\-\.]+:master-data\-\-WellPressureTestAcquisitionJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPressureTestAcquisitionJob](../master-data/WellPressureTestAcquisitionJob.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellPressureTestAcquisitionJobID<br> &rarr; [WellPressureTestAcquisitionJob](../master-data/WellPressureTestAcquisitionJob.1.2.0.md)| |string|required|Well Pressure Test Acquisition Job ID|Identifier of the acquisition job master data.|<code>^[\w\-\.]+:master-data\-\-WellPressureTestAcquisitionJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPressureTestAcquisitionJob](../master-data/WellPressureTestAcquisitionJob.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPressureTestAcquisitionRunIdentifier| |integer|required|Well Pressure Test Acquisition Run Identifier|Identifier of the Run within the acquisition job|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AcquisitionStringToolFace| |number|optional|Acquisition String ToolFace|Angle of rotation of the Acquisition String while running this test|(No pattern)|(No format)|CRS|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PressureTestStartDate| |string|optional|Pressure Test Start Date|The date (and time) at which the test started|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -339,6 +339,15 @@ Entity aiming to capture raw measurements from Well Pressure Tests. It aims to c
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellPressureTestRawMeasurement.1.1.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellPressureTestInterpretation.1.0.0](WellPressureTestInterpretation.1.0.0.md) | WellPressureTestRawMeasurementID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -7037,8 +7037,8 @@
         "Name": "WellPressureTestAcquisitionJob",
         "Description": "A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).\nThe Acquisition String can change between two different runs - and at each station, only a subset of the \"in place\" string can be activated - which subset can evolve from 1 measurement to the other.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPressureTestAcquisitionJob.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPressureTestAcquisitionJob.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -7072,8 +7072,8 @@
         "Name": "WellPressureTestAcquisitionJob.1",
         "Description": "A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).\nThe Acquisition String can change between two different runs - and at each station, only a subset of the \"in place\" string can be activated - which subset can evolve from 1 measurement to the other.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPressureTestAcquisitionJob.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPressureTestAcquisitionJob.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -30512,6 +30512,80 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PressureGradientCalculationMethod",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PressureGradientCalculationMethod",
+        "Description": "Describes the different potential methods to determine or compute a Pressure Gradient",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PressureGradientCalculationMethod.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PressureGradientCalculationMethod.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PressureGradientCalculationMethod.1",
+        "Description": "Describes the different potential methods to determine or compute a Pressure Gradient",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PressureGradientCalculationMethod.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -55448,6 +55522,70 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellOpsNonProductiveTime.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellPressureTestInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellPressureTestInterpretation",
+        "Description": "Entity aiming to capture the results of interpretations carried out on the results of a well test activity. Intended to be partnered with a WellPressureTestRawMeasurement WPC that captures raw measurements before any kind of processing, composing, interpretation or analysis",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellPressureTestInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellPressureTestInterpretation.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellPressureTestInterpretation.1",
+        "Description": "Entity aiming to capture the results of interpretations carried out on the results of a well test activity. Intended to be partnered with a WellPressureTestRawMeasurement WPC that captures raw measurements before any kind of processing, composing, interpretation or analysis",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellPressureTestInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

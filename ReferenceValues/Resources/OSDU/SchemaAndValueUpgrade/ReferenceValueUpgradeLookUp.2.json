@@ -1504,6 +1504,38 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+        {
+          "Path": "data.InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[].FacetRoleID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.InterpretationResults[].AppliedPressureCorrections[].FacetIDs[].FacetRoleID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.InterpretationResultProperties.KeyColumns[].FacetIDs[].FacetRoleID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.InterpretationResultProperties.Columns[].FacetIDs[].FacetRoleID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": [
         {
           "Path": "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].FacetIDs[].FacetRoleID",
@@ -3820,6 +3852,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6020,6 +6060,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -7934,6 +7982,14 @@
         }
       ],
       "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10149,6 +10205,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -11826,6 +11890,14 @@
         }
       ],
       "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -14033,6 +14105,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -15920,6 +16000,14 @@
         }
       ],
       "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -19941,6 +20029,20 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -22468,6 +22570,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -25437,6 +25547,14 @@
         }
       ],
       "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -30021,6 +30139,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -32189,6 +32315,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -35158,6 +35292,14 @@
         }
       ],
       "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -39742,6 +39884,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -41901,6 +42051,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -44870,6 +45028,14 @@
         }
       ],
       "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -49454,6 +49620,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOpsNonProductiveTime:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -52481,6 +52655,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+        {
+          "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
@@ -53508,6 +53690,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+        {
+          "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
@@ -54412,6 +54602,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+        {
+          "Path": "data.PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
         {
           "Path": "data.Measurements[].ActiveGaugeID",
@@ -54423,6 +54621,71 @@
       "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": [
         {
           "Path": "data.Measurements[].ActiveGaugeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ]
+    }
+  },
+  "WellPressureTestProbeType": {
+    "Code": "WellPressureTestProbeType",
+    "Description": "Reference value upgrade look-up table and usage references for WellPressureTestProbeType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dp:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dps:"
+      },
+      "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ep:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-efs:"
+      },
+      "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fs:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fss:"
+      },
+      "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laop:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laops:"
+      },
+      "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-op:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ops:"
+      }
+    },
+    "Name": "WellPressureTestProbeType",
+    "UsingKinds": {
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
+        {
+          "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+        {
+          "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+        {
+          "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
+        {
+          "Path": "data.Measurements[].ActiveProbeTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": [
+        {
+          "Path": "data.Measurements[].ActiveProbeTypeID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
           ]

@@ -26,7 +26,7 @@ skinparam class {
 }
 package "StratigraphicUnitInterpretation Referenced-by View" <<rectangle>>
 {
-class "<size:24>StratigraphicUnitInterpretation</size>" as StratigraphicUnitInterpretation <<work-product-component>>
+class "<size:36>StratigraphicUnitInterpretation</size>" as StratigraphicUnitInterpretation <<work-product-component>>
 left to right direction
 class "StratigraphicUnitInterpretation" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
@@ -71,6 +71,9 @@ ReservoirCompartmentUnits[].GeologicUnitID
 }
 class "StratigraphicColumnRankInterpretation" <<work-product-component>> {
 StratigraphicUnitInterpretationSet[]
+}
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].GeologicUnitInterpretationIDs[]
 }
 class "WellboreIntervalSet" <<work-product-component>> {
 Intervals[].GeologicUnitInterpretationIDs[]

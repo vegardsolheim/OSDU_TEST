@@ -134,7 +134,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 134
+Total number of schemas in this group-type: 135
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -272,6 +272,7 @@ Total number of schemas in this group-type: 134
 * [WellPlanningWellbore.1.2.0](master-data/WellPlanningWellbore.1.2.0.md) &mdash; _A planned wellbore extending from a point at the earth's surface to the maximum point of penetration (planned total depth)._
 * [WellPlanningWellbore.1.3.0](master-data/WellPlanningWellbore.1.3.0.md) &mdash; _A planned wellbore extending from a point at the earth's surface to the maximum point of penetration (planned total depth)._
 * [WellPressureTestAcquisitionJob.1.0.0](master-data/WellPressureTestAcquisitionJob.1.0.0.md) &mdash; _A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).The Acquisition String can change between two different runs - and at each station, only a subset of the "in place" string can be activated - which subset can evolve from 1 measurement to the other._
+* [WellPressureTestAcquisitionJob.1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.md) &mdash; _A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).The Acquisition String can change between two different runs - and at each station, only a subset of the "in place" string can be activated - which subset can evolve from 1 measurement to the other._
 
 ---
 

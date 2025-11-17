@@ -82,6 +82,7 @@ General parameter value used in one instance of activity.
 | Included by | [AbstractWPCActivity.1.2.0](AbstractWPCActivity.1.2.0.md) | Parameters[] | many (as array) |  |
 | Included by | [AbstractWPCActivity.1.2.1](AbstractWPCActivity.1.2.1.md) | Parameters[] | many (as array) |  |
 | Included by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].DefaultValue | one |  |
+| Included by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].InterpretationInput.Parameters[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

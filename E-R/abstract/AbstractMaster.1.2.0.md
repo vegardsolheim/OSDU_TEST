@@ -248,6 +248,7 @@ Properties shared with all master-data schema instances.
 | Included by | [WellPlanningWellbore.1.4.0](../master-data/WellPlanningWellbore.1.4.0.md) | allOf | one |  |
 | Included by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | allOf | one |  |
 | Included by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | allOf | one |  |
+| Included by | [WellPressureTestAcquisitionJob.1.2.0](../master-data/WellPressureTestAcquisitionJob.1.2.0.md) | allOf | one |  |
 | Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

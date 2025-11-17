@@ -22,6 +22,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
+* Link to worked examples in context &rarr; [Topic: Well Pressure Test](../../Examples/WorkedExamples/WellPressureTest/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -423,6 +424,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [StimulationStage.1.0.0](StimulationStage.1.0.0.md) | WellLog[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | ReferencePressureProcessedLogID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | ReferencePressureProcessedLogID | one |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](../master-data/WellPressureTestAcquisitionJob.1.2.0.md) | ReferencePressureProcessedLogID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -184,6 +184,8 @@ It’s important to note that these classifications are not designed for use whe
 |-----|-----|-----|-----|-----|
 | Referred to by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | SubjectiveClassificationRatingIDs[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | SubjectiveClassificationRatingIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationSubjectiveClassificationRatingID | one |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].ReservoirDatumCalculationSubjectiveClassificationRatingID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

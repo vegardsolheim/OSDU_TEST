@@ -493,8 +493,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -974,8 +974,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -1687,6 +1687,38 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[].FacetRoleID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            },
+            {
+              "Path": "data.InterpretationResults[].AppliedPressureCorrections[].FacetIDs[].FacetRoleID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            },
+            {
+              "Path": "data.InterpretationResultProperties.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            },
+            {
+              "Path": "data.InterpretationResultProperties.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": [
             {
               "Path": "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].FacetIDs[].FacetRoleID",
@@ -1820,8 +1852,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -1887,8 +1919,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -1961,8 +1993,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -2069,8 +2101,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -2345,8 +2377,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -3898,6 +3930,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -6105,6 +6145,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6266,8 +6314,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -8059,6 +8107,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -10274,6 +10330,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -10435,8 +10499,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -11973,6 +12037,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -14180,6 +14252,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -14341,8 +14421,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -16111,6 +16191,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -20132,6 +20220,20 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -20413,8 +20515,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -22711,6 +22813,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellSiteStructure:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -25680,6 +25790,14 @@
             }
           ],
           "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -30271,6 +30389,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -30432,8 +30558,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -32454,6 +32580,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellSiteStructure:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -35423,6 +35557,14 @@
             }
           ],
           "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -40014,6 +40156,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -40175,8 +40325,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -42188,6 +42338,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellSiteStructure:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -45157,6 +45315,14 @@
             }
           ],
           "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -49748,6 +49914,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -49909,8 +50083,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -50165,8 +50339,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -50227,8 +50401,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -50279,8 +50453,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -50350,8 +50524,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -50485,8 +50659,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -50548,8 +50722,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -50673,8 +50847,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -51621,8 +51795,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -53210,6 +53384,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementPathID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellSiteStructure:1.0.0": [
             {
               "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
@@ -53769,8 +53951,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -54252,6 +54434,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID",
               "SearchModeIDs": [
@@ -55042,8 +55232,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -55293,6 +55483,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.Measurements[].ActiveGaugeID",
@@ -55310,8 +55508,95 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2a87e520.",
-        "CommitDate": "2025-04-09T12:06:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:WellPressureTestProbeType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellPressureTestProbeType",
+        "Description": "Reference value upgrade look-up table and usage references for WellPressureTestProbeType.",
+        "Code": "WellPressureTestProbeType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dp:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dps:"
+          },
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ep:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-efs:"
+          },
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fs:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fss:"
+          },
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laop:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laops:"
+          },
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-op:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ops:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
+            {
+              "Path": "data.Measurements[].ActiveProbeTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": [
+            {
+              "Path": "data.Measurements[].ActiveProbeTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -55627,8 +55912,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -56025,8 +56310,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -56207,8 +56492,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -56307,8 +56592,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     },
     {
@@ -56395,8 +56680,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2128c654.",
-        "CommitDate": "2025-11-14T03:38:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fa9ce587.",
+        "CommitDate": "2025-11-16T10:32:25+00:00"
       }
     }
   ]
