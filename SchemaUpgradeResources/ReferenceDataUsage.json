@@ -7428,7 +7428,7 @@
         ]
       }
     ],
-    "osdu:wks:reference-data--SiteType:1.0.1": [
+    "osdu:wks:reference-data--SiteType:1.1.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -51255,7 +51255,7 @@
         ]
       }
     ],
-    "osdu:wks:reference-data--SiteType:1.0.1": [
+    "osdu:wks:reference-data--SiteType:1.1.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -77281,7 +77281,7 @@
         ]
       }
     ],
-    "osdu:wks:reference-data--SiteType:1.0.1": [
+    "osdu:wks:reference-data--SiteType:1.1.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -119647,7 +119647,7 @@
         ]
       }
     ],
-    "osdu:wks:reference-data--SiteType:1.0.1": [
+    "osdu:wks:reference-data--SiteType:1.1.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -129369,7 +129369,7 @@
         ]
       }
     ],
-    "osdu:wks:reference-data--SiteType:1.0.1": [
+    "osdu:wks:reference-data--SiteType:1.1.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -139091,7 +139091,7 @@
         ]
       }
     ],
-    "osdu:wks:reference-data--SiteType:1.0.1": [
+    "osdu:wks:reference-data--SiteType:1.1.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -163949,7 +163949,7 @@
         ]
       }
     ],
-    "osdu:wks:reference-data--SiteType:1.0.1": [
+    "osdu:wks:reference-data--SiteType:1.1.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -175585,7 +175585,7 @@
         ]
       }
     ],
-    "osdu:wks:reference-data--SiteType:1.0.1": [
+    "osdu:wks:reference-data--SiteType:1.1.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [

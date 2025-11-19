@@ -46155,10 +46155,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "reference-data--SiteType.1.0.1",
-    "superseded_by_latest": "reference-data--SiteType.1.0.1"
+    "superseded_by": "reference-data--SiteType.1.1.0",
+    "superseded_by_latest": "reference-data--SiteType.1.1.0"
   },
-  "reference-data--SiteType.1.0.1": {
+  "reference-data--SiteType.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
@@ -46171,7 +46171,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--SiteType:1.0.1",
+    "kind": "osdu:wks:reference-data--SiteType:1.1.0",
     "relations": [
       {
         "cardinality": "1",

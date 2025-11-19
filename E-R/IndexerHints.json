@@ -4526,7 +4526,7 @@
   "osdu:wks:reference-data--SiteType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
-  "osdu:wks:reference-data--SiteType:1.0.1": {
+  "osdu:wks:reference-data--SiteType:1.1.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SoilGasAnalysisType:1.0.0": {

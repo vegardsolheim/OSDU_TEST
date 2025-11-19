@@ -192,7 +192,7 @@ A location of interest classified by a site type, for example an outcrop, where 
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of this generic site.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SiteTypeID<br> &rarr; [SiteType](../reference-data/SiteType.1.0.1.md)| |string|optional|Site Type ID|The classification of the site.|<code>^[\w\-\.]+:reference-data\-\-SiteType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SiteType](../reference-data/SiteType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SiteTypeID<br> &rarr; [SiteType](../reference-data/SiteType.1.1.0.md)| |string|optional|Site Type ID|The classification of the site.|<code>^[\w\-\.]+:reference-data\-\-SiteType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SiteType](../reference-data/SiteType.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

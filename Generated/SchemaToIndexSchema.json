@@ -787,7 +787,7 @@
   "osdu:wks:reference-data--SidewallCoreType:1.0.1": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--SidewallCoreType:1.0.2": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--SiteType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
-  "osdu:wks:reference-data--SiteType:1.0.1": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
+  "osdu:wks:reference-data--SiteType:1.1.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--SoilGasAnalysisType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--SoilGasApplication:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",

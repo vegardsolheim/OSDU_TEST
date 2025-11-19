@@ -935,7 +935,7 @@
   "osdu:wks:reference-data--SidewallCoreType:1.0.1": "PUBLISHED",
   "osdu:wks:reference-data--SidewallCoreType:1.0.2": "PUBLISHED",
   "osdu:wks:reference-data--SiteType:1.0.0": "DEVELOPMENT",
-  "osdu:wks:reference-data--SiteType:1.0.1": "PUBLISHED",
+  "osdu:wks:reference-data--SiteType:1.1.0": "PUBLISHED",
   "osdu:wks:reference-data--SoilGasAnalysisType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SoilGasApplication:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0": "PUBLISHED",
