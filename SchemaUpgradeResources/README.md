@@ -261,7 +261,7 @@ There are 459 configurations defined.
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.2](reference-data/SidewallCoreType.1.0.2.json)|_Default_|
-|[osdu:wks:reference-data--SiteType:1.0.1](reference-data/SiteType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--SiteType:1.1.0](reference-data/SiteType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--TestSubType:1.0.1](reference-data/TestSubType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--TestType:1.0.1](reference-data/TestType.1.0.1.json)|_Default_|

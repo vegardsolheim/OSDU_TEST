@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : M26.0-working</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 857-fix-sitetype-version-error</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-09-29T15:44:52+08:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|8816f094f8b8ccfe2c866fbc32e469e04d72863f|_To be updated manually when publishing to the community repository._|
@@ -982,7 +982,7 @@
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](../reference-data/SidewallCoreType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.2`](../reference-data/SidewallCoreType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SiteType:1.0.0`](../reference-data/SiteType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--SiteType:1.0.1`](../reference-data/SiteType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SiteType:1.1.0`](../reference-data/SiteType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`](../reference-data/SoilGasAnalysisType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SoilGasApplication:1.0.0`](../reference-data/SoilGasApplication.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`](../reference-data/SoilGasSamplingMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1476,7 +1476,7 @@
 |&rarr; [`osdu:wks:reference-data--SampleType:1.1.0`](../reference-data/SampleType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SaturationFunctionUsageType:1.0.0`](../reference-data/SaturationFunctionUsageType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.2`](../reference-data/SidewallCoreType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--SiteType:1.0.1`](../reference-data/SiteType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SiteType:1.1.0`](../reference-data/SiteType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ThermalModelType:1.0.0`](../reference-data/ThermalModelType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ThreePhaseRelativePermeabilityModelType:1.0.0`](../reference-data/ThreePhaseRelativePermeabilityModelType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellTreatmentType:1.0.1`](../reference-data/WellTreatmentType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

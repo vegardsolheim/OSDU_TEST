@@ -12,9 +12,9 @@ The reference value list containing site classification.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SiteType.1.xlsx](../../ReferenceValues/Published/SiteType.1.xlsx)
-* **Superseded by** &rarr; [`osdu:wks:reference-data--SiteType:1.0.1`](SiteType.1.0.1.md)
-* **Migration Guide (M26.0)** [`osdu:wks:reference-data--SiteType:1.0.0` &rarr; `osdu:wks:reference-data--SiteType:1.0.1`](../../Guides/MigrationGuides/M26.0/reference-data--SiteType.1.0.0.md)
-* **Migration Guide (M25.8)** [`osdu:wks:reference-data--SiteType:1.0.0` &rarr; `osdu:wks:reference-data--SiteType:1.0.1`](../../Guides/MigrationGuides/M25.8/reference-data--SiteType.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SiteType:1.1.0`](SiteType.1.1.0.md)
+* **Migration Guide (M26.0)** [`osdu:wks:reference-data--SiteType:1.0.0` &rarr; `osdu:wks:reference-data--SiteType:1.1.0`](../../Guides/MigrationGuides/M26.0/reference-data--SiteType.1.0.0.md)
+* **Migration Guide (M25.8)** [`osdu:wks:reference-data--SiteType:1.0.0` &rarr; `osdu:wks:reference-data--SiteType:1.1.0`](../../Guides/MigrationGuides/M25.8/reference-data--SiteType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SiteType.1.0.0.xlsx](../../Proposals/reference-data/schema-SiteType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SiteType.1.0.0.json](../../Authoring/reference-data/SiteType.1.0.0.json)
 * Link to &rarr; [Generated Schema SiteType.1.0.0.json](../../Generated/reference-data/SiteType.1.0.0.json)
@@ -146,7 +146,7 @@ The reference value list containing site classification.
 
 # Reference Values for SiteType
 
-* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SiteType:1.0.1`.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SiteType:1.1.0`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 57 values in the reference-values repository's manifest.

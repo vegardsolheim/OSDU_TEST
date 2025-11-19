@@ -1,6 +1,6 @@
 {
   "SourceKind": "osdu:wks:reference-data--SiteType:1.0.0",
-  "TargetKind": "osdu:wks:reference-data--SiteType:1.0.1",
+  "TargetKind": "osdu:wks:reference-data--SiteType:1.1.0",
   "JoltConfigurations": [
     {
       "operation": "remove",
@@ -12,11 +12,11 @@
       "operation": "shift",
       "spec": {
         "*": "&",
-        "#osdu:wks:reference-data--SiteType:1\\.0\\.1": "kind"
+        "#osdu:wks:reference-data--SiteType:1\\.1\\.0": "kind"
       }
     }
   ],
   "ExpectedResults": {
-    "kind": "osdu:wks:reference-data--SiteType:1.0.1"
+    "kind": "osdu:wks:reference-data--SiteType:1.1.0"
   }
 }

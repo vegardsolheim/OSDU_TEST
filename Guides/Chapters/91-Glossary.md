@@ -3175,7 +3175,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Site-Type"></a>
 * **Site Type**<br>
   (OSDU entity type **SiteType** in group-type reference-data) Description: _Identifies the type of non-facility location (e.g. beach, oil seep, outcrop, sinkhole) that can be used for energy industry related activities, such as the collection of a rock or fluid sample. Being different from a facility, a generic site is usually a natural location, not a man-made structure or a grouping of equipment._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SiteType](../../E-R/reference-data/SiteType.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--SiteType](../../E-R/reference-data/SiteType.1.1.0.md)
 <a name="SMDS"></a>
 * **SMDS**<br>
   A term no longer in use. Subsurface Master Data Store (or Services). A historical name for the OSDU data platform capabilities related to master data and reference data resource types.

@@ -1875,7 +1875,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-11-17T10:16:58+00:00"
+    "LastCommitDate": "2025-11-19T14:05:24+00:00"
   },
   {
     "kind": "reference-data--PressureGradientCalculationMethod:1.0.0",
@@ -2445,13 +2445,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-11-17T10:16:58+00:00"
+    "LastCommitDate": "2025-11-19T13:39:02+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-11-17T10:16:58+00:00"
+    "LastCommitDate": "2025-11-19T13:39:02+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2604,7 +2604,7 @@
     "LastCommitDate": "2023-12-16T06:25:43+00:00"
   },
   {
-    "kind": "reference-data--SiteType:1.0.1",
+    "kind": "reference-data--SiteType:1.1.0",
     "Key": "SiteType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SiteType.1.json",
     "LastCommitDate": "2025-10-03T03:51:05+00:00"
@@ -3351,6 +3351,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-11-17T10:16:58+00:00"
+    "LastCommitDate": "2025-11-19T13:39:02+00:00"
   }
 ]

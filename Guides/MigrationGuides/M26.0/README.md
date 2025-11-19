@@ -40,7 +40,7 @@
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
 * [Migration from osdu:wks:reference-data--SidewallCoreType:1.0.1 &rarr; osdu:wks:reference-data--SidewallCoreType:1.0.2](reference-data--SidewallCoreType.1.0.1.md)
-* [Migration from osdu:wks:reference-data--SiteType:1.0.0 &rarr; osdu:wks:reference-data--SiteType:1.0.1](reference-data--SiteType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--SiteType:1.0.0 &rarr; osdu:wks:reference-data--SiteType:1.1.0](reference-data--SiteType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data--StandardsOrganisation.1.0.0.md)
 * [Content change in osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0](reference-data--WellPressureTestGaugeType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--WellPressureTestProbeType:1.0.0](reference-data--WellPressureTestProbeType.1.0.0.md)

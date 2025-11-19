@@ -597,7 +597,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SidewallCoreType.1.0.1](../reference-data/SidewallCoreType.1.0.1.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.2](../reference-data/SidewallCoreType.1.0.2.md) | allOf | one | Deprecated |
 | Included by | [SiteType.1.0.0](../reference-data/SiteType.1.0.0.md) | allOf | one |  |
-| Included by | [SiteType.1.0.1](../reference-data/SiteType.1.0.1.md) | allOf | one |  |
+| Included by | [SiteType.1.1.0](../reference-data/SiteType.1.1.0.md) | allOf | one |  |
 | Included by | [SoilGasAnalysisType.1.0.0](../reference-data/SoilGasAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [SoilGasApplication.1.0.0](../reference-data/SoilGasApplication.1.0.0.md) | allOf | one |  |
 | Included by | [SoilGasSamplingMethod.1.0.0](../reference-data/SoilGasSamplingMethod.1.0.0.md) | allOf | one |  |
