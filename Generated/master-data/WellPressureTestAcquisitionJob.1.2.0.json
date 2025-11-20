@@ -246,7 +246,7 @@
                         "StationIdentifier": {
                           "type": "integer",
                           "title": "Station Identifier",
-                          "description": "Unique identifier of the station within the run (can be a sequential number, a guid,\u2026) must be unique within the run"
+                          "description": "Unique identifier of the station within the run (must be a sequential number,\u2026) - it must be unique within the run"
                         },
                         "PressurePointMeasuredDepth": {
                           "type": "number",
@@ -306,10 +306,7 @@
                             "type": "string"
                           }
                         }
-                      },
-                      "required": [
-                        "StationIdentifier"
-                      ]
+                      }
                     }
                   },
                   "ToolNameID": {
