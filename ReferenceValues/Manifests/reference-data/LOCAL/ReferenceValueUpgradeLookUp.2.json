@@ -436,6 +436,68 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:AmendReason",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AmendReason",
+        "Description": "Reference value upgrade look-up table and usage references for AmendReason.",
+        "Code": "AmendReason",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--AmendReason:MeterAdjustment:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AmendReason:InstrumentationAdjustment:"
+          },
+          "{{NAMESPACE}}:reference-data--AmendReason:ProductAnalysis:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AmendReason:RevisedProductAnalysis:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
+            {
+              "Path": "data.AmendReasonID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.1.0": [
+            {
+              "Path": "data.AmendReasonID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.1.1": [
+            {
+              "Path": "data.AmendReasonID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:BitType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
       "acl": {
@@ -912,8 +974,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -1625,6 +1687,38 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[].FacetRoleID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            },
+            {
+              "Path": "data.InterpretationResults[].AppliedPressureCorrections[].FacetIDs[].FacetRoleID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            },
+            {
+              "Path": "data.InterpretationResultProperties.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            },
+            {
+              "Path": "data.InterpretationResultProperties.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": [
             {
               "Path": "data.Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].FacetIDs[].FacetRoleID",
@@ -1758,8 +1852,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA df744bd7.",
-        "CommitDate": "2025-07-17T09:03:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -1815,10 +1909,92 @@
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
               ]
             }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": [
+            {
+              "Path": "data.FluidContacts[].FluidContactTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:FluidPropertyName",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidPropertyName",
+        "Description": "Reference value upgrade look-up table and usage references for FluidPropertyName.",
+        "Code": "FluidPropertyName",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--FluidPropertyName:6%20rpm:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FluidPropertyName:6rpm:"
+          },
+          "{{NAMESPACE}}:reference-data--FluidPropertyName:Type:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FluidPropertyName:Comments:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--FluidsProgram:1.0.0": [
+            {
+              "Path": "data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidPropertyNameID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.1.0": [
+            {
+              "Path": "data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidPropertyNameID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidPropertyNameID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
+            {
+              "Path": "data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidPropertyNameID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -1915,10 +2091,18 @@
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
               ]
             }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
+            {
+              "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -2080,6 +2264,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
+            {
+              "Path": "data.FluidIntervals[].FluidTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--FluidsReport:1.0.0": [
             {
               "Path": "data.Fluid[].Type",
@@ -2185,8 +2377,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -2316,6 +2508,14 @@
             }
           ],
           "osdu:wks:master-data--BHARun:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -2638,6 +2838,14 @@
             }
           ],
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -3705,6 +3913,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3714,6 +3930,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -4218,6 +4442,14 @@
             }
           ],
           "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--FluidModel:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -4873,6 +5105,38 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRockPhysicsModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRunConfiguration:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -5042,6 +5306,14 @@
             }
           ],
           "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SaturationFunctionSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -5873,6 +6145,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6034,8 +6314,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -6430,6 +6710,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Basin:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6727,6 +7015,14 @@
             }
           ],
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -7794,6 +8090,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -7803,6 +8107,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -8322,6 +8634,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FluidModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -8970,6 +9290,38 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRockPhysicsModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRunConfiguration:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -9139,6 +9491,14 @@
             }
           ],
           "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SaturationFunctionSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -9970,6 +10330,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -10131,8 +10499,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -10265,6 +10633,14 @@
             }
           ],
           "osdu:wks:master-data--BHARun:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -10569,6 +10945,14 @@
             }
           ],
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -11636,6 +12020,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -11645,6 +12037,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -12156,6 +12556,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FluidModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -12804,6 +13212,38 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRockPhysicsModel:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRunConfiguration:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -12973,6 +13413,14 @@
             }
           ],
           "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SaturationFunctionSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -13804,6 +14252,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -13965,8 +14421,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -14324,6 +14780,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Basin:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -14621,6 +15085,14 @@
             }
           ],
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -15702,6 +16174,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -15711,6 +16191,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -16626,6 +17114,20 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FluidModel:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -17784,6 +18286,62 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationModel:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRockPhysicsModel:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRunConfiguration:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -18079,6 +18637,20 @@
             }
           ],
           "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SaturationFunctionSet:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -19648,6 +20220,20 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -19929,8 +20515,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -20835,6 +21421,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Basin:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -21132,6 +21726,14 @@
             }
           ],
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -22187,6 +22789,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -22196,6 +22806,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -22483,6 +23101,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--AmendReason:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--AnisotropyType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -22716,6 +23342,14 @@
             }
           ],
           "osdu:wks:reference-data--BitType:1.0.2": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--BlackOilFlashMechanismApplied:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -23123,6 +23757,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CompressibilityModelType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -23243,6 +23885,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CoordinateTransformation:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -23252,6 +23902,14 @@
             }
           ],
           "osdu:wks:reference-data--CoordinateTransformation:1.1.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--CoordinateTransformation:1.2.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -23643,6 +24301,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--EquilibriumModelSaturationType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--ExistenceKind:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -23820,6 +24486,54 @@
             }
           ],
           "osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyFormulationMethod:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyPhase:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelSaturationType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelSurfaceSeparationProcessType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -25099,6 +25813,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--PressureMeasurementType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -25180,6 +25902,14 @@
             }
           ],
           "osdu:wks:reference-data--PropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PropertyTypeClass:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -25371,6 +26101,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--ReservoirComponentCompositionType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -25412,6 +26150,70 @@
             }
           ],
           "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationInitialisationDataType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationInitialisationType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPhase:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPropertyFacetType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationRockModelMappingType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationTypeTag:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationTypeTagCategory:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -25596,6 +26398,22 @@
             }
           ],
           "osdu:wks:reference-data--RockImageType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--RockModelCapillaryPressurePhase:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--RockModelRelativePermeabilityPhase:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -25916,6 +26734,14 @@
             }
           ],
           "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--SaturationFunctionUsageType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -26307,7 +27133,7 @@
               ]
             }
           ],
-          "osdu:wks:reference-data--SiteType:1.0.1": [
+          "osdu:wks:reference-data--SiteType:1.1.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -26596,6 +27422,22 @@
             }
           ],
           "osdu:wks:reference-data--TestType:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ThermalModelType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ThreePhaseRelativePermeabilityModelType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -27355,6 +28197,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--WellTreatmentType:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--WellboreFluidType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -27852,6 +28702,14 @@
             }
           ],
           "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.2.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--FluidModel:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -28507,6 +29365,38 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationModel:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRockPhysicsModel:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRunConfiguration:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -28676,6 +29566,14 @@
             }
           ],
           "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SaturationFunctionSet:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -29507,6 +30405,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -29668,8 +30574,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA ee01ab99.",
+        "CommitDate": "2026-01-05T10:17:42+00:00"
       }
     },
     {
@@ -30298,6 +31204,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Basin:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -30595,6 +31509,14 @@
             }
           ],
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -31650,6 +32572,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -31659,6 +32589,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -31946,6 +32884,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--AmendReason:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--AnisotropyType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -32179,6 +33125,14 @@
             }
           ],
           "osdu:wks:reference-data--BitType:1.0.2": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--BlackOilFlashMechanismApplied:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -32586,6 +33540,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CompressibilityModelType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -32706,6 +33668,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CoordinateTransformation:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -32715,6 +33685,14 @@
             }
           ],
           "osdu:wks:reference-data--CoordinateTransformation:1.1.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--CoordinateTransformation:1.2.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -33106,6 +34084,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--EquilibriumModelSaturationType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--ExistenceKind:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -33283,6 +34269,54 @@
             }
           ],
           "osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyFormulationMethod:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyPhase:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelSaturationType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelSurfaceSeparationProcessType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -34562,6 +35596,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--PressureMeasurementType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -34643,6 +35685,14 @@
             }
           ],
           "osdu:wks:reference-data--PropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PropertyTypeClass:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -34834,6 +35884,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--ReservoirComponentCompositionType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -34875,6 +35933,70 @@
             }
           ],
           "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationInitialisationDataType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationInitialisationType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPhase:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPropertyFacetType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationRockModelMappingType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationTypeTag:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationTypeTagCategory:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -35059,6 +36181,22 @@
             }
           ],
           "osdu:wks:reference-data--RockImageType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--RockModelCapillaryPressurePhase:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--RockModelRelativePermeabilityPhase:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -35379,6 +36517,14 @@
             }
           ],
           "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--SaturationFunctionUsageType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -35770,7 +36916,7 @@
               ]
             }
           ],
-          "osdu:wks:reference-data--SiteType:1.0.1": [
+          "osdu:wks:reference-data--SiteType:1.1.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -36059,6 +37205,22 @@
             }
           ],
           "osdu:wks:reference-data--TestType:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ThermalModelType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ThreePhaseRelativePermeabilityModelType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -36818,6 +37980,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--WellTreatmentType:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--WellboreFluidType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -37315,6 +38485,14 @@
             }
           ],
           "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.2.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--FluidModel:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -37970,6 +39148,38 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationModel:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRockPhysicsModel:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRunConfiguration:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -38139,6 +39349,14 @@
             }
           ],
           "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SaturationFunctionSet:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -38970,6 +40188,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -39131,8 +40357,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA ee01ab99.",
+        "CommitDate": "2026-01-05T10:17:42+00:00"
       }
     },
     {
@@ -39752,6 +40978,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Basin:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -40049,6 +41283,14 @@
             }
           ],
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -41104,6 +42346,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -41113,6 +42363,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -41400,6 +42658,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--AmendReason:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--AnisotropyType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -41633,6 +42899,14 @@
             }
           ],
           "osdu:wks:reference-data--BitType:1.0.2": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--BlackOilFlashMechanismApplied:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -42040,6 +43314,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CompressibilityModelType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CompressionMethodType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -42160,6 +43442,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CoordinateTransformation:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -42169,6 +43459,14 @@
             }
           ],
           "osdu:wks:reference-data--CoordinateTransformation:1.1.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--CoordinateTransformation:1.2.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -42560,6 +43858,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--EquilibriumModelSaturationType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--ExistenceKind:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -42737,6 +44043,54 @@
             }
           ],
           "osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyFormulationMethod:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyPhase:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelPropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelSaturationType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelSurfaceSeparationProcessType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--FluidModelType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -44016,6 +45370,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--PressureGradientCalculationMethod:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--PressureMeasurementType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -44097,6 +45459,14 @@
             }
           ],
           "osdu:wks:reference-data--PropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PropertyTypeClass:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -44288,6 +45658,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--ReservoirComponentCompositionType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -44329,6 +45707,70 @@
             }
           ],
           "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationInitialisationDataType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationInitialisationType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPhase:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPropertyFacetType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationPropertyType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationRockModelMappingType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationTypeTag:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ReservoirSimulationTypeTagCategory:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -44513,6 +45955,22 @@
             }
           ],
           "osdu:wks:reference-data--RockImageType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--RockModelCapillaryPressurePhase:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--RockModelRelativePermeabilityPhase:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -44833,6 +46291,14 @@
             }
           ],
           "osdu:wks:reference-data--SaturationFluidType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--SaturationFunctionUsageType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -45224,7 +46690,7 @@
               ]
             }
           ],
-          "osdu:wks:reference-data--SiteType:1.0.1": [
+          "osdu:wks:reference-data--SiteType:1.1.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -45513,6 +46979,22 @@
             }
           ],
           "osdu:wks:reference-data--TestType:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ThermalModelType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--ThreePhaseRelativePermeabilityModelType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -46272,6 +47754,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--WellTreatmentType:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--WellboreFluidType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -46769,6 +48259,14 @@
             }
           ],
           "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.2.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--FluidModel:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -47424,6 +48922,38 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--ReservoirSimulationEquilibriumModel:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationModel:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRockPhysicsModel:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirSimulationRunConfiguration:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -47593,6 +49123,14 @@
             }
           ],
           "osdu:wks:work-product-component--SamplesAnalysis:2.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SaturationFunctionSet:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -48424,6 +49962,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--WellPressureTestInterpretation:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -48585,8 +50131,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA ee01ab99.",
+        "CommitDate": "2026-01-05T10:17:42+00:00"
       }
     },
     {
@@ -48841,8 +50387,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -48903,8 +50449,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -48932,16 +50478,16 @@
         "Code": "SampleAnalysisSubFamily",
         "IsComplexUpgrade": false,
         "LookUp": {
-          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-Harvey:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-USBM:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS-Mapping:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non-Gas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas:"
           }
         },
@@ -48955,8 +50501,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
-        "CommitDate": "2025-01-15T03:32:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -48984,19 +50530,19 @@
         "Code": "SampleAnalysisType",
         "IsComplexUpgrade": false,
         "LookUp": {
-          "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS%252DMapping:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS-Mapping:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDSMapping:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non%252DGas:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non-Gas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.NonGas:"
           },
           "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DHarvey:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott-Harvey:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottHarvey:"
           },
-          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DUSBM:": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott-USBM:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottUSBM:"
           }
         },
@@ -49026,8 +50572,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -49161,8 +50707,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -49224,8 +50770,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -49262,31 +50808,31 @@
           "{{NAMESPACE}}:reference-data--SampleType:Bitumen:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:TarBitumen:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Dead%2520Oil:": {
-            "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Dead Oil:"
+          "{{NAMESPACE}}:reference-data--SampleType:DeadOil:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.DeadOil:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Fluid:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Fluid.Unspecified:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Formation%2520Water:": {
+          "{{NAMESPACE}}:reference-data--SampleType:FormationWater:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Formation:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Gas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.Unspecified:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Ground%2520Water:": {
+          "{{NAMESPACE}}:reference-data--SampleType:GroundWater:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Formation:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Headspace%2520Gas:": {
+          "{{NAMESPACE}}:reference-data--SampleType:HeadspaceGas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.Headspace:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Filtrate:": {
+          "{{NAMESPACE}}:reference-data--SampleType:Mud%20Filtrate:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:MudFiltrate:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Gas:": {
+          "{{NAMESPACE}}:reference-data--SampleType:MudGas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.MudGas:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Oil:": {
+          "{{NAMESPACE}}:reference-data--SampleType:MudOil:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.MudOil:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Oil:": {
@@ -49295,10 +50841,10 @@
           "{{NAMESPACE}}:reference-data--SampleType:Outcrop:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Rock.Unspecified:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Processing%2520Water:": {
+          "{{NAMESPACE}}:reference-data--SampleType:ProcessingWater:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Water.Processing:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Refined%2520Oil:": {
+          "{{NAMESPACE}}:reference-data--SampleType:RefinedOil:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Oil.Refined:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Rock:": {
@@ -49316,7 +50862,7 @@
           "{{NAMESPACE}}:reference-data--SampleType:Tar:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:TarBitumen:"
           },
-          "{{NAMESPACE}}:reference-data--SampleType:Trip%2520Gas:": {
+          "{{NAMESPACE}}:reference-data--SampleType:TripGas:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleType:Gas.TripGas:"
           },
           "{{NAMESPACE}}:reference-data--SampleType:Water:": {
@@ -49349,8 +50895,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -50297,8 +51843,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -51510,6 +53056,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--BlowoutPreventer:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -51854,6 +53408,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementPathID",
@@ -51863,6 +53425,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementPathID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementPathID",
               "SearchModeIDs": [
@@ -52429,8 +53999,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -52536,6 +54106,14 @@
         },
         "UsingKinds": {
           "osdu:wks:master-data--BHARun:2.0.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--BHARun:2.1.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeIDs": [
@@ -52887,6 +54465,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPlanningWellbore:1.4.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
             {
               "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID",
@@ -52896,6 +54482,14 @@
             }
           ],
           "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
             {
               "Path": "data.PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID",
               "SearchModeIDs": [
@@ -53686,8 +55280,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -53937,6 +55531,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
             {
               "Path": "data.Measurements[].ActiveGaugeID",
@@ -53954,8 +55556,95 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 2a87e520.",
-        "CommitDate": "2025-04-09T12:06:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:WellPressureTestProbeType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellPressureTestProbeType",
+        "Description": "Reference value upgrade look-up table and usage references for WellPressureTestProbeType.",
+        "Code": "WellPressureTestProbeType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dp:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dps:"
+          },
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ep:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-efs:"
+          },
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fs:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fss:"
+          },
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laop:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laops:"
+          },
+          "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-op:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ops:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0": [
+            {
+              "Path": "data.PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[]",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0": [
+            {
+              "Path": "data.Measurements[].ActiveProbeTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.1.0": [
+            {
+              "Path": "data.Measurements[].ActiveProbeTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -54271,8 +55960,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -54669,8 +56358,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -54851,8 +56540,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -54941,10 +56630,18 @@
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
               ]
             }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
+            {
+              "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     },
     {
@@ -54973,6 +56670,14 @@
         "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
+            {
+              "Path": "data.FluidIntervals[].FluidTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--FluidsProgram:1.3.0": [
             {
               "Path": "data.FluidIntervals[].FluidTypeID",
               "SearchModeIDs": [
@@ -55023,8 +56728,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 734edbe8.",
-        "CommitDate": "2025-09-26T13:45:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
+        "CommitDate": "2025-11-19T15:29:18+00:00"
       }
     }
   ]

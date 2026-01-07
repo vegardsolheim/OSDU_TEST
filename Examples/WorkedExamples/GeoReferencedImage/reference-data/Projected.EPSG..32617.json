@@ -1,6 +1,6 @@
 {
   "id": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::32617",
-  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
   "acl": {
     "owners": [
       "{{DATA_OWNERS_GROUP}}"

@@ -60,7 +60,7 @@ The OSDU standard content schema for seismic trace navigation, typically for pos
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of SeismicTraceNavigation Data Properties, Section SeismicTraceNavigation
+## 2. Table of SeismicTraceNavigation Data Properties, Section SeismicTraceNavigation and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

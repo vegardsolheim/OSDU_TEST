@@ -122,9 +122,20 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 
 ## 4. Table of DowntimeReasonDetailType Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of DowntimeReasonDetailType Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of DowntimeReasonDetailType Data Properties, Section ComponentReasonIDs[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ComponentReasonIDs[]_| |_object_|_required_|_Component Reason_|_Distinct downtime reason and component combinations for which this downtime reason detail is valid for. Fragment Description: Describes a distinct combination of Reason and Component IDs for a given Reason Detail_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ComponentReasonIDs[].DowntimeReasonID| |string|optional|Downtime Reason|Downtime reasons for which this downtime reason detail is valid for.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ComponentReasonIDs[].DowntimeComponentID| |string|optional|Downtime Component|Downtime components for which this downtime reason is valid for.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

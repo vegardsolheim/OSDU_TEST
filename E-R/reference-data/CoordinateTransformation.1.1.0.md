@@ -12,15 +12,14 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CoordinateTransformation.1.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.2.0`](CoordinateTransformation.1.2.0.md)
+* **Migration Guide (M26.1)** [`osdu:wks:reference-data--CoordinateTransformation:1.1.0` &rarr; `osdu:wks:reference-data--CoordinateTransformation:1.2.0`](../../Guides/MigrationGuides/M26.1/reference-data--CoordinateTransformation.1.1.0.md)
 * **Migration Guide (M25.8)** [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../../Guides/MigrationGuides/M25.8/reference-data--CoordinateTransformation.1.1.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--CoordinateTransformation:1.0.0` &rarr; `osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md)
 * Link to &rarr; [Authoring Schema CoordinateTransformation.1.1.0.json](../../Authoring/reference-data/CoordinateTransformation.1.1.0.json)
 * Link to &rarr; [Generated Schema CoordinateTransformation.1.1.0.json](../../Generated/reference-data/CoordinateTransformation.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource CoordinateTransformation.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CoordinateTransformation.1.1.0.json)
 * Link to &rarr; [Example Record CoordinateTransformation.1.1.0.json](../../Examples/reference-data/CoordinateTransformation.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
-* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -148,41 +147,84 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 
 ## 4. Table of CoordinateTransformation Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of CoordinateTransformation Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.CoordTfmVersion| |string|optional|Transformation Version Name|The name of the transformation version or variant|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG-Nor S62 2001|
 |data.Variant| |integer|optional|Variant Number|The Transformation variant number.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|24|
 |data.Accuracy| |number|optional|Transformation Accuracy|The accuracy of the transformation expressed in meters.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1.0|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of CoordinateTransformation Data Properties, Section Method and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Method_| |_object_|_optional_|_Transformation Method_|_The Transformation method; "Concatenated" for CoordinateTransformationType == ConcatenatedOperation; EPSG method code and name for CoordinateTransformationType == Transformation._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Method.AuthorityCode_| |_object_|_optional_|_Method Authority Code_|_The method authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Method.AuthorityCode.Authority| |string|optional|Method Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.Method.AuthorityCode.Code| |integer|optional|Method Code|EPSG Method code in case of CoordinateTransformationType == Transformation|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|9606|
 |data.Method.Name| |string|optional|Transformation Method Name|The Transformation method name; "Concatenated" for CoordinateTransformationType == ConcatenatedOperation; EPSG method code and name for CoordinateTransformationType == Transformation.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Position Vector transformation (geog2D domain)|
 |data.CodeSpace| |string|optional|Transformation CodeSpace|The namespace or authority name governing this Transformation definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Dataset.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of CoordinateTransformation Data Properties, Section ConcatenatedTransformations[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ConcatenatedTransformations[]_| |_object_|_optional_|_ConcatenatedTransformation_|_Only populated for CoordinateTransformationType == ConcatenatedOperation: the ordered list of chained transformations._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.ConcatenatedTransformations[].AuthorityCode_| |_object_|_optional_|_Concatenated Transformation Authority Code_|_The Transformation authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ConcatenatedTransformations[].AuthorityCode.Authority| |string|optional|Transformation Authority|The transformation authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.ConcatenatedTransformations[].AuthorityCode.Code| |integer|optional|Transformation Code|The transformation code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1613|
 |data.ConcatenatedTransformations[].Name| |string|optional|Transformation Name|The Transformation name as part of this concatenated operation list.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Position Vector transformation (geog2D domain)|
-|data.ConcatenatedTransformations[].TransformationID<br> &rarr; [CoordinateTransformation](CoordinateTransformation.1.1.0.md)| |string|optional|Transformation Reference|The relationship to the single Transformation item in the list of concatenated transformations.|<code>^[\w\-\.]+:reference-data\-\-CoordinateTransformation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateTransformation](CoordinateTransformation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateTransformation:EPSG::1613:|
+|data.ConcatenatedTransformations[].TransformationID<br> &rarr; [CoordinateTransformation](CoordinateTransformation.1.2.0.md)| |string|optional|Transformation Reference|The relationship to the single Transformation item in the list of concatenated transformations.|<code>^[\w\-\.]+:reference-data\-\-CoordinateTransformation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateTransformation](CoordinateTransformation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateTransformation:EPSG::1613:|
 |data.InformationSource| |string|optional|Transformation InformationSource|The InformationSource providing the Transformation definition if different from AttributionAuthority.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG Guidance Note #10|
 |data.RevisionDate| |string|optional|Transformation Revision Date|The revision date of this Transformation.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-03-14T00:00:00Z|
 |data.Kind| |string|optional|Transformation Kind|The kind of Transformation, e.g. Transformation, Concatenated Transformation.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Transformation|
 |data.CodeAsNumber| |integer|optional|Code (int32)|The code as number as opposed to the Code defined as a string.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1613|
 |data.CoordinateTransformationType| |enum string|optional|CT Type|The type of coordinate transformation. This is an enumeration of concrete sub-types. Transformation is a single operation between a source and a target geodetic CRS; ConcatenatedOperation is a chained set of Transformations.|<code>Transformation&#124;ConcatenatedOperation</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Transformation|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.4. Table of CoordinateTransformation Data Properties, Section SourceCRS
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SourceCRS_| |_object_|_optional_|_Source CRS_|_The source CRS of the Transformation._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.SourceCRS.AuthorityCode_| |_object_|_optional_|_Source CRS Authority Code_|_The source CRS authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SourceCRS.AuthorityCode.Authority| |string|optional|Source CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.SourceCRS.AuthorityCode.Code| |integer|optional|Source CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4230|
 |data.SourceCRS.Name| |string|optional|Source CRS Name.|The name of the source CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ED50|
-|data.SourceCRS.SourceCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Source CRS Reference|The relationship to the source CoordinateReferenceSystem.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4230:|
+|data.SourceCRS.SourceCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|Source CRS Reference|The relationship to the source CoordinateReferenceSystem.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4230:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.5. Table of CoordinateTransformation Data Properties, Section TargetCRS
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.TargetCRS_| |_object_|_optional_|_Target CRS_|_The target CRS of this Transformation._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.TargetCRS.AuthorityCode_| |_object_|_optional_|_Target CRS Authority Code_|_The target CRS authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.TargetCRS.AuthorityCode.Authority| |string|optional|Target CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.TargetCRS.AuthorityCode.Code| |integer|optional|Target CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4326|
 |data.TargetCRS.Name| |string|optional|Target CRS Name.|The name of the target CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|WGS 84|
-|data.TargetCRS.TargetCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Target CRS Reference|The relationship to the target CRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:|
+|data.TargetCRS.TargetCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|Target CRS Reference|The relationship to the target CRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.6. Table of CoordinateTransformation Data Properties, Section Usages[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Usages[]_| |_object_|_optional_|_Usage_|_Contextual information about scope and extent/area of use. Fragment Description: Scope and extent information about the described transformation._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Usages[].AuthorityCode_| |_object_|_optional_|_Usage Authority Code_|_The Usage authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Usages[].AuthorityCode.Authority| |string|optional|Usage Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
@@ -203,6 +245,14 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 |data.Usages[].Scope.AuthorityCode.Authority| |string|optional|Scope Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.Usages[].Scope.AuthorityCode.Code| |integer|optional|Scope Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1253|
 |data.Usages[].Scope.Name| |string|optional|Scope Name.|The name of the Scope.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Approximation at the 1m level.|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.7. Table of CoordinateTransformation Data Properties, Section PreferredUsage and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.PreferredUsage_| |_object_|_optional_|_Preferred Usage_|_Scope and extent information about the described transformation._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.PreferredUsage.AuthorityCode_| |_object_|_optional_|_Preferred Usage Authority Code_|_The Preferred Usage authority code, corresponding to the ISO19111 ID and 'projjson' id._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.PreferredUsage.AuthorityCode.Authority| |string|optional|Preferred Usage Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
@@ -224,6 +274,14 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 |data.PreferredUsage.Scope.AuthorityCode.Code| |integer|optional|Preferred Scope Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1253|
 |data.PreferredUsage.Scope.Name| |string|optional|Preferred Scope Name.|The name of the Scope.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Approximation at the 1m level.|
 |data.PersistableReference| |string|optional|Persistable Reference|Used for export and actionable instructions to a conversion/transformation engine. It is initially based on Esri well-known text (WKT). Eventually, when Esri WKT are convertible into ISO WKT and vice versa, the definition can be replaced by https://proj.org/schemas/v0.2/projjson.schema.json.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"authCode":{"auth":"EPSG","code":"1613"},"name":"ED_1950_To_WGS_1984_24","type":"ST","ver":"PE_10_9_1","wkt":"GEOGTRAN[\"ED_1950_To_WGS_1984_24\",GEOGCS[\"GCS_European_1950\",DATUM[\"D_European_1950\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-90.365],PARAMETER[\"Y_Axis_Translation\",-101.13],PARAMETER[\"Z_Axis_Translation\",-123.384],PARAMETER[\"X_Axis_Rotation\",0.333],PARAMETER[\"Y_Axis_Rotation\",0.077],PARAMETER[\"Z_Axis_Rotation\",0.894],PARAMETER[\"Scale_Difference\",1.994],OPERATIONACCURACY[1.0],AUTHORITY[\"EPSG\",1613]]"}|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.8. Table of CoordinateTransformation Data Properties, Section Wgs84Coordinates
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Wgs84Coordinates_|_[AbstractFeatureCollection.1.0.0](../abstract/AbstractFeatureCollection.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_GeoJSON FeatureCollection_|_The 2-dimensional bounding box derived from the extent (Polygon or MultiPolygon) based on WGS 84 (EPSG:4326). The schema of this substructure is identical to the GeoJSON FeatureCollection https://geojson.org/schema/FeatureCollection.json. The coordinate sequence follows GeoJSON standard, i.e. longitude, latitude. CoordinateTransformations with an extent crossing the anti-meridian are represented by a MultiPolygon. Fragment Description: GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude first, followed by Latitude, optionally height above MSL (EPSG:5714) as third coordinate._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -240,6 +298,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 
 # Reference Values for CoordinateTransformation
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--CoordinateTransformation:1.2.0`.
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 353 values in the reference-values repository's manifest.
@@ -361,7 +420,9 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 |-----|-----|-----|-----|-----|
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | Transformation.TransformationID | one |  |
 | Referred to by | [CoordinateReferenceSystem.1.1.0](CoordinateReferenceSystem.1.1.0.md) | Transformation.TransformationID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.2.0](CoordinateReferenceSystem.1.2.0.md) | Transformation.TransformationID | one |  |
 | Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | ConcatenatedTransformations[].TransformationID | one |  |
+| Referred to by | [CoordinateTransformation.1.2.0](CoordinateTransformation.1.2.0.md) | ConcatenatedTransformations[].TransformationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

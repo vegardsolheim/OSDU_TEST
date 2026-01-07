@@ -1,0 +1,17 @@
+{
+  "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dp:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-dps:"
+  },
+  "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ep:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-efs:"
+  },
+  "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fs:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-fss:"
+  },
+  "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laop:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-laops:"
+  },
+  "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-op:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:rdt-ops:"
+  }
+}

@@ -192,6 +192,9 @@ Preliminary placeholder for the Reservoir schema.
 
 ## 4. Table of Reservoir Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of Reservoir Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -217,6 +220,7 @@ Preliminary placeholder for the Reservoir schema.
 | Referred to by | [AbstractGenericReservoirUnit.1.1.0](../abstract/AbstractGenericReservoirUnit.1.1.0.md) | ParentReservoirEntityID | one | Deprecated |
 | Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [FluidModel.1.0.0](../work-product-component/FluidModel.1.0.0.md) | ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |
 | Referred to by | [GeoLabelSet.1.1.0](../work-product-component/GeoLabelSet.1.1.0.md) | LabelledEntityID | one |  |
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
@@ -230,12 +234,16 @@ Preliminary placeholder for the Reservoir schema.
 | Referred to by | [ReservoirSegment.1.1.0](ReservoirSegment.1.1.0.md) | ParentReservoirEntityID | one |  |
 | Referred to by | [ReservoirSegment.1.2.0](ReservoirSegment.1.2.0.md) | ParentReservoirEntityID | one |  |
 | Referred to by | [ReservoirSegment.2.0.0](ReservoirSegment.2.0.0.md) | ParentReservoirEntityID | one |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | ReservoirID | one |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](WellPressureTestAcquisitionJob.1.2.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].DominantReservoirEntityID | one |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].CommingledReservoirEntityIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

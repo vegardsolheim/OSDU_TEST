@@ -23,6 +23,9 @@
 # Ignore .vscode folder
 .vscode/
 
+# Ignore .vs folder
+.vs/
+
 # helper utility and experimental scripts using official scripts and baseline contents
 GitChecker.py
 Experiment.py

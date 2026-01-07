@@ -126,10 +126,21 @@ A set of data quality rules to assess specific aspects of the trustworthiness of
 
 ## 4. Table of DataQualityRuleSet Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of DataQualityRuleSet Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DataRuleSetIDs[]<br> &rarr; [DataQualityRuleSet](DataQualityRuleSet.1.0.1.md)| |string|optional|Data Rule Set I Ds|An aggregation of other DataRuleSet instances, which are more specialized. Cyclic inclusions are considered an error.|<code>^[\w\-\.]+:reference-data\-\-DataQualityRuleSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataQualityRuleSet](DataQualityRuleSet.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of DataQualityRuleSet Data Properties, Section DataRules[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DataRules[]_| |_object_|_optional_|_DataRule_|_The list of DataQualityRule items that this DataQualityRuleSet consists of._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DataRules[].DataRuleID<br> &rarr; [DataQualityRule](DataQualityRule.1.1.0.md)| |string|required|Data Rule ID|The reference to the DataQualityRule record.|<code>^[\w\-\.]+:reference-data\-\-DataQualityRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataQualityRule](DataQualityRule.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataRules[].DataRulePurposeTypeID<br> &rarr; [DataRulePurposeType](DataRulePurposeType.1.0.0.md)| |string|optional|Data Rule Purpose Type ID|Indicated if the DataQualityRule is required to pass or for information.|<code>^[\w\-\.]+:reference-data\-\-DataRulePurposeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataRulePurposeType](DataRulePurposeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

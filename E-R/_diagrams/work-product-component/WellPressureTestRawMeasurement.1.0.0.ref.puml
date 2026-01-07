@@ -29,6 +29,13 @@ package "WellPressureTestRawMeasurement Referenced-by View" <<rectangle>>
 class "<size:16>WellPressureTestRawMeasurement</size>" as WellPressureTestRawMeasurement <<work-product-component>>
 left to right direction
 class "WellPressureTestRawMeasurement" <<work-product-component>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellPressureTestInterpretation" <<work-product-component>> {
+WellPressureTestRawMeasurementID
+}
+}
+"WorkProductComponent" -->  "WellPressureTestRawMeasurement"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellPressureTestRawMeasurement" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>

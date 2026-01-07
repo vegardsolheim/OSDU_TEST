@@ -64,7 +64,7 @@ The group of elements contained by all different kind of grids
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of AbstractGridRepresentation Data Properties, Section AbstractGridRepresentation
+## 2. Table of AbstractGridRepresentation Data Properties, Section AbstractGridRepresentation and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

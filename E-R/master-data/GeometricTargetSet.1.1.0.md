@@ -187,11 +187,22 @@ Targets (in the geometrical point of view) for a drilling plan
 
 ## 4. Table of GeometricTargetSet Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of GeometricTargetSet Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|required|Wellbore ID|Identifier of the Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreName| |string|optional|Wellbore Name|Human recognizable context for the wellbore.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of GeometricTargetSet Data Properties, Section Targets[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Targets[]_| |_object_|_required_|_Target_|_A collection of drill targets. Fragment Description: This is a geometric body describing a volume in the earth intended to be a target of one or more wellbores._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Targets[].Name| |string|optional|Name|Human recognizable context for the target - the name must be unique within the set.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Targets[].Type<br> &rarr; [TargetType](../reference-data/TargetType.1.0.0.md)| |string|optional|Type|The type of the target. Only possible values are: "Geological", "Driller" or "Unknown"|<code>^[\w\-\.]+:reference-data\-\-TargetType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TargetType](../reference-data/TargetType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -265,6 +276,7 @@ Targets (in the geometrical point of view) for a drilling plan
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | TargetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | TargetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.3.0](WellPlanningWellbore.1.3.0.md) | TargetID | one |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](WellPlanningWellbore.1.4.0.md) | TargetID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

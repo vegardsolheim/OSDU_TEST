@@ -1,17 +1,17 @@
 {
-  "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS%252DMapping:": {
+  "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS-Mapping:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDSMapping:"
   },
-  "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non%252DGas:": {
+  "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non-Gas:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.NonGas:"
   },
   "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription:"
   },
-  "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DHarvey:": {
+  "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott-Harvey:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottHarvey:"
   },
-  "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DUSBM:": {
+  "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott-USBM:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottUSBM:"
   }
 }

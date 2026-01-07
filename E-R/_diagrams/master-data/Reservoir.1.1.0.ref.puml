@@ -57,6 +57,9 @@ ReportingEntityID
 class "FlowTest" <<work-product-component>> {
 ReportingEntityID
 }
+class "FluidModel" <<work-product-component>> {
+ModelAreaOfInterestIDs[]
+}
 class "GeoLabelSet" <<work-product-component>> {
 LabelledEntityID
 }
@@ -69,8 +72,15 @@ ParentObjectID
 class "ReservoirModelScenario" <<work-product-component>> {
 ReservoirID
 }
+class "SaturationFunctionSet" <<work-product-component>> {
+SaturationFunctions[].ModelAreaOfInterestIDs[]
+}
 class "StimulationStage" <<work-product-component>> {
 ReservoirID
+}
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].CommingledReservoirEntityIDs[]
+InterpretationResults[].DominantReservoirEntityID
 }
 }
 "Abstract" -->  "Reservoir"

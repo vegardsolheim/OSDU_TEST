@@ -228,6 +228,9 @@ A flow measurement captured for a discrete period using a test measurement vesse
 
 ## 5. Table of FlowTest Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of FlowTest Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -244,6 +247,14 @@ A flow measurement captured for a discrete period using a test measurement vesse
 |data.TestVariableIDs[]<br> &rarr; [FlowTestMeasurementType](../reference-data/FlowTestMeasurementType.1.0.0.md)| |string|optional|Test Variables|A subset of Test Measurements that may be varied for comparison across multiple runs of the same test.|<code>^[\w\-\.]+:reference-data\-\-FlowTestMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FlowTestMeasurementType](../reference-data/FlowTestMeasurementType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:reference-data--FlowTestMeasurementType:GasLiftChokeSize:", "namespace:reference-data--FlowTestMeasurementType:GasLiftChokeSize:"]|
 |data.VolumeFlowMeasurementTypeIDs[]<br> &rarr; [VolumeFlowMeasurementType](../reference-data/VolumeFlowMeasurementType.1.0.0.md)| |string|optional|Volume Flow Measurement Type IDs|The directions of flow into, or out of the entity to which the values recorded are associated.|<code>^[\w\-\.]+:reference-data\-\-VolumeFlowMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VolumeFlowMeasurementType](../reference-data/VolumeFlowMeasurementType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:reference-data--VolumeFlowMeasurementType:Production:", "namespace:reference-data--VolumeFlowMeasurementType:Injection:"]|
 |data.ProductIDs[]<br> &rarr; [ProductKind](../reference-data/ProductKind.1.0.0.md)| |string|required|Products|The kinds of fluids or substances values are recorded for.|<code>^[\w\-\.]+:reference-data\-\-ProductKind:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ProductKind](../reference-data/ProductKind.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:reference-data--ProductKind:Oil:", "namespace:reference-data--ProductKind:Water:"]|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of FlowTest Data Properties, Section MeasurementConditions
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.MeasurementConditions_|_[AbstractPTCondition.1.1.0](../abstract/AbstractPTCondition.1.1.0.md)_|_object_|_optional_|_AbstractPTCondition_|_Used to capture the conditions at which measurement have been made/computed Fragment Description: The pair of absolute pressure and temperature values describing the condition for a particular volume measurement or estimation. The unit of measure context is defined via the meta[] block in the record. Search responses will return pressure in Pa (Pascal) and temperature in K (Kelvin)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MeasurementConditions.Pressure|[AbstractPTCondition.1.1.0](../abstract/AbstractPTCondition.1.1.0.md)|number|required|Pressure|The recorded absolute pressure condition. The unit of measure context is defined via meta[] in the Storage record while the Search responses return the value in base SI unit Pa (Pascal).|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|1 bar|
 |data.MeasurementConditions.Temperature|[AbstractPTCondition.1.1.0](../abstract/AbstractPTCondition.1.1.0.md)|number|required|Temperature|The recorded temperature condition. The unit of measure context is defined via meta[] in the Storage record while the Search responses return the value in base SI unit K (Kelvin).|(No pattern)|(No format)|UOM:thermodynamic temperature|(No indexing hint)|(Not derived)|(No natural key)|15 degC|

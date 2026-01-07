@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 453 configurations defined.
+There are 461 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -53,6 +53,7 @@ There are 453 configurations defined.
 |[osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--BHARun:2.0.0](master-data/BHARun.2.0.0.json)|**Customized**|
+|[osdu:wks:master-data--BHARun:2.1.0](master-data/BHARun.2.1.0.json)|_Default_|
 |[osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.json)|_Default_|
@@ -74,6 +75,7 @@ There are 453 configurations defined.
 |[osdu:wks:master-data--Field:1.1.0](master-data/Field.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--FluidsProgram:1.3.0](master-data/FluidsProgram.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.1.0](master-data/FluidsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--GenericFacility:1.0.1](master-data/GenericFacility.1.0.1.json)|_Default_|
@@ -175,11 +177,14 @@ There are 453 configurations defined.
 |[osdu:wks:master-data--WellPlanningWellbore:1.1.0](master-data/WellPlanningWellbore.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWellbore:1.2.0](master-data/WellPlanningWellbore.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data/WellPlanningWellbore.1.3.0.json)|_Default_|
+|[osdu:wks:master-data--WellPlanningWellbore:1.4.0](master-data/WellPlanningWellbore.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--WellPressureTestAcquisitionJob:1.1.0](master-data/WellPressureTestAcquisitionJob.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--WellPressureTestAcquisitionJob:1.2.0](master-data/WellPressureTestAcquisitionJob.1.2.0.json)|_Default_|
 |[osdu:wks:reference-data--ActivityCode:1.0.1](reference-data/ActivityCode.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ActivityType:1.0.1](reference-data/ActivityType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AgreementType:1.0.1](reference-data/AgreementType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--AmendReason:1.0.1](reference-data/AmendReason.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ArtefactRole:1.0.1](reference-data/ArtefactRole.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitDullCode:1.0.1](reference-data/BitDullCode.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
@@ -191,7 +196,9 @@ There are 453 configurations defined.
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.2](reference-data/ConventionalCoreType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
+|[osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0](reference-data/CoordinateReferenceSystem.1.2.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
+|[osdu:wks:reference-data--CoordinateTransformation:1.2.0](reference-data/CoordinateTransformation.1.2.0.json)|_Default_|
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DataQualityRule:1.1.0](reference-data/DataQualityRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data/DataQualityRuleSet.1.0.1.json)|_Default_|
@@ -256,7 +263,7 @@ There are 453 configurations defined.
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.2](reference-data/SidewallCoreType.1.0.2.json)|_Default_|
-|[osdu:wks:reference-data--SiteType:1.0.1](reference-data/SiteType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--SiteType:1.1.0](reference-data/SiteType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--TestSubType:1.0.1](reference-data/TestSubType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--TestType:1.0.1](reference-data/TestType.1.0.1.json)|_Default_|
@@ -271,6 +278,7 @@ There are 453 configurations defined.
 |[osdu:wks:reference-data--WellboreOpeningType:1.0.1](reference-data/WellboreOpeningType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WellboreReason:1.0.1](reference-data/WellboreReason.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WellSiteStructureType:1.0.1](reference-data/WellSiteStructureType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--WellTreatmentType:1.0.1](reference-data/WellTreatmentType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowPersonaType:1.0.1](reference-data/WorkflowPersonaType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--WorkflowUsageType:1.0.1](reference-data/WorkflowUsageType.1.0.1.json)|_Default_|
 |[osdu:wks:work-product-component--Activity:1.1.0](work-product-component/Activity.1.1.0.json)|_Default_|
@@ -374,7 +382,7 @@ There are 453 configurations defined.
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](work-product-component/RockSampleAnalysis.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.1](work-product-component/RockSampleAnalysis.1.3.1.json)|_Default_|
 |[osdu:wks:work-product-component--SampleImage:1.1.0](work-product-component/SampleImage.1.1.0.json)|_Default_|
-|[osdu:wks:work-product-component--SamplesAnalysis:2.0.0](work-product-component/SamplesAnalysis.2.0.0.json)|_Default_|
+|[osdu:wks:work-product-component--SamplesAnalysis:2.0.0](work-product-component/SamplesAnalysis.2.0.0.json)|**Customized**|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.1.0](work-product-component/SealedSurfaceFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedSurfaceFramework:1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SealedVolumeFramework:1.1.0](work-product-component/SealedVolumeFramework.1.1.0.json)|_Default_|

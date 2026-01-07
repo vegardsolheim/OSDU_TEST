@@ -37,6 +37,10 @@ SubjectiveClassificationRatingIDs[]
 class "SeismicHorizon" <<work-product-component>> {
 SubjectiveClassificationRatingIDs[]
 }
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].ReservoirDatumCalculationSubjectiveClassificationRatingID
+InterpretationSubjectiveClassificationRatingID
+}
 }
 "WorkProductComponent" -->  "SubjectiveClassificationRating"
 abstract "AbstractCommonResources" <<Abstraction>>

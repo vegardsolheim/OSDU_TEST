@@ -57,6 +57,9 @@ InterpretationIDs[]
 class "ReservoirCompartmentInterpretation" <<work-product-component>> {
 ReservoirCompartmentUnits[].GeologicUnitID
 }
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].GeologicUnitInterpretationIDs[]
+}
 class "WellboreIntervalSet" <<work-product-component>> {
 Intervals[].GeologicUnitInterpretationIDs[]
 }

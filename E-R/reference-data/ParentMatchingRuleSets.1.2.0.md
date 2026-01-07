@@ -124,12 +124,23 @@ Given a namespace, source and target schema kinds, provide matching rule sets to
 
 ## 4. Table of ParentMatchingRuleSets Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of ParentMatchingRuleSets Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NamespaceID<br> &rarr; [ExternalCatalogNamespace](ExternalCatalogNamespace.1.0.0.md)| |string|optional|Namespace ID|A namespace reference grouping a list of records with the goal of providing unique matching criteria by Name/Code. It is strongly recommended to make the NamespaceID's code part of the system property id.|<code>^[\w\-\.]+:reference-data\-\-ExternalCatalogNamespace:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ExternalCatalogNamespace](ExternalCatalogNamespace.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ExternalCatalogNamespace:EDS:|
 |data.SourceKind| |string|optional|Source Kind|An optional type identifier in the scope of the connected data source.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|wellbore|
 |data.TargetKind| |string|optional|Target Kind|An optional type identifier in the scope of the target platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Wellbore:1.|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of ParentMatchingRuleSets Data Properties, Section MatchingRuleSets[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.MatchingRuleSets[]_| |_object_|_optional_|_MatchingRuleSet_|_One or multiple, prioritized  matching rule set, which are expected to be applied to find a matching related target object (e.g., a parent Well/Wellbore for a WellLog) given matching criteria. Fragment Description: One set of  conditions, which have to be matched to determine sufficient equality of an object._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MatchingRuleSets[].RuleName| |string|optional|Rule Name|The name of the rule (expected to be unique in the array of MatchingRuleSets[]).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Match by UWI|
 |data.MatchingRuleSets[].Description| |string|optional|Description|A text explaining the purpose or goal of this MatchingRuleSet.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Match by UWI as single condition.|

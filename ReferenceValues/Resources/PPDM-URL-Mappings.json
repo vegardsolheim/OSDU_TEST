@@ -10,6 +10,9 @@
   "AgreementType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type"
   ],
+  "AmendReason.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Production_Amendment_Reason"
+  ],
   "ArtefactRole.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact_Role"
   ],
@@ -190,6 +193,9 @@
   "WellRole.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Role",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
+  ],
+  "WellTreatmentType.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Treatment_Method"
   ],
   "WellboreOpeningType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reservoir_Contact_Type"

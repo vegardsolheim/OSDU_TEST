@@ -174,6 +174,7 @@ activatecoringsystem
 actl
 actm
 actn
+actnum
 actonian
 actp
 actsb
@@ -558,6 +559,7 @@ andergauge
 andesine
 andor
 andorra
+andrade
 andradite
 anec
 anelasticity
@@ -620,6 +622,7 @@ antimonate
 antimonylead
 antisludging
 antistatic
+antonie
 antu
 anwnc
 aoa
@@ -739,6 +742,7 @@ argillaceous
 arhf
 ariary
 arip
+arith
 arkose
 arllall
 arllallm
@@ -2164,6 +2168,7 @@ ceim
 celadonite
 celerity
 celestite
+cellid
 celp
 celsian
 cem
@@ -2387,6 +2392,7 @@ cholane
 cholestane
 chondrodite
 chp
+chpis
 chpo
 chr
 chra
@@ -2769,8 +2775,10 @@ concordance
 concordant
 concretions
 conddrv
+condensable
 condensates
 conductivities
+confac
 configurable
 conformance
 conformities
@@ -2842,6 +2850,7 @@ corqt
 correlogram
 corrensite
 cors
+corsnum
 corundum
 corx
 corxr
@@ -3031,6 +3040,7 @@ crmr
 crni
 crofrac
 cron
+crookston
 crossconveyed
 crosscorrelation
 crossflow
@@ -3108,6 +3118,7 @@ csidr
 csig
 csiro
 csit
+csiw
 csiz
 csj
 csl
@@ -4757,12 +4768,14 @@ dzd
 dzdnc
 dzer
 dzm
+dzmatrix
 dzp
 dzpv
 dzr
 dzrw
 eac
 eag
+eakin
 eamf
 eang
 eani
@@ -4932,10 +4945,12 @@ efitvolmeth
 efnf
 efno
 efp
+efps
 efpu
 efr
 efra
 efri
+efs
 efsi
 egauss
 egcf
@@ -5106,6 +5121,7 @@ ensi
 enstatite
 ensur
 entex
+enthalpies
 enthalpy
 entp
 entrainer
@@ -5129,8 +5145,10 @@ eonothem
 eonothems
 eop
 eopf
+eops
 eor
 eosd
+eosnum
 epam
 epb
 epc
@@ -5193,7 +5211,9 @@ epulse
 epulsexr
 epwa
 epxii
+epyc
 eqf
+eqlnum
 eqlz
 eqmw
 eqn
@@ -5201,6 +5221,7 @@ eqp
 eqsu
 eqt
 equalising
+equilibrate
 equilibrated
 equilibrates
 equilibration
@@ -5459,6 +5480,7 @@ exif
 expandcompletiontodepthpullingoutofhole
 expandcompletiontodepthrunninginhole
 expandlowercompletionrunotheractivities
+expansivity
 expg
 expl
 expon
@@ -5878,6 +5900,7 @@ finv
 fiof
 fiow
 fipg
+fipnum
 fird
 firint
 firmwarep
@@ -5997,7 +6020,9 @@ fluoropolymer
 flushby
 flushstring
 fluvio
+fluxnum
 flvolcorr
+flwdn
 flwi
 flwo
 flwp
@@ -6470,6 +6495,10 @@ gasgate
 gasi
 gasin
 gask
+gaskr
+gaskrx
+gaskry
+gaskrz
 gaslift
 gasn
 gasq
@@ -6592,6 +6621,7 @@ geostrophic
 geothermally
 geotiff
 geqp
+gerg
 gersdorffite
 gete
 gf
@@ -6761,6 +6791,7 @@ gpsc
 gpscrn
 gpt
 gpta
+gpu
 gpvr
 gqi
 gr
@@ -6870,6 +6901,8 @@ grhc
 grho
 grhv
 gri
+gridid
+gridless
 griesbachian
 grimaldi
 griq
@@ -7541,6 +7574,7 @@ hp
 hpaa
 hpab
 hpatt
+hpc
 hpcp
 hpcpf
 hpd
@@ -8006,6 +8040,13 @@ iitanium
 iixd
 iixm
 ijk
+ikrg
+ikrgr
+ikro
+ikrorg
+ikrorw
+ikrw
+ikrwr
 iktim
 ilcioh
 ilcipc
@@ -8126,6 +8167,7 @@ inelastic
 inertinite
 inesuf
 infd
+infini
 inflatecasingpacker
 informatics
 infos
@@ -8352,6 +8394,9 @@ isfaplt
 isfaslist
 isfl
 isfq
+isgcr
+isgl
+isgu
 isip
 isk
 islt
@@ -8368,6 +8413,7 @@ isocad
 isocholestane
 isochores
 isochronous
+isogcr
 isoheptane
 isohexane
 isomeric
@@ -8392,6 +8438,7 @@ isosteranes
 isothermal
 isothermally
 isotropy
+isowcr
 ispectplt
 isph
 ispplt
@@ -8410,6 +8457,9 @@ istp
 isuan
 isul
 isvl
+iswcr
+iswl
+iswu
 itam
 itanium
 itax
@@ -8529,6 +8579,8 @@ jiax
 jif
 jimthompsonite
 jitm
+jk
+jm
 jmd
 jmhp
 jmx
@@ -8743,10 +8795,23 @@ krco
 krd
 krevyakinskian
 krg
+krgr
+krgx
+krgy
+krgz
 kro
 kroc
+krorg
+krorw
+krox
+kroy
+kroz
 krumbein
 krw
+krwr
+krwx
+krwy
+krwz
 krx
 krxx
 ks
@@ -8782,6 +8847,7 @@ kwanza
 kwd
 kwet
 kwik
+kwong
 kwtr
 kwv
 kx
@@ -8830,6 +8896,7 @@ langmuir
 lanthanide
 lanthanides
 laop
+laops
 lapath
 lapcur
 lapguid
@@ -9189,7 +9256,9 @@ logmeans
 lognames
 logstatus
 logunits
+lohrenz
 longobardian
+longstaff
 longtanian
 longvillian
 loopback
@@ -9539,6 +9608,7 @@ mbp
 mbs
 mbsp
 mbt
+mbulkv
 mbvi
 mbvia
 mbvib
@@ -9837,6 +9907,7 @@ microcoulomb
 microdebonding
 microelectromechanical
 microelectronvolt
+microemulsion
 microeuclid
 microfarad
 microgauss
@@ -9930,6 +10001,7 @@ mincalorientx
 mindia
 mindw
 mineable
+mineralization
 mineraloid
 minf
 minilog
@@ -10451,6 +10523,9 @@ muleshoe
 mulit
 mullite
 mulog
+multcx
+multcy
+multcz
 multicomponent
 multiconductor
 multifinger
@@ -10466,6 +10541,13 @@ multiprobe
 multirate
 multishot
 multistrand
+multmf
+multnum
+multpv
+multsigv
+multx
+multy
+multz
 mumt
 mup
 mura
@@ -11135,6 +11217,7 @@ ntemp
 nten
 ntes
 ntfm
+ntg
 nth
 nthm
 nths
@@ -11165,6 +11248,7 @@ nvab
 nvav
 nvd
 nvert
+nvidia
 nvpa
 nvr
 nvu
@@ -11319,6 +11403,10 @@ oilf
 oilfavg
 oilfbsmp
 oilgasglossary
+oilkr
+oilkrx
+oilkry
+oilkrz
 oilo
 oilp
 oilpa
@@ -11381,6 +11469,7 @@ openlubricatorvalve
 openorclose
 openxmlformats
 operand
+opernum
 opg
 opgi
 opgo
@@ -11659,6 +11748,7 @@ pbr
 pbrf
 pbrs
 pbrt
+pbs
 pbsf
 pbsi
 pbsp
@@ -11776,6 +11866,7 @@ pebbly
 pebh
 pecc
 pectolite
+pedersen
 pef
 pefa
 pefba
@@ -11875,7 +11966,13 @@ permil
 permittee
 permitter
 permittivity
+permmf
 permx
+permxy
+permy
+permyz
+permz
+permzx
 perovskite
 perr
 persistable
@@ -12207,6 +12304,7 @@ plw
 plxl
 plxu
 pm
+pmanum
 pmax
 pmaxf
 pmaxh
@@ -12354,6 +12452,7 @@ porsc
 porsity
 porss
 portlandite
+porv
 porwle
 porwme
 porwse
@@ -12907,6 +13006,7 @@ pvr
 pvs
 pvt
 pvthorn
+pvtnum
 pvtoprs
 pvtoprsfxd
 pvtt
@@ -13458,6 +13558,7 @@ quc
 qud
 quetzal
 quicklook
+quiescence
 quiescent
 quiescently
 quik
@@ -13858,6 +13959,7 @@ recx
 recy
 redeposited
 redeposition
+redlich
 reducehyd
 reducers
 reefal
@@ -14311,6 +14413,7 @@ rmna
 rmnintpres
 rmnl
 rmod
+rmodnum
 rmove
 rmpr
 rmrh
@@ -14403,6 +14506,7 @@ robt
 robu
 robx
 rockback
+rockv
 rodconf
 roddoor
 roddqual
@@ -15462,6 +15566,9 @@ sgc
 sgcp
 sgcpf
 sgcr
+sgcrx
+sgcry
+sgcrz
 sgcu
 sgd
 sgdn
@@ -15486,8 +15593,12 @@ sgl
 sglg
 sglo
 sglu
+sglx
+sgly
+sglz
 sgm
 sgma
+sgmax
 sgml
 sgnl
 sgnt
@@ -15527,6 +15638,9 @@ sgtn
 sgtr
 sgty
 sgu
+sgux
+sguy
+sguz
 sgv
 sgx
 sgxc
@@ -15635,6 +15749,7 @@ sige
 sigf
 sigl
 sigm
+sigmagdv
 sigo
 sigp
 sigq
@@ -15695,6 +15810,7 @@ sknj
 skno
 sks
 skx
+skylake
 sl
 slabbed
 slabbing
@@ -15757,6 +15873,7 @@ sltn
 sltq
 sltt
 sltu
+slurm
 slurries
 slv
 slwrate
@@ -15872,6 +15989,11 @@ sodf
 soff
 sofs
 softs
+sogc
+sogcr
+sogcrx
+sogcry
+sogcrz
 sohwr
 soim
 soipres
@@ -15900,13 +16022,20 @@ sonl
 sonr
 sontex
 sopc
+sorg
 sorl
 sorm
 sorosilicate
 sorption
+sorw
 soudleyan
 soundspeed
 southing
+sowc
+sowcr
+sowcrx
+sowcry
+sowcrz
 soxb
 soxhlet
 soxl
@@ -16621,6 +16750,10 @@ swbu
 swc
 swcm
 swco
+swcr
+swcrx
+swcry
+swcrz
 swd
 swds
 swdth
@@ -16638,7 +16771,11 @@ swirr
 swiv
 swl
 swld
+swlx
+swly
+swlz
 swm
+swmax
 swmfl
 swmfln
 swmfm
@@ -16681,6 +16818,9 @@ swu
 swuh
 swul
 swur
+swux
+swuy
+swuz
 swv
 swxd
 swxh
@@ -17413,6 +17553,8 @@ trads
 tradw
 traj
 trak
+tranarea
+trangeo
 transdecalin
 transect
 transgressional
@@ -17424,6 +17566,9 @@ transportloadstonewlocation
 transportrigtonewlocation
 transpressional
 transtensional
+tranx
+trany
+tranz
 trapezoidially
 trat
 traveltime
@@ -18116,6 +18261,7 @@ usbi
 usbm
 usec
 usepa
+userdnum
 usez
 usf
 usfl
@@ -18356,6 +18502,7 @@ vma
 vmar
 vmat
 vmet
+vmf
 vmh
 vmhy
 vmod
@@ -18556,6 +18703,7 @@ vxsf
 vxwa
 vz
 w
+waals
 wacke
 wackestone
 wadsleyite
@@ -18582,6 +18730,10 @@ watf
 watfavg
 watfavgbsmp
 watfid
+watkr
+watkrx
+watkry
+watkrz
 wato
 watq
 watqc
@@ -18648,6 +18800,7 @@ wdol
 wdp
 wds
 wdsp
+wdstn
 wdx
 weaklink
 wearbushing
@@ -19046,6 +19199,7 @@ xdt
 xdum
 xecho
 xenotime
+xeon
 xfoc
 xfocus
 xfrc
@@ -19080,6 +19234,7 @@ xm
 xmac
 xmace
 xmacf
+xmf
 xmit
 xmitter
 xml
@@ -19253,6 +19408,7 @@ yk
 yld
 yli
 yme
+ymf
 ymut
 ymv
 yncr
@@ -19339,6 +19495,7 @@ zgas
 zgn
 zgns
 zgy
+zhidong
 ziax
 zid
 zincite
@@ -19351,6 +19508,7 @@ zm
 zmbam
 zmbph
 zmea
+zmf
 zmth
 zmud
 zmw

@@ -31,6 +31,9 @@ left to right direction
 class "FluidRheologicalModelType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "FluidsProgram" <<master-data>> {
+FluidIntervals[].FluidsSystem.RheologicalModelID
+}
 class "PlannedCementJob" <<master-data>> {
 CementStages[].CementingFluid.FluidRheologicalModelID
 }

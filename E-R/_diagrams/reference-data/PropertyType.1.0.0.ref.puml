@@ -26,7 +26,7 @@ skinparam class {
 }
 package "PropertyType Referenced-by View" <<rectangle>>
 {
-class "<size:16>PropertyType</size>" as PropertyType <<reference-data>>
+class "<size:24>PropertyType</size>" as PropertyType <<reference-data>>
 left to right direction
 class "PropertyType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -36,6 +36,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].Property
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].PropertyType.PropertyTypeID
+WellPressureTestInterpretation  →  InterpretationResultProperties.Columns[].PropertyType.PropertyTypeID
+WellPressureTestInterpretation  →  InterpretationResultProperties.KeyColumns[].PropertyType.PropertyTypeID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].PropertyType.PropertyTypeID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.KeyColumns[].PropertyType.PropertyTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].PropertyType.PropertyTypeID
@@ -50,6 +52,7 @@ LogCurveFamily  →  PropertyType.PropertyTypeID
 LogCurveType  →  PropertyType.PropertyTypeID
 ProductionPropertyType  →  PropertyType.PropertyTypeID
 UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
+WellPressureTestInterpretation  →  InterpretationResults[].InterpretationInput.PressureGradients[].PropertyType.PropertyTypeID
 }
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].PropertyType.PropertyTypeID
@@ -70,6 +73,9 @@ package "reference-data Entities" as ReferenceData <<frame>>
 {
 class "PropertyType" <<reference-data>> {
 ParentPropertyTypeID
+}
+class "ReservoirSimulationPropertyType" <<reference-data>> {
+PropertyTypeID
 }
 }
 "Abstract" -->  "PropertyType"

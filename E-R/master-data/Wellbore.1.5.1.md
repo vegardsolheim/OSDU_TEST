@@ -244,6 +244,9 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 
 ## 5. Table of Wellbore Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of Wellbore Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -253,7 +256,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of Wellbore Data Properties, Section Vertical Measurement ID
+### 5.2. Table of Wellbore Data Properties, Section VerticalMeasurements[]
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -269,10 +272,18 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |data.VerticalMeasurements[].VerticalMeasurementSourceID<br> &rarr; [VerticalMeasurementSource](../reference-data/VerticalMeasurementSource.1.0.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Source Id|Specifies Driller vs Logger.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementSource:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementSource](../reference-data/VerticalMeasurementSource.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].WellboreTVDTrajectoryID<br> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.4.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Wellbore Tvd Trajectory Id|Specifies what directional survey or wellpath was used to calculate the TVD.|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID<br> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Unit Of Measure Id|The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.VerticalMeasurements[].VerticalCRSID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Crsid|A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.VerticalMeasurements[].VerticalCRSID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.2.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Crsid|A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].VerticalReferenceID|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Reference Id|The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must match the VerticalMeasurementID for another vertical measurement array element in Wellbore or Well or in a related parent facility. The relationship should be  declared explicitly in VerticalReferenceEntityID. Any chain of measurements must ultimately resolve to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].VerticalReferenceEntityID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)<br> &rarr; [Well](Well.1.4.0.md)<br> &rarr; [Rig](Rig.1.2.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Reference Entity Id|This relationship identifies the entity (aka record) in which the VerticalReferenceID is found; It could be a different OSDU entity or a self-reference. For example, a Wellbore VerticalMeasurement may reference a member of a VerticalMeasurements[] array in its parent Well record. Alternatively, VerticalReferenceEntityID may be populated with the ID of its own Wellbore record to make explicit that VerticalReferenceID is intended to be found in this record, not another.|<code>^[\w\-\.]+:(master-data\-\-Wellbore&#124;master-data\-\-Well&#124;master-data\-\-Rig):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md) &rarr; [Well](Well.1.4.0.md) &rarr; [Rig](Rig.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].VerticalMeasurementDescription|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Description|Text which describes a vertical measurement in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of Wellbore Data Properties, Section DrillingReasons[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DrillingReasons[]_|_[AbstractWellboreDrillingReason.1.1.1](../abstract/AbstractWellboreDrillingReason.1.1.1.md)_|_object_|_optional_|_AbstractWellboreDrillingReason_|_The history of drilling reasons of the wellbore. Fragment Description: Purpose for drilling a wellbore, which often is an indication of the level of risk._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DrillingReasons[].LaheeClassID<br> &rarr; [LaheeClass](../reference-data/LaheeClass.1.0.0.md)|[AbstractWellboreDrillingReason.1.1.1](../abstract/AbstractWellboreDrillingReason.1.1.1.md)|string|optional|Lahee Class ID|The Lahee classification, based on the traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the operator at the time of drilling.|<code>^[\w\-\.]+:reference-data\-\-LaheeClass:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LaheeClass](../reference-data/LaheeClass.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DrillingReasons[].DrillingReasonTypeID<br> &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)|[AbstractWellboreDrillingReason.1.1.1](../abstract/AbstractWellboreDrillingReason.1.1.1.md)|string|optional|Drilling Reason Type ID|Identifier of the drilling reason type for the corresponding time period.|<code>^[\w\-\.]+:reference-data\-\-DrillingReasonType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -287,6 +298,14 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |data.FormationNameAtTotalDepth| |string|optional|Formation Name At Total Depth|The name of the formation encountered at total depth. The value is not controlled by any reference value list.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |~~data.PrimaryMaterialID<br> &rarr; [MaterialType](../reference-data/MaterialType.1.0.0.md)~~| |~~string~~|~~optional~~|~~Primary Material Id~~|~~DEPRECATED: Please use PrimaryProductTypeID instead, which refers to the narrower WellProductType. The primary material injected/produced from the wellbore.~~|~~<code>^[\w\-\.]+:reference-data\-\-MaterialType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [MaterialType](../reference-data/MaterialType.1.0.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.DefaultVerticalMeasurementID| |string|optional|Default Vertical Measurement Id|The default datum reference point, or zero depth point, used to determine other points vertically in a wellbore.  References an entry in the Vertical Measurements array of this wellbore.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.4. Table of Wellbore Data Properties, Section ProjectedBottomHoleLocation
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ProjectedBottomHoleLocation_|_[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)_|_object_|_optional_|_AbstractSpatialLocation_|_The bottom hole location of the wellbore denoted by a projected horizontal coordinate reference system (Horizontal CRS), such a UTM zone. 'Projected' in this property does not mean 'planned' or 'projected-to-bit'. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs. Fragment Description: A geographic object which can be described by a set of points._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ProjectedBottomHoleLocation.SpatialLocationCoordinatesDate|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Spatial Location Coordinates Date|Date when coordinates were measured or retrieved.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ProjectedBottomHoleLocation.QuantitativeAccuracyBandID<br> &rarr; [QuantitativeAccuracyBand](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Quantitative Accuracy Band Id|An approximate quantitative assessment of the quality of a location (accurate to > 500 m (i.e. not very accurate)), to < 1 m, etc.|<code>^[\w\-\.]+:reference-data\-\-QuantitativeAccuracyBand:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QuantitativeAccuracyBand](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -299,6 +318,14 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |data.ProjectedBottomHoleLocation.AppliedOperations[]|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Operations Applied|The audit trail of operations applied to the coordinates from the original state to the current state. The list may contain operations applied prior to ingestion as well as the operations applied to produce the Wgs84Coordinates. The text elements refer to ESRI style CRS and Transformation names, which may have to be translated to EPSG standard names.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted", "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"]|
 |data.ProjectedBottomHoleLocation.SpatialParameterTypeID<br> &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Spatial Parameter Type Id|A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).|<code>^[\w\-\.]+:reference-data\-\-SpatialParameterType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ProjectedBottomHoleLocation.SpatialGeometryTypeID<br> &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Spatial Geometry Type Id|Indicates the expected look of the SpatialParameterType, e.g. Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon. The value constrains the type of geometries in the GeoJSON Wgs84Coordinates and AsIngestedCoordinates.|<code>^[\w\-\.]+:reference-data\-\-SpatialGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.5. Table of Wellbore Data Properties, Section GeographicBottomHoleLocation and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.GeographicBottomHoleLocation_|_[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)_|_object_|_optional_|_AbstractSpatialLocation_|_The bottom hole location of the wellbore denoted by a specified geographic horizontal coordinate reference system (Horizontal CRS), such as WGS84, NAD27, or ED50. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs. Fragment Description: A geographic object which can be described by a set of points._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.GeographicBottomHoleLocation.SpatialLocationCoordinatesDate|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Spatial Location Coordinates Date|Date when coordinates were measured or retrieved.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeographicBottomHoleLocation.QuantitativeAccuracyBandID<br> &rarr; [QuantitativeAccuracyBand](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Quantitative Accuracy Band Id|An approximate quantitative assessment of the quality of a location (accurate to > 500 m (i.e. not very accurate)), to < 1 m, etc.|<code>^[\w\-\.]+:reference-data\-\-QuantitativeAccuracyBand:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QuantitativeAccuracyBand](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -314,6 +341,14 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |data.BusinessIntentionID<br> &rarr; [WellBusinessIntention](../reference-data/WellBusinessIntention.1.0.0.md)| |string|optional|Business Intention Id|Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s).|<code>^[\w\-\.]+:reference-data\-\-WellBusinessIntention:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellBusinessIntention](../reference-data/WellBusinessIntention.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RoleID<br> &rarr; [WellRole](../reference-data/WellRole.1.0.0.md)| |string|optional|Role Id|Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a wellbore's components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.|<code>^[\w\-\.]+:reference-data\-\-WellRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellRole](../reference-data/WellRole.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InterestTypeID<br> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)| |string|optional|Interest Type Id|Business Interest [Well Interest Type] describes whether a company currently considers a wellbore entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest.|<code>^[\w\-\.]+:reference-data\-\-WellInterestType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.6. Table of Wellbore Data Properties, Section HistoricalInterests[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.HistoricalInterests[]_| |_object_|_optional_|_HistoricalInterest_|_The list of past and present interests associated with the time period they were/are valid Fragment Description: A 'well interest' at some time period as defined by effective and termination date._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.HistoricalInterests[].InterestTypeID<br> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)| |string|optional|Interest Type ID|Business Interest [Well Interest Type] describes whether a company currently considers a wellbore or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest.|<code>^[\w\-\.]+:reference-data\-\-WellInterestType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HistoricalInterests[].EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the well interest type becomes effective.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -331,6 +366,14 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |data.FluidDirectionID<br> &rarr; [WellFluidDirection](../reference-data/WellFluidDirection.1.0.0.md)| |string|optional|Fluid Direction Id|Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the wellbore.|<code>^[\w\-\.]+:reference-data\-\-WellFluidDirection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellFluidDirection](../reference-data/WellFluidDirection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OutcomeID<br> &rarr; [WellBusinessIntentionOutcome](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)| |string|optional|Outcome Id|Outcome [Well Drilling Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention].|<code>^[\w\-\.]+:reference-data\-\-WellBusinessIntentionOutcome:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellBusinessIntentionOutcome](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StatusSummaryID<br> &rarr; [WellStatusSummary](../reference-data/WellStatusSummary.1.0.0.md)| |string|optional|Status Summary Id|Identifies the status of a wellbore component in a way that may combine and-or summarize concepts found in other status facets. For example, a Wellbore Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition.|<code>^[\w\-\.]+:reference-data\-\-WellStatusSummary:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellStatusSummary](../reference-data/WellStatusSummary.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.7. Table of Wellbore Data Properties, Section WellboreCosts[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.WellboreCosts[]_| |_object_|_optional_|_WellboreCost_|_The array of WellActivityPhaseType and associated Cost values. Fragment Description: A cost value associated to a WellActivityPhaseType value._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreCosts[].ActivityTypeID<br> &rarr; [WellActivityPhaseType](../reference-data/WellActivityPhaseType.1.0.0.md)<br> &rarr; [WellActivityType](../reference-data/WellActivityType.1.0.0.md)| |string|optional|Well Activity Type ID|The activity type, to which the Cost property is attributed to. The intended target reference-data type is WellActivityType; Wellbore:1.3.0 and Wellbore:1.4.0 used WellActivityPhaseType incorrectly.|<code>^[\w\-\.]+:(reference-data\-\-WellActivityPhaseType&#124;reference-data\-\-WellActivityType):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellActivityPhaseType](../reference-data/WellActivityPhaseType.1.0.0.md) &rarr; [WellActivityType](../reference-data/WellActivityType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreCosts[].Cost| |number|optional|Cost|The cost value associated with the WellActivityPhaseType.|(No pattern)|(No format)|UOM:cost|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -338,7 +381,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 7. Table of Wellbore Data Properties, Section ExtensionProperties
+## 6. Table of Wellbore Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -361,6 +404,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [BHARun.1.1.0](BHARun.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.2.0.0](BHARun.2.0.0.md) | WellboreID | one |  |
+| Referred to by | [BHARun.2.1.0](BHARun.2.1.0.md) | WellboreID | one |  |
 | Referred to by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | WellboreIDs[] | many (as array) |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.1.0](CasingDesign.1.1.0.md) | WellboreID | one |  |
@@ -376,9 +420,11 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [EvaluationPlan.1.1.0](EvaluationPlan.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [FluidModel.1.0.0](../work-product-component/FluidModel.1.0.0.md) | ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsProgram.1.2.0](FluidsProgram.1.2.0.md) | WellboreID | one |  |
+| Referred to by | [FluidsProgram.1.3.0](FluidsProgram.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsReport.1.0.0](FluidsReport.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsReport.1.1.0](FluidsReport.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsReport.1.2.0](FluidsReport.1.2.0.md) | WellboreID | one |  |
@@ -445,6 +491,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellboreID | one |  |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].SourceWellboreID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].WellboreID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | SourceConfigurations[].SourceWellboreID | one |  |
@@ -535,8 +582,10 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellPlanningWellbore.1.3.0](WellPlanningWellbore.1.3.0.md) | WellboreID | one |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](WellPlanningWellbore.1.4.0.md) | WellboreID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](WellPressureTestAcquisitionJob.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](WellPressureTestAcquisitionJob.1.2.0.md) | WellboreID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

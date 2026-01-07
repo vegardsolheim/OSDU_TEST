@@ -60,7 +60,7 @@ A content record related to a SeismicTraceData or SeismicFieldTraceData record c
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of SeismicHistogram Data Properties, Section SeismicHistogram
+## 2. Table of SeismicHistogram Data Properties, Section SeismicHistogram and Properties following
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

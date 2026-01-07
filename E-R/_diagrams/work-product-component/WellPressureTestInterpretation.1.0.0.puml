@@ -1,0 +1,153 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "WellPressureTestInterpretation Outgoing Relationships View" <<rectangle>>
+{
+class "<size:48>WellPressureTestInterpretation</size>" as WellPressureTestInterpretation <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "InterpretationResults[]" <<nested array>>
+"WellPressureTestInterpretation" *-- "*" "InterpretationResults[]"
+abstract "InterpretationInput" <<nested>>
+"InterpretationResults[]" *-- "1" "InterpretationInput"
+abstract "Parameters[]" <<nested array>>
+"InterpretationInput" *-- "*" "Parameters[]"
+"Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+abstract "Keys[]" <<nested array>>
+"Parameters[]" *-- "*" "Keys[]"
+"Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+abstract "LineageAssertions[]" <<nested array>>
+"WellPressureTestInterpretation" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"WellPressureTestInterpretation" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"WellPressureTestInterpretation" --> "*" "AnyDataset" : "Datasets[]"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"WellPressureTestInterpretation" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "ColumnBasedTableTemplate" <<master-data>>
+abstract "InterpretationResultProperties" <<nested>>
+"WellPressureTestInterpretation" *-- "1" "InterpretationResultProperties"
+"InterpretationResultProperties" --> "1" "ColumnBasedTableTemplate" : "ColumnBasedTableTemplateID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "InterpretationAnalysts[]" <<nested array>>
+"WellPressureTestInterpretation" *-- "*" "InterpretationAnalysts[]"
+"InterpretationAnalysts[]" --> "1" "Organisation" : "OrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"WellPressureTestInterpretation" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"WellPressureTestInterpretation" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Reservoir" <<master-data>>
+"InterpretationResults[]" --> "*" "Reservoir" : "CommingledReservoirEntityIDs[]"
+"InterpretationResults[]" --> "1" "Reservoir" : "DominantReservoirEntityID"
+class "ReservoirSegment" <<master-data>>
+"InterpretationResults[]" --> "*" "ReservoirSegment" : "CommingledReservoirEntityIDs[]"
+"InterpretationResults[]" --> "1" "ReservoirSegment" : "DominantReservoirEntityID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "GeoLabelSet" <<work-product-component>>
+"InterpretationInput" --> "1" "GeoLabelSet" : "GeoLabelSetID"
+class "GeobodyInterpretation" <<work-product-component>>
+"InterpretationResults[]" --> "*" "GeobodyInterpretation" : "GeologicUnitInterpretationIDs[]"
+class "RockFluidUnitInterpretation" <<work-product-component>>
+"InterpretationResults[]" --> "*" "RockFluidUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
+class "StratigraphicUnitInterpretation" <<work-product-component>>
+"InterpretationResults[]" --> "*" "StratigraphicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
+class "WellPressureTestRawMeasurement" <<work-product-component>>
+"WellPressureTestInterpretation" --> "1" "WellPressureTestRawMeasurement" : "WellPressureTestRawMeasurementID"
+class "WellboreMarkerSet" <<work-product-component>>
+"InterpretationInput" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.InterpretationAnalysts[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.InterpretationAnalysts[].RoleTypeID" → ContactRoleType
+"data.InterpretationAnalysts[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.InterpretationResultProperties.ColumnBasedTableType" → ColumnBasedTableType
+==
+"data.InterpretationResultProperties.Columns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.InterpretationResultProperties.Columns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.InterpretationResultProperties.Columns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.InterpretationResultProperties.Columns[].UnitOfMeasureID" → UnitOfMeasure
+"data.InterpretationResultProperties.Columns[].UnitQuantityID" → UnitQuantity
+==
+"data.InterpretationResultProperties.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.InterpretationResultProperties.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.InterpretationResultProperties.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.InterpretationResultProperties.KeyColumns[].UnitOfMeasureID" → UnitOfMeasure
+"data.InterpretationResultProperties.KeyColumns[].UnitQuantityID" → UnitQuantity
+==
+"data.InterpretationResults[].AppliedPressureCorrections[].FacetIDs[].FacetRoleID" → FacetRole
+"data.InterpretationResults[].AppliedPressureCorrections[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.InterpretationResults[].InterpretationInput.Parameters[].DataQuantityParameterUOMID" → UnitOfMeasure
+"data.InterpretationResults[].InterpretationInput.Parameters[].ParameterKindID" → ParameterKind
+"data.InterpretationResults[].InterpretationInput.Parameters[].ParameterRoleID" → ParameterRole
+==
+"data.InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[].FacetRoleID" → FacetRole
+"data.InterpretationResults[].InterpretationInput.PressureGradients[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.InterpretationResults[].InterpretationInput.PressureGradients[].GradientsUOMID" → UnitOfMeasure
+"data.InterpretationResults[].InterpretationInput.PressureGradients[].PressureGradientCalculationMethodID" → PressureGradientCalculationMethod
+==
+"data.InterpretationResults[].InterpretationInput.PressureGradients[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.InterpretationResults[].ReservoirDatumCalculationSubjectiveClassificationRatingID" → SubjectiveClassificationRating
+==
+"data.InterpretationSubjectiveClassificationRatingID" → SubjectiveClassificationRating
+}
+"WellPressureTestInterpretation" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"WellPressureTestInterpretation" -right-|>  "AbstractCommonResources"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"WellPressureTestInterpretation" -right-|>  "AbstractWPCGroupType"
+abstract "AbstractWorkProductComponent" <<Abstraction>>
+"WellPressureTestInterpretation" -right-|>  "AbstractWorkProductComponent"
+}
+@enduml

@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--AmendReason:MeterAdjustment:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AmendReason:InstrumentationAdjustment:"
+  },
+  "{{NAMESPACE}}:reference-data--AmendReason:ProductAnalysis:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--AmendReason:RevisedProductAnalysis:"
+  }
+}

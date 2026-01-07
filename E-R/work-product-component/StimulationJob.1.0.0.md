@@ -221,6 +221,9 @@ Parent object for all the information for one Frac / Stimulation Job within a We
 
 ## 5. Table of StimulationJob Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of StimulationJob Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -230,6 +233,14 @@ Parent object for all the information for one Frac / Stimulation Job within a We
 |data.JobStartDateTime| |string|optional|Job Start Date Time|Start date and time of the stimulation job.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-05-01T07:00:00+0000|
 |data.JobEndDateTime| |string|optional|Job End Date Time|Ending date and time of the stimulation job.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-05-04T21:00:00+0000|
 |data.ArrivalDateTime| |string|optional|Arrival Date Time|Date and time at which the stimulation contractor arrives on location.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-04-29T12:00:00+0000|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of StimulationJob Data Properties, Section MaterialCatalog[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.MaterialCatalog[]_| |_object_|_optional_|_Material Catalogue_|_Object that contains the Additives and Proppants on location and used in the stimulation job. Fragment Description: Object that defines the additives and proppants on location and used in the stimulation job._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.MaterialCatalog[].Additives[]_|_[AbstractFluidAdditive.1.0.0](../abstract/AbstractFluidAdditive.1.0.0.md)_|_object_|_optional_|_Fluid Additive_|_Define the additives on location and used in the stimulation job. Fragment Description: Properties of an additive mixed into a Drilling, Stimulation or other type of Wellbore Fluid._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MaterialCatalog[].Additives[].AdditiveName|[AbstractFluidAdditive.1.0.0](../abstract/AbstractFluidAdditive.1.0.0.md)|string|required|Additive Name|The name of the additive.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|UNIFLAC|
@@ -301,6 +312,14 @@ Parent object for all the information for one Frac / Stimulation Job within a We
 |data.PumpTimeTotal| |number|optional|Pump Time Total|The total pumping time/duration for the entire stim job.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StageCount| |integer|optional|Stage Count|Integer Number of stages treated during the stimulation job.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|27|
 |data.Supervisor| |string|optional|Supervisor|Name of the service company supervisor.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Marcel Schlumberger|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of StimulationJob Data Properties, Section MaterialUsed[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.MaterialUsed[]_|_[AbstractStimMaterialQuantity.1.0.0](../abstract/AbstractStimMaterialQuantity.1.0.0.md)_|_object_|_optional_|_AbstractStimMaterialQuantity_|_Total amount of materials used for the Stimulation Job. Fragment Description: Usage and maximum mass or flow rates for a material used in the Stage._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MaterialUsed[].MaterialReferenceID|[AbstractStimMaterialQuantity.1.0.0](../abstract/AbstractStimMaterialQuantity.1.0.0.md)|string|required|Material Reference ID|This is a reference to the name of the proppant or fluid additive in the StimJob Material Catalog.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|70 Ottawa Sand|
 |data.MaterialUsed[].MaterialKindID<br> &rarr; [StimMaterialType](../reference-data/StimMaterialType.1.0.0.md)|[AbstractStimMaterialQuantity.1.0.0](../abstract/AbstractStimMaterialQuantity.1.0.0.md)|string|optional|Material Kind Identifier|Additive or Proppant when referenced to the Job Material Catalog|<code>^[\w\-\.]+:reference-data\-\-StimMaterialType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StimMaterialType](../reference-data/StimMaterialType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--StimMaterialType:ProppantAgent:|

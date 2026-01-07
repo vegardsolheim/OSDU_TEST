@@ -122,6 +122,9 @@ Type of drilling or completions fluid.
 
 ## 4. Table of WellFluidType Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of WellFluidType Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -185,6 +188,7 @@ Type of drilling or completions fluid.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidTypeID | one |  |
+| Referred to by | [FluidsProgram.1.3.0](../master-data/FluidsProgram.1.3.0.md) | FluidIntervals[].FluidTypeID | one |  |
 | Referred to by | [Sample.3.0.0](../master-data/Sample.3.0.0.md) | SampleTypeID | one |  |
 | Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | FluidBehindTypeID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].TestFluids[].TestFluidTypeID | one |  |

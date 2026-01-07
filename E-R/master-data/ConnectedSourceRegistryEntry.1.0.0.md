@@ -152,6 +152,9 @@ System-level object containing business and technical metadata for an external O
 
 ## 4. Table of ConnectedSourceRegistryEntry Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of ConnectedSourceRegistryEntry Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -159,6 +162,14 @@ System-level object containing business and technical metadata for an external O
 |data.Description| |string|optional|Description|Additional information/description about the data source|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Connectivity information for TGS supplier endpoints serving well logs.|
 |data.FullOSDUImplementationIndicator| |boolean|optional|OSDU Implementation Type|Flag that determines whether the external source has a full OSDU implementation (true) or a wrapper facade over proprietary APIs (false)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Yes|
 |data.AgreementIDs[]<br> &rarr; [Agreement](Agreement.1.1.0.md)| |string|optional|Agreement IDs|References to applicable agreements governing the use of the data source|<code>^[\w\-\.]+:master-data\-\-Agreement:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Agreement](Agreement.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of ConnectedSourceRegistryEntry Data Properties, Section SecuritySchemes[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SecuritySchemes[]_| |_object_|_required_|_SecurityScheme_|_List of security schemes available for use in authorizing against OSDU-compliant APIs of a connected data source. Fragment Description: Metadata used to retrieve or generate credentials needed for authorization._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SecuritySchemes[].Name| |string|required|Security scheme name|Unique name given to a security scheme|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TGS account|
 |data.SecuritySchemes[].TypeID<br> &rarr; [SecuritySchemeType](../reference-data/SecuritySchemeType.1.0.0.md)| |string|required|Scheme Type Identifier|Type of security schema|<code>^[\w\-\.]+:reference-data\-\-SecuritySchemeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SecuritySchemeType](../reference-data/SecuritySchemeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SecuritySchemeType:OAuth2:|

@@ -43,11 +43,17 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 class "FormationIntegrityTest" <<work-product-component>> {
 WellboreMarkerID
 }
+class "ReservoirSimulationEquilibriumModel" <<work-product-component>> {
+FluidContacts[].ReferenceFluidContactID
+}
 class "StimulationStage" <<work-product-component>> {
 WellboreMarketSetID
 }
 class "WellOpsNonProductiveTime" <<work-product-component>> {
 WellboreMarkerSetID
+}
+class "WellPressureTestInterpretation" <<work-product-component>> {
+InterpretationResults[].InterpretationInput.WellboreMarkerSetID
 }
 class "WellboreIntervalSet" <<work-product-component>> {
 Intervals[].StartMarkerSetID

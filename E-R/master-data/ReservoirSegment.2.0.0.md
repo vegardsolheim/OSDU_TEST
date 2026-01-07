@@ -209,7 +209,7 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 |data.Remarks[].RemarkDate|[AbstractGenericReservoirUnit.2.0.0](../abstract/AbstractGenericReservoirUnit.2.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirUnitTopDepthTVD|[AbstractGenericReservoirUnit.2.0.0](../abstract/AbstractGenericReservoirUnit.2.0.0.md)|number|optional|Reservoir Unit Top Depth True Vertical Depth|The average true vertical depth from the Vertical CRS to the top of the reservoir unit. This is further qualified by the associated Vertical CRS property. If no Vertical CRS is populated, assume Mean Sea Level, and therefore "TVD Subsea".|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirUnitPressureDatumTVD|[AbstractGenericReservoirUnit.2.0.0](../abstract/AbstractGenericReservoirUnit.2.0.0.md)|number|optional|Reservoir Unit Pressure Datum True Vertical Depth|The true vertical depth from the Vertical CRS to the permanent reservoir unit datum used for pressure. This is further qualified by the associated Vertical CRS property. If no Vertical CRS is populated, assume Mean Sea Level, and therefore "TVD Subsea".|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.VerticalCRSID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|[AbstractGenericReservoirUnit.2.0.0](../abstract/AbstractGenericReservoirUnit.2.0.0.md)|string|optional|Vertical Coordinate Reference System ID|The Vertical Coordinate Reference System defining the origin (i.e., zero point) for the vertical measurements on this data record (e.g. PressureDatum and TopDepth). The most common Vertical CRS in this context is Mean Sea Level. Populating this attribute is especially important when the Vertical CRS is not Mean Sea Level but rather a local alternative like Caspian height or a custom Vertical CRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.VerticalCRSID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.2.0.md)|[AbstractGenericReservoirUnit.2.0.0](../abstract/AbstractGenericReservoirUnit.2.0.0.md)|string|optional|Vertical Coordinate Reference System ID|The Vertical Coordinate Reference System defining the origin (i.e., zero point) for the vertical measurements on this data record (e.g. PressureDatum and TopDepth). The most common Vertical CRS in this context is Mean Sea Level. Populating this attribute is especially important when the Vertical CRS is not Mean Sea Level but rather a local alternative like Caspian height or a custom Vertical CRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalDatumOffsetToMeanSeaLevel|[AbstractGenericReservoirUnit.2.0.0](../abstract/AbstractGenericReservoirUnit.2.0.0.md)|number|optional|Vertical Datum Offset To Mean Sea Level|If the the vertical measurements on this data record (e.g. PressureDatum and TopDepth) were not referenced from Mean Sea Level, this attribute can capture the difference between the selected Vertical CRS and Mean Sea Level.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.LifeCycleStatuses[]_|_[AbstractGenericReservoirUnit.2.0.0](../abstract/AbstractGenericReservoirUnit.2.0.0.md)_|_object_|_optional_|_Life Cycle Statuses_|_Set of attributes capturing the Life Cycle Statuses of the Reservoir, a concept which is typically chronological._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.LifeCycleStatuses[].LifeCycleStatusID<br> &rarr; [ReservoirLifeCycleStatus](../reference-data/ReservoirLifeCycleStatus.1.0.0.md)|[AbstractGenericReservoirUnit.2.0.0](../abstract/AbstractGenericReservoirUnit.2.0.0.md)|string|optional|Life Cycle Status ID|The Life Cycle Status of the Reservoir, a concept which is typically chronological.|<code>^[\w\-\.]+:reference-data\-\-ReservoirLifeCycleStatus:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirLifeCycleStatus](../reference-data/ReservoirLifeCycleStatus.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ReservoirLifeCycleStatus:Abandoned:|
@@ -221,6 +221,9 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 
 
 ## 5. Table of ReservoirSegment Data Properties, Section IndividualProperties
+
+
+### 5.1. Table of ReservoirSegment Data Properties, Section data
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -254,6 +257,7 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 | Referred to by | [AbstractGenericReservoirUnit.1.1.0](../abstract/AbstractGenericReservoirUnit.1.1.0.md) | ParentReservoirEntityID | one | Deprecated |
 | Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [FluidModel.1.0.0](../work-product-component/FluidModel.1.0.0.md) | ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |
 | Referred to by | [GeoLabelSet.1.1.0](../work-product-component/GeoLabelSet.1.1.0.md) | LabelledEntityID | one |  |
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
@@ -264,12 +268,16 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 | Referred to by | [ReservoirEstimatedVolumes.1.1.1](../work-product-component/ReservoirEstimatedVolumes.1.1.1.md) | ParentObjectID | one |  |
 | Referred to by | [ReservoirSegment.1.1.0](ReservoirSegment.1.1.0.md) | ParentReservoirEntityID | one |  |
 | Referred to by | [ReservoirSegment.1.2.0](ReservoirSegment.1.2.0.md) | ParentReservoirEntityID | one |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | ReservoirSegmentID | one |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](WellPressureTestAcquisitionJob.1.2.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].DominantReservoirEntityID | one |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].CommingledReservoirEntityIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

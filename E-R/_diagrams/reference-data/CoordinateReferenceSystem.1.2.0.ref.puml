@@ -1,0 +1,228 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "CoordinateReferenceSystem Referenced-by View" <<rectangle>>
+{
+class "<size:48>CoordinateReferenceSystem</size>" as CoordinateReferenceSystem <<reference-data>>
+left to right direction
+class "CoordinateReferenceSystem" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractBinGrid" <<abstract>> {
+GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+}
+abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BHARun  →  VerticalMeasurement.VerticalCRSID
+BlowoutPreventer  →  VerticalMeasurement.VerticalCRSID
+CementJob  →  VerticalMeasurement.VerticalCRSID
+Coring  →  VerticalMeasurement.VerticalCRSID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalCRSID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
+HoleSection  →  VerticalMeasurement.VerticalCRSID
+IsolatedInterval  →  VerticalMeasurement.VerticalCRSID
+PPFGDataset  →  VerticalMeasurement.VerticalCRSID
+PerforationInterval  →  VerticalMeasurement.VerticalCRSID
+PerforationJob  →  VerticalMeasurement.VerticalCRSID
+RockImage  →  VerticalMeasurement.VerticalCRSID
+RockSample  →  VerticalMeasurement.VerticalCRSID
+RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
+Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalCRSID
+SampleImage  →  VerticalMeasurement.VerticalCRSID
+SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
+StimulationJob  →  VerticalMeasurement.VerticalCRSID
+SurveyProgram  →  VerticalMeasurement.VerticalCRSID
+TubularAssembly  →  VerticalMeasurement.VerticalCRSID
+Well  →  VerticalMeasurements[].VerticalCRSID
+WellLicense  →  VerticalMeasurement.VerticalCRSID
+WellLog  →  SeismicReferenceElevation.VerticalCRSID
+WellLog  →  VerticalMeasurement.VerticalCRSID
+WellLogAcquisition  →  VerticalMeasurement.VerticalCRSID
+WellOpsNonProductiveTime  →  VerticalMeasurement.VerticalCRSID
+WellPlanningWellbore  →  VerticalMeasurement.VerticalCRSID
+WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalCRSID
+WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalCRSID
+WellSiteStructure  →  VerticalMeasurements[].VerticalCRSID
+Wellbore  →  VerticalMeasurements[].VerticalCRSID
+WellboreIntervalSet  →  VerticalMeasurement.VerticalCRSID
+WellboreMarkerSet  →  VerticalMeasurement.VerticalCRSID
+WellboreOpening  →  VerticalMeasurement.VerticalCRSID
+WellboreTrajectory  →  VerticalMeasurement.VerticalCRSID
+}
+abstract "AbstractGenericReservoirUnit" <<abstract>> {
+Reservoir  →  VerticalCRSID
+ReservoirSegment  →  VerticalCRSID
+}
+abstract "AbstractMaster" <<Abstraction>> {
+All Entities including AbstractMaster  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+All Entities including AbstractMaster  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+}
+abstract "AbstractMetaItem" <<abstract>> {
+GenericDataset  →  meta[].coordinateReferenceSystemID
+GenericMasterData  →  meta[].coordinateReferenceSystemID
+GenericReferenceData  →  meta[].coordinateReferenceSystemID
+GenericWorkProduct  →  meta[].coordinateReferenceSystemID
+GenericWorkProductComponent  →  meta[].coordinateReferenceSystemID
+Manifest  →  Data.Datasets[].meta[].coordinateReferenceSystemID
+Manifest  →  Data.WorkProduct.meta[].coordinateReferenceSystemID
+Manifest  →  Data.WorkProductComponents[].meta[].coordinateReferenceSystemID
+Manifest  →  MasterData[].meta[].coordinateReferenceSystemID
+Manifest  →  ReferenceData[].meta[].coordinateReferenceSystemID
+}
+abstract "AbstractReferenceLevel" <<abstract>> {
+GeoReferencedImage  →  EmbeddedReferenceLevel.VerticalCoordinateReferenceSystemID
+ReferenceLevel  →  VerticalCoordinateReferenceSystemID
+}
+abstract "AbstractSpatialLocation" <<abstract>> {
+GenericMasterData  →  data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericMasterData  →  data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericWorkProduct  →  data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericWorkProduct  →  data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericWorkProduct  →  data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericWorkProduct  →  data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericWorkProductComponent  →  data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericWorkProductComponent  →  data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericWorkProductComponent  →  data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericWorkProductComponent  →  data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeometricTargetSet  →  Targets[].Location.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeometricTargetSet  →  Targets[].Location.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Manifest  →  Data.WorkProduct.data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+Manifest  →  Data.WorkProduct.data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Manifest  →  Data.WorkProduct.data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+Manifest  →  Data.WorkProduct.data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Manifest  →  Data.WorkProductComponents[].data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+Manifest  →  Data.WorkProductComponents[].data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Manifest  →  Data.WorkProductComponents[].data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+Manifest  →  Data.WorkProductComponents[].data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Manifest  →  MasterData[].data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Manifest  →  MasterData[].data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellSiteStructure  →  WellSlots[].SlotLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellSiteStructure  →  WellSlots[].SlotLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WorkProduct  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+WorkProduct  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WorkProduct  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+WorkProduct  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+}
+abstract "AbstractSpatialReference" <<abstract>> {
+File.Image.WorldFile  →  SpatialReference.CoordinateReferenceSystemID
+File.Image.WorldFile  →  SpatialReference.VerticalCoordinateReferenceSystemID
+FileCollection.Esri.Shape  →  SpatialReference.CoordinateReferenceSystemID
+FileCollection.Esri.Shape  →  SpatialReference.VerticalCoordinateReferenceSystemID
+}
+abstract "AbstractWorkProductComponent" <<Abstraction>> {
+All Entities including AbstractWorkProductComponent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+All Entities including AbstractWorkProductComponent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+All Entities including AbstractWorkProductComponent  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+All Entities including AbstractWorkProductComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+}
+}
+package "dataset Entities" as Dataset <<frame>>
+{
+class "File·OGC·GeoTIFF" <<dataset>> {
+CoordinateReferenceSystemID
+VerticalCoordinateReferenceSystemID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "GravityMagneticAcquisitionSurvey" <<master-data>> {
+MovingPlatform.FlyingHeightParameters.VerticalCoordinateReferenceSystemID
+}
+class "Well" <<master-data>> {
+DefaultVerticalCRSID
+}
+class "WellSiteStructure" <<master-data>> {
+DefaultVerticalCRSID
+}
+}
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "CoordinateReferenceSystem" <<reference-data>> {
+BaseCRS.BaseCRSID
+HorizontalCRS.HorizontalCRSID
+SourceCRS.SourceCRSID
+TargetCRS.TargetCRSID
+VerticalCRS.VerticalCRSID
+}
+class "CoordinateTransformation" <<reference-data>> {
+SourceCRS.SourceCRSID
+TargetCRS.TargetCRSID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FaultSystem" <<work-product-component>> {
+HorizontalCRSID
+}
+class "ReservoirSimulationEquilibriumModel" <<work-product-component>> {
+VerticalCRSID
+}
+class "SeismicFieldTraceData" <<work-product-component>> {
+HorizontalCRSID
+}
+class "SeismicLineGeometry" <<work-product-component>> {
+HorizontalCRSID
+}
+class "SeismicTraceData" <<work-product-component>> {
+HorizontalCRSID
+}
+class "VelocityModeling" <<work-product-component>> {
+HorizontalCRSID
+}
+class "WellboreTrajectory" <<work-product-component>> {
+GeographicCRSID
+ProjectedCRSID
+}
+}
+"Abstract" -->  "CoordinateReferenceSystem"
+"Dataset" -->  "CoordinateReferenceSystem"
+"MasterData" -->  "CoordinateReferenceSystem"
+"ReferenceData" -->  "CoordinateReferenceSystem"
+"WorkProductComponent" -->  "CoordinateReferenceSystem"
+abstract "AbstractCommonResources" <<Abstraction>>
+"CoordinateReferenceSystem" -right-|>  "AbstractCommonResources"
+abstract "AbstractReferenceType" <<Abstraction>>
+"CoordinateReferenceSystem" -right-|>  "AbstractReferenceType"
+}
+@enduml

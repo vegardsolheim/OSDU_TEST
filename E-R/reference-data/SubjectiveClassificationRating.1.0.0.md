@@ -124,6 +124,9 @@ It’s important to note that these classifications are not designed for use whe
 
 ## 4. Table of SubjectiveClassificationRating Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of SubjectiveClassificationRating Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -181,6 +184,8 @@ It’s important to note that these classifications are not designed for use whe
 |-----|-----|-----|-----|-----|
 | Referred to by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | SubjectiveClassificationRatingIDs[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | SubjectiveClassificationRatingIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationSubjectiveClassificationRatingID | one |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].ReservoirDatumCalculationSubjectiveClassificationRatingID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

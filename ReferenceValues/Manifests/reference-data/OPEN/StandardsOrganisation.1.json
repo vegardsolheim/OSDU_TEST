@@ -987,6 +987,35 @@
         "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
         "CommitDate": "2024-10-26T07:49:28+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:SLB",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SLB",
+        "Description": "Oil and gas services company and software provider",
+        "Code": "SLB",
+        "AttributionAuthority": "Schlumberger",
+        "(COMPANY: insert comment)": "Added a standalone new code",
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA ace172f4.",
+        "CommitDate": "2025-11-14T14:14:23+00:00"
+      }
     }
   ]
 }

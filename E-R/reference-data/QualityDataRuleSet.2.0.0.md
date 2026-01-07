@@ -124,11 +124,22 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 ## 4. Table of QualityDataRuleSet Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of QualityDataRuleSet Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|Name of the data ruleset. For example, QualityDataRuleSet collection 1 for wellbore|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description| |string|optional|Description|A description of the QualityDataRuleSet.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of QualityDataRuleSet Data Properties, Section DataRules[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DataRules[]_| |_object_|_optional_|_DataRule_|_The list of QualityDataRule items that this QualityDataRuleSet consists of._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DataRules[].DataRuleID<br> &rarr; [QualityDataRule](QualityDataRule.1.1.1.md)| |string|optional|Data Rule Id|(No description)|<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](QualityDataRule.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataRules[].DataRulePurposeClass<br> &rarr; [DataRulePurposeType](DataRulePurposeType.1.0.0.md)| |string|optional|Data Rule Purpose Class|Indicated if the QualityDataRule is required to pass or for information.|<code>^[\w\-\.]+:reference-data\-\-DataRulePurposeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataRulePurposeType](DataRulePurposeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

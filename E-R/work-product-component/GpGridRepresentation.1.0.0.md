@@ -246,9 +246,20 @@ General Purpose Grid. This Grid is the only one to be able to mix different grid
 
 ## 8. Table of GpGridRepresentation Data Properties, Section IndividualProperties
 
+
+### 8.1. Table of GpGridRepresentation Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 8.2. Table of GpGridRepresentation Data Properties, Section IjkGridPatches[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.IjkGridPatches[]_|_[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md)_|_object_|_optional_|_AbstractIjkGridPatch_|_Collection of IJK grid patches contained by the GP grid Fragment Description: Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K. Only an abstract group type in order to be reused in GPGrid._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.IjkGridPatches[]_|_[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)_|_object_|_optional_|_AbstractColumnLayerGridPatch_|_Collection of IJK grid patches contained by the GP grid Fragment Description: Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K. Only an abstract group type in order to be reused in GPGrid. Fragment Description: The group of elements which all column grid layers (ijk or unstructured) contain_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.IjkGridPatches[].Nk|[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|integer|optional|Count of cells in K direction|Count of cells in the K-direction (aka third and/or slowest and/or vertical direction) in the grid. Must be positive.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|100|
@@ -261,19 +272,19 @@ General Purpose Grid. This Grid is the only one to be able to mix different grid
 |data.IjkGridPatches[].HasSplitNode|[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|boolean|optional|Has split node|Indicate that the grid contains some split nodes i.e some node which are not on a pillar.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|False|
 |data.IjkGridPatches[].HasTruncations|[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|boolean|optional|Has Truncations|Indicate that some of the pillars of the grid are truncated (Fault contact in Y shape for example)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|False|
 |data.IjkGridPatches[].ExpansionInDirection|[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|enum string|optional|Expansion in direction|Indicate if a grid has been topologically expanded in a particular dimension (K expansion, J expansion, I expansion)|<code>I&#124;J&#124;K</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|I|
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## 9. Table of GpGridRepresentation Data Properties, Section AbstractIjkGridPatch
-
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.IjkGridPatches[]_|_[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md)_|_object_|_optional_|_AbstractIjkGridPatch_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.IjkGridPatches[].Ni|[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md)|integer|optional|Count of cells in I direction|Count of cells in the I-direction (aka first and/or fastest direction) in the grid. Must be positive.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|25|
 |data.IjkGridPatches[].Nj|[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md)|integer|optional|Count of cells in J direction|Count of cells in the J-direction (aka second direction) in the grid. Must be positive.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|50|
 |data.IjkGridPatches[].IsRightHanded|[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md)|boolean|optional|Is Right Handed|Indicates that the IJK grid is right handed, as determined by the triple product of tangent vectors in the I, J, and K directions.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|True|
 |data.IjkGridPatches[].IsRadial|[AbstractIjkGridPatch.1.0.0](../abstract/AbstractIjkGridPatch.1.0.0.md)|boolean|optional|Is Radial|TRUE if the grid is periodic in J, i.e., has the topology of a complete 360 degree circle.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|False|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 8.3. Table of GpGridRepresentation Data Properties, Section UnstructuredColumnLayerGridPatches[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.UnstructuredColumnLayerGridPatches[]_|_[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)_|_object_|_optional_|_AbstractUnstructuredColumnLayerGridPatch_|_Collection of Unstructured Column Layer grid patches contained by the GP grid Fragment Description: Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.UnstructuredColumnLayerGridPatches[]_|_[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)_|_object_|_optional_|_AbstractColumnLayerGridPatch_|_Collection of Unstructured Column Layer grid patches contained by the GP grid Fragment Description: Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid. Fragment Description: The group of elements which all column grid layers (ijk or unstructured) contain_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.UnstructuredColumnLayerGridPatches[].Nk|[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|integer|optional|Count of cells in K direction|Count of cells in the K-direction (aka third and/or slowest and/or vertical direction) in the grid. Must be positive.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|100|
@@ -286,16 +297,16 @@ General Purpose Grid. This Grid is the only one to be able to mix different grid
 |data.UnstructuredColumnLayerGridPatches[].HasSplitNode|[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|boolean|optional|Has split node|Indicate that the grid contains some split nodes i.e some node which are not on a pillar.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|False|
 |data.UnstructuredColumnLayerGridPatches[].HasTruncations|[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|boolean|optional|Has Truncations|Indicate that some of the pillars of the grid are truncated (Fault contact in Y shape for example)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|False|
 |data.UnstructuredColumnLayerGridPatches[].ExpansionInDirection|[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|enum string|optional|Expansion in direction|Indicate if a grid has been topologically expanded in a particular dimension (K expansion, J expansion, I expansion)|<code>I&#124;J&#124;K</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|I|
+|_data.UnstructuredColumnLayerGridPatches[]_|_[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)_|_object_|_optional_|_AbstractUnstructuredColumnLayerGridPatch_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.UnstructuredColumnLayerGridPatches[].ColumnShapeID<br> &rarr; [ColumnShapeType](../reference-data/ColumnShapeType.1.0.0.md)|[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)|string|optional|Column shape|Indicates the common shape of all columns in this grid : triangular, quadrilateral, polygonal|<code>^[\w\-\.]+:reference-data\-\-ColumnShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnShapeType](../reference-data/ColumnShapeType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ColumnShapeType:Polygonal:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 10. Table of GpGridRepresentation Data Properties, Section AbstractUnstructuredColumnLayerGridPatch
+### 8.4. Table of GpGridRepresentation Data Properties, Section UnstructuredGridPatches[]
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_data.UnstructuredColumnLayerGridPatches[]_|_[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)_|_object_|_optional_|_AbstractUnstructuredColumnLayerGridPatch_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.UnstructuredColumnLayerGridPatches[].ColumnShapeID<br> &rarr; [ColumnShapeType](../reference-data/ColumnShapeType.1.0.0.md)|[AbstractUnstructuredColumnLayerGridPatch.1.0.0](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)|string|optional|Column shape|Indicates the common shape of all columns in this grid : triangular, quadrilateral, polygonal|<code>^[\w\-\.]+:reference-data\-\-ColumnShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnShapeType](../reference-data/ColumnShapeType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ColumnShapeType:Polygonal:|
 |_data.UnstructuredGridPatches[]_|_[AbstractUnstructuredGridPatch.1.0.0](../abstract/AbstractUnstructuredGridPatch.1.0.0.md)_|_object_|_optional_|_AbstractUnstructuredGridPatch_|_Collection of Unstructured grid patches contained by the GP grid Fragment Description: Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.UnstructuredGridPatches[].FaceCount|[AbstractUnstructuredGridPatch.1.0.0](../abstract/AbstractUnstructuredGridPatch.1.0.0.md)|integer|optional|Count of faces|The count of faces in this grid|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2000|
 |data.UnstructuredGridPatches[].NodeCount|[AbstractUnstructuredGridPatch.1.0.0](../abstract/AbstractUnstructuredGridPatch.1.0.0.md)|integer|optional|Count of nodes|The count of nodes in this grid|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|6500|
@@ -304,7 +315,7 @@ General Purpose Grid. This Grid is the only one to be able to mix different grid
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 11. Table of GpGridRepresentation Data Properties, Section ExtensionProperties
+## 9. Table of GpGridRepresentation Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -325,6 +336,7 @@ General Purpose Grid. This Grid is the only one to be able to mix different grid
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | GridRepresentationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | GridRepresentationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | GridRepresentationIDs[] | many (as array) |  |
+| Referred to by | [ReservoirSimulationModel.1.0.0](ReservoirSimulationModel.1.0.0.md) | GridID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

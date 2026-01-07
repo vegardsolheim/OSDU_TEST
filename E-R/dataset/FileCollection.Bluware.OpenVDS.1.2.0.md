@@ -142,15 +142,34 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 
 ## 5. Table of FileCollection.Bluware.OpenVDS Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of FileCollection.Bluware.OpenVDS Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of FileCollection.Bluware.OpenVDS Data Properties, Section Compression
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Compression_|_[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)_|_object_|_optional_|_AbstractCompressionInfo_|_Optional compression information. Fragment Description: A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Compression.LossyCompressionIndicator|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|boolean|optional|Lossy Compression Indicator|Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Compression.CompressionMethodTypeID<br> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Compression.CompressionLevel|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|number|optional|Compression Level|Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Compression.CompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compressed Byte Count|The byte count of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|13378823127|
 |data.Compression.UncompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Uncompressed Byte Count|The byte count of the dataset prior to compression. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|15032385536|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.3. Table of FileCollection.Bluware.OpenVDS Data Properties, Section Precision and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Precision_|_[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)_|_object_|_optional_|_AbstractSeismicPrecision_|_The numeric precision of the dataset. Fragment Description: A structure describing the numeric precision of a seismic dataset._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Precision.WordFormat<br> &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)|[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)|string|optional|Word Format|Relationship to a reference value record for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.|<code>^[\w\-\.]+:reference-data\-\-WordFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WordFormatType:INT:|
 |data.Precision.WordWidth|[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)|integer|optional|Word Width|Size of the word in bytes.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4|

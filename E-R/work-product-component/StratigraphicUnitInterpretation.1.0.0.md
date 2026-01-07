@@ -226,6 +226,9 @@ One of potentially many boundary interpretations as a single consistent descript
 
 ## 7. Table of StratigraphicUnitInterpretation Data Properties, Section IndividualProperties
 
+
+### 7.1. Table of StratigraphicUnitInterpretation Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -280,6 +283,7 @@ One of potentially many boundary interpretations as a single consistent descript
 | Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.3.1](WellboreIntervalSet.1.3.1.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | ProjectedStratigraphicUnitID | one |  |
+| Referred to by | [WellPressureTestInterpretation.1.0.0](WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

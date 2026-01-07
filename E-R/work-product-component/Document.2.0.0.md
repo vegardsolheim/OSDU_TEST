@@ -17,6 +17,7 @@ A document can be any document that is required to be stored in an electronic fo
 * Link to &rarr; [Generated Schema Document.2.0.0.json](../../Generated/work-product-component/Document.2.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Document.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/Document.2.0.0.json)
 * Link to &rarr; [Example Record Document.2.0.0.json](../../Examples/work-product-component/Document.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Pressure Test](../../Examples/WorkedExamples/WellPressureTest/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -223,6 +224,9 @@ A document can be any document that is required to be stored in an electronic fo
 
 
 ## 5. Table of Document Data Properties, Section IndividualProperties
+
+
+### 5.1. Table of Document Data Properties, Section data
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

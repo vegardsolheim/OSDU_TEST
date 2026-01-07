@@ -12,6 +12,7 @@ Long Name of the Tool used for a Well Pressure Test
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellPressureTestToolName.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx)
+* **Migration Guide (M26.0)** [`osdu:wks:reference-data--WellPressureTestToolName:1.0.0`](../../Guides/MigrationGuides/M26.0/reference-data--WellPressureTestToolName.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellPressureTestToolName.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureTestToolName.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestToolName.1.0.0.json](../../Authoring/reference-data/WellPressureTestToolName.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestToolName.1.0.0.json](../../Generated/reference-data/WellPressureTestToolName.1.0.0.json)
@@ -122,6 +123,9 @@ Long Name of the Tool used for a Well Pressure Test
 
 ## 4. Table of WellPressureTestToolName Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of WellPressureTestToolName Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -142,13 +146,14 @@ Long Name of the Tool used for a Well Pressure Test
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 9 values in the reference-values repository's manifest.
+* The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellPressureTestToolName](../../ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestToolName.1.json).
 * Link to the reference value workbook for &rarr; [WellPressureTestToolName.1.xlsx](../../ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellPressureTestToolName:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |chdt|chdt|Cased Hole Dynamics Tester|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CHDT"<br>&nbsp;&nbsp;}<br>]|The CHDT cased hole dynamics tester conducts multiple pressure measurements and collects fluid samples behind the casing in a well|chdt|SLB|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.|2025-03-28T10:30:05+00:00|
+|gtp|gtp|GeoTap|-|Real Time LWD Formation Pressure Measurement Tool from HAL|gtp|Haliburton|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA c9a8d132.|2025-11-17T10:16:58+00:00|
 |mdt|mdt|Modular Formation Dynamics Tester|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MDT"<br>&nbsp;&nbsp;}<br>]|The MDT modular formation dynamics tester captures actionable formation pressure and permeability measurements in challenging formations|mdt|SLB|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.|2025-03-28T10:30:05+00:00|
 |rci|rci|Reservoir Characterization Instrument|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RCI"<br>&nbsp;&nbsp;}<br>]|delivers petrophysical information such as Reservoir volume, fluid producibility, and the type and composition of movable fluids.|rci|Baker Hugues|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.|2025-03-28T10:30:05+00:00|
 |rdt|rdt|Reservoir Description Tool|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RDT"<br>&nbsp;&nbsp;}<br>]|Reservoir Description Tool (RDT) tool collects-in a single deployment / formation pressure, fluid ID, and samples.|rdt|Haliburton|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.|2025-03-28T10:30:05+00:00|
@@ -156,6 +161,7 @@ Long Name of the Tool used for a Well Pressure Test
 |rx|rx|Reservoir Xaminer|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RX"<br>&nbsp;&nbsp;}<br>]|Surpass formation testing boundaries with reliable, high-quality data that can be monitored in real time|rx|Haliburton|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.|2025-03-28T10:30:05+00:00|
 |swft|swft|StethoScope|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"StethoScope&nbsp;Well&nbsp;Formation&nbsp;Test"<br>&nbsp;&nbsp;}<br>]|The StethoScope service provides formation pressure-while-drilling (FPWD) measurements that are used to predict pore pressure trends throughout .|swft|SLB|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.|2025-03-28T10:30:05+00:00|
 |ttk|ttk|TestTrak|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TTK"<br>&nbsp;&nbsp;}<br>]|TesTrak LWD formation-pressure testing service offers real-time formation pressure and mobility data|ttk|Baker Hugues|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.|2025-03-28T10:30:05+00:00|
+|Unknown|Unknown|Unknown|-|Unknown Tool Name|Unknown|-|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA c9a8d132.|2025-11-17T10:16:58+00:00|
 |xpt|xpt|eXpress Formation Pressure Tester|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"XPT"<br>&nbsp;&nbsp;}<br>]|The XPT tool allows for a measurement of the permeability of the rock but also investigates if the reservoir is depleted (pressure is lower than predicted)|xpt|SLB|Workbook ReferenceValues/Authoring/WellPressureTestToolName.1.xlsx; commit SHA 29827439.|2025-03-28T10:30:05+00:00|
 
 
@@ -168,6 +174,7 @@ Long Name of the Tool used for a Well Pressure Test
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].ToolNameID | one |  |
 | Referred to by | [WellPressureTestAcquisitionJob.1.1.0](../master-data/WellPressureTestAcquisitionJob.1.1.0.md) | PressureTestsAcquisitionRuns[].ToolNameID | one |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.2.0](../master-data/WellPressureTestAcquisitionJob.1.2.0.md) | PressureTestsAcquisitionRuns[].ToolNameID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

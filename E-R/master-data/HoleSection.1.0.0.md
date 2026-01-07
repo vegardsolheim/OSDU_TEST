@@ -155,6 +155,9 @@ A section of a wellbore of a constant diameter
 
 ## 4. Table of HoleSection Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of HoleSection Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -185,6 +188,7 @@ A section of a wellbore of a constant diameter
 | Referred to by | [BHARun.1.1.0](BHARun.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | HoleSectionID | one |  |
 | Referred to by | [BHARun.2.0.0](BHARun.2.0.0.md) | HoleSectionID | one |  |
+| Referred to by | [BHARun.2.1.0](BHARun.2.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.1.0](CasingDesign.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.2.0](CasingDesign.1.2.0.md) | HoleSectionID | one |  |
@@ -197,6 +201,7 @@ A section of a wellbore of a constant diameter
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidIntervals[].HoleSectionID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | FluidIntervals[].HoleSectionID | one |  |
 | Referred to by | [FluidsProgram.1.2.0](FluidsProgram.1.2.0.md) | FluidIntervals[].HoleSectionID | one |  |
+| Referred to by | [FluidsProgram.1.3.0](FluidsProgram.1.3.0.md) | FluidIntervals[].HoleSectionID | one |  |
 | Referred to by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | HoleSectionID | one |  |
@@ -214,6 +219,8 @@ A section of a wellbore of a constant diameter
 | Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | PlannedHoleSections[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.3.0](WellPlanningWellbore.1.3.0.md) | HoleSectionID | one |  |
 | Referred to by | [WellPlanningWellbore.1.3.0](WellPlanningWellbore.1.3.0.md) | PlannedHoleSections[] | many (as array) |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](WellPlanningWellbore.1.4.0.md) | HoleSectionID | one |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](WellPlanningWellbore.1.4.0.md) | PlannedHoleSections[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

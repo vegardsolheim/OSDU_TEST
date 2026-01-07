@@ -34,6 +34,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "BHARun" <<master-data>> {
 DrillingParams[].MudClass
 }
+class "FluidsProgram" <<master-data>> {
+FluidIntervals[].MudClassID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

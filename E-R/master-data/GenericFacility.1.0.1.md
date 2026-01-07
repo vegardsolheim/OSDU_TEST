@@ -233,6 +233,9 @@ A facility is a grouping of equipment that is located within a specific geograph
 
 ## 5. Table of GenericFacility Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of GenericFacility Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -259,9 +262,11 @@ A facility is a grouping of equipment that is located within a specific geograph
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [FluidModel.1.0.0](../work-product-component/FluidModel.1.0.0.md) | ModelAreaOfInterestIDs[] | many (as array) |  |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
 | Referred to by | [Sample.3.0.0](Sample.3.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SiteID | one |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].ModelAreaOfInterestIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

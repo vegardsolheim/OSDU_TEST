@@ -29,8 +29,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Additive is unique in that it emphasizes the purpose of the sample. It may be good to keep the distinction between Liquid and Solid elsewhere on this list to hint at its substance.",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -62,8 +62,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Additive is unique in that it emphasizes the purpose of the sample. It may be good to keep the distinction between Liquid and Solid.",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -95,12 +95,12 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Additive is unique in that it emphasizes the purpose of the sample. It may be good to keep the distinction between Liquid and Solid.",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Air%2520Core",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:AirCore",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -120,15 +120,15 @@
       },
       "data": {
         "Name": "Air Core",
-        "ID": "Air%20Core",
+        "ID": "AirCore",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use another appropriate rock-related SampleType and use MudBaseType = \"Air\". rotary drilling and coring method where circulation is driven by compressed air",
         "Code": "Air Core",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -158,12 +158,12 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Auger%2520Core",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:AugerCore",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -183,15 +183,15 @@
       },
       "data": {
         "Name": "Auger Core",
-        "ID": "Auger%20Core",
+        "ID": "AugerCore",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use another appropriate rock-related SampleType and use SampleAcquisitionToolFamily = \"Auger Core\". Core taken using auger drilling method",
         "Code": "Auger Core",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -223,8 +223,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "2025-08-08 Fluids special meeting - decided to merge Bitumen and Tar",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -254,8 +254,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -285,8 +285,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:SolidNonRock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -316,8 +316,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -347,8 +347,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -378,8 +378,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -409,8 +409,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -476,12 +476,12 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Dead%2520Oil",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:DeadOil",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -501,15 +501,15 @@
       },
       "data": {
         "Name": "Dead Oil",
-        "ID": "Dead%20Oil",
+        "ID": "DeadOil",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Oil.Dead Oil\" with Name=\"Dead Oil\" instead. A dead oil sample is a representative portion of crude oil taken from a reservoir or well that has not undergone any natural gas separation",
+        "Description": "DEPRECATED: Please use Code=\"Oil.DeadOil\" with Name=\"Dead Oil\" instead. A dead oil sample is a representative portion of crude oil taken from a reservoir or well that has not undergone any natural gas separation",
         "Code": "Dead Oil",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -540,8 +540,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "While we don't want to add specific fluid types like this in general, Diesel is a common enough special case that we should keep it on the list\n\nrelevant because it can be a mudbase or even a cleaning fluid",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -571,8 +571,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -603,8 +603,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -634,12 +634,12 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Formation%2520Water",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:FormationWater",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -659,15 +659,15 @@
       },
       "data": {
         "Name": "Formation Water",
-        "ID": "Formation%20Water",
+        "ID": "FormationWater",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Water.Formation\" with Name=\"Formation Water\" instead. A formation water sample is a representative fluid collected from subsurface geological formations during oil and gas drilling.",
         "Code": "Formation Water",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -698,8 +698,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -729,8 +729,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -760,8 +760,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -791,8 +791,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -822,8 +822,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -853,8 +853,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -885,8 +885,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "2025-07-08 - Rocks meeting: We intentionally did NOT add \"hydrocarbon gas\" to the description",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -916,12 +916,12 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:SolidNonRock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Ground%2520Water",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:GroundWater",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -941,19 +941,19 @@
       },
       "data": {
         "Name": "Ground Water",
-        "ID": "Ground%20Water",
+        "ID": "GroundWater",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Water.Formation\" with Name=\"Formation Water\" instead.  A groundwater sample is water collected from beneath the Earth's surface, typically from wells or aquifers.",
         "Code": "Ground Water",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Headspace%2520Gas",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:HeadspaceGas",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -973,15 +973,15 @@
       },
       "data": {
         "Name": "Headspace Gas",
-        "ID": "Headspace%20Gas",
+        "ID": "HeadspaceGas",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Gas.Headspace\" with Name=\"Headspace Gas\" instead. A headspace gas sample refers to the gas present in the space above a liquid or solid sample within a sealed container.",
         "Code": "Headspace Gas",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1011,8 +1011,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1042,8 +1042,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1073,8 +1073,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:SolidNonRock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1104,12 +1104,12 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Filtrate",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:Mud%20Filtrate",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -1137,12 +1137,12 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "2025-07-08 - Rock meeting: Changed Sample Substance Family to \"Fluid\", since that's generally the category in which it is analyzed",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Gas",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:MudGas",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -1162,19 +1162,19 @@
       },
       "data": {
         "Name": "Mud Gas",
-        "ID": "Mud%20Gas",
+        "ID": "MudGas",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Gas.MudGas\" with Name=\"Mud Gas\" instead. A mud gas sample refers to the gases that are present in the drilling mud circulating in the wellbore.",
         "Code": "Mud Gas",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Mud%2520Oil",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:MudOil",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -1194,15 +1194,15 @@
       },
       "data": {
         "Name": "Mud Oil",
-        "ID": "Mud%20Oil",
+        "ID": "MudOil",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Oil.MudOil\" with Name=\"Mud Oil\" instead. Please use ID Oil.MudOil instead. Mud oil samples are typically collected during drilling operations in the oil and gas industry.",
         "Code": "Mud Oil",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1232,8 +1232,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1264,8 +1264,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1295,8 +1295,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1326,8 +1326,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1357,8 +1357,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1388,8 +1388,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1419,8 +1419,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1450,8 +1450,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1482,8 +1482,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1513,8 +1513,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:SolidNonRock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1544,12 +1544,12 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Processing%2520Water",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:ProcessingWater",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -1569,15 +1569,15 @@
       },
       "data": {
         "Name": "Processing Water",
-        "ID": "Processing%20Water",
+        "ID": "ProcessingWater",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Water.Processing\" with Name=\"Processing Water\" instead. A sample of water used in industrial processes, manufacturing, or other applications",
         "Code": "Processing Water",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1607,8 +1607,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:SolidNonRock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1638,12 +1638,12 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Push%2520Core",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:PushCore",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -1663,19 +1663,19 @@
       },
       "data": {
         "Name": "Push Core",
-        "ID": "Push%20Core",
+        "ID": "PushCore",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use another appropriate rock-related SampleType and use SampleAcquisitionToolFamily = \"Push Core\". Push cores are made of a removable clear poly carbonate tube that is used to collect sediment samples.",
         "Code": "Push Core",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Refined%2520Oil",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:RefinedOil",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -1695,15 +1695,15 @@
       },
       "data": {
         "Name": "Refined Oil",
-        "ID": "Refined%20Oil",
+        "ID": "RefinedOil",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Oil.Refined\" with Name=\"Refined Oil\" instead. A refined oil sample is a representative portion of an oil product that has undergone purification and processing to remove impurities, resulting in a higher quality and more desirable end product",
         "Code": "Refined Oil",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1734,8 +1734,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1766,8 +1766,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1798,8 +1798,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1829,8 +1829,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1860,8 +1860,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1893,8 +1893,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Recommended removal, since, it either attempts to identify a combination of substances, or it attempts to identify Seawater, which can be identified separately. Would replace with \"Surface Water\".",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1924,8 +1924,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1955,8 +1955,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -1986,8 +1986,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Undefined:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2019,8 +2019,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "If we keep it, distinguish it from Sediment.",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2051,12 +2051,12 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:SolidNonRock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Soil.Solid%2520HC.Oil",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:Soil.SolidHC.Oil",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -2076,15 +2076,15 @@
       },
       "data": {
         "Name": "Soil.Solid HC.Oil",
-        "ID": "Soil.Solid%20HC.Oil",
+        "ID": "Soil.SolidHC.Oil",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use another appropriate SampleType. A mixture of soil, solid hydrocarbon (e.g. wax) and hydrocarbon oil",
         "Code": "Soil.Solid HC.Oil",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:SolidNonRock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2115,8 +2115,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Undefined:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2146,8 +2146,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:SolidNonRock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2179,8 +2179,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Proposed to deprecate as redundant.\n\nConsider replacing with Water.SteamSystem? How would we capture Steam System as the acquisition type? Answer: Facility Sample Acquisition",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2212,8 +2212,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "2025-08-08 Fluids special meeting - decided to merge Bitumen and Tar",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2244,12 +2244,12 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "2025-08-08 Fluids special meeting - decided to merge Bitumen and Tar",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleType:Trip%2520Gas",
+      "id": "{{NAMESPACE}}:reference-data--SampleType:TripGas",
       "kind": "osdu:wks:reference-data--SampleType:1.1.0",
       "acl": {
         "owners": [
@@ -2269,15 +2269,15 @@
       },
       "data": {
         "Name": "Trip Gas",
-        "ID": "Trip%20Gas",
+        "ID": "TripGas",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Gas.TripGas\" with Name=\"Trip Gas\" instead. This sample may be taken from a wellbore or a pipeline to analyze the gas composition, pressure, and other relevant properties during a drilling trip/journey",
         "Code": "Trip Gas",
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2307,8 +2307,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Undefined:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2339,8 +2339,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2370,8 +2370,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2401,8 +2401,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2433,8 +2433,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2464,8 +2464,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2495,8 +2495,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2526,8 +2526,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2557,8 +2557,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2588,8 +2588,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Fluid:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2619,8 +2619,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2650,8 +2650,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     },
     {
@@ -2681,8 +2681,8 @@
         "SampleSubstanceFamilyID": "{{NAMESPACE}}:reference-data--SampleSubstanceFamily:Rock:",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA 3b238642.",
-        "CommitDate": "2025-09-25T21:12:31+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleType.1.xlsx; commit SHA a489fc4b.",
+        "CommitDate": "2025-10-16T08:12:32+00:00"
       }
     }
   ]

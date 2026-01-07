@@ -218,10 +218,21 @@ A numerical aquifer representation defines the geometry of the aquifer as IJK gr
 
 ## 6. Table of IjkGridNumericalAquiferRepresentation Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of IjkGridNumericalAquiferRepresentation Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.InterpretationID<br> &rarr; [AquiferInterpretation](AquiferInterpretation.1.2.0.md)| |string|optional|Aquifer Interpretation ID|The reference to the AquiferInterpretation this representation belongs to.|<code>^[\w\-\.]+:work-product-component\-\-AquiferInterpretation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AquiferInterpretation](AquiferInterpretation.1.2.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of IjkGridNumericalAquiferRepresentation Data Properties, Section SingleCellAquiferSet[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SingleCellAquiferSet[]_| |_object_|_optional_|_SingleCellAquifer_|_Describe the aquifer by means of one to many single cell of reservoir grids Fragment Description: Describe a cell which is a part or the whole definition of an aquifer._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SingleCellAquiferSet[].SupportingGridID<br> &rarr; [IjkGridRepresentation](IjkGridRepresentation.1.2.0.md)| |string|optional|Supporting Grid|The grid where the aquifer cell is defined|<code>^[\w\-\.]+:work-product-component\-\-IjkGridRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IjkGridRepresentation](IjkGridRepresentation.1.2.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:|
 |data.SingleCellAquiferSet[].I| |integer|optional|I index|I index of the cell|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
@@ -233,6 +244,14 @@ A numerical aquifer representation defines the geometry of the aquifer as IJK gr
 |data.SingleCellAquiferSet[].Permeability| |number|optional|Permeability|Permeability of the aquifer. Default property, caution if the grid property has got multi realizations.|(No pattern)|(No format)|UOM:permeability rock|(No indexing hint)|(Not derived)|(No natural key)|180|
 |data.SingleCellAquiferSet[].Depth| |number|optional|Depth|Depth of the aquifer|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2150|
 |data.SingleCellAquiferSet[].InitialPressure| |number|optional|Initial Pressure|Initial pressure of the aquifer.  Default property, caution if the grid property has got multi realizations.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|0|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.3. Table of IjkGridNumericalAquiferRepresentation Data Properties, Section ConnectionSet[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ConnectionSet[]_|_[AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0](../abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)_|_object_|_optional_|_AbstractIjkGridFlowSimulationBoundaryConnection_|_List all connections between the aquifer and reservoir grids. Fragment Description: This structure intends to define the reservoir boundary connection in an IJK grid such as aquifer connection. It can be reused in various Ijk Grid flow simulation related representations which need some boundary connections._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ConnectionSet[].GridID<br> &rarr; [IjkGridRepresentation](IjkGridRepresentation.1.2.0.md)|[AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0](../abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)|string|optional|Grid ID|The grid which is in connection|<code>^[\w\-\.]+:work-product-component\-\-IjkGridRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IjkGridRepresentation](IjkGridRepresentation.1.2.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:|
 |data.ConnectionSet[].LowerI|[AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0](../abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)|integer|optional|Lower I index|The lower included I index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|

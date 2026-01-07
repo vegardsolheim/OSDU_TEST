@@ -102,6 +102,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 | Included by | [ReservoirEstimatedVolumes.1.1.0](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md) | Volumes | one |  |
 | Included by | [WellboreIntervalSet.1.3.0](../work-product-component/WellboreIntervalSet.1.3.0.md) | IntervalProperties | one |  |
 | Included by | [WellboreMarkerSet.1.5.0](../work-product-component/WellboreMarkerSet.1.5.0.md) | MarkerProperties | one |  |
+| Included by | [WellPressureTestInterpretation.1.0.0](../work-product-component/WellPressureTestInterpretation.1.0.0.md) | InterpretationResultProperties | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

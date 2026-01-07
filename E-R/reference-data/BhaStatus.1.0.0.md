@@ -123,6 +123,9 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 
 ## 4. Table of BhaStatus Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of BhaStatus Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -164,6 +167,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 | Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | StatusBhaID | one |  |
 | Referred to by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | StatusBhaID | one |  |
 | Referred to by | [BHARun.2.0.0](../master-data/BHARun.2.0.0.md) | StatusBhaID | one |  |
+| Referred to by | [BHARun.2.1.0](../master-data/BHARun.2.1.0.md) | StatusBhaID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

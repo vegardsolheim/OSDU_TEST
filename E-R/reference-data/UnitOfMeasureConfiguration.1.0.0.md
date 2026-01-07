@@ -152,10 +152,21 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 
 ## 4. Table of UnitOfMeasureConfiguration Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of UnitOfMeasureConfiguration Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ParentConfigurationID<br> &rarr; [UnitOfMeasureConfiguration](UnitOfMeasureConfiguration.1.0.0.md)| |string|optional|Parent Configuration ID|Optional reference to a UnitOfMeasureConfiguration, from which the majority of definitions are derived.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasureConfiguration:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasureConfiguration](UnitOfMeasureConfiguration.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of UnitOfMeasureConfiguration Data Properties, Section Configurations[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Configurations[]_| |_object_|_optional_|_Configuration_|_The list of configurations associating measurements or properties with preferred and default units. Fragment Description: A configuration for a UnitQuantity offering a sub-set of units and a default unit._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Configurations[].Name| |string|optional|Name|The name of the measurement.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Diameter|
 |data.Configurations[].UnitQuantityID<br> &rarr; [UnitQuantity](UnitQuantity.1.0.0.md)| |string|optional|Unit Quantity ID|The relationship to the UnitQuantity for this configuration. At least one of the fields UnitQuantityID, PropertyType and or PropertyNames must be populated. Scope narrows from UnitQuantityID, PropertyType to PropertyNames.|<code>^[\w\-\.]+:reference-data\-\-UnitQuantity:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitQuantity](UnitQuantity.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--UnitQuantity:length:|

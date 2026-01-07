@@ -232,6 +232,9 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 
 ## 6. Table of GenericProperty Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of GenericProperty Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -262,6 +265,15 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 | DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
 |---|---|
 | DDMS: [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md), Version: DDMS Version 1.1<br>Description: _The data footprint declared by the Reservoir DDMS as capability._ | [Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_CategoricalProperty](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-134-0-R-sv2010.html)<br>[Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_ContinuousProperty](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-136-0-R-sv2010.html)<br>[Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_DiscreteProperty](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-137-0-R-sv2010.html)<br>Energistics RESQML _RESQML 2.2_: resqml22.CategoricalProperty<br>Energistics RESQML _RESQML 2.2_: resqml22.ContinuousProperty<br>Energistics RESQML _RESQML 2.2_: resqml22.DiscreteProperty |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# GenericProperty.1.1.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [ReservoirSimulationModel.1.0.0](ReservoirSimulationModel.1.0.0.md) | ReservoirSimulationPropertySets[].PropertyID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -151,16 +151,35 @@ An 'arc' establishing a link between ActivityTemplate output and input parameter
 
 ## 4. Table of ActivityTemplateArc Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of ActivityTemplateArc Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of this input/output parameter definition set.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description| |string|optional|Description|A detailed textual description of the activity template arc connecting inputs and outputs of workflows (ActivityTemplate).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of ActivityTemplateArc Data Properties, Section OutputInputArcs[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.OutputInputArcs[]_| |_object_|_optional_|_Arc_|_The array of arcs, which associate ActivityTemplate outputs to ActivityTemplate inputs. Fragment Description: An 'arc' establishing a link between a single pair of ActivityTemplate input and output parameters._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.OutputInputArcs[].ProducingActivityTemplateID<br> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)| |string|required|Producing Activity Template ID|The relationship to the producing ActivityTemplate.|<code>^[\w\-\.]+:master-data\-\-ActivityTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OutputInputArcs[].ProducingParameterTitle| |string|required|Producing Parameter Title|The Title of the producing ActivityTemplate Parameter array element.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OutputInputArcs[].ConsumingActivityTemplateID<br> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)| |string|required|Consuming Activity Template ID|The relationship to the consuming ActivityTemplate.|<code>^[\w\-\.]+:master-data\-\-ActivityTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OutputInputArcs[].ConsumingParameterTitle| |string|required|Consuming Parameter Title|The Title of the consuming ActivityTemplate Parameter array element.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.3. Table of ActivityTemplateArc Data Properties, Section ActivityArcs[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ActivityArcs[]_| |_object_|_optional_|_Arc_|_The array of arcs, which link pairs of ActivityTemplate as predecessor and successor. Fragment Description: An 'arc' establishing a link between a single pair of ActivityTemplate input and output parameters._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ActivityArcs[].PrecedingActivityTemplateID<br> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)| |string|required|Preceding Activity Template ID|The relationship to the ActivityTemplate first in a pair of ActivityTemplates in the context of a workflow.|<code>^[\w\-\.]+:master-data\-\-ActivityTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ActivityArcs[].SucceedingActivityTemplateID<br> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)| |string|required|Succeeding Activity Template ID|The relationship to the ActivityTemplate succeeding the first ActivityTemplate in the workflow.|<code>^[\w\-\.]+:master-data\-\-ActivityTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

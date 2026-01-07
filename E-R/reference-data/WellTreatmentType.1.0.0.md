@@ -11,7 +11,8 @@ Describes the type of treatment applied to a specific well or wellbore (such as 
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellTreatmentType.1.xlsx](../../ReferenceValues/Authoring/WellTreatmentType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--WellTreatmentType:1.0.1`](WellTreatmentType.1.0.1.md)
+* **Migration Guide (M26.0)** [`osdu:wks:reference-data--WellTreatmentType:1.0.0` &rarr; `osdu:wks:reference-data--WellTreatmentType:1.0.1`](../../Guides/MigrationGuides/M26.0/reference-data--WellTreatmentType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellTreatmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellTreatmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellTreatmentType.1.0.0.json](../../Authoring/reference-data/WellTreatmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellTreatmentType.1.0.0.json](../../Generated/reference-data/WellTreatmentType.1.0.0.json)
@@ -122,6 +123,9 @@ Describes the type of treatment applied to a specific well or wellbore (such as 
 
 ## 4. Table of WellTreatmentType Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of WellTreatmentType Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -140,17 +144,30 @@ Describes the type of treatment applied to a specific well or wellbore (such as 
 
 # Reference Values for WellTreatmentType
 
-* Status: Authoring
-* Governance: OPEN
-* The table below shows all 3 values in the reference-values repository's manifest.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--WellTreatmentType:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Treatment Method**", PPDM Table Name "**R_TREATMENT_TYPE**"
+* The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellTreatmentType](../../ReferenceValues/Manifests/reference-data/OPEN/WellTreatmentType.1.json).
-* Link to the reference value workbook for &rarr; [WellTreatmentType.1.xlsx](../../ReferenceValues/Authoring/WellTreatmentType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellTreatmentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Acidizing|Acidizing|Acidizing|-|-|OSDU|Workbook ReferenceValues/Authoring/WellTreatmentType.1.xlsx; commit SHA 4f59b122.|2024-11-14T10:08:27+00:00|
-|HydraulicFracturing|HydraulicFracturing|Hydraulic Fracturing|-|-|OSDU|Workbook ReferenceValues/Authoring/WellTreatmentType.1.xlsx; commit SHA 4f59b122.|2024-11-14T10:08:27+00:00|
-|NitroglycerinExplosives|NitroglycerinExplosives|Nitroglycerin Explosives|-|-|OSDU|Workbook ReferenceValues/Authoring/WellTreatmentType.1.xlsx; commit SHA 4f59b122.|2024-11-14T10:08:27+00:00|
+|`id` with prefix `namespace:reference-data--WellTreatmentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AcidFracturing|AcidFracturing|Acid fracturing|-|A fracturing treatment using acid to etch channels in the walls of fractures and to dissolve carbonate material.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|Acidizing|~~Acidizing~~|~~Acidizing~~|~~-~~|~~DEPRECATED: Please use Code=&quot;MatrixAcidizing&quot; with Name=&quot;Matrix acidizing&quot; instead.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-06-06T16:42:24+00:00~~|~~-~~|~~True~~|
+|AcidSqueeze|AcidSqueeze|Acid squeeze|-|Pump pressure (below fracture pressure) forces acid into the formation near the wellbore, to enhance flow or repair damage.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|AcidWash|AcidWash|Acid wash|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cleanout",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|Acid is used to clean scale, rust or debris from the wellbore equipment.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|BinaryFoamFracturing|BinaryFoamFracturing|Binary foam fracturing|-|Binary foam fracturing fluids combine nitrogen (N2) and carbon dioxide (CO2) for the gaseous internal phase, mixed with water-based fluids for the liquid external phase.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|C02Fracturing|C02Fracturing|Carbon dioxide fracturing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2&nbsp;fracturing",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|A hydraulic fracturing treatment using carbon dioxide instead of water as the fracturing fluid.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|CO2AssistFracturing|CO2AssistFracturing|CO2 assist fracturing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2&nbsp;energized&nbsp;fracturing",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|A reservoir fracturing treatment that adds carbon dioxide to the water phase of the fluid.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|CO2FoamedFracturing|CO2FoamedFracturing|CO2 foam fracturing|-|A hydraulic fracturing treatment using carbon dioxide gas and a liquid medium mixed downhole at high pressure to form a foam.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|HydraulicFracturing|HydraulicFracturing|Hydraulic fracturing|-|A reservoir treatment in which water or other fluid is injected at high pressure into the formation, creating fractures to enhance productivity.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|MatrixAcidizing|MatrixAcidizing|Matrix acidizing|-|Acid is injected into a reservoir below fracture pressure to improve productivity by removing drilling damage or enlarging the flow paths.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|N2AssistFracturing|N2AssistFracturing|N2 assist fracturing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"N2&nbsp;energized&nbsp;fracturing",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|A reservoir fracturing treatment that adds nitrogen to the water phase of the fluid.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|N2FoamedFracturing|N2FoamedFracturing|N2 foam fracturing|-|A hydraulic fracturing treatment using nitrogen gas and a liquid medium mixed downhole at high pressure to form a foam.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|N2Fracturing|N2Fracturing|Nitrogen fracturing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"N2&nbsp;fracturing",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LN2",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|A hydraulic fracturing treatment using liquid nitrogen (LN2) instead of water as the fracturing fluid.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|-|-|
+|NitroglycerineExplosion|NitroglycerineExplosion|Nitroglycerine explosion|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Nitro&nbsp;shot",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|An old stimulation process that involved lowering nitroglycerine canisters into a well and detonating.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2025-06-06T16:42:24+00:00|https://petrowiki.spe.org/Glossary:Nitro_shot|-|
+|NitroglycerinExplosives|~~NitroglycerinExplosives~~|~~Nitroglycerin Explosives~~|~~-~~|~~DEPRECATED: Please use Code=&quot;NitroglycerineExplosion&quot; with Name=&quot;Nitroglycerine explosion&quot; instead.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2025-06-06T16:42:24+00:00~~|~~-~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

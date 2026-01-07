@@ -26,7 +26,7 @@ skinparam class {
 }
 package "WorkflowUsageType Referenced-by View" <<rectangle>>
 {
-class "<size:16>WorkflowUsageType</size>" as WorkflowUsageType <<reference-data>>
+class "<size:24>WorkflowUsageType</size>" as WorkflowUsageType <<reference-data>>
 left to right direction
 class "WorkflowUsageType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -52,7 +52,23 @@ All Entities including AbstractWPCGroupType  →  TechnicalAssurances[].Unaccept
 All Entities including AbstractWPCGroupType  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FluidModel" <<work-product-component>> {
+BasisOfModelling.IntendedWorkflowUsageIDs[]
+}
+class "ReservoirSimulationModel" <<work-product-component>> {
+BasisOfModelling.IntendedWorkflowUsageIDs[]
+}
+class "ReservoirSimulationRockPhysicsModel" <<work-product-component>> {
+BasisOfModelling.IntendedWorkflowUsageIDs[]
+}
+class "SaturationFunctionSet" <<work-product-component>> {
+SaturationFunctions[].BasisOfModelling.IntendedWorkflowUsageIDs[]
+}
+}
 "Abstract" -->  "WorkflowUsageType"
+"WorkProductComponent" -->  "WorkflowUsageType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WorkflowUsageType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

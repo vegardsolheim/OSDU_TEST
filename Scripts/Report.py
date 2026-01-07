@@ -2,12 +2,13 @@ import html
 import json
 import os
 import pathlib
-import re
 from typing import Tuple
 
 from Scripts.ChangeReport import ChangeReport, MigrationGuide
+from Scripts.CommunityRepo import CommunityRepo
 from Scripts.Constants import Constants
-from Scripts.DomainManagement import DomainDescriptions
+from Scripts.DdmsFootprint import DdmsFootprintInventory
+from Scripts.DomainManagement import DomainDescriptions, EntityDomainAssignments, DomainAssignment
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.EntityInfo import EntityInfo
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
@@ -16,20 +17,17 @@ from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.Logger import Logger
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
+from Scripts.PPDMLists import PPDMLists
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
+from Scripts.TypeCatalog import TypeCatalog
+from Scripts.UserGuide import UsageGuide
 from Scripts.Utility import Utility
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.WorkedExamples import WorkedExamples
-from Scripts.UserGuide import UsageGuide
-from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
-from Scripts.CommunityRepo import CommunityRepo
-from Scripts.PPDMLists import PPDMLists
-from Scripts.TypeCatalog import TypeCatalog
-from Scripts.DdmsFootprint import DdmsFootprintInventory
 
 
 class Report(object):
@@ -48,7 +46,10 @@ class Report(object):
     SKIP_IDX = 9
     DERIVED = 10
     EXAMPLE = 11
-    COLUMNS = ['cumulativeName', 'parentType', Constants.TYPE, 'required', 'title', 'description',
+    HDR_2 = '##'
+    HDR_3 = '###'
+    CUMULATIVE_NAME = 'cumulativeName'
+    COLUMNS = [CUMULATIVE_NAME, 'parentType', Constants.TYPE, 'required', 'title', 'description',
                Constants.PATTERN, 'format',
                Constants.OSDU_FOR_TAG, Constants.OSDU_INDEXING_TAG, Constants.OSDU_DERIVED_TAG,
                Constants.X_NATURAL_KEY, Constants.EXAMPLE]
@@ -97,6 +98,7 @@ class Report(object):
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
         VirtualPropertiesReport.finalize(self.kind)
+        all_properties = self.__inject_individual_properties_sub_headers(all_properties)
         self.__create_report(entity, schema, all_properties, path)
 
     def __create_report(self, entity, schema, all_properties, path):
@@ -123,18 +125,29 @@ class Report(object):
         lines.extend(self.__domain_report(kind))
         self.__add_diagrams(title, path, md_path, lines)
         lines.extend(['', f'# {title} Properties', ''])
-        cn, n = self.__count_number_of_headers(all_properties)
+        cn, n = self.__is_there_more_than_one_header(all_properties)  # start chapter number (or not) (h2)
         lines.extend(
             [f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
              ' ', ]
         )
 
         self.__add_table_header(lines, Constants.REPORT_COLUMNS)
-        for item in all_properties:
+        n_properties = len(all_properties)
+        n2 = 0  # chapter count for second level IndividualProperties chapters (h3)
+        for idx, item in enumerate(all_properties):
             if isinstance(item, str):  # new table
-                self.__back_to_overview(lines)
-                n += 1
-                lines.extend(['', f'## {n}. Table of {title} Data Properties, Section {item}', ''])
+                skip_table_header = idx + 1 < n_properties and isinstance(all_properties[idx+1], str)
+                if lines[-1].strip() != '':  # another header was added already, skip link
+                    self.__back_to_overview(lines)
+                n = n if item.startswith(Report.HDR_3) else n + 1  # h2 number
+                n2 = n2 + 1 if item.startswith(Report.HDR_3) else n2  # h3 number
+                level = Report.HDR_3 if item.startswith(Report.HDR_3) else Report.HDR_2
+                h_num = f'{n}.{n2}' if item.startswith(Report.HDR_3) else str(n)
+                item_title = item.replace(Report.HDR_3, '')  # remove the hack from the title
+                item_title = item_title + self.__determine_header_suffix(all_properties, idx)  # only one group?
+                lines.extend(['', f'{level} {h_num}. Table of {title} Data Properties, Section {item_title}', ''])
+                if skip_table_header:  # jump into next subsection, no properties to list
+                    continue
                 self.__add_table_header(lines, Constants.REPORT_COLUMNS)
             else:
                 parts = [item[p] for p in Report.COLUMNS]
@@ -153,6 +166,20 @@ class Report(object):
         MigrationGuide.update_guide(entity, md_path)
         ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, md_path)
 
+    @staticmethod
+    def __determine_header_suffix(all_properties: list, idx: int) -> str:
+        """if a section contains more than one 'object', add ' and Properties following', else blank."""
+        previous_second_level = Report.__extract_second_level(all_properties[idx+1])
+        for i in range(idx+1, len(all_properties)):
+            item = all_properties[i]
+            if isinstance(item, dict):
+                second_level = Report.__extract_second_level(item)
+                if second_level !=  previous_second_level and previous_second_level != Constants.SYS_DATA:
+                    return ' and Properties following'
+            elif isinstance(item, str):  # done with this second level
+                return ''
+        return ''
+
     def __add_diagrams(self, title: str, generated_json_path: str, md_path: str, lines: list):
         sections = SimpleErDiagram.get_image_references(title, generated_json_path, md_path)
         for section in sections:
@@ -160,7 +187,8 @@ class Report(object):
             self.__back_to_overview(lines)
 
     @staticmethod
-    def __count_number_of_headers(all_properties: list) -> Tuple[str, int]:
+    def __is_there_more_than_one_header(all_properties: list) -> Tuple[str, int]:
+        """method to determine whether a header numbering is required - only one header, then no numbering"""
         ch = ''
         n = sum(isinstance(item, str) for item in all_properties)
         if n > 0:
@@ -510,7 +538,8 @@ class Report(object):
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
         typ = schema.get(Constants.TYPE, 'None')
-        self.__patch_property_info(cumulative_name, schema)  # patch the schema we cannot patch in reality as it is published
+        self.__patch_property_info(cumulative_name, schema)  # patch the schema;
+        # we cannot patch it in reality as it is published
         description = schema.get(Constants.DESCRIPTION, '')
         self.__description_in_context_push(description)
         worth_it = self.__is_worth_it(schema)
@@ -558,15 +587,21 @@ class Report(object):
 
     @staticmethod
     def __add_table_break_if_necessary(all_properties: list, cumulative_name: str, schema):
+        """Create a coarse structure for top level property tables. Later, this will be completed by the
+        method __inject_individual_properties_sub_headers."""
         if isinstance(schema, dict):
             d_ref = schema.get(Constants.D_REF)
             title = schema.get(Constants.TITLE)
             if cumulative_name == Constants.SYS_DATA:
+                # create table breaks for Storage record types with data block and allOf $ref
                 if d_ref is not None:
+                    # derive the title as main file name from the $ref expression
                     title = '.'.join(d_ref.split('/')[-1].split('.')[:-4])
                 if title is not None:
+                    # only add a table, if we have a decent title
                     all_properties.append(title)
-            elif title is not None:
+            elif title is not None and not cumulative_name.startswith(Constants.SYS_DATA):
+                # this creates groupings for non-Storage record types like abstract, manifest, etc.
                 all_properties.append(title)
 
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
@@ -1103,3 +1138,39 @@ class Report(object):
     def check_missing_domain_assignments():
         if message := Report.__DOMAIN_ASSOC.report_entities_missing_domain_assignments():
             Logger.log_error_or_warning(message)
+
+    @staticmethod
+    def __inject_individual_properties_sub_headers(all_items: list) -> list:
+        """ Add additional table breaks for the IndividualProperties section, which can grow extremely large."""
+        all_property_lines = []
+        is_individual = False
+        previous_second_level = ''
+        for i, item in enumerate(all_items):
+            if isinstance(item, str) and item == 'IndividualProperties':
+                is_individual = True  # enforce a sub-structure
+            if isinstance(item, str) and item == 'ExtensionProperties':
+                is_individual = False  # no sub headers for the one-liner anyway
+            if is_individual and isinstance(item, dict):
+                if Constants.OBJECT in item.get(Constants.TYPE, ''):
+                    second_level = Report.__extract_second_level(item)
+                    if second_level != previous_second_level:
+                        previous_second_level = second_level
+                        # section or table headers are hacked with a ### prefix to distinguish them from main sections
+                        all_property_lines.append(Report.HDR_3 + previous_second_level.split('.')[-1])
+            all_property_lines.append(item)
+        return all_property_lines
+
+    @staticmethod
+    def __extract_second_level(item: dict) -> str:
+        """Extract a (potentially) second level object name or blank. Remove italic/strike-through decorators."""
+        if not isinstance(item, dict):
+            return ''
+        second_level = item.get(Report.CUMULATIVE_NAME, '')
+        second_level = second_level.replace(Constants.STRIKE, '')  # remove strike-through decorators
+        if second_level.startswith('_'):
+            second_level = second_level[1:len(second_level) - 1]  # remove italic formatting
+        second_level = second_level.split('<br>')[0]
+        second_levels = second_level.split('.')
+        if len(second_levels) >= 2:
+            second_level = '.'.join(second_levels[:2])
+        return second_level

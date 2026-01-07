@@ -228,15 +228,34 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 
 ## 6. Table of FaultInterpretation Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of FaultInterpretation Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of FaultInterpretation Data Properties, Section FaultThrowDescriptions[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.FaultThrowDescriptions[]_| |_object_|_optional_|_FaultThrowDescriptions_|_Describes the fault throw - as the fault characteristics might vary through time, fault throw is an array of fault throws with their own attributes Fragment Description: A structure carrying descriptions of fault throw characteristics._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.FaultThrowDescriptions[].FaultThrowTypeID<br> &rarr; [FaultThrowType](../reference-data/FaultThrowType.1.0.0.md)| |string|optional|FaultThrowTypeID|Specifies the fault throw type (reverse, normal etc…)|<code>^[\w\-\.]+:reference-data\-\-FaultThrowType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FaultThrowType](../reference-data/FaultThrowType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--FaultThrowType:Reverse:|
 |data.FaultThrowDescriptions[].MinimumAge| |number|optional|MinimumAge|Time interval Minimum age the fault throw was active - if the link to horizon is defined, we can derive the link to horizons through geologic age|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
 |data.FaultThrowDescriptions[].MaximumAge| |number|optional|MaximumAge|Time interval Maximum age the fault throw was active - if the link to horizon is defined, we can derive the link to horizons through geologic age|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|50|
 |data.IsListric| |boolean|optional|IsListric|Specifies whether the fault is considered listric|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Yes|
 |data.MaximumFaultThrowValue| |number|optional|MaximumFaultThrowValue|Indicates the maximum current fault throw value|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|50|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.3. Table of FaultInterpretation Data Properties, Section RepresentativeDipDirection and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.RepresentativeDipDirection_| |_object_|_optional_|_RepresentativeDipDirection_|_Indicates the representative azimuth value of the fault plane_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.RepresentativeDipDirection.Value| |number|optional|Value|The azimuth value|(No pattern)|(No format)|UOM:plane angle|(No indexing hint)|(Not derived)|(No natural key)|30|
 |data.RepresentativeDipDirection.NorthKind<br> &rarr; [AzimuthReferenceType](../reference-data/AzimuthReferenceType.1.0.0.md)| |string|optional|North Kind|The kind of north which is used as a reference for the azimuth value|<code>^[\w\-\.]+:reference-data\-\-AzimuthReferenceType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AzimuthReferenceType](../reference-data/AzimuthReferenceType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--AzimuthReferenceType:MagneticNorth:|

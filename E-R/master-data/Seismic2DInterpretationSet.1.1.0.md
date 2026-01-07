@@ -232,9 +232,20 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 
 ## 6. Table of Seismic2DInterpretationSet Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of Seismic2DInterpretationSet Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of Seismic2DInterpretationSet Data Properties, Section SeismicLineGeometries[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.SeismicLineGeometries[]_| |_object_|_optional_|_Seismic Line Geometries_|_The set of processing geometries comprising the 2D Interpretation Survey (often referred to as survey in the context of an interpretation application but not a survey in the context of acquisition). Fragment Description: A processing geometry comprising the 2D Interpretation Survey (often referred to as survey in the context of an interpretation application but not a survey in the context of acquisition)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SeismicLineGeometries[].SeismicLineGeometryID<br> &rarr; [SeismicLineGeometry](../work-product-component/SeismicLineGeometry.1.2.0.md)| |string|optional|Seismic Line Geometry Id|Reference to a 2D processing geometry associated with a particular seismic line used in interpretation.  Multiple datasets may refer to this geometry and support the interpretation.|<code>^[\w\-\.]+:work-product-component\-\-SeismicLineGeometry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicLineGeometry](../work-product-component/SeismicLineGeometry.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicLineGeometries[].SeismicLineName| |string|optional|Seismic Line Name|The distinct line name used by interpretation objects (horizons) in the Interpretation Project, which may differ from the name used in seismic line geometry.  This allows the line names in the project to be unique within the project even though the names may not be unique across all the projects that use the same line geometries.  The name used in a horizon pick is related to the appropriate geometry through this name.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

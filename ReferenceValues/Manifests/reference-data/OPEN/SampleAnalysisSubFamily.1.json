@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non-Gas",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
         "owners": [
@@ -30,7 +30,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS-Mapping",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
         "owners": [
@@ -58,7 +58,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-Harvey",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
         "owners": [
@@ -86,7 +86,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott-USBM",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
         "owners": [

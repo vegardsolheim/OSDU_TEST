@@ -240,6 +240,9 @@ A representation of a single fault picked on the basis of seismic data. The reco
 
 ## 6. Table of SeismicFault Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of SeismicFault Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -255,6 +258,14 @@ A representation of a single fault picked on the basis of seismic data. The reco
 |data.DomainTypeID<br> &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)| |string|optional|DomainTypeID|Describes the domain of the interpretation, for example, Depth, Time and Mixed domain types. The property is added here to be human friendly and support search use cases.  This information is also captured in the `Fault Interpretation` WPC. Please be mindful to keep both properties synchronised.|<code>^[\w\-\.]+:reference-data\-\-DomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Interpreter| |string|optional|Interpreter|The person or team who interpreted the fault.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SubjectiveClassificationRatingIDs[]<br> &rarr; [SubjectiveClassificationRating](../reference-data/SubjectiveClassificationRating.1.0.0.md)| |string|optional|Subjective Classification RatingIDs|An array capturing the classification of Confidence, Quality & Strength applicable to this interpretation. This is different to data quality.|<code>^[\w\-\.]+:reference-data\-\-SubjectiveClassificationRating:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SubjectiveClassificationRating](../reference-data/SubjectiveClassificationRating.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 6.2. Table of SeismicFault Data Properties, Section Remarks[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_An array of remarks, typically from the interpreter, providing a comment or general explanation of the fault. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

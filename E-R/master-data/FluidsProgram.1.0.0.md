@@ -10,7 +10,7 @@ Description of the fluids program design
 * Schema status: PUBLISHED
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--FluidsProgram:1.1.0`](FluidsProgram.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--FluidsProgram:1.2.0`](FluidsProgram.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--FluidsProgram:1.1.0`](FluidsProgram.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--FluidsProgram:1.3.0`](FluidsProgram.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--FluidsProgram:1.0.0` &rarr; `osdu:wks:master-data--FluidsProgram:1.1.0`](../../Guides/MigrationGuides/M19/master-data--FluidsProgram.1.0.0.md)
 * Link to &rarr; Proposal workbook [FluidsProgram.1.0.0.xlsx](../../Proposals/master-data/FluidsProgram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidsProgram.1.0.0.json](../../Authoring/master-data/FluidsProgram.1.0.0.json)
@@ -151,10 +151,21 @@ Description of the fluids program design
 
 ## 4. Table of FluidsProgram Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of FluidsProgram Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|required|Wellbore ID|Identifier of the planned Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of FluidsProgram Data Properties, Section FluidIntervals[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.FluidIntervals[]_| |_object_|_required_|_Fluids Interval_|_An array of fluid intervals that in turn describe the target fluid properties that should be implemented Fragment Description: A fluid used in the drilling of a wellbore's section_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.FluidIntervals[].IntervalName| |string|required|Interval Name|The name of an interval in which the fluid will be used|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FluidIntervals[].IntervalTopMeasuredDepth| |number|required|Interval Top Measured Depth|The top measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content). Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -198,6 +209,16 @@ Description of the fluids program design
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FluidsProgram.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [BHARun.2.1.0](BHARun.2.1.0.md) | FluidsProgramReference.FluidsProgramID | one |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](WellPlanningWellbore.1.4.0.md) | FluidsProgramID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

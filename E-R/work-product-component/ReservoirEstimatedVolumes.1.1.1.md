@@ -224,6 +224,9 @@ Details on hydrocarbons estimated in place or estimated ultimate technical recov
 
 ## 5. Table of ReservoirEstimatedVolumes Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of ReservoirEstimatedVolumes Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -233,6 +236,14 @@ Details on hydrocarbons estimated in place or estimated ultimate technical recov
 |data.EstimationDate| |string|optional|Estimation Date|Date the estimation of volumes were run.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.HydrocarbonTypeIDs[]<br> &rarr; [WellProductType](../reference-data/WellProductType.1.0.0.md)| |string|optional|Hydrocarbon Type Identifier|The types of hydrocarbons present in the reservoir. When there is only one value specified, it represents the dominant hydrocarbon present. When multiple values are specified, the first value represents the dominant hydrocarbon, the next value represents the secondary, and so on.|<code>^[\w\-\.]+:reference-data\-\-WellProductType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellProductType](../reference-data/WellProductType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EffectiveEstimationYear| |string|optional|EffectiveEstimationYear|Year for which the estimation of volumes is effective.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2022|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of ReservoirEstimatedVolumes Data Properties, Section Volumes
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Volumes_|_[AbstractColumnBasedTable.1.2.1](../abstract/AbstractColumnBasedTable.1.2.1.md)_|_object_|_optional_|_AbstractColumnBasedTable_|_The column based table with the estimated volumes. Fragment Description: The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Volumes.KeyColumns[]_|_[AbstractColumnBasedTable.1.2.1](../abstract/AbstractColumnBasedTable.1.2.1.md) [AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)_|_object_|_optional_|_AbstractReferencePropertyType_|_A column whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType. Fragment Description: The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Volumes.KeyColumns[].ValueType|[AbstractColumnBasedTable.1.2.1](../abstract/AbstractColumnBasedTable.1.2.1.md) [AbstractReferencePropertyType.1.2.1](../abstract/AbstractReferencePropertyType.1.2.1.md)|string|optional|Value Type|The type of value to expect for this reference property, either "number" (floating point number), "integer",  "string", or "boolean".|<code>^string$&#124;^number$&#124;^integer$&#124;^boolean$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|string|

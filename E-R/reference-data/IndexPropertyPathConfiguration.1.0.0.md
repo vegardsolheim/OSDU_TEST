@@ -122,9 +122,20 @@ IndexPropertyPathConfiguration contains the de-normalization configuration setti
 
 ## 4. Table of IndexPropertyPathConfiguration Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of IndexPropertyPathConfiguration Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 4.2. Table of IndexPropertyPathConfiguration Data Properties, Section Configurations[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.Configurations[]_| |_object_|_optional_|_Configuration_|_The list of index property configurations for the specific kind. Fragment Description: One single configuration to derive an Search index property value and assign it to the index 'column' with Name._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Configurations[].Name| |string|optional|Name|The name of the indexed property, i.e., this is the property name used in Search.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|CountryNames|
 |data.Configurations[].UseCase| |string|optional|Use Case|The use case description this configuration satisfies.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|As a user I want to find objects by a country name, with the understanding that an object may extend over country boundaries.|

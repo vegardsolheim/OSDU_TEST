@@ -1,12 +1,13 @@
 # Reference Value Migration Resources
 
-In total 58 reference-value lists provide migration configurations:
+In total 62 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
 | [osdu:wks:reference-data--ActivityType](Configurations/ActivityType.json) | 2 |
 | [osdu:wks:reference-data--AdditiveType](Configurations/AdditiveType.json) | 42 |
 | [osdu:wks:reference-data--AgreementType](Configurations/AgreementType.json) | 7 |
+| [osdu:wks:reference-data--AmendReason](Configurations/AmendReason.json) | 2 |
 | [osdu:wks:reference-data--BitType](Configurations/BitType.json) | 5 |
 | [osdu:wks:reference-data--CalculationMethodType](Configurations/CalculationMethodType.json) | 2 |
 | [osdu:wks:reference-data--CompressionMethodType](Configurations/CompressionMethodType.json) | 3 |
@@ -18,6 +19,7 @@ In total 58 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--DurationContext](Configurations/DurationContext.json) | 1 |
 | [osdu:wks:reference-data--FacetRole](Configurations/FacetRole.json) | 16 |
 | [osdu:wks:reference-data--FluidContactType](Configurations/FluidContactType.json) | 1 |
+| [osdu:wks:reference-data--FluidPropertyName](Configurations/FluidPropertyName.json) | 2 |
 | [osdu:wks:reference-data--FluidRole](Configurations/FluidRole.json) | 11 |
 | [osdu:wks:reference-data--FluidType](Configurations/FluidType.json) | 27 |
 | [osdu:wks:reference-data--GeoPoliticalEntityType](Configurations/GeoPoliticalEntityType.json) | 1 |
@@ -61,4 +63,6 @@ In total 58 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--WellboreOpeningType](Configurations/WellboreOpeningType.json) | 3 |
 | [osdu:wks:reference-data--WellboreTrajectoryType](Configurations/WellboreTrajectoryType.json) | 1 |
 | [osdu:wks:reference-data--WellPressureTestGaugeType](Configurations/WellPressureTestGaugeType.json) | 2 |
+| [osdu:wks:reference-data--WellPressureTestProbeType](Configurations/WellPressureTestProbeType.json) | 5 |
 | [osdu:wks:reference-data--WellProductType](Configurations/WellProductType.json) | 7 |
+| [osdu:wks:reference-data--WellTreatmentType](Configurations/WellTreatmentType.json) | 2 |

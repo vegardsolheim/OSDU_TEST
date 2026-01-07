@@ -223,15 +223,26 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 
 ## 5. Table of PlannedLithology Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of PlannedLithology Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellName| |string|optional|Well Name|Human recognizable context for the well that contains the wellbore.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreName| |string|optional|Wellbore Name|Human recognizable context for the wellbore that contains the mud log|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellID<br> &rarr; [WellPlanningWell](../master-data/WellPlanningWell.1.1.0.md)| |string|required|Well ID|Reference to the Well|<code>^[\w\-\.]+:master-data\-\-WellPlanningWell:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWell](../master-data/WellPlanningWell.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID<br> &rarr; [WellPlanningWellbore](../master-data/WellPlanningWellbore.1.3.0.md)| |string|required|Wellbore ID|Reference to the Wellbore|<code>^[\w\-\.]+:master-data\-\-WellPlanningWellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWellbore](../master-data/WellPlanningWellbore.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID<br> &rarr; [WellPlanningWellbore](../master-data/WellPlanningWellbore.1.4.0.md)| |string|required|Wellbore ID|Reference to the Wellbore|<code>^[\w\-\.]+:master-data\-\-WellPlanningWellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWellbore](../master-data/WellPlanningWellbore.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MeasuredDepthTop| |number|optional|Measured Depth Top|The minimum mdTop value for this object. This is an API "structural-range" query parameter for growing objects. See the relevant API specification for the query behavior related to this element.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MeasuredDepthBase| |number|optional|Measured Depth Base|The maximum mdTop value for this object. This is an API "structural-range" query parameter for growing objects. See the relevant API specification for the query behavior related to this element.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of PlannedLithology Data Properties, Section GeologyIntervals[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.GeologyIntervals[]_| |_object_|_optional_|_Geology Interval_|_Set of geology and drilling information records for the wellbore. This is an API "data-node" query parameter for growing objects. See the relevant API specification for the query behavior related to this element. Fragment Description: Geology Interval Component Schema_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.GeologyIntervals[].IntervalMeasuredDepthTop| |number|required|Interval Measured Depth Top|Measured depth at top of interval.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologyIntervals[].IntervalMeasuredDepthBase| |number|required|Interval Measured Depth Base|Measured depth at base of interval.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -267,6 +278,7 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 | Referred to by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | PlannedLithologyID | one |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | PlannedLithologyID | one |  |
 | Referred to by | [WellPlanningWellbore.1.3.0](../master-data/WellPlanningWellbore.1.3.0.md) | PlannedLithologyID | one |  |
+| Referred to by | [WellPlanningWellbore.1.4.0](../master-data/WellPlanningWellbore.1.4.0.md) | PlannedLithologyID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

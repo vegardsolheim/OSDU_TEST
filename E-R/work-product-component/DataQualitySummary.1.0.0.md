@@ -238,10 +238,21 @@ This is used to store the latest summary of data quality evaluation results for 
 
 ## 5. Table of DataQualitySummary Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of DataQualitySummary Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.EvaluatedRecordID| |string|required|Evaluated Record ID|The reference to the evaluated data record. The record version number is required.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of DataQualitySummary Data Properties, Section DataQualitySummarySet[] and Properties following
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.DataQualitySummarySet[]_| |_object_|_required_|_Data Quality Review_|_The set of Data Quality Review objects associated with the data quality summary Fragment Description: This is used to store the latest summary of data quality evaluation results for each RuleSet and is associated by reference to a work product component or master data object. Only one DataQualityReview per DataQualityRuleSet_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DataQualitySummarySet[].DataQualityRuleSetID<br> &rarr; [DataQualityRuleSet](../reference-data/DataQualityRuleSet.1.0.1.md)| |string|required|Data Quality Rule Set ID|The reference to the data quality rule set run for the data quality summary. Unique Key for the item in the DataQualitySummarySet array.|<code>^[\w\-\.]+:reference-data\-\-DataQualityRuleSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataQualityRuleSet](../reference-data/DataQualityRuleSet.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:|
 |data.DataQualitySummarySet[].DataQualityRuleSetName| |string|optional|Data Quality Rule Set Name|The name of the data quality rule set run for the data quality summary which should stay consistent with the DataQualityRuleSet. Denormalized for easier discoverability of the summaries, but needs to be kept up to date.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "DataQualityRuleSetID", "TargetPropertyName": "Name"}|(No natural key)|Base line rule set|

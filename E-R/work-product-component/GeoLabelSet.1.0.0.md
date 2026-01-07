@@ -224,10 +224,21 @@ The GeoLabelSet acts as an object for collecting consolidated geological propert
 
 ## 5. Table of GeoLabelSet Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of GeoLabelSet Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.LabelledEntityID<br> &rarr; [Basin](../master-data/Basin.1.2.0.md)<br> &rarr; [Field](../master-data/Field.1.1.0.md)<br> &rarr; [Prospect](../master-data/Prospect.1.1.0.md)<br> &rarr; [Reservoir](../master-data/Reservoir.2.0.0.md)<br> &rarr; [ReservoirSegment](../master-data/ReservoirSegment.2.0.0.md)<br> &rarr; [Well](../master-data/Well.1.4.0.md)<br> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)| |string|optional|Labelled Entity ID|The entity, e.g., Basin, Prospect, Field, Well, Wellbore, Reservoir, ReservoirSegment, which is labelled by the LabelSet.|<code>^[\w\-\.]+:(master-data\-\-Basin&#124;master-data\-\-Field&#124;master-data\-\-Prospect&#124;master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment&#124;master-data\-\-Well&#124;master-data\-\-Wellbore):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Basin](../master-data/Basin.1.2.0.md) &rarr; [Field](../master-data/Field.1.1.0.md) &rarr; [Prospect](../master-data/Prospect.1.1.0.md) &rarr; [Reservoir](../master-data/Reservoir.2.0.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.2.0.0.md) &rarr; [Well](../master-data/Well.1.4.0.md) &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of GeoLabelSet Data Properties, Section LabelAndValues[]
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.LabelAndValues[]_|_[AbstractLabelAndValue.1.0.0](../abstract/AbstractLabelAndValue.1.0.0.md)_|_object_|_optional_|_AbstractLabelAndValue_|_The array of GeoLabelTypeIDs associated with a specific type dependent value. It is expected that each GeoLabelTypeID value is unique in the LabelAndValues list, such that it is possible to convert the array into a dictionary where the GeoLabelTypeID is the key. Fragment Description: One LabelType, e.g., GeoLabelType, associated with a value. The value type (number, integer, boolean, string, relationship) is implied by the label type (related via LabelTypeID). If the label type's ValueCount is greater than 1, then arrays of number, integer, boolean, string or relationships are expected to be populated._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.LabelAndValues[].LabelTypeID<br> &rarr; [GeoLabelType](../reference-data/GeoLabelType.1.0.1.md)|[AbstractLabelAndValue.1.0.0](../abstract/AbstractLabelAndValue.1.0.0.md)|string|required|Label Type ID|The reference to a label type record, e.g., a GeoLabelType, describing the details and facets. The content of the referenced label type determines, which properties are expected to be populated.|<code>^[\w\-\.]+:reference-data\-\-GeoLabelType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeoLabelType](../reference-data/GeoLabelType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--GeoLabelType:Thickness.Average.Net.TrueStratigraphic.Sand:|
 |data.LabelAndValues[].ValueAsNumber|[AbstractLabelAndValue.1.0.0](../abstract/AbstractLabelAndValue.1.0.0.md)|number|optional|Value As Number|A numeric, floating point label value. Only populated if the associated labelType data.ValueType is 'number'. The label type's ValueCount must be 1.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -251,6 +262,15 @@ The GeoLabelSet acts as an object for collecting consolidated geological propert
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# GeoLabelSet.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellPressureTestInterpretation.1.0.0](WellPressureTestInterpretation.1.0.0.md) | InterpretationResults[].InterpretationInput.GeoLabelSetID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

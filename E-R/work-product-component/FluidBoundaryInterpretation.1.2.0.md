@@ -234,6 +234,9 @@ FluidBoundary information  associated to Fluid boundary-related objects  (planes
 
 ## 6. Table of FluidBoundaryInterpretation Data Properties, Section IndividualProperties
 
+
+### 6.1. Table of FluidBoundaryInterpretation Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -248,6 +251,15 @@ FluidBoundary information  associated to Fluid boundary-related objects  (planes
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FluidBoundaryInterpretation.1.2.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [ReservoirSimulationEquilibriumModel.1.0.0](ReservoirSimulationEquilibriumModel.1.0.0.md) | FluidContacts[].ReferenceFluidContactID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

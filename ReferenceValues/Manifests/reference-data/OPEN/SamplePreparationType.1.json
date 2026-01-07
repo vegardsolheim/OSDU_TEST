@@ -259,8 +259,8 @@
         "Code": "Slide",
         "AttributionAuthority": "OpenGroup",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -377,8 +377,8 @@
         "AttributionAuthority": "OpenGroup",
         "AttributionRevision": "evergreen",
         "(COMPANY: insert comment)": "Should we deprecate and re-add with a code that is \"Slide.ThinSection\"?",
-        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -610,8 +610,8 @@
         "Code": "Slide.Palaeontological",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -640,8 +640,8 @@
         "Code": "Slide.Palynological",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     },
     {
@@ -670,8 +670,8 @@
         "Code": "Slide.PolishedSection",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "evergreen",
-        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 06218b2e.",
-        "CommitDate": "2025-09-22T18:58:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationType.1.xlsx; commit SHA 0d5b6d39.",
+        "CommitDate": "2025-10-03T03:51:05+00:00"
       }
     }
   ]

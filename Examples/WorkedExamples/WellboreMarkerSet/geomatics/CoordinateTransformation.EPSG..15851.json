@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "partition-id:reference-data--CoordinateTransformation:EPSG::15851",
-      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
       "acl": {
         "owners": [
           "someone@company.com"

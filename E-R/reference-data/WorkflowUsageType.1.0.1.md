@@ -123,6 +123,9 @@ Describes the workflows that the technical assurance value is valid or not valid
 
 ## 4. Table of WorkflowUsageType Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of WorkflowUsageType Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -205,6 +208,10 @@ Describes the workflows that the technical assurance value is valid or not valid
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].WorkflowUsage | one | Deprecated |
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].WorkflowUsageTypeID | one |  |
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].WorkflowUsage | one | Deprecated |
+| Referred to by | [FluidModel.1.0.0](../work-product-component/FluidModel.1.0.0.md) | BasisOfModelling.IntendedWorkflowUsageIDs[] | many (as array) |  |
+| Referred to by | [ReservoirSimulationModel.1.0.0](../work-product-component/ReservoirSimulationModel.1.0.0.md) | BasisOfModelling.IntendedWorkflowUsageIDs[] | many (as array) |  |
+| Referred to by | [ReservoirSimulationRockPhysicsModel.1.0.0](../work-product-component/ReservoirSimulationRockPhysicsModel.1.0.0.md) | BasisOfModelling.IntendedWorkflowUsageIDs[] | many (as array) |  |
+| Referred to by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | SaturationFunctions[].BasisOfModelling.IntendedWorkflowUsageIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

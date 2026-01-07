@@ -182,6 +182,9 @@ ReportingEntityID
 class "FlowTest" <<work-product-component>> {
 ReportingEntityID
 }
+class "FluidModel" <<work-product-component>> {
+ModelAreaOfInterestIDs[]
+}
 class "FormationIntegrityTest" <<work-product-component>> {
 WellboreID
 }
@@ -203,6 +206,9 @@ WellboreID
 }
 class "SampleImage" <<work-product-component>> {
 WellboreID
+}
+class "SaturationFunctionSet" <<work-product-component>> {
+SaturationFunctions[].ModelAreaOfInterestIDs[]
 }
 class "SoilGasMonitoring" <<work-product-component>> {
 WellboreIDs[]

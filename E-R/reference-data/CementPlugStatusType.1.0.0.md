@@ -122,6 +122,9 @@ A status attribute of the Cement plug (whether it is installed in place or has s
 
 ## 4. Table of CementPlugStatusType Data Properties, Section IndividualProperties
 
+
+### 4.1. Table of CementPlugStatusType Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|

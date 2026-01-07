@@ -140,12 +140,23 @@ The dataset representation for optimized seismic access using the (Multi-dimensi
 
 ## 5. Table of FileCollection.TGS.MDIO Data Properties, Section IndividualProperties
 
+
+### 5.1. Table of FileCollection.TGS.MDIO Data Properties, Section data
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ChunkSize[]| |integer|optional|Chunk Size|The size of the data chunks (commonly called "brick size") into which the seismic data is divided. Populate one array entry per dimension.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsLossless| |boolean|optional|Is Lossless|A "true" flag indicates that the data compression applied does not lose data (aka lossless), and therefore can be perfectly reconstructed. "False" indicates the compression is "lossy".|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CompressionTolerance| |number|optional|Compression Tolerance|This tolerance ensures that values (e.g. seismic amplitudes) in the decompressed array differ from the input array by no more than this tolerance. CompressionTolerance is only used when IsLossless = false.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+### 5.2. Table of FileCollection.TGS.MDIO Data Properties, Section GridOverrides
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.GridOverrides_| |_object_|_optional_|_Grid Overrides_|_GridOverrides supports processes to re-index and sort seismic data to a logical grid (e.g. 3D Shot Grid or CDP Grid) for SEGY files that lack certain required information in their headers. This is usually used for prestack seismic data._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.GridOverrides.ApplyChannelWrap| |boolean|optional|Apply Channel Wrap|Setting this to “true” directs the system to apply a transformation that maps unwrapped (e.g. one cable ends at channel 20, next cable starts at channel 21) sequential channel header "channel" into a wrapped layout (meaning every cable starts at channel 1) when converting from SEGY to MDIO. This process relies on the total number of channels per cable, specified by “ChannelsPerCable.” Because it overrides the default header-parsing logic, it cannot be enabled at the same time as “AutoChannelWrap.”  It is recommended to use ApplyChannelWrap when ingesting 3D Streamer Shots with sequential "channel" numbers in the headers and unknown "cable" number identifiers. Designed to be run in after (and in conjunction with) "CalculateCable".|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GridOverrides.ChannelsPerCable| |number|optional|Channels Per Cable|This attribute specifies the total number of channels (often corresponding to receivers) in each cable used for 3D seismic streamer acquisition. This number is required whenever “ApplyChannelWrap” or "CalculateCable" are "true", as it determines how unwrapped (e.g. one cable ends at channel 20, next cable starts at channel 21) channel numbers are folded into their corresponding cables.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

@@ -2516,31 +2516,119 @@ Detailed report of changes _after_ [2025-09-29](./_ChangeReports/ChangeReport-20
          4. Configuration Enhancements: Added support for environment variables via `.env` files for easier configuration of DATA_OWNERS_GROUP, LEGAL_TAG, and other deployment parameters.
          5. Bug Fixes: Fixed schema reference (UnitOfMeasure.1.json), replaced deprecated datetime methods, corrected geocentric CRS warnings, and improved manifest file naming conventions.
          6. Dependencies: Updated Pyproj version constraints to allow versions 3.6.1 and newer.
-2. **Geology / Petrophysics**
-   1. Updates affecting **20 schemas** and **14 reference lists** related to `master-data--Sample` (which primarily represents rock and fluid samples/specimens), with the intent to expand and/or better organize classifications and relationships, especially pertaining to the concept of `SampleType`. The most significant changes include:
-      1. Deprecating the following schemas (while moving relevant concepts to `reference-data--SampleType` and other reference lists as conceptually appropriate):
-         1. `reference-data--ConventionalCoreType`
-         1. `reference-data--SidewallCoreType`
-         1. `reference-data--RockSampleType`
-      2. Adding reference lists:
-         1. `reference-data--ConventionalCoreCatcherType`
-         1. `reference-data--ConventionalCoreInnerSleeveMaterial`
-         1. `reference-data--SampleAcquisitionToolFamily`
-         1. `reference-data--SampleSubstanceFamily`
-      3. Various updates to `master-data--Sample` **Note: Major version upgrade**
-         1. Add/update attributes and relationships based on the other reference data changes
-         1. Update `SampleTypeID`; Add relationships to `WellFLuidType` and `StimJobFluidType`; **Remove** relationships to `ConventionalCoreType`, `SidewallCoreType`, and `RockSampleType`
-         1. Add the concept of `IsCommingledProductionFluid`, having removed the concept from `reference-data--SampleOriginType`
-         1. Add the concept of `WasCryogenicallyAcquired`
-      4. Update `reference-data--FacilityType` and `reference-data--SiteType`, moving many concepts previously on the "sites" list to the "facilities" list where they better fit in OSDU, and taking other clean-up actions
-      5. Update `reference-data--SampleOriginType`
-         1. Add `Original As-Acquired` and `Derived`
-         1. Deprecate `Commingled` and `Slick`
-      6. Update `reference-data--MudBaseType` to add `Air`
-      7. Update `reference-data--SampleType`
-         1. Map each SampleType to a `SampleSubstanceFamily`, which is a new reference list
-         1. Add, update, and deprecate various values in tandem with other reference data clean-up
-         1. Included the concepts of non-rock and non-fluid samples likes Glass, Metal, etc.
-   2. `work-product-component--SamplesAnalysis` was updated to accept only one `SampleAnalysisTypeID`. **Note: Major version upgrade**
-   3. `master-data--SampleChainOfCustodyEvent` was updated to use more current abstract schema fragments. 
-   4. The SampleAnalysis WorkedExample page is updated with guidance
+2. **Subsurface**
+   1. **Geology / Petrophysics**
+      1. Updates affecting **20 schemas** and **14 reference lists** related to `master-data--Sample` (which primarily represents rock and fluid samples/specimens), with the intent to expand and/or better organize classifications and relationships, especially pertaining to the concept of `SampleType`. The most significant changes include:
+         1. Deprecating the following schemas (while moving relevant concepts to `reference-data--SampleType` and other reference lists as conceptually appropriate):
+            1. `reference-data--ConventionalCoreType`
+            1. `reference-data--SidewallCoreType`
+            1. `reference-data--RockSampleType`
+         2. Adding reference lists:
+            1. `reference-data--ConventionalCoreCatcherType`
+            1. `reference-data--ConventionalCoreInnerSleeveMaterial`
+            1. `reference-data--SampleAcquisitionToolFamily`
+            1. `reference-data--SampleSubstanceFamily`
+         3. Various updates to `master-data--Sample` **Note: Major version upgrade**
+            1. Add/update attributes and relationships based on the other reference data changes
+            1. Update `SampleTypeID`; Add relationships to `WellFLuidType` and `StimJobFluidType`; **Remove** relationships to `ConventionalCoreType`, `SidewallCoreType`, and `RockSampleType`
+            1. Add the concept of `IsCommingledProductionFluid`, having removed the concept from `reference-data--SampleOriginType`
+            1. Add the concept of `WasCryogenicallyAcquired`
+         4. Update `reference-data--FacilityType` and `reference-data--SiteType`, moving many concepts previously on the "sites" list to the "facilities" list where they better fit in OSDU, and taking other clean-up actions
+         5. Update `reference-data--SampleOriginType`
+            1. Add `Original As-Acquired` and `Derived`
+            1. Deprecate `Commingled` and `Slick`
+         6. Update `reference-data--MudBaseType` to add `Air`
+         7. Update `reference-data--SampleType`
+            1. Map each SampleType to a `SampleSubstanceFamily`, which is a new reference list
+            1. Add, update, and deprecate various values in tandem with other reference data clean-up
+            1. Included the concepts of non-rock and non-fluid samples likes Glass, Metal, etc.
+      2. `work-product-component--SamplesAnalysis` was updated to accept only one `SampleAnalysisTypeID`. **Note: Major version upgrade**
+      3. `master-data--SampleChainOfCustodyEvent` was updated to use more current abstract schema fragments.
+      4. The SampleAnalysis WorkedExample page is updated with guidance
+   2. **Geophysics**
+      1. Created an Activity templates [folder](../OsduStandardRecords/ActivityTemplates/Subsurface.Geophysics) for future Geophysical Activity Templates
+   3. **Reservoir**
+      1. Delivery of Dynamc Reservoir Modeling MVP1 "Enabling Reservoir Simulation Initialization from OSDU".
+         1. Adding the following Work Product Components:
+            1. FluidModel (to index Fluid Models)
+            2. SaturationFunctionSet (indexing Saturation Description of Rock Models)
+            3. ReservoirSimulationRockPhysicsModel (indexing Rock Physics Description of Rock Models as required for simulation)
+            4. ReservoirSimulationEquilibriumModel (indexing Equilibrium Model Description as required for Simulation)
+            5. ReservoirSimulationModel (The entity building the complete simulation model - aggregating and assigning different Static & Dynamic Properties in their related region in the 3D Grid Property Set)
+            6. ReservoirSimulationRunConfiguration (Capturing the "IT parameters" applied for a specific run)
+         2. Adding reference objects:
+            1. BlackOilFlashMechanismApplied and its child reference values list
+            2. CompressibilityModelType and its child reference values list
+            3. EquilibriumModelSaturationType and its child reference values list
+            4. FluidModelPropertyFormulationMethod and its child reference values list
+            5. FluidModelPropertyPhase and its child reference values list
+            6. FluidModelPropertyType and its child reference values list
+            7. FluidModelSaturationType and its child reference values list
+            8. FluidModelSurfaceSeparationProcessType and its child reference values list
+            9. FluidModelType and its child reference values list
+            10. PropertyTypeClass and its child reference values list
+            11. ReservoirComponentCompositionType and its child reference values list
+            12. ReservoirSimulationInitialisationDataType and its child reference values list
+            13. ReservoirSimulationInitialisationType and its child reference values list
+            14. ReservoirSimulationPhase and its child reference values list
+            15. ReservoirSimulationPropertyFacetType and its child reference values list
+            16. ReservoirSimulationPropertyType and its child reference values list
+            17. ReservoirSimulationRockModelMappingType and its child reference values list
+            18. ReservoirSimulationTypeTag and its child reference values list
+            19. ReservoirSimulationTypeTagCategory and its child reference values list
+            20. RockModelCapillaryPressurePhase and its child reference values list
+            21. RockModelRelativePermeabilityPhase and its child reference values list
+            22. SaturationFunctionUsageType and its child reference values list
+            23. ThermalModelType and its child reference values list
+            24. ThreePhaseRelativePermeabilityModelType and its child reference values list
+         3.	Providing Standardized Activity Template to describe a specific simulation run (input, output, parameters, errors,...)
+            1.	Created an Activity templates folder for future Reservoir Management related Activity Templates
+            2.	Added Template ReservoirSimulationRun.json
+      2. Well Pressure Test MVP1 Extension
+         1. Adding New WPC WellPressureTestInterpretation
+         2. Correcting Existing Schemas from last versions generation issues
+            3. Master Data WellPressureTestAcquisition v1.2.0
+            4. WPC WellPressureTestRawMeasurement v1.1.0
+         3. Reference Values Upgrades
+            1. New Ref Data Object PressureGradientCalculationMethod with basic list (to be extended with MVP2)
+            2. Revised Lists for WellPressureTestToolName, WellPressureTestProbeType, WellPressureTestGaugeType
+3. **Well**
+   1. [WellPlanningWellbore.1.4.0](../E-R/master-data/WellPlanningWellbore.1.4.0.md) support added to reference to the FluidsProgram in the Well Planning workflow
+   2. [FluidsProgram.1.3.0](../E-R/master-data/FluidsProgram.1.3.0.md) updated to include:
+      1. FluidInterval.MudClassID to support defining the fluid type as oil, water, etc using the MudClass reference-data.
+      2. FluidInterval.FluidIntervalIdentifier to support references to specific Fluid Intervals.
+      3. FluidSystem.RheologicalModelID to support definition of the Rehological model used.
+   3. [BHARun.2.1.0](../E-R/master-data/BHARun.2.1.0.md)  updated to support references to specific FluidIntervals related to the BHARun, with added FluidsProgramReference object. This object contains a reference to the FluidsProgram object and an array of referenced `FluidIntervalIDs` related to the BHA Run.
+      1. `FluidsProgramReference.FluidsProgramID`
+      2. `FluidsProgramReference.FluidIntervalIdentifiers[]`
+   4. Updated made to FluidProgram reference values. New values added and `type` value **deprecated**, replaced by `Comments` and `6$20rpm` deprecated, replaced by `6rpm`
+   5. Changed [AmendReason.1.0.1](../E-R/reference-data/AmendReason.1.0.1.md) and [WellTreatmentType.1.0.1](../E-R/reference-data/WellTreatmentType.1.0.1.md) reference value lists to PPDM Governed Reference value lists
+4. **Generic**
+   1. Improved table breaks in markdown documentation, creating more sub-tables
+   2. Code changes to suppress deprecated properties with explicit examples in the schema and removed deprecated properties from auto-generated examples
+
+
+# Milestone M26.1 Tag v0.29.1
+
+Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-2025-11-21.md).
+
+1. **Geomatics**
+    1. Added **OGC WKT2 (Well-Known Text 2)** support to OSDU CRS and Coordinate Transformation schemas to improve interoperability with modern open-source geospatial software (PROJ, GDAL, Apache SIS). WKT2 provides enhanced coordinate system definitions aligned with ISO 19111:2019 standards, complementing the existing ESRI WKT1 format.
+       1. **Schema Updates:** Added `OGCWellKnownText2` property to [CoordinateReferenceSystem.1.2.0](../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md) and [CoordinateTransformation.1.2.0](../E-R/reference-data/CoordinateTransformation.1.2.0.md) reference value schemas (minor version bump from 1.0.0 to 1.2.0, skipping 1.1.0)
+       2. **EpsgManifestGenerator.py** improvements:
+          - Added OGC WKT2 fetching from EPSG GeoRepository for all CRS and coordinate transformations
+          - Implemented support for deprecated records with proper lifecycle management
+          - Added alias handling supporting comma-separated naming systems (EPSG, OGP, etc.)
+          - Added `InactiveIndicator` property to enable filtering of deprecated/superseded records
+          - Enhanced merge summary reporting (now separates horizontal vs. vertical transformations)
+       3. **EsriWktDynamicGenerator.py** enhancements:
+          - Added OGC WKT2 caching mechanism for improved performance
+          - Implemented WKT2 retrieval methods for dynamic generation scenarios
+       4. **GeoRepository Integration** improvements:
+          - Implemented dynamic token refresh for uninterrupted API access
+          - Enhanced credential handling for authenticated GeoRepository queries
+       5. **Generated IOGP Reference Value Manifests** (version 1.2.0):
+          - [CoordinateReferenceSystem.1.2.0.json](../ReferenceValues/Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.2.0.json)
+          - [CoordinateTransformation.1.2.0.json](../ReferenceValues/Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.2.0.json)
+       6. **Updated merged manifest:**
+          - [CRS_CT.json](../ReferenceValues/Resources/IOGP/Manifests/reference-data/CRS_CT.json) - Combined manifest with proper ingestion ordering (base CRSs → transformations → bound CRSs)
