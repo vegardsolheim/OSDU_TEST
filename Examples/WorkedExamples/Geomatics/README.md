@@ -13,7 +13,7 @@ the [EPSG GeoRepository](https://apps.epsg.org/api/swagger/ui/index#):
 
 ### CoordinateReferenceSystem
 
-* [`CoordinateReferenceSystem`](../../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
+* [`CoordinateReferenceSystem`](../../../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md)
   is capable of holding the most important spatial reference information and supports simple search functionality. This
   entity describes any of the following sub-types:
     * `BoundCRS`
@@ -27,7 +27,7 @@ the [EPSG GeoRepository](https://apps.epsg.org/api/swagger/ui/index#):
 
 ### CoordinateTransformation
 
-* [`CoordinateTransformation`](../../../E-R/reference-data/CoordinateTransformation.1.1.0.md)
+* [`CoordinateTransformation`](../../../E-R/reference-data/CoordinateTransformation.1.2.0.md)
   allows referencing transformations from BoundCRS and creates the prerequisites for a transformation selection. The
   entity describes the following sub-types:
   * `Transformation` aka single coordinate operations
@@ -41,10 +41,10 @@ separate [FrameOfReference documentation](../FrameOfReference/README.md)
 
 The two types provide the complete relationship surface to the rest of the OSDU data schema. The full EPSG data model
 can be introduced without changing the consumers, i.e., entity schemas referring to
-[`CoordinateReferenceSystem`](../../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md).
+[`CoordinateReferenceSystem`](../../../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md).
 
 The coupling points to
-[`CoordinateReferenceSystem`](../../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
+[`CoordinateReferenceSystem`](../../../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md)
 are via - for example:
 
 * [`AbstractSpatialLocation.CoordinateReferenceSystemID`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md)
@@ -57,7 +57,7 @@ are via - for example:
 * [`VelocityModeling data.HorizontalCRSID`](../../../E-R/work-product-component/VelocityModeling.1.4.0.md)
 
 The above list is not complete. For a complete list of usage, please refer to the
-[`CoordinateReferenceSystem` documentation, Usage table](../../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md#coordinatereferencesystem110-usage)
+[`CoordinateReferenceSystem` documentation, Usage table](../../../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md#coordinatereferencesystem110-usage)
 
 ### Coupling to Geodetic API
 

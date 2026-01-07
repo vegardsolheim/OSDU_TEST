@@ -32805,7 +32805,7 @@
       }
     ],
     "superseded_by": "reference-data--CoordinateReferenceSystem.1.1.0",
-    "superseded_by_latest": "reference-data--CoordinateReferenceSystem.1.1.0"
+    "superseded_by_latest": "reference-data--CoordinateReferenceSystem.1.2.0"
   },
   "reference-data--CoordinateReferenceSystem.1.1.0": {
     "dependencies": [
@@ -32827,6 +32827,103 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "HorizontalCRS.HorizontalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCRS.VerticalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Transformation.TransformationID",
+        "targetEntity": "CoordinateTransformation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BaseCRS.BaseCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SourceCRS.SourceCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetCRS.TargetCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoordinateSystem.HorizontalAxisUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoordinateSystem.VerticalAxisUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Wgs84Coordinates",
+        "targetEntity": "AbstractFeatureCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--CoordinateReferenceSystem.1.2.0",
+    "superseded_by_latest": "reference-data--CoordinateReferenceSystem.1.2.0"
+  },
+  "reference-data--CoordinateReferenceSystem.1.2.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0",
+      "AbstractFeatureCollection.1.0.0"
+    ],
+    "entity_name": "CoordinateReferenceSystem",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -32954,7 +33051,7 @@
       }
     ],
     "superseded_by": "reference-data--CoordinateTransformation.1.1.0",
-    "superseded_by_latest": "reference-data--CoordinateTransformation.1.1.0"
+    "superseded_by_latest": "reference-data--CoordinateTransformation.1.2.0"
   },
   "reference-data--CoordinateTransformation.1.1.0": {
     "dependencies": [
@@ -32976,6 +33073,68 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConcatenatedTransformations[].TransformationID",
+        "targetEntity": "CoordinateTransformation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SourceCRS.SourceCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetCRS.TargetCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Wgs84Coordinates",
+        "targetEntity": "AbstractFeatureCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--CoordinateTransformation.1.2.0",
+    "superseded_by_latest": "reference-data--CoordinateTransformation.1.2.0"
+  },
+  "reference-data--CoordinateTransformation.1.2.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0",
+      "AbstractFeatureCollection.1.0.0"
+    ],
+    "entity_name": "CoordinateTransformation",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },

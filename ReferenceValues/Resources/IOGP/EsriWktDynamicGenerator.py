@@ -846,6 +846,11 @@ class EsriWktDynamicGenerator(object):
     ESRI_PE_GEOGTRAN_FILE_PATH        = os.path.join(DIRNAME, "ESRI/pe_list_geogtran.json")
     ESRI_PE_PROJCS_FILE_PATH          = os.path.join(DIRNAME, "ESRI/pe_list_projcs.json")
     ESRI_PE_GEOGCS_FILE_PATH          = os.path.join(DIRNAME, "ESRI/pe_list_geogcs.json")
+    # OGC WKT2 cache paths (same as GeoRepository in EpsgManifestGenerator)
+    LOCAL_CACHE                       = os.path.join(DIRNAME, '.http_cache')
+    OGC_WKT_CACHE                     = os.path.join(LOCAL_CACHE, "OgcWktCache")
+    CRS_OGC_WKT_CACHE                 = os.path.join(OGC_WKT_CACHE, "CrsWkt2.json")
+    CTS_OGC_WKT_CACHE                 = os.path.join(OGC_WKT_CACHE, "TrfWkt2.json")
     LAMBERT_CONIC_CONFORMAL_1SP       = 'Lambert Conic Conformal (1SP)'
     TRANSVERSE_MERCATOR               = 'Transverse Mercator'
     MERCATOR_VARIANT_A                = 'Mercator (variant A)'
@@ -860,22 +865,55 @@ class EsriWktDynamicGenerator(object):
     LAMBERT_AZIMUTHAL_EQUAL_AREA      = 'Lambert Azimuthal Equal Area'
     AMERICAN_POLYCONIC                = 'American Polyconic'
 
+    @staticmethod
+    def get_ogc_wkt2_from_cache(auth_code: str, entity_type: str) -> str:
+        """
+        Retrieves OGC WKT2 from the local cache if available.
+
+        Parameters:
+        -----------
+        auth_code: The authority code (e.g., 'EPSG:4326').
+        entity_type: Either 'crs' or 'transformation'.
+
+        Returns:
+        --------
+        The cached OGC WKT2 string, or None if not found.
+        """
+        cache_file = EsriWktDynamicGenerator.CRS_OGC_WKT_CACHE if entity_type == 'crs' else EsriWktDynamicGenerator.CTS_OGC_WKT_CACHE
+        try:
+            if os.path.exists(cache_file):
+                with open(cache_file, 'r', encoding='utf-8') as f:
+                    cache_dict = json.load(f)
+                return cache_dict.get(auth_code)
+        except Exception as err:
+            logger.debug(f'Failed to read OGC WKT2 cache for {auth_code}: {err}')
+        return None
+
 
     @staticmethod
-    def get_crs_wkt2_from_url(headers: dict, url: str, code_value: str) -> str:
+    def get_crs_wkt2_from_url(headers: dict, url: str, code_value: str, authority: str = 'EPSG') -> str:
         """
         Requests the WKT2 for a Coordinate Reference System (CRS) from a URL.
+        Checks the local cache first before making an HTTP request.
 
         Parameters:
         -----------
         headers: Headers to include in the request.
         url: The base URL for the request.
         code_value: The code value of the CRS.
+        authority: The authority for the code (default: 'EPSG').
 
         Returns:
         --------
         The WKT string for the CRS, or None if the request fails.
         """
+        # Check local cache first
+        auth_code = f"{authority}:{code_value}"
+        cached_wkt = EsriWktDynamicGenerator.get_ogc_wkt2_from_cache(auth_code, 'crs')
+        if cached_wkt:
+            return cached_wkt
+
+        # Fallback to HTTP request
         crs_url = url + f"CoordRefSystem/{code_value}/export/?format=wkt&formatVersion=2"
         headers = headers if headers else {'Accept': 'application/json'}
         try:
@@ -886,21 +924,29 @@ class EsriWktDynamicGenerator(object):
         return None
 
     @staticmethod
-    def get_ct_wkt2_from_url(headers: dict, url: str, code_value: str) -> str:
+    def get_ct_wkt2_from_url(headers: dict, url: str, code_value: str, authority: str = 'EPSG') -> str:
         """
         Requests the WKT for a Coordinate Transformation (CT) from a URL.
+        Checks the local cache first before making an HTTP request.
 
         Parameters:
         -----------
         headers: Headers to include in the request.
         url: The base URL for the request.
         code_value: The code value of the CT.
+        authority: The authority for the code (default: 'EPSG').
 
         Returns:
         --------
         A WKT string for the CT in format versions 2
         """
+        # Check local cache first
+        auth_code = f"{authority}:{code_value}"
+        cached_wkt = EsriWktDynamicGenerator.get_ogc_wkt2_from_cache(auth_code, 'transformation')
+        if cached_wkt:
+            return cached_wkt
 
+        # Fallback to HTTP request
         ct_url = url + f"Transformation/{code_value}/export/?format=wkt&formatVersion=2"
         headers = headers if headers else {'Accept': 'application/json'}
         wkt2 = None
@@ -1397,7 +1443,7 @@ class EsriWktDynamicGenerator(object):
     @staticmethod
     def get_esri_for_crs(header: str, url: str, crs_auth_code: PR.AuthorityCode):
         try:
-            ogc_wkt2_crs_output = EsriWktDynamicGenerator.get_crs_wkt2_from_url(header, url, crs_auth_code.code)
+            ogc_wkt2_crs_output = EsriWktDynamicGenerator.get_crs_wkt2_from_url(header, url, crs_auth_code.code, crs_auth_code.auth)
             if ogc_wkt2_crs_output is not None:
                 return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_crs(ogc_wkt2_crs_output, crs_auth_code)
             else:
@@ -1410,7 +1456,7 @@ class EsriWktDynamicGenerator(object):
     @staticmethod
     def get_esri_for_ct(header: str, url: str, ct_auth_code: PR.AuthorityCode):
         try:
-            ogc_wkt2_ct_output = EsriWktDynamicGenerator.get_ct_wkt2_from_url(header, url, ct_auth_code.code)
+            ogc_wkt2_ct_output = EsriWktDynamicGenerator.get_ct_wkt2_from_url(header, url, ct_auth_code.code, ct_auth_code.auth)
             if ogc_wkt2_ct_output is not None:
                 return GeogTran(ogc_wkt2_ct_output).generate_esri_wkt_for_ct()
             else:

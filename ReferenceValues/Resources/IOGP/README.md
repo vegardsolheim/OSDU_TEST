@@ -122,6 +122,10 @@ which are sometimes contradicting EPSG definitions. Such contradictions and othe
 
 * [OSDU override definitions](EPSG/WKT_LookUp/OSDU_Overrides.json)
 
+In addition to Esri WKT, the EpsgManifestGenerator also retrieves **OGC WKT2** (ISO 19162) directly from the GeoRepository API. This modern, standardized WKT format is stored in the `OGCWellKnownText2` property of both `CoordinateReferenceSystem` and `CoordinateTransformation` records. OGC WKT2 provides a more complete and unambiguous representation of CRS definitions compared to the legacy Esri WKT format.
+
+The OGC WKT2 values are cached locally in the `.http_cache/OgcWktCache` folder to avoid redundant API requests.
+
 [Back to TOC](#TOC)
 
 ## Running EpsgManifestGenerator
@@ -135,7 +139,7 @@ python EpsgManifestGenerator.py -h
 usage: EpsgManifestGenerator.py [-h] [-url URL] [-token TOKEN] [-doRequestToken] [-doAnyCRSs DOANYCRSS] [-doWgs84CRSs DOWGS84CRSS] [-doCTs DOCTS]
                                 [-doBoundCRSs DOBOUNDCRSS] [-doDynamicWKT] [-noMerge] [-doNotReduceBadekas] [-lfn LOGFILE_PATH] [-lfl FILE_LOG_LEVEL] [-lsl SCREEN_LOG_LEVEL] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
                                 [-code_space CODE_SPACE] [-source SOURCE] [-start_from START_FROM]
-                                [-save_after SAVE_AFTER] [-check] [-workbook]
+                                [-save_after SAVE_AFTER] [-check] [-workbook] [-doAddAliases] [-aliasNamingSystems ALIASNAMING] [-includeDeprecated]
 
 The EpsgManifestGenerator creates or augments OSDU reference data manifests for CoordinatedReferenceSystem (CRS)
 and CoordinateTransformation (CT) while retrieving from an EPSG standard GeoRepository service. If the GeoRepository is
@@ -201,6 +205,14 @@ optional arguments:
   -check                Cross-check catalog content against the desired catalog. Only active with -source and
                         without -crs and/or -trf options. Default False.
   -workbook             DEPRECATED: Transfer definitions to the workbook, default False.
+  -doAddAliases         Add aliases to CRS and CT records that are available in the GeoRepository. Default False.
+  -aliasNamingSystems ALIASNAMING
+                        Comma-separated list of alias naming systems to include.
+                        Can use names (e.g., "ESRI,EPSG alias") or codes (e.g., "90000000,7301") or a mix of both.
+                        If not specified, all available aliases in GeoRepository are included when -doAddAliases is set.
+  -includeDeprecated    Include deprecated records (InactiveIndicator=true) in the output.
+                        By default, deprecated records are not included in the final manifest,
+                        except those referenced by non-deprecated records to preserve referential integrity.
 ```
 
 [Back to TOC](#TOC)
@@ -280,6 +292,26 @@ public GeoRepository does not have any `BoundCoordRefSystem` defined and will no
 By default, EpsgManifestGenerator will use lookup tables to extract Esri Well Known Text (WKT). With this keyword argument, the WKT is dynamically generated for all coordinate reference systems (CRS) and coordinate transformations (CT). This eliminates the need to use look-up tables, ensuring an agreement between the definitions in the Georepository and in OSDU.
 > 1. Example: `-doBoundCRSs "[code]>400000000" -doDynamicWKT`
 > 2. Example: `-doBoundCRSs "*" -doDynamicWKT`
+
+### -doAddAliases (with optional -aliasNamingSystems)
+
+This argument enables the extraction of aliases from the GeoRepository and adds them to the `NameAlias` property of CRS and CT records. Aliases are alternative names for a CRS or CT, often provided by different organizations (e.g., ESRI).
+
+By default, when `-doAddAliases` is set, all available aliases from the GeoRepository are included. You can filter which aliases to include by specifying one or more naming systems with `-aliasNamingSystems` as a comma-separated list. You can use either the naming system **name** or its **code** (or a mix of both).
+
+Common EPSG naming systems:
+| Name | Code |
+|------|------|
+| ESRI | 90000000 |
+| EPSG alias | 7301 |
+| EPSG abbreviation | 7302 |
+
+> 1. Example: `-doAddAliases` to include all aliases from all naming systems.
+> 2. Example: `-doAddAliases -aliasNamingSystems "ESRI"` to include only ESRI aliases (by name).
+> 3. Example: `-doAddAliases -aliasNamingSystems "90000000"` to include only ESRI aliases (by code).
+> 4. Example: `-doAddAliases -aliasNamingSystems "ESRI,EPSG alias"` to include aliases from multiple naming systems (by name).
+> 5. Example: `-doAddAliases -aliasNamingSystems "90000000,7301"` to include ESRI and EPSG alias (by code).
+> 6. Example: `-doAddAliases -aliasNamingSystems "ESRI,7302"` to mix names and codes (ESRI and EPSG abbreviation).
 
 [Back to TOC](#TOC)
 

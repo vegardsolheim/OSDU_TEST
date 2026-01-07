@@ -223,7 +223,9 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 | Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | Wgs84Coordinates | one |  |
 | Included by | [AbstractSpatialLocation.1.1.0](AbstractSpatialLocation.1.1.0.md) | Wgs84Coordinates | one |  |
 | Included by | [CoordinateReferenceSystem.1.1.0](../reference-data/CoordinateReferenceSystem.1.1.0.md) | Wgs84Coordinates | one |  |
+| Included by | [CoordinateReferenceSystem.1.2.0](../reference-data/CoordinateReferenceSystem.1.2.0.md) | Wgs84Coordinates | one |  |
 | Included by | [CoordinateTransformation.1.1.0](../reference-data/CoordinateTransformation.1.1.0.md) | Wgs84Coordinates | one |  |
+| Included by | [CoordinateTransformation.1.2.0](../reference-data/CoordinateTransformation.1.2.0.md) | Wgs84Coordinates | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

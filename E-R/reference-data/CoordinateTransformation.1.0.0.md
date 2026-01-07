@@ -12,7 +12,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CoordinateTransformation.1.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.xlsx)
-* **Superseded by** &rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](CoordinateTransformation.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](CoordinateTransformation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.2.0`](CoordinateTransformation.1.2.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--CoordinateTransformation:1.0.0` &rarr; `osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md)
 * Link to &rarr; [Authoring Schema CoordinateTransformation.1.0.0.json](../../Authoring/reference-data/CoordinateTransformation.1.0.0.json)
 * Link to &rarr; [Generated Schema CoordinateTransformation.1.0.0.json](../../Generated/reference-data/CoordinateTransformation.1.0.0.json)
@@ -181,7 +181,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 |data.ConcatenatedTransformations[].AuthorityCode.Authority| |string|optional|Transformation Authority|The transformation authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.ConcatenatedTransformations[].AuthorityCode.Code| |integer|optional|Transformation Code|The transformation code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1613|
 |data.ConcatenatedTransformations[].Name| |string|optional|Transformation Name|The Transformation name as part of this concatenated operation list.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Position Vector transformation (geog2D domain)|
-|data.ConcatenatedTransformations[].TransformationID<br> &rarr; [CoordinateTransformation](CoordinateTransformation.1.1.0.md)| |string|optional|Transformation Reference|The relationship to the single Transformation item in the list of concatenated transformations.|<code>^[\w\-\.]+:reference-data\-\-CoordinateTransformation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateTransformation](CoordinateTransformation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateTransformation:EPSG::1613:|
+|data.ConcatenatedTransformations[].TransformationID<br> &rarr; [CoordinateTransformation](CoordinateTransformation.1.2.0.md)| |string|optional|Transformation Reference|The relationship to the single Transformation item in the list of concatenated transformations.|<code>^[\w\-\.]+:reference-data\-\-CoordinateTransformation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateTransformation](CoordinateTransformation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateTransformation:EPSG::1613:|
 |data.InformationSource| |string|optional|Transformation InformationSource|The InformationSource providing the Transformation definition if different from AttributionAuthority.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG Guidance Note #10|
 |data.RevisionDate| |string|optional|Transformation Revision Date|The revision date of this Transformation.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-03-14T00:00:00Z|
 |data.Kind| |string|optional|Transformation Kind|The kind of Transformation, e.g. Transformation, Concatenated Transformation.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Transformation|
@@ -200,7 +200,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 |data.SourceCRS.AuthorityCode.Authority| |string|optional|Source CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.SourceCRS.AuthorityCode.Code| |integer|optional|Source CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4230|
 |data.SourceCRS.Name| |string|optional|Source CRS Name.|The name of the source CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ED50|
-|data.SourceCRS.SourceCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Source CRS Reference|The relationship to the source CoordinateReferenceSystem.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4230:|
+|data.SourceCRS.SourceCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|Source CRS Reference|The relationship to the source CoordinateReferenceSystem.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4230:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -214,7 +214,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 |data.TargetCRS.AuthorityCode.Authority| |string|optional|Target CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.TargetCRS.AuthorityCode.Code| |integer|optional|Target CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4326|
 |data.TargetCRS.Name| |string|optional|Target CRS Name.|The name of the target CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|WGS 84|
-|data.TargetCRS.TargetCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Target CRS Reference|The relationship to the target CRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:|
+|data.TargetCRS.TargetCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|Target CRS Reference|The relationship to the target CRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -287,7 +287,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 
 # Reference Values for CoordinateTransformation
 
-* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--CoordinateTransformation:1.1.0`.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--CoordinateTransformation:1.2.0`.
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 353 values in the reference-values repository's manifest.
@@ -409,7 +409,9 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 |-----|-----|-----|-----|-----|
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | Transformation.TransformationID | one |  |
 | Referred to by | [CoordinateReferenceSystem.1.1.0](CoordinateReferenceSystem.1.1.0.md) | Transformation.TransformationID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.2.0](CoordinateReferenceSystem.1.2.0.md) | Transformation.TransformationID | one |  |
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | ConcatenatedTransformations[].TransformationID | one |  |
+| Referred to by | [CoordinateTransformation.1.2.0](CoordinateTransformation.1.2.0.md) | ConcatenatedTransformations[].TransformationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
