@@ -14837,8 +14837,8 @@
         "Name": "CoordinateReferenceSystem",
         "Description": "Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateReferenceSystem.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateReferenceSystem.1.2.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -14874,8 +14874,8 @@
         "Name": "CoordinateReferenceSystem.1",
         "Description": "Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateReferenceSystem.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateReferenceSystem.1.2.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -14911,8 +14911,8 @@
         "Name": "CoordinateTransformation",
         "Description": "Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateTransformation.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateTransformation.1.2.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -14948,8 +14948,8 @@
         "Name": "CoordinateTransformation.1",
         "Description": "Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateTransformation.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateTransformation.1.2.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

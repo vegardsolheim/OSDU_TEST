@@ -16,7 +16,7 @@ from EPSG import CoordinateReferenceSystem
 from EPSG import CoordinateTransformation
 from EPSG import PersistableReference
 from EPSG import EsriWkt
-from EsriWktDynamicGenerator import EsriWktDynamicGenerator
+from EsriWktDynamicGenerator import EsriWktDynamicGenerator, GeogTran
 from SphericalBox import SphericalBox2, Point2
 import logging
 import colorlog
@@ -24,6 +24,9 @@ from MBadekasMapper import convert_mbadekas_to_helmert_wkt
 from georepository_auth import cred
 from dotenv import load_dotenv
 load_dotenv(override=True)
+
+# Module-level logger for use across all classes
+logger = logging.getLogger('EpsgManifestGenerator')
 
 
 class Constants(object):
@@ -456,6 +459,7 @@ class GeoRepository(object):
     QUERY_FMT = '?{}includeDeprecated=true&includeWorld=true&page=0&pageSize=20000'
     GEO_REPOSITORY_URL = GEO_REPOSITORY_URL_ROOT + '{}/{}'
     TOKEN = None
+    CREDENTIAL = None  # Reference to GeoRepCredential for dynamic token refresh
     LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache')
     CRS = 'CoordRefSystem'
     CRS_WGS84 = 'CoordRefSystem.WGS84'
@@ -469,6 +473,9 @@ class GeoRepository(object):
     ESRI_WKT_CACHE = os.path.join(LOCAL_CACHE, "EsriWktCache" )
     CRS_ESRI_WKT_CACHE = os.path.join(ESRI_WKT_CACHE, "CrsWkt.json")
     CTS_ESRI_WKT_CACHE = os.path.join(ESRI_WKT_CACHE, "TrfWkt.json")
+    OGC_WKT_CACHE = os.path.join(LOCAL_CACHE, "OgcWktCache")
+    CRS_OGC_WKT_CACHE = os.path.join(OGC_WKT_CACHE, "CrsWkt2.json")
+    CTS_OGC_WKT_CACHE = os.path.join(OGC_WKT_CACHE, "TrfWkt2.json")
     GENERIC = [CRS]
     INVENTORIES = [CRS, CRS_WGS84, BOUND_CRS, TRF, C_TRF]
     WGS84_BY_NAME = 'keywords=WGS%2084&sortField=code&'
@@ -512,7 +519,24 @@ class GeoRepository(object):
         GeoRepository.TOKEN = token
 
     @staticmethod
+    def set_credential(credential):
+        """Set the credential object for dynamic token refresh."""
+        GeoRepository.CREDENTIAL = credential
+
+    @staticmethod
+    def __refresh_auth_header():
+        """Refresh the Authorization header using the credential object if available."""
+        if GeoRepository.CREDENTIAL is not None:
+            GeoRepository.TOKEN = GeoRepository.CREDENTIAL.get_token()
+            GeoRepository.HEADERS['Authorization'] = f'Bearer {GeoRepository.TOKEN}'
+        elif GeoRepository.TOKEN is not None:
+            GeoRepository.HEADERS['Authorization'] = f'Bearer {GeoRepository.TOKEN}'
+
+    @staticmethod
     def set_url(url: str):
+        # Ensure URL ends with /
+        if not url.endswith('/'):
+            url = url + '/'
         GeoRepository.GEO_REPOSITORY_URL_ROOT = url
         GeoRepository.GEO_REPOSITORY_URL = url + '{}/{}'
         GeoRepository.__download_inventory()
@@ -540,6 +564,7 @@ class GeoRepository(object):
     @staticmethod
     def __make_get_request(url: str):
         try:
+            GeoRepository.__refresh_auth_header()
             response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=60)
             response.raise_for_status()  # Raises HTTPError for bad HTTP response status codes
             logger.debug(f"GET request to URL: '{url}' completed with Status Code: {response.status_code}")
@@ -560,8 +585,7 @@ class GeoRepository(object):
     @staticmethod
     def __execute_query(inventory: str, path: str, url: str):
         logger.info(f'Info: caching {inventory}')
-        if not GeoRepository.TOKEN is None:
-            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN
+        GeoRepository.__refresh_auth_header()
         response = GeoRepository.__make_get_request(url)
         if response.status_code in range(200, 300):
             GeoRepository.__extract_all_items(inventory, path, response)
@@ -653,8 +677,7 @@ class GeoRepository(object):
     @staticmethod
     def __make_request(url: str, cache_path: Union[str, None]) -> Union[dict, list, None]:
         try:
-            if not GeoRepository.TOKEN is None:
-                GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN
+            GeoRepository.__refresh_auth_header()
             response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=60)
             if response.status_code in range(200, 300):
                 logger.info(f'...Caching {url.replace(GeoRepository.GEO_REPOSITORY_URL_ROOT, "")}')
@@ -852,7 +875,15 @@ class Wgs84Coordinates(object):
 
     @staticmethod
     def generate_geo_json(extent: Union[CoordinateReferenceSystem.PreferredExtent,
-                                        CoordinateTransformation.PreferredExtent]) -> dict:
+                                        CoordinateTransformation.PreferredExtent]) -> Union[dict, None]:
+        # Guard against None bounding box coordinates
+        if (extent.bounding_box_west_bound_longitude is None or
+            extent.bounding_box_south_bound_latitude is None or
+            extent.bounding_box_east_bound_longitude is None or
+            extent.bounding_box_north_bound_latitude is None):
+            extent_code = getattr(getattr(extent, 'authority_code', None), 'code', 'unknown')
+            logger.warning(f'Extent {extent_code} has missing bounding box coordinates, skipping GeoJSON generation.')
+            return None
         geometry = Wgs84Coordinates.__polygon_from_extent(extent)
         return {
             "type": "FeatureCollection",
@@ -980,7 +1011,7 @@ class ManifestSortAndMerge(object):
             logger.warning(f'Warning: "{file_name}" not found. Proceeding with an empty list.')
             return []
 
-    def merge_and_sort_osdu_crs_ct_manifest(self, crs_manifest, ct_manifest, merged_manifest):
+    def merge_and_sort_osdu_crs_ct_manifest(self, crs_manifest, ct_manifest, merged_manifest, include_deprecated=False):
         """
         Merge the CRS and CT manifests into a single record and
         run a merging and sorting process, such that the base CRSs come first,
@@ -992,6 +1023,9 @@ class ManifestSortAndMerge(object):
         crs_manifest: str. Path to "CoordinateReferenceSystem.1.json"
         ct_manifest: str. Path to "CoordinateTransformation.1.json"
         merged_manifest: str. Desired path for the "CRS_CT.json" file
+        include_deprecated: bool. If True, include all records including deprecated ones.
+                           If False (default), remove deprecated records except those
+                           referenced by non-deprecated records.
 
         Output:
         -------
@@ -1003,6 +1037,11 @@ class ManifestSortAndMerge(object):
 
         # Merge the records from the two files
         crs_ct_records = crs_data + ct_data
+
+        # Filter out deprecated records if not including them
+        removed_records = []
+        if not include_deprecated:
+            crs_ct_records, removed_records = self.__filter_deprecated_with_referential_integrity(crs_ct_records)
 
         # Sort the merged records if the list is not empty
         crs_data_sorted = sorted(crs_ct_records, key=self.sort_by_kind) if crs_ct_records else []
@@ -1017,11 +1056,228 @@ class ManifestSortAndMerge(object):
         with open(merged_manifest, "w", encoding=Constants.UTF8) as f:
             json.dump(crs_ct_json, f, indent=2)
 
+        # Log the summary after merging
+        self.__log_merge_summary(crs_data_sorted, removed_records, crs_manifest, ct_manifest, merged_manifest)
 
+    def __log_merge_summary(self, records: list, removed_records: list, crs_manifest: str, ct_manifest: str, merged_manifest: str):
+        """
+        Log a summary of the merged manifest with counts by Kind and list of removed deprecated records.
+        """
+        logger.info("")
+        logger.info("=" * 70)
+        logger.info("MERGE COMPLETE - MANIFEST SUMMARY")
+        logger.info("=" * 70)
+        logger.info("")
+        logger.info("Files Merged:")
+        logger.info("-" * 40)
+        logger.info(f"   [IN]  CRS:    {crs_manifest}")
+        logger.info(f"   [IN]  CT:     {ct_manifest}")
+        logger.info(f"   [OUT] Output: {merged_manifest}")
+        logger.info("")
+        
+        # Count records by Kind and separate vertical/horizontal transformations
+        kind_counts = {}
+        vertical_ct_count = 0
+        horizontal_ct_count = 0
+        ct_kinds_set = {'Transformation', 'Conversion', 'ConcatenatedOperation'}
+        
+        for record in records:
+            data = record.get('data', {})
+            kind = data.get('Kind', 'Unknown')
+            kind_counts[kind] = kind_counts.get(kind, 0) + 1
+            
+            # For transformations, check if it's vertical or horizontal
+            if kind in ct_kinds_set:
+                source_crs = data.get('SourceCRS', {}) or {}
+                target_crs = data.get('TargetCRS', {}) or {}
+                source_id = source_crs.get('SourceCRSID', '')
+                target_id = target_crs.get('TargetCRSID', '')
+                # Check if either source or target is a vertical CRS
+                if 'vertical' in source_id.lower() or 'vertical' in target_id.lower():
+                    vertical_ct_count += 1
+                else:
+                    horizontal_ct_count += 1
+        
+        # Define display order and emoji mappings
+        # Note: Kind values come from GeoRepository with various casings
+        crs_kinds = [
+            'vertical',
+            'dynamic vertical',
+            'geocentric',
+            'dynamic geocentric',
+            'geographic 3D',
+            'dynamic geographic 3D',
+            'geographic 2D',
+            'dynamic geographic 2D',
+            'projected',
+            'dynamic projected',
+            'compound',
+            'engineering',
+            'BoundGeographic2D',
+            'BoundGeographic3D',
+            'BoundProjected',
+            'BoundVertical',
+            'BoundCompound',
+            'BoundEngineering',
+        ]
+        ct_kinds = [
+            'Transformation',
+            'Conversion',
+            'ConcatenatedOperation',
+        ]
+        
+        total_crs = sum(kind_counts.get(k, 0) for k in crs_kinds)
+        total_ct = sum(kind_counts.get(k, 0) for k in ct_kinds)
+        total_records = len(records)
+        
+        logger.info(f"Total Records: {total_records}")
+        logger.info("")
+        
+        # CRS Summary
+        logger.info("Coordinate Reference Systems (CRS):")
+        logger.info("-" * 40)
+        for kind in crs_kinds:
+            count = kind_counts.get(kind, 0)
+            if count > 0:
+                logger.info(f"   [+] {kind}: {count}")
+        logger.info(f"   -------------------------")
+        logger.info(f"   Total CRS: {total_crs}")
+        logger.info("")
+        
+        # CT Summary
+        logger.info("Coordinate Transformations (CT):")
+        logger.info("-" * 40)
+        for kind in ct_kinds:
+            count = kind_counts.get(kind, 0)
+            if count > 0:
+                logger.info(f"   [+] {kind}: {count}")
+        logger.info(f"   -------------------------")
+        logger.info(f"   Total CT: {total_ct}")
+        logger.info(f"      -> Horizontal: {horizontal_ct_count}")
+        logger.info(f"      -> Vertical: {vertical_ct_count}")
+        logger.info("")
+        
+        # Check for any unknown kinds
+        known_kinds = set(crs_kinds + ct_kinds)
+        unknown_kinds = {k: v for k, v in kind_counts.items() if k not in known_kinds}
+        if unknown_kinds:
+            logger.info("Other/Unknown Kinds:")
+            logger.info("-" * 40)
+            for kind, count in unknown_kinds.items():
+                logger.info(f"   [?] {kind}: {count}")
+            logger.info("")
+        
+        # Removed deprecated records
+        if removed_records:
+            logger.info("Deprecated Records Removed:")
+            logger.info("-" * 40)
+            logger.info(f"   Total removed: {len(removed_records)}")
+            logger.info("")
+            for record in removed_records:
+                data = record.get('data', {})
+                name = data.get('Name', 'Unknown')
+                code_space = data.get('CodeSpace', 'EPSG')
+                code = data.get('Code', 'Unknown')
+                logger.info(f"   [-] {name} ({code_space}:{code})")
+            logger.info("")
+        else:
+            logger.info("No deprecated records were removed.")
+            logger.info("")
+        
+        logger.info("=" * 70)
+        logger.info("Merge and sort completed successfully!")
+        logger.info("=" * 70)
 
-
-
-
+    def __filter_deprecated_with_referential_integrity(self, records: list) -> tuple:
+        """
+        Filter out deprecated records (InactiveIndicator=true) while preserving
+        referential integrity. Records that are referenced by non-deprecated records
+        will be kept even if they are deprecated.
+        
+        Parameters:
+        -----------
+        records: list
+            List of CRS and CT records to filter
+            
+        Returns:
+        --------
+        tuple: (filtered_records, removed_records)
+            - filtered_records: Records with deprecated items removed (except those needed for referential integrity)
+            - removed_records: List of records that were removed due to deprecation
+        """
+        # Build a set of all record IDs for quick lookup
+        all_record_ids = set()
+        for record in records:
+            record_id = record.get('id', '')
+            all_record_ids.add(record_id)
+        
+        # First pass: identify all non-deprecated records and collect their references
+        non_deprecated_records = []
+        referenced_ids = set()
+        
+        for record in records:
+            data = record.get('data', {})
+            is_deprecated = data.get('InactiveIndicator', False)
+            
+            if not is_deprecated:
+                non_deprecated_records.append(record)
+                # Collect all referenced IDs from this non-deprecated record
+                self.__collect_references(data, referenced_ids)
+        
+        # Second pass: collect deprecated records that are referenced by non-deprecated ones
+        # We need to iterate until no new references are found (transitive dependencies)
+        records_to_keep = {r.get('id', ''): r for r in non_deprecated_records}
+        
+        changed = True
+        while changed:
+            changed = False
+            for record in records:
+                record_id = record.get('id', '')
+                if record_id in records_to_keep:
+                    continue  # Already keeping this record
+                
+                # Check if this record's ID (with or without trailing colon) is referenced
+                # IDs in references often have trailing colon, e.g., "...EPSG::4326:"
+                if record_id in referenced_ids or f"{record_id}:" in referenced_ids or record_id.rstrip(':') in referenced_ids:
+                    records_to_keep[record_id] = record
+                    # This deprecated record is needed, so collect its references too
+                    data = record.get('data', {})
+                    old_size = len(referenced_ids)
+                    self.__collect_references(data, referenced_ids)
+                    if len(referenced_ids) > old_size:
+                        changed = True  # New references found, need another pass
+        
+        # Identify removed records
+        removed_records = []
+        for record in records:
+            record_id = record.get('id', '')
+            if record_id not in records_to_keep:
+                removed_records.append(record)
+        
+        return list(records_to_keep.values()), removed_records
+    
+    def __collect_references(self, data: dict, referenced_ids: set):
+        """
+        Recursively collect all referenced record IDs from a data dictionary.
+        Looks for fields that end with 'ID' (like SourceCRSID, TransformationID, BaseCRSID, etc.)
+        """
+        if not isinstance(data, dict):
+            return
+        
+        for key, value in data.items():
+            if isinstance(value, str):
+                # Check for ID reference fields (ending with 'ID' and containing namespace pattern)
+                if key.endswith('ID') and '{{NAMESPACE}}' in value:
+                    referenced_ids.add(value)
+                    # Also add version without trailing colon if present
+                    if value.endswith(':'):
+                        referenced_ids.add(value.rstrip(':'))
+            elif isinstance(value, dict):
+                self.__collect_references(value, referenced_ids)
+            elif isinstance(value, list):
+                for item in value:
+                    if isinstance(item, dict):
+                        self.__collect_references(item, referenced_ids)
 
 
 class EpsgManifestGenerator(object):
@@ -1032,15 +1288,15 @@ class EpsgManifestGenerator(object):
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.1.0.xlsx']
-    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.json']
+    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.2.json']
     TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.1.0.xlsx']
-    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.json']
+    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.2.json']
     CRS_CT_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CRS_CT.json']
     EPSG = 'EPSG'
     WKT_LOOKUP = [ROOT, EPSG, 'WKT_LookUp']
     OVERRIDE_CODE_SPACE = 'OSDU'  # default as in commandline default
-    CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.1.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
-    TRF_KIND = '{}:reference-data--CoordinateTransformation:1.1.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
+    CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.2.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
+    TRF_KIND = '{}:reference-data--CoordinateTransformation:1.2.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
     SEP = '::'
     TXT_AND_CODE_FMT = '{} [{}]'
     ID_FMT = '{}:{}::{}'
@@ -1154,6 +1410,16 @@ class EpsgManifestGenerator(object):
                             action='store_true', default=False)
         parser.add_argument('-workbook', help='DEPRECATED: Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
+        parser.add_argument('-doAddAliases', action='store_true', default=False,
+                            help='Add aliases to CRS and CT records that are available in the GeoRepository. Default False.')
+        parser.add_argument('-aliasNamingSystems', type=str, default=None,
+                            help='Comma-separated list of alias naming systems to include. '
+                                 'Can use names (e.g., "ESRI,EPSG alias") or codes (e.g., "90000000,7301") or a mix of both. '
+                                 'If not specified, all available aliases in GeoRepository are included when -doAddAliases is set.')
+        parser.add_argument('-includeDeprecated', action='store_true', default=False,
+                            help='Include deprecated records (InactiveIndicator=true) in the output. '
+                                 'By default, deprecated records are removed from the final manifest, '
+                                 'except those referenced by non-deprecated records to preserve referential integrity.')
         self.total = 0
         self.count = 0
         self.processed_rows = 0
@@ -1162,7 +1428,14 @@ class EpsgManifestGenerator(object):
         arguments = parser.parse_args()
         self.doDynamicWKT = arguments.doDynamicWKT
         self.noMerge = arguments.noMerge
-        self.doNotReduceBadekas  = arguments.doNotReduceBadekas 
+        self.doNotReduceBadekas  = arguments.doNotReduceBadekas
+        self.doAddAliases = arguments.doAddAliases
+        self.includeDeprecated = arguments.includeDeprecated
+        # Parse comma-separated naming systems into a list, stripping whitespace
+        self.aliasNamingSystems = (
+            [ns.strip() for ns in arguments.aliasNamingSystems.split(',') if ns.strip()]
+            if arguments.aliasNamingSystems else None
+        )
         self.lfn = arguments.lfn # log file name
         self.lfl = arguments.lfl # file logging level
         self.lsl = arguments.lsl # screen logging level
@@ -1197,6 +1470,8 @@ class EpsgManifestGenerator(object):
         # Initialize the cache files for ESRI WKT
         self.__initialize_cache_file(GeoRepository.CRS_ESRI_WKT_CACHE)
         self.__initialize_cache_file(GeoRepository.CTS_ESRI_WKT_CACHE)
+        self.__initialize_cache_file(GeoRepository.CRS_OGC_WKT_CACHE)
+        self.__initialize_cache_file(GeoRepository.CTS_OGC_WKT_CACHE)
 
         self.esri = EsriWkt.EsriWkt()
         if arguments.check:
@@ -1206,8 +1481,7 @@ class EpsgManifestGenerator(object):
             self.desired_catalog = DesiredCatalog(self.__set_desired_catalog_path(arguments.source), self.esri)
         self.units = UnitOfMeasures()
         self.__set_url_and_keyword_query(arguments)
-        if GeoRepository.TOKEN is not None:
-            GeoRepository.HEADERS['Authorization'] = f'Bearer {GeoRepository.TOKEN}'
+        # Token refresh is now handled dynamically via GeoRepository.__refresh_auth_header()
         EpsgManifestGenerator.OVERRIDE_CODE_SPACE = arguments.code_space
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
@@ -1263,6 +1537,7 @@ class EpsgManifestGenerator(object):
         if not arguments.token is None:
             GeoRepository.set_token(arguments.token)
         elif arguments.doRequestToken:
+            GeoRepository.set_credential(cred)
             GeoRepository.set_token(cred.get_token())
         GeoRepository.set_url(arguments.url)
 
@@ -1545,7 +1820,8 @@ class EpsgManifestGenerator(object):
         crs_ct_manifest_path = os.path.join(*EpsgManifestGenerator.CRS_CT_MANIFEST)
         ManifestSortAndMerge().merge_and_sort_osdu_crs_ct_manifest(crs_manifest_path,
                                                                    ct_manifest_path,
-                                                                   crs_ct_manifest_path)
+                                                                   crs_ct_manifest_path,
+                                                                   self.includeDeprecated)
 
     def __look_up_crs(self, code: str) -> Tuple[Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
                                                 Union[str, None]]:
@@ -1629,10 +1905,14 @@ class EpsgManifestGenerator(object):
             Logger.log_error_or_warning(f'Problems with BoundCRS {crs} {trf}')
             return 'No id'
         data = CoordinateReferenceSystem.CoordinateReferenceSystem()
+        # Check the bound CRS's own deprecation status from GeoRepository (uses Deprecations array)
+        b_crs_code = str(geo_repository_b_crs.get(GeoRepository.CODE_KEY, ''))
+        data.inactive_indicator = self.__is_this_item_deprecated(b_crs_code, geo_repository_b_crs.get('Deprecations'), None)
         data.name = geo_repository_b_crs.get(GeoRepository.NAME)
         data.code_space = geo_repository_b_crs.get(GeoRepository.DATA_SOURCE, EpsgManifestGenerator.OVERRIDE_CODE_SPACE)
         code = geo_repository_b_crs.get(GeoRepository.CODE_KEY)
         record = self.__populate_common_bound_crs_properties(data, code, crs, crs_id, trf, trf_id)
+        self.__attach_wkt2(data, "crs")
         # from repository record
         self.__extract_usage(geo_repository_b_crs, data)
         data.persistable_reference = self.__create_eb_pr(data)
@@ -1677,11 +1957,14 @@ class EpsgManifestGenerator(object):
             Logger.log_error_or_warning(f'Problems with BoundCRS {self.crs} {self.trf}')
             return 'No id'
         data = CoordinateReferenceSystem.CoordinateReferenceSystem()
+        # User-defined bound CRS: default to not deprecated
+        data.inactive_indicator = False
         data.code_space = EpsgManifestGenerator.OVERRIDE_CODE_SPACE  # set via command line
         data.name = override_name if override_name is not None and override_name.strip() != '' \
             else self.__create_eb_name(crs, trf)
         code = crs.code_as_number * 1000 + trf.variant
         record = self.__populate_common_bound_crs_properties(data, code, crs, crs_id, trf, trf_id)
+        self.__attach_wkt2(data, "crs")
         data.preferred_usage = self.__compute_preferred_usage(crs, trf)
         data.persistable_reference = self.__create_eb_pr(data)
         if data.preferred_usage:
@@ -1838,6 +2121,7 @@ class EpsgManifestGenerator(object):
         crs = GeoRepository.get_crs(code)
         if len(crs) > 0:
             data = CoordinateReferenceSystem.coordinate_reference_system_from_dict(dict())
+            data.inactive_indicator = False
             data.code = code
             data.code_as_number = int(code)
             data.code_space = crs.get(GeoRepository.DATA_SOURCE, EpsgManifestGenerator.OVERRIDE_CODE_SPACE)
@@ -1846,6 +2130,9 @@ class EpsgManifestGenerator(object):
             data.coordinate_reference_system_type = t
             data.id = self.ID_FMT.format(id_part, data.code_space, code)
             data.name = crs.get(EpsgManifestGenerator.NAME_KEY)
+            # Extract aliases if enabled
+            if self.doAddAliases:
+                self.extract_aliases(crs, data, self.aliasNamingSystems)
             data.datum = self.__extract_datum(crs.get('Datum'))
             data.kind = crs.get(GeoRepository.CRS_KIND)
             data.code_as_number = crs.get(Constants.CODE)
@@ -1864,9 +2151,12 @@ class EpsgManifestGenerator(object):
                 self.units.look_up_id(horizontal_unit_symbol))
             data.coordinate_system.vertical_axis_unit_id = self.__latest_version(
                 self.units.look_up_id(vertical_unit_symbol))
+            self.__attach_wkt2(data, "crs")
             data.persistable_reference = self.__create_lb_pr(data.code_space, code, data.kind)
             if self.__is_this_item_deprecated(code, crs.get('Deprecations'), GeoRepository.CRS):
                 data.inactive_indicator = True
+            else:
+                data.inactive_indicator = False
             record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
             self.crs_catalog[data.id] = record
             item_id = record.get('id')
@@ -1879,17 +2169,36 @@ class EpsgManifestGenerator(object):
         if item_type is not None:  # The CoordRefSystem case
             generic = GeoRepository.get_item(item_type, code).get(GeoRepository.RESULTS, [{'Deprecated': True}])[0]
             return generic.get('Deprecated', True)
-        return len(deprecations) > 0 and all(
-            str(dep.get('ReplacedBy', {}).get(Constants.CODE, -1)) != code
-            for dep in deprecations
-        )
+        if not deprecations:
+            return False
+
+        for dep in deprecations:
+            if not isinstance(dep, dict):
+                continue
+
+            replaced_by = dep.get('ReplacedBy') or {}
+            replaced_code = replaced_by.get(Constants.CODE)
+
+            # Missing replacement info or replacement pointing to another code
+            # means the item really is deprecated.
+            if replaced_code is None:
+                return True
+            if str(replaced_code) != str(code):
+                return True
+
+        # All replacements refer back to the same code, effectively no-op
+        return False
 
     def __create_trf(self, code: str) -> str:
         item_id = ''
         trf = GeoRepository.get_trf(code)
         if trf and len(trf) > 0:
             data = CoordinateTransformation.coordinate_transformation_from_dict(dict())
+            data.inactive_indicator = False
             data.name = trf.get(self.NAME_KEY)
+            # Extract aliases if enabled
+            if self.doAddAliases:
+                self.extract_aliases(trf, data, self.aliasNamingSystems)
             data.code = code
             data.code_as_number = int(code)
             data.variant = trf.get('Variant')
@@ -1912,9 +2221,12 @@ class EpsgManifestGenerator(object):
             data.method = self.__extract_trf_method(trf.get('Method'))
             data.accuracy = trf.get('Accuracy')
             data.kind = self.__determine_trf_kind(data)
+            self.__attach_wkt2(data, "transformation")
             data.persistable_reference = self.__create_s_trf_pr(data.code_space, code, data)
             if self.__is_this_item_deprecated(code, trf.get('Deprecations'), None):
                 data.inactive_indicator = True
+            else:
+                data.inactive_indicator = False
             record = self.__create_manifest_record(self.TRF_KIND, data.trf_id, data)
             self.trf_catalog[str(data.trf_id)] = record
             item_id = record.get('id')
@@ -2102,8 +2414,22 @@ class EpsgManifestGenerator(object):
     def extract_aliases(geo_item: dict,
                         target_object: Union[
                             CoordinateReferenceSystem.CoordinateReferenceSystem,
-                            CoordinateTransformation.CoordinateTransformation]):
-        """This method is currently not in use"""
+                            CoordinateTransformation.CoordinateTransformation],
+                        naming_systems: Union[List[str], None] = None):
+        """
+        Extract aliases from GeoRepository response and populate the NameAlias property.
+        
+        Parameters:
+        -----------
+        geo_item: dict
+            Dictionary created by the GeoRepository class (e.g., GeoRepository.get_crs(code))
+        target_object: CoordinateReferenceSystem or CoordinateTransformation
+            The data class object to populate with aliases
+        naming_systems: List[str] or None
+            List of naming systems to include. Can be names (e.g., ['ESRI', 'Equinor']) 
+            or codes (e.g., ['90000000', '1000001']) or a mix of both.
+            If None, all available aliases are included.
+        """
         if isinstance(target_object, CoordinateReferenceSystem.CoordinateReferenceSystem):
             constructor = CoordinateReferenceSystem.AbstractAliasNames
         elif isinstance(target_object, CoordinateTransformation.CoordinateTransformation):
@@ -2112,12 +2438,17 @@ class EpsgManifestGenerator(object):
             return
         aliases = []
         for geo_alias in geo_item.get(GeoRepository.ALIAS, []):
+            naming_sys_info = geo_alias.get(GeoRepository.NAMING_SYSTEM, {})
+            name_sys = naming_sys_info.get(GeoRepository.NAME)
+            name_sys_code = str(naming_sys_info.get(GeoRepository.CODE_KEY, ''))
+            # Filter by naming systems if specified (match by name OR code)
+            if naming_systems is not None:
+                if name_sys not in naming_systems and name_sys_code not in naming_systems:
+                    continue
             rec_alias = constructor()
             rec_alias.alias_name = geo_alias.get(GeoRepository.ALIAS)
-            if name_sys := geo_alias.get(GeoRepository.NAMING_SYSTEM, {}).get(GeoRepository.NAME):
-                code = name_sys.replace(' ', '')
-                rec_alias.definition_organisation_id = f'{Constants.SRN_NAMESPACE_PREFIX}:' \
-                                                       f'reference-data--StandardsOrganisation:{code}:'
+            if name_sys:
+                rec_alias.naming_system = name_sys
             aliases.append(rec_alias)
         if aliases:
             target_object.name_alias = aliases
@@ -2264,27 +2595,122 @@ class EpsgManifestGenerator(object):
                 json.dump(cache_dict, f, ensure_ascii=False, indent=4)
                 f.truncate()
 
+    def __get_ogc_cache_file(self, entity_type: Literal["crs", "transformation"]) -> str:
+        return GeoRepository.CRS_OGC_WKT_CACHE if entity_type == "crs" else GeoRepository.CTS_OGC_WKT_CACHE
+
+    def get_ogc_wkt_from_local_cache(self, auth_code: str, entity_type: Literal["crs", "transformation"]) -> Union[str, None]:
+        cache_path = self.__get_ogc_cache_file(entity_type)
+        with open(cache_path, "r", encoding='utf-8') as f:
+            cache_dict = json.load(f)
+        return cache_dict.get(auth_code)
+
+    def save_ogc_wkt_cache(self, authority: str, code: str, ogc_wkt: str, entity_type: Literal["crs", "transformation"], overwrite: bool = False):
+        cache_path = self.__get_ogc_cache_file(entity_type)
+        with open(cache_path, "r+", encoding='utf-8') as f:
+            cache_dict = json.load(f)
+            auth_code = f"{authority}:{code}"
+            if overwrite or auth_code not in cache_dict or cache_dict[auth_code] is None:
+                logger.info(f'...caching OGC WKT2 for {auth_code}')
+                cache_dict[auth_code] = ogc_wkt
+                f.seek(0)
+                json.dump(cache_dict, f, ensure_ascii=False, indent=4)
+                f.truncate()
+
+    def __fetch_ogc_wkt2(self, authority: str, code: str, entity_type: Literal["crs", "transformation"], is_concatenated_operation: bool = False) -> Union[str, None]:
+        try:
+            # Refresh auth header before making request
+            GeoRepository._GeoRepository__refresh_auth_header()
+            if entity_type == "crs":
+                return EsriWktDynamicGenerator.get_crs_wkt2_from_url(
+                    GeoRepository.HEADERS,
+                    GeoRepository.GEO_REPOSITORY_URL_ROOT,
+                    code,
+                    authority
+                )
+            if is_concatenated_operation:
+                # Fetch OGC WKT2 for ConcatenatedOperation directly from GeoRepository
+                concat_url = f"{GeoRepository.GEO_REPOSITORY_URL_ROOT}ConcatenatedOperation/{code}/export/?format=wkt&formatVersion=2"
+                try:
+                    response = requests.get(concat_url, headers=GeoRepository.HEADERS, timeout=60)
+                    return response.text if response.ok else None
+                except requests.exceptions.RequestException as err:
+                    logger.error(f'Error on ConcatenatedOperation request {concat_url}: {err}.')
+                    return None
+            return EsriWktDynamicGenerator.get_ct_wkt2_from_url(
+                GeoRepository.HEADERS,
+                GeoRepository.GEO_REPOSITORY_URL_ROOT,
+                code,
+                authority
+            )
+        except Exception as err:
+            logger.warning(f'Failed to download OGC WKT2 for {entity_type} code {code}: {err}')
+            return None
+
+    def get_or_fetch_ogc_wkt2(self, authority: Union[str, None], code: Union[str, None], entity_type: Literal["crs", "transformation"], is_concatenated_operation: bool = False) -> Union[str, None]:
+        if not authority or not code:
+            return None
+        auth_code = f"{authority}:{code}"
+        ogc_wkt = self.get_ogc_wkt_from_local_cache(auth_code, entity_type)
+        if ogc_wkt:
+            return ogc_wkt
+        ogc_wkt = self.__fetch_ogc_wkt2(authority, code, entity_type, is_concatenated_operation)
+        if ogc_wkt:
+            self.save_ogc_wkt_cache(authority, code, ogc_wkt, entity_type)
+        return ogc_wkt
+
+    def __attach_wkt2(self, entity: Union[CoordinateReferenceSystem.CoordinateReferenceSystem, CoordinateTransformation.CoordinateTransformation], entity_type: Literal["crs", "transformation"]):
+        if not hasattr(entity, 'wkt2_ogc'):
+            return
+        if getattr(entity, 'wkt2_ogc', None):
+            return
+        is_concatenated_operation = (
+            entity_type == "transformation" and 
+            hasattr(entity, 'coordinate_transformation_type') and 
+            entity.coordinate_transformation_type == CoordinateTransformation.CTType.CONCATENATED_OPERATION
+        )
+        ogc_wkt = self.get_or_fetch_ogc_wkt2(getattr(entity, 'code_space', None), getattr(entity, 'code', None), entity_type, is_concatenated_operation)
+        if ogc_wkt:
+            entity.wkt2_ogc = ogc_wkt
+
     def get_esri_wkt_crs(self, authority: str, code: str, entity_type: Literal["crs", "transformation"]) -> str:
         esri_wkt = self.get_esri_wkt_from_local_cache(f"{authority}:{code}", entity_type)
         if esri_wkt is None:
-            auth_code = PersistableReference.AuthorityCode(authority, code)
-            esri_wkt = EsriWktDynamicGenerator.get_esri_for_crs(
-                GeoRepository.HEADERS, 
-                GeoRepository.GEO_REPOSITORY_URL_ROOT, 
-                auth_code
-            )
-            self.save_esri_wkt_cache(authority, code, esri_wkt, entity_type)
+            ogc_wkt = self.get_or_fetch_ogc_wkt2(authority, code, entity_type)
+            if ogc_wkt:
+                auth_code = PersistableReference.AuthorityCode(authority, code)
+                try:
+                    esri_wkt = EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_crs(ogc_wkt, auth_code)
+                except Exception as err:
+                    logger.warning(f'Failed to convert OGC WKT2 to ESRI WKT for {authority}:{code}: {err}')
+                    esri_wkt = None
+            if esri_wkt is None:
+                auth_code = PersistableReference.AuthorityCode(authority, code)
+                esri_wkt = EsriWktDynamicGenerator.get_esri_for_crs(
+                    GeoRepository.HEADERS, 
+                    GeoRepository.GEO_REPOSITORY_URL_ROOT, 
+                    auth_code
+                )
+            if esri_wkt:
+                self.save_esri_wkt_cache(authority, code, esri_wkt, entity_type)
         return esri_wkt
     
     def get_esri_wkt_trf(self, authority: str, code: str, accuracy: str, entity_type: Literal["crs", "transformation"]) -> str:
         esri_wkt = self.get_esri_wkt_from_local_cache(f"{authority}:{code}", entity_type)
         if esri_wkt is None:
-            auth_code = PersistableReference.AuthorityCode(authority, code)
-            esri_wkt = EsriWktDynamicGenerator.get_esri_for_ct(
-                GeoRepository.HEADERS,  
-                GeoRepository.GEO_REPOSITORY_URL_ROOT, 
-                auth_code
-            )
+            ogc_wkt = self.get_or_fetch_ogc_wkt2(authority, code, entity_type)
+            if ogc_wkt:
+                try:
+                    esri_wkt = GeogTran(ogc_wkt).generate_esri_wkt_for_ct()
+                except Exception as err:
+                    logger.warning(f'Failed to convert OGC WKT2 to ESRI WKT for CT {authority}:{code}: {err}')
+                    esri_wkt = None
+            if esri_wkt is None:
+                auth_code = PersistableReference.AuthorityCode(authority, code)
+                esri_wkt = EsriWktDynamicGenerator.get_esri_for_ct(
+                    GeoRepository.HEADERS,  
+                    GeoRepository.GEO_REPOSITORY_URL_ROOT, 
+                    auth_code
+                )
             if esri_wkt:
                 self.save_esri_wkt_cache(authority, code, esri_wkt, entity_type)
         return esri_wkt
@@ -2527,17 +2953,23 @@ class EpsgManifestGenerator(object):
         crs_items = []
         eb_items = []
         trf_items = []
+        logger.info(f"Arguments: doAnyCRSs={arguments.doAnyCRSs}, doBoundCRSs={arguments.doBoundCRSs}, doCTs={arguments.doCTs}")
         if arguments.doAnyCRSs:
+            logger.info("Loading CRS from GeoRepository (doAnyCRSs)...")
             crs_items.extend(GeoRepository.load_any_crs())
+            logger.info(f"Loaded {len(crs_items)} CRS items from doAnyCRSs")
         if arguments.doWgs84CRSs:
             crs_items.extend(GeoRepository.load_wgs84_crs())
         if arguments.doCTs:
             trf_items.extend(GeoRepository.load_any_cts())
         if arguments.doBoundCRSs:
+            logger.info("Loading BoundCRS from GeoRepository (doBoundCRSs)...")
             ebs, wgs = GeoRepository.load_all_bound_crs()
             eb_items.extend(ebs)
             crs_items.extend(wgs)
+            logger.info(f"Loaded {len(ebs)} BoundCRS and {len(wgs)} WGS items from doBoundCRSs")
         self.total = len(crs_items) + len(trf_items) + len(eb_items) * 3
+        logger.info(f"Total items to process: {self.total} (CRS: {len(crs_items)}, TRF: {len(trf_items)}, BoundCRS: {len(eb_items)})")
         for item in crs_items:
             lb_crs = self.__create_lb_crs(item)
             self.count += 1

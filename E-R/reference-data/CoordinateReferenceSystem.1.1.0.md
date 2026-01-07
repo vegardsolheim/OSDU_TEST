@@ -12,6 +12,8 @@ Used to describe any kind of coordinate reference system. The type is identified
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CoordinateReferenceSystem.1.xlsx](../../ReferenceValues/Published/CoordinateReferenceSystem.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0`](CoordinateReferenceSystem.1.2.0.md)
+* **Migration Guide (M26.1)** [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0` &rarr; `osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0`](../../Guides/MigrationGuides/M26.1/reference-data--CoordinateReferenceSystem.1.1.0.md)
 * **Migration Guide (M25.8)** [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../../Guides/MigrationGuides/M25.8/reference-data--CoordinateReferenceSystem.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../../Guides/MigrationGuides/M19/reference-data--CoordinateReferenceSystem.1.1.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0` &rarr; `osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../../Guides/MigrationGuides/M12/CoordinateReferenceSystem.1.0.0.md)
@@ -19,12 +21,6 @@ Used to describe any kind of coordinate reference system. The type is identified
 * Link to &rarr; [Generated Schema CoordinateReferenceSystem.1.1.0.json](../../Generated/reference-data/CoordinateReferenceSystem.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource CoordinateReferenceSystem.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CoordinateReferenceSystem.1.1.0.json)
 * Link to &rarr; [Example Record CoordinateReferenceSystem.1.1.0.json](../../Examples/reference-data/CoordinateReferenceSystem.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
-* Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
-* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
-* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
-* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -177,7 +173,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.HorizontalCRS.AuthorityCode.Authority| |string|optional|Horizontal CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.HorizontalCRS.AuthorityCode.Code| |integer|optional|Horizontal CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|32615|
 |data.HorizontalCRS.Name| |string|optional|Horizontal CRS Name.|The name of the HorizontalCrs.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|WGS 84 / UTM zone 15N|
-|data.HorizontalCRS.HorizontalCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Horizontal CRS Reference|The relationship to the HorizontalCrs.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:|
+|data.HorizontalCRS.HorizontalCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|Horizontal CRS Reference|The relationship to the HorizontalCrs.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -191,7 +187,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.VerticalCRS.AuthorityCode.Authority| |string|optional|Vertical CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.VerticalCRS.AuthorityCode.Code| |integer|optional|Vertical CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5714|
 |data.VerticalCRS.Name| |string|optional|Vertical CRS Name.|The name of the VerticalCrs.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Mean Sea Level|
-|data.VerticalCRS.VerticalCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Vertical CRS Reference|The relationship to the VerticalCrs.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:|
+|data.VerticalCRS.VerticalCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|Vertical CRS Reference|The relationship to the VerticalCrs.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -205,7 +201,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.Transformation.AuthorityCode.Authority| |string|optional|Transformation Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.Transformation.AuthorityCode.Code| |integer|optional|Transformation Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1613|
 |data.Transformation.Name| |string|optional|Transformation Name.|The name of the Transformation.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ED50 to WGS 84 (24)|
-|data.Transformation.TransformationID<br> &rarr; [CoordinateTransformation](CoordinateTransformation.1.1.0.md)| |string|optional|BoundCRS Transformation Reference|The relationship to the bound transformation.|<code>^[\w\-\.]+:reference-data\-\-CoordinateTransformation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateTransformation](CoordinateTransformation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateTransformation:EPSG::1613:|
+|data.Transformation.TransformationID<br> &rarr; [CoordinateTransformation](CoordinateTransformation.1.2.0.md)| |string|optional|BoundCRS Transformation Reference|The relationship to the bound transformation.|<code>^[\w\-\.]+:reference-data\-\-CoordinateTransformation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateTransformation](CoordinateTransformation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateTransformation:EPSG::1613:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -258,7 +254,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.BaseCRS.AuthorityCode.Authority| |string|optional|Base CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.BaseCRS.AuthorityCode.Code| |integer|optional|Base CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4230|
 |data.BaseCRS.Name| |string|optional|Base CRS Name.|The name of the base CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ED50|
-|data.BaseCRS.BaseCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|BaseCRS Reference|The relationship to the BaseCRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG:4230:|
+|data.BaseCRS.BaseCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|BaseCRS Reference|The relationship to the BaseCRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG:4230:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -272,7 +268,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.SourceCRS.AuthorityCode.Authority| |string|optional|Source CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.SourceCRS.AuthorityCode.Code| |integer|optional|Source CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|23031|
 |data.SourceCRS.Name| |string|optional|Source CRS Name.|The name of the Source CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ED50 / UTM zone 31N|
-|data.SourceCRS.SourceCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Source CRS Reference|The relationship to the source CoordinateRefSystem.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::23031:|
+|data.SourceCRS.SourceCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|Source CRS Reference|The relationship to the source CoordinateRefSystem.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::23031:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -286,7 +282,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 |data.TargetCRS.AuthorityCode.Authority| |string|optional|Target CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|EPSG|
 |data.TargetCRS.AuthorityCode.Code| |integer|optional|Target CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4326|
 |data.TargetCRS.Name| |string|optional|Target CRS Name.|The name of the base CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|WGS 84|
-|data.TargetCRS.TargetCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)| |string|optional|Target CRS Reference|The relationship to the TargetCRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:|
+|data.TargetCRS.TargetCRSID<br> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)| |string|optional|Target CRS Reference|The relationship to the TargetCRS.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -383,6 +379,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 
 # Reference Values for CoordinateReferenceSystem
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0`.
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 2541 values in the reference-values repository's manifest.
@@ -517,10 +514,17 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | BaseCRS.BaseCRSID | one |  |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | SourceCRS.SourceCRSID | one |  |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | TargetCRS.TargetCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.2.0](CoordinateReferenceSystem.1.2.0.md) | HorizontalCRS.HorizontalCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.2.0](CoordinateReferenceSystem.1.2.0.md) | VerticalCRS.VerticalCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.2.0](CoordinateReferenceSystem.1.2.0.md) | BaseCRS.BaseCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.2.0](CoordinateReferenceSystem.1.2.0.md) | SourceCRS.SourceCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.2.0](CoordinateReferenceSystem.1.2.0.md) | TargetCRS.TargetCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | SourceCRS.SourceCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | TargetCRS.TargetCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | SourceCRS.SourceCRSID | one |  |
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | TargetCRS.TargetCRSID | one |  |
+| Referred to by | [CoordinateTransformation.1.2.0](CoordinateTransformation.1.2.0.md) | SourceCRS.SourceCRSID | one |  |
+| Referred to by | [CoordinateTransformation.1.2.0](CoordinateTransformation.1.2.0.md) | TargetCRS.TargetCRSID | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | HorizontalCRSID | one |  |

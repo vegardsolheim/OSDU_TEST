@@ -83,6 +83,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ConsolidationType.1.0.0](../reference-data/ConsolidationType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreCatcherType.1.0.0](../reference-data/ConventionalCoreCatcherType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreInnerSleeveMaterial.1.0.0](../reference-data/ConventionalCoreInnerSleeveMaterial.1.0.0.md) | allOf | one |  |
+| Included by | [CoordinateReferenceSystem.1.2.0](../reference-data/CoordinateReferenceSystem.1.2.0.md) | allOf | one |  |
+| Included by | [CoordinateTransformation.1.2.0](../reference-data/CoordinateTransformation.1.2.0.md) | allOf | one |  |
 | Included by | [CutFluidType.1.0.0](../reference-data/CutFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRule.1.1.0](../reference-data/DataQualityRule.1.1.0.md) | allOf | one |  |
 | Included by | [DesaturationMethod.1.0.0](../reference-data/DesaturationMethod.1.0.0.md) | allOf | one |  |

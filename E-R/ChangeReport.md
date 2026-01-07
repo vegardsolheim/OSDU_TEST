@@ -2611,3 +2611,24 @@ Detailed report of changes _after_ [2025-09-29](./_ChangeReports/ChangeReport-20
 # Milestone M26.1 Tag v0.29.1
 
 Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-2025-11-21.md).
+
+1. **Geomatics**
+    1. Added **OGC WKT2 (Well-Known Text 2)** support to OSDU CRS and Coordinate Transformation schemas to improve interoperability with modern open-source geospatial software (PROJ, GDAL, Apache SIS). WKT2 provides enhanced coordinate system definitions aligned with ISO 19111:2019 standards, complementing the existing ESRI WKT1 format.
+       1. **Schema Updates:** Added `OGCWellKnownText2` property to [CoordinateReferenceSystem.1.2.0](../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md) and [CoordinateTransformation.1.2.0](../E-R/reference-data/CoordinateTransformation.1.2.0.md) reference value schemas (minor version bump from 1.0.0 to 1.2.0, skipping 1.1.0)
+       2. **EpsgManifestGenerator.py** improvements:
+          - Added OGC WKT2 fetching from EPSG GeoRepository for all CRS and coordinate transformations
+          - Implemented support for deprecated records with proper lifecycle management
+          - Added alias handling supporting comma-separated naming systems (EPSG, OGP, etc.)
+          - Added `InactiveIndicator` property to enable filtering of deprecated/superseded records
+          - Enhanced merge summary reporting (now separates horizontal vs. vertical transformations)
+       3. **EsriWktDynamicGenerator.py** enhancements:
+          - Added OGC WKT2 caching mechanism for improved performance
+          - Implemented WKT2 retrieval methods for dynamic generation scenarios
+       4. **GeoRepository Integration** improvements:
+          - Implemented dynamic token refresh for uninterrupted API access
+          - Enhanced credential handling for authenticated GeoRepository queries
+       5. **Generated IOGP Reference Value Manifests** (version 1.2.0):
+          - [CoordinateReferenceSystem.1.2.0.json](../ReferenceValues/Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.2.0.json)
+          - [CoordinateTransformation.1.2.0.json](../ReferenceValues/Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.2.0.json)
+       6. **Updated merged manifest:**
+          - [CRS_CT.json](../ReferenceValues/Resources/IOGP/Manifests/reference-data/CRS_CT.json) - Combined manifest with proper ingestion ordering (base CRSs → transformations → bound CRSs)

@@ -193,8 +193,10 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ConveyanceMethod.1.0.0](../reference-data/ConveyanceMethod.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.1.0](../reference-data/CoordinateReferenceSystem.1.1.0.md) | allOf | one |  |
+| Included by | [CoordinateReferenceSystem.1.2.0](../reference-data/CoordinateReferenceSystem.1.2.0.md) | allOf | one |  |
 | Included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateTransformation.1.1.0](../reference-data/CoordinateTransformation.1.1.0.md) | allOf | one |  |
+| Included by | [CoordinateTransformation.1.2.0](../reference-data/CoordinateTransformation.1.2.0.md) | allOf | one |  |
 | Included by | [CorePreservationType.1.0.0](../reference-data/CorePreservationType.1.0.0.md) | allOf | one |  |
 | Included by | [CorePreservationType.1.0.1](../reference-data/CorePreservationType.1.0.1.md) | allOf | one |  |
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |  |

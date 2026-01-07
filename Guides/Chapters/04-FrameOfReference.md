@@ -781,8 +781,8 @@ possible, delegate the task to a Geomatics subject-matter expert, or at least co
 
 First, review some basics:
 
-1. Schemas for [Coordinate Reference System](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md),
-   [Coordinate Transformation](../../E-R/reference-data/CoordinateTransformation.1.1.0.md).
+1. Schemas for [Coordinate Reference System](../../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md),
+   [Coordinate Transformation](../../E-R/reference-data/CoordinateTransformation.1.2.0.md).
 2. Section [4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](#433-conventions-for-coordinatereferencesystem-and-coordinatetransformation) above.
 
 Then, collect contextual spatial information about the data instance. Typically, some hints are available, for example,

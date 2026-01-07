@@ -23885,6 +23885,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CoordinateTransformation:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -23894,6 +23902,14 @@
             }
           ],
           "osdu:wks:reference-data--CoordinateTransformation:1.1.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--CoordinateTransformation:1.2.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -30558,8 +30574,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
-        "CommitDate": "2025-11-19T15:29:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA ee01ab99.",
+        "CommitDate": "2026-01-05T10:17:42+00:00"
       }
     },
     {
@@ -33652,6 +33668,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CoordinateTransformation:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -33661,6 +33685,14 @@
             }
           ],
           "osdu:wks:reference-data--CoordinateTransformation:1.1.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--CoordinateTransformation:1.2.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -40325,8 +40357,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
-        "CommitDate": "2025-11-19T15:29:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA ee01ab99.",
+        "CommitDate": "2026-01-05T10:17:42+00:00"
       }
     },
     {
@@ -43410,6 +43442,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--CoordinateTransformation:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -43419,6 +43459,14 @@
             }
           ],
           "osdu:wks:reference-data--CoordinateTransformation:1.1.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--CoordinateTransformation:1.2.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -50083,8 +50131,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
-        "CommitDate": "2025-11-19T15:29:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA ee01ab99.",
+        "CommitDate": "2026-01-05T10:17:42+00:00"
       }
     },
     {

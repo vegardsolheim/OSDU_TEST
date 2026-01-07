@@ -1,0 +1,22 @@
+{
+  "SourceKind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+  "TargetKind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:reference-data--CoordinateTransformation:1\\.2\\.0": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0"
+  }
+}

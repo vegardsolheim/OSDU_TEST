@@ -349,10 +349,8 @@ class AbstractAliasNames:
     """
     """Alternative Name value of defined name type for an object."""
     alias_name: Optional[str] = None
-    """A classification of alias names such as by role played or type of source, such as
-    regulatory name, regulatory code, company code, international standard name, etc.
-    """
-    alias_name_type_id: Optional[str] = None
+    """The naming system or authority that defined this alias name."""
+    naming_system: Optional[str] = None
     """The StandardsOrganisation (reference-data) or Organisation (master-data) that provided
     the name (the source).
     """
@@ -366,16 +364,16 @@ class AbstractAliasNames:
     def from_dict(obj: Any) -> 'AbstractAliasNames':
         assert isinstance(obj, dict)
         alias_name = from_union([from_str, from_none], obj.get("AliasName"))
-        alias_name_type_id = from_union([from_str, from_none], obj.get("AliasNameTypeID"))
+        naming_system = from_union([from_str, from_none], obj.get("NamingSystem"))
         definition_organisation_id = from_union([from_str, from_none], obj.get("DefinitionOrganisationID"))
         effective_date_time = from_union([from_datetime, from_none], obj.get("EffectiveDateTime"))
         termination_date_time = from_union([from_datetime, from_none], obj.get("TerminationDateTime"))
-        return AbstractAliasNames(alias_name, alias_name_type_id, definition_organisation_id, effective_date_time, termination_date_time)
+        return AbstractAliasNames(alias_name, naming_system, definition_organisation_id, effective_date_time, termination_date_time)
 
     def to_dict(self) -> dict:
         result: dict = {}
         result["AliasName"] = from_union([from_str, from_none], self.alias_name)
-        result["AliasNameTypeID"] = from_union([from_str, from_none], self.alias_name_type_id)
+        result["NamingSystem"] = from_union([from_str, from_none], self.naming_system)
         result["DefinitionOrganisationID"] = from_union([from_str, from_none], self.definition_organisation_id)
         result["EffectiveDateTime"] = from_union([lambda x: x.isoformat(), from_none], self.effective_date_time)
         result["TerminationDateTime"] = from_union([lambda x: x.isoformat(), from_none], self.termination_date_time)
@@ -1031,6 +1029,8 @@ class CoordinateReferenceSystem:
     https://proj.org/schemas/v0.2/projjson.schema.json.
     """
     persistable_reference: Optional[str] = None
+    """Raw OGC WKT2 definition."""
+    wkt2_ogc: Optional[str] = None
     """Scope and extent information about the described CRS."""
     preferred_usage: Optional[PreferredUsage] = None
     """The projection operation of a ProjectedCRS. Only populated for
@@ -1087,6 +1087,7 @@ class CoordinateReferenceSystem:
         name = from_union([from_str, from_none], obj.get("Name"))
         name_alias = from_union([lambda x: from_list(AbstractAliasNames.from_dict, x), from_none], obj.get("NameAlias"))
         persistable_reference = from_union([from_str, from_none], obj.get("PersistableReference"))
+        wkt2_ogc = from_union([from_str, from_none], obj.get("OGCWellKnownText2"))
         preferred_usage = from_union([PreferredUsage.from_dict, from_none], obj.get("PreferredUsage"))
         projection = from_union([Projection.from_dict, from_none], obj.get("Projection"))
         revision_date = from_union([from_datetime, from_none], obj.get("RevisionDate"))
@@ -1096,7 +1097,7 @@ class CoordinateReferenceSystem:
         usages = from_union([lambda x: from_list(Usage.from_dict, x), from_none], obj.get("Usages"))
         vertical_crs = from_union([VerticalCRS.from_dict, from_none], obj.get("VerticalCRS"))
         wgs84_coordinates = from_union([lambda x: from_dict(lambda x: x, x), from_none], obj.get("Wgs84Coordinates"))
-        return CoordinateReferenceSystem(attribution_authority, attribution_publication, attribution_revision, base_crs, code, code_as_number, code_space, commit_date, coordinate_reference_system_type, coordinate_system, datum, datum_ensemble, description, horizontal_crs, o_id, inactive_indicator, information_source, kind, name, name_alias, persistable_reference, preferred_usage, projection, revision_date, source_crs, target_crs, transformation, usages, vertical_crs, wgs84_coordinates)
+        return CoordinateReferenceSystem(attribution_authority, attribution_publication, attribution_revision, base_crs, code, code_as_number, code_space, commit_date, coordinate_reference_system_type, coordinate_system, datum, datum_ensemble, description, horizontal_crs, o_id, inactive_indicator, information_source, kind, name, name_alias, persistable_reference, wkt2_ogc, preferred_usage, projection, revision_date, source_crs, target_crs, transformation, usages, vertical_crs, wgs84_coordinates)
 
     def to_dict(self) -> dict:
         result: dict = {}
@@ -1121,6 +1122,7 @@ class CoordinateReferenceSystem:
         result["Name"] = from_union([from_str, from_none], self.name)
         result["NameAlias"] = from_union([lambda x: from_list(lambda x: to_class(AbstractAliasNames, x), x), from_none], self.name_alias)
         result["PersistableReference"] = from_union([from_str, from_none], self.persistable_reference)
+        result["OGCWellKnownText2"] = from_union([from_str, from_none], self.wkt2_ogc)
         result["PreferredUsage"] = from_union([lambda x: to_class(PreferredUsage, x), from_none], self.preferred_usage)
         result["Projection"] = from_union([lambda x: to_class(Projection, x), from_none], self.projection)
         result["RevisionDate"] = from_union([lambda x: x.isoformat(), from_none], self.revision_date)

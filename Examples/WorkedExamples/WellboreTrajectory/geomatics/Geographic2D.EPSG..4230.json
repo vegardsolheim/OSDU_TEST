@@ -1,6 +1,6 @@
 {
   "id": "partition-id:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4230",
-  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
   "acl": {
     "owners": [
       "someone@company.com"
