@@ -1,58 +1,70 @@
-#!/usr/bin/env python3
-"""
-ActivityTemplate Workflow Manager
-Unified command-line interface for all ActivityTemplate operations
-"""
-
 import os
 import sys
 import argparse
-from pathlib import Path
-
-# Add Scripts directory to path for imports
-script_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Scripts")
-if script_dir not in sys.path:
-    sys.path.append(script_dir)
-
-try:
-    from ActivityTemplateProposalGenerator import ActivityTemplateProposalGenerator
-    from ActivityTemplateParser import ActivityTemplateParser
-    from ActivityTemplateDocumentationGenerator import ActivityTemplateDocumentationGenerator
-    from ActivityTemplateValidator import ActivityTemplateValidator
-except ImportError as e:
-    print(f"❌ Error importing ActivityTemplate modules: {e}")
-    print("Please ensure all ActivityTemplate scripts are in the Scripts directory")
-    sys.exit(1)
 
 
-class ActivityTemplateWorkflowManager:
-    """Manage complete ActivityTemplate workflow"""
+class ActivityTemplateWorkflow:
+    """Unified workflow manager for ActivityTemplate creation and management"""
 
     def __init__(self):
-        self.generator = ActivityTemplateProposalGenerator()
-        self.parser = ActivityTemplateParser()
-        self.doc_generator = ActivityTemplateDocumentationGenerator()
-        self.validator = ActivityTemplateValidator()
+        self.schema_root = self.find_schema_root()
+        self.scripts_dir = os.path.join(self.schema_root, "Scripts")
 
-    def create_proposal(self, template_name, domain_l1, domain_l2, description,
+        # Add Scripts directory to path for imports
+        if self.scripts_dir not in sys.path:
+            sys.path.insert(0, self.scripts_dir)
+
+    @staticmethod
+    def find_schema_root():
+        """Find schema root directory"""
+        current = os.getcwd()
+        while current != os.path.dirname(current):
+            if os.path.exists(os.path.join(current, "Scripts")):
+                return current
+            current = os.path.dirname(current)
+        return os.getcwd()
+
+    def _import_module(self, module_name, class_name):
+        """Safely import a module and return the class"""
+        try:
+            module = __import__(module_name, fromlist=[class_name])
+            return getattr(module, class_name)
+        except ImportError as e:
+            print(f"❌ Error: Could not import {class_name} from {module_name}")
+            print(f"   Make sure {module_name}.py exists in the Scripts directory")
+            print(f"   Details: {str(e)}")
+            sys.exit(1)
+        except AttributeError as e:
+            print(f"❌ Error: Class {class_name} not found in {module_name}")
+            print(f"   Details: {str(e)}")
+            sys.exit(1)
+
+    def create_proposal(self, template_name, domain_l1="YourDomain",
+                        domain_l2="YourSubDomain",
+                        description="[Fill in template description]",
                         namespace="osdu:wks", source="OSDU Forum"):
-        """Create new ActivityTemplate proposal"""
-
+        """Create ActivityTemplate proposal workbook"""
         print(f"🎯 Creating ActivityTemplate Proposal: {template_name}")
-        print("-" * 50)
+        print("--------------------------------------------------")
 
-        # Check if using default placeholders
-        using_defaults = (domain_l1 == 'YourDomain' or domain_l2 == 'YourSubDomain' or
-                          description == '[Fill in template description]')
+        generator_class = self._import_module(
+            'ActivityTemplateProposalGenerator',
+            'ActivityTemplateProposalGenerator'
+        )
 
-        excel_path = self.generator.create_proposal(
+        generator = generator_class()
+        excel_path = generator.create_proposal(
             template_name, domain_l1, domain_l2, description, namespace, source
         )
 
-        print(f"\n✅ Proposal created successfully!")
-        print(f"📁 Location: {excel_path}")
+        # Check for placeholder values
+        has_placeholders = (
+                domain_l1 == "YourDomain" or
+                domain_l2 == "YourSubDomain" or
+                "[Fill in" in description
+        )
 
-        if using_defaults:
+        if has_placeholders:
             print(f"\n📝 IMPORTANT: Placeholder values were used!")
             print(f"   Please open the Excel file and update:")
             print(f"   • Domain L1: {domain_l1}")
@@ -60,190 +72,304 @@ class ActivityTemplateWorkflowManager:
             print(f"   • Description: {description}")
 
         print(f"\n📝 Next steps:")
-        print(f"  1. Open: {excel_path}")
+        print(f"  1. Open: {os.path.relpath(excel_path, self.schema_root)}")
         print(f"  2. Fill in/update the ActivityTemplate details")
         print(f"  3. Add parameter definitions in the Parameters sheet")
         print(f"  4. Save the file")
-        print(f"  5. Run: python ActivityTemplateWorkflow.py parse \"{excel_path}\"")
+        relative_path = os.path.relpath(excel_path, self.schema_root)
+        print(f"  5. Run: python ActivityTemplateWorkflow.py parse -name "
+              f"{template_name}")
 
-        # Try to open Excel automatically (Windows)
-        if os.name == 'nt':  # Windows
+        # Try to auto-open Excel on Windows
+        if os.name == 'nt':
             try:
                 os.startfile(excel_path)
                 print(f"\n🚀 Excel file opened automatically!")
-            except:
-                print(f"\n💡 TIP: Open the Excel file manually to start editing")
+            except OSError:
+                pass
 
         return excel_path
 
     def parse_proposal(self, excel_path, namespace="osdu:wks"):
-        """Parse Excel proposal to JSON"""
+        """Parse ActivityTemplate proposal to JSON"""
+        print(f"🔄 Parsing ActivityTemplate Proposal")
+        print("--------------------------------------------------")
 
-        print(f"📄 Parsing ActivityTemplate Proposal")
-        print("-" * 50)
+        parser_class = self._import_module(
+            'ActivityTemplateParser',
+            'ActivityTemplateParser'
+        )
 
-        if not os.path.exists(excel_path):
-            raise FileNotFoundError(f"Excel file not found: {excel_path}")
+        parser = parser_class()
+        json_path = parser.parse_proposal(excel_path, namespace)
 
-        json_path = self.parser.parse_proposal(excel_path, namespace)
-
-        print(f"\n✅ Parsing completed successfully!")
+        print(f"✅ Parsing completed successfully!")
         print(f"📁 JSON Location: {json_path}")
 
-        # Auto-validate
-        print(f"\n📄 Auto-validating generated template...")
+        # Auto-validate the generated JSON
+        print(f"\n🔄 Auto-validating generated template...")
         is_valid = self.validate_template(json_path)
 
         if is_valid:
             print(f"✅ Validation passed!")
 
-            # Auto-generate documentation
-            print(f"\n📄 Auto-generating documentation...")
+            # Auto-generate documentation only if validation passes
+            print(f"\n🔄 Auto-generating documentation...")
             self.generate_documentation(json_path)
-
-            # Auto-generate diagram
-            print(f"\n📄 Auto-generating workflow diagram...")
-            try:
-                self.generate_diagram(json_path)
-            except Exception as e:
-                print(f"⚠️  Diagram generation skipped: {e}")
 
             print(f"\n🎉 Complete! Generated files:")
             print(f"  📄 JSON: {json_path}")
             print(f"  📖 Documentation: {json_path.replace('.json', '.md')}")
-            print(f"  📊 Diagram: {json_path.replace('.json', '.mmd')} (if generated)")
         else:
             print(f"❌ Validation failed! Please fix the issues and try again.")
             print(f"💡 Check the error messages above for specific problems.")
 
         return json_path
 
-    def generate_diagram(self, json_path):
-        """Generate workflow diagram for ActivityTemplate"""
-
-        print(f"📊 Generating Diagram")
-        print("-" * 50)
-
-        if not os.path.exists(json_path):
-            raise FileNotFoundError(f"JSON file not found: {json_path}")
-
-        # Import diagram generator
-        try:
-            from ActivityTemplateDiagramGenerator import ActivityTemplateDiagramGenerator
-
-            # Create arguments object
-            class Args:
-                def __init__(self, json_path):
-                    self.template_json_path = json_path
-                    self.output_dir = None
-                    self.format = 'mermaid'
-                    self.auto_generate = False
-
-            args = Args(json_path)
-            generator = ActivityTemplateDiagramGenerator(args)
-
-            print(f"\n✅ Diagram generated successfully!")
-
-        except ImportError as e:
-            print(f"⚠️  Could not import diagram generator: {e}")
-        except Exception as e:
-            print(f"⚠️  Diagram generation failed: {e}")
-
     def validate_template(self, json_path):
         """Validate ActivityTemplate JSON"""
-
         print(f"✔️ Validating ActivityTemplate")
-        print("-" * 50)
+        print("--------------------------------------------------")
 
-        if not os.path.exists(json_path):
-            raise FileNotFoundError(f"JSON file not found: {json_path}")
+        validator_class = self._import_module(
+            'ActivityTemplateValidator',
+            'ActivityTemplateValidator'
+        )
 
-        return self.validator.validate_template(json_path)
+        validator = validator_class()
+        is_valid = validator.validate_template(json_path)
+
+        return is_valid
 
     def generate_documentation(self, json_path):
         """Generate documentation for ActivityTemplate"""
-
         print(f"📖 Generating Documentation")
-        print("-" * 50)
+        print("--------------------------------------------------")
 
-        doc_path = self.doc_generator.generate_documentation(json_path)
+        generator_class = self._import_module(
+            'ActivityTemplateDocumentationGenerator',
+            'ActivityTemplateDocumentationGenerator'
+        )
 
-        print(f"\n✅ Documentation generated successfully!")
+        generator = generator_class()
+        doc_path = generator.generate_documentation(json_path)
+
+        print(f"✅ Documentation generated successfully!")
         print(f"📁 Documentation Location: {doc_path}")
 
         return doc_path
 
-    def full_workflow(self, template_name, domain_l1, domain_l2, description,
-                      namespace="osdu:wks", source="OSDU Forum"):
-        """Execute complete workflow from proposal to documentation"""
+    def generate_activity_example(self, json_path, namespace="osdu:wks"):
+        """Generate Activity example from ActivityTemplate"""
+        print(f"🎯 Generating Activity Example")
+        print("--------------------------------------------------")
 
-        print(f"🚀 Full ActivityTemplate Workflow: {template_name}")
-        print("=" * 60)
+        generator_class = self._import_module(
+            'ActivityTemplateExampleGenerator',
+            'ActivityTemplateExampleGenerator'
+        )
 
-        try:
-            # Step 1: Create proposal
-            excel_path = self.create_proposal(template_name, domain_l1, domain_l2,
-                                              description, namespace, source)
+        generator = generator_class()
+        example_path = generator.generate_example(json_path, namespace)
 
-            print(f"\n⏸️  Workflow paused for manual input")
-            print(f"📝 Please fill in the parameter definitions in:")
-            print(f"   {excel_path}")
-            print(f"\n🔄 To continue workflow after editing:")
-            print(f"   python ActivityTemplateWorkflow.py parse -excel_path \"{excel_path}\"")
+        print(f"\n✅ Activity example generated successfully!")
+        print(f"📁 Example Location: {example_path}")
 
-            return {
-                'excel_path': excel_path,
-                'status': 'paused_for_input'
-            }
+        return example_path
 
-        except Exception as e:
-            print(f"❌ Workflow failed: {e}")
-            return {'status': 'failed', 'error': str(e)}
+    def debug_info(self):
+        """Print debug information"""
+        print(f"🔍 ActivityTemplate Workflow Debug Information")
+        print("--------------------------------------------------")
+        print(f"Schema Root: {self.schema_root}")
+        print(f"Scripts Directory: {self.scripts_dir}")
+        print(f"Current Directory: {os.getcwd()}")
+
+        print(f"\n📁 Folder Structure:")
+
+        # Check Proposals folder
+        proposals_dir = os.path.join(
+            self.schema_root, "Proposals", "activity-templates"
+        )
+        if os.path.exists(proposals_dir):
+            files = [f for f in os.listdir(proposals_dir)
+                     if f.endswith('.xlsx')]
+            print(f"  ✅ Proposals folder: {len(files)} Excel files")
+        else:
+            print(f"  ❌ Proposals folder not found")
+
+        # Check OsduStandardRecords folder
+        records_dir = os.path.join(
+            self.schema_root, "OsduStandardRecords", "ActivityTemplates"
+        )
+        if os.path.exists(records_dir):
+            domains = [d for d in os.listdir(records_dir)
+                       if os.path.isdir(os.path.join(records_dir, d))]
+            print(f"  ✅ OsduStandardRecords: {len(domains)} domain folders")
+        else:
+            print(f"  ❌ OsduStandardRecords folder not found")
+
+        # Check Examples folder
+        examples_dir = os.path.join(
+            self.schema_root, "Examples", "WorkedExamples",
+            "OsduStandardActivityExamples"
+        )
+        if os.path.exists(examples_dir):
+            domains = [d for d in os.listdir(examples_dir)
+                       if os.path.isdir(os.path.join(examples_dir, d))]
+            print(f"  ✅ Examples folder: {len(domains)} domain folders")
+        else:
+            print(f"  ❌ Examples folder not found")
+
+        # Check Scripts
+        print(f"\n📜 Required Scripts:")
+        required_scripts = [
+            "ActivityTemplateProposalGenerator.py",
+            "ActivityTemplateParser.py",
+            "ActivityTemplateValidator.py",
+            "ActivityTemplateDocumentationGenerator.py",
+            "ActivityTemplateExampleGenerator.py"
+        ]
+
+        for script in required_scripts:
+            script_path = os.path.join(self.scripts_dir, script)
+            if os.path.exists(script_path):
+                print(f"  ✅ {script}")
+            else:
+                print(f"  ❌ {script} (MISSING)")
 
 
 def main():
     """Main entry point for ActivityTemplate workflow"""
 
-    parser = argparse.ArgumentParser(description="ActivityTemplate Workflow Manager")
-    subparsers = parser.add_subparsers(dest='command', help='Available commands')
+    parser = argparse.ArgumentParser(
+        description="ActivityTemplate Workflow Manager",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="""
+Examples:
+  # Create a new proposal
+  python ActivityTemplateWorkflow.py create MyTemplate \\
+      -domain_l1 "Oil" -domain_l2 "Drilling" \\
+      -description "My description"
+
+  # Parse proposal to JSON (auto-validates and generates docs)
+  python ActivityTemplateWorkflow.py parse -name MyTemplate
+
+  # Generate Activity example
+  python ActivityTemplateWorkflow.py example \\
+      -json_path "OsduStandardRecords/ActivityTemplates/Oil.Drilling/MyTemplate.1.json"
+
+  # Manual validation
+  python ActivityTemplateWorkflow.py validate -json_path "path/to/template.json"
+
+  # Debug information
+  python ActivityTemplateWorkflow.py debug
+        """
+    )
+
+    subparsers = parser.add_subparsers(
+        dest='command',
+        help='Available commands'
+    )
 
     # Create proposal command
-    create_parser = subparsers.add_parser('create', help='Create ActivityTemplate proposal')
-    create_parser.add_argument('template_name', help='Template name (required)')
-    create_parser.add_argument('-domain_l1', default='YourDomain', help='Domain Level 1 (default: YourDomain)')
-    create_parser.add_argument('-domain_l2', default='YourSubDomain', help='Domain Level 2 (default: YourSubDomain)')
-    create_parser.add_argument('-description', default='[Fill in template description]',
-                               help='Template description (default: placeholder)')
-    create_parser.add_argument('-namespace', default='osdu:wks', help='Schema namespace (default: osdu:wks)')
-    create_parser.add_argument('-source', default='OSDU Forum', help='Template source (default: OSDU Forum)')
+    create_parser = subparsers.add_parser(
+        'create',
+        help='Create ActivityTemplate proposal'
+    )
+    create_parser.add_argument(
+        'template_name',
+        help='Template name (required)'
+    )
+    create_parser.add_argument(
+        '-domain_l1',
+        default='YourDomain',
+        help='Domain Level 1'
+    )
+    create_parser.add_argument(
+        '-domain_l2',
+        default='YourSubDomain',
+        help='Domain Level 2'
+    )
+    create_parser.add_argument(
+        '-description',
+        default='[Fill in template description]',
+        help='Template description'
+    )
+    create_parser.add_argument(
+        '-namespace',
+        default='osdu:wks',
+        help='Schema namespace'
+    )
+    create_parser.add_argument(
+        '-source',
+        default='OSDU Forum',
+        help='Template source'
+    )
 
     # Parse proposal command
-    parse_parser = subparsers.add_parser('parse', help='Parse ActivityTemplate proposal')
-    group = parse_parser.add_mutually_exclusive_group(required=True)
-    group.add_argument('-excel_path', help='Full path to Excel proposal file')
-    group.add_argument('-name', help='Template name (will auto-find Excel file)')
-    parse_parser.add_argument('-namespace', default='osdu:wks', help='Schema namespace')
+    parse_parser = subparsers.add_parser(
+        'parse',
+        help='Parse ActivityTemplate proposal'
+    )
+    parse_group = parse_parser.add_mutually_exclusive_group(required=True)
+    parse_group.add_argument(
+        '-excel_path',
+        help='Path to Excel proposal'
+    )
+    parse_group.add_argument(
+        '-name',
+        help='Template name (auto-finds Excel file)'
+    )
+    parse_parser.add_argument(
+        '-namespace',
+        default='osdu:wks',
+        help='Schema namespace'
+    )
 
     # Validate command
-    validate_parser = subparsers.add_parser('validate', help='Validate ActivityTemplate JSON')
-    validate_parser.add_argument('-json_path', required=True, help='Path to JSON file')
+    validate_parser = subparsers.add_parser(
+        'validate',
+        help='Validate ActivityTemplate JSON'
+    )
+    validate_parser.add_argument(
+        '-json_path',
+        required=True,
+        help='Path to ActivityTemplate JSON'
+    )
 
     # Documentation command
-    doc_parser = subparsers.add_parser('doc', help='Generate documentation')
-    doc_parser.add_argument('-json_path', required=True, help='Path to JSON file')
+    doc_parser = subparsers.add_parser(
+        'doc',
+        help='Generate documentation'
+    )
+    doc_parser.add_argument(
+        '-json_path',
+        required=True,
+        help='Path to ActivityTemplate JSON'
+    )
 
-    # Full workflow command
-    full_parser = subparsers.add_parser('full', help='Execute complete workflow')
-    full_parser.add_argument('template_name', help='Template name (required)')
-    full_parser.add_argument('-domain_l1', default='YourDomain', help='Domain Level 1 (default: YourDomain)')
-    full_parser.add_argument('-domain_l2', default='YourSubDomain', help='Domain Level 2 (default: YourSubDomain)')
-    full_parser.add_argument('-description', default='[Fill in template description]',
-                             help='Template description (default: placeholder)')
-    full_parser.add_argument('-namespace', default='osdu:wks', help='Schema namespace (default: osdu:wks)')
-    full_parser.add_argument('-source', default='OSDU Forum', help='Template source (default: OSDU Forum)')
+    # Example generation command
+    example_parser = subparsers.add_parser(
+        'example',
+        help='Generate Activity example from template'
+    )
+    example_parser.add_argument(
+        '-json_path',
+        required=True,
+        help='Path to ActivityTemplate JSON'
+    )
+    example_parser.add_argument(
+        '-namespace',
+        default='osdu:wks',
+        help='Schema namespace'
+    )
 
-    # Debug command to check setup
-    debug_parser = subparsers.add_parser('debug', help='Debug setup and paths')
+    # Debug command
+    subparsers.add_parser(
+        'debug',
+        help='Show debug information'
+    )
 
     args = parser.parse_args()
 
@@ -251,24 +377,14 @@ def main():
         parser.print_help()
         return
 
-    if args.command == 'debug':
-        print("🔍 Debug Information:")
-        print(f"  Script location: {os.path.abspath(__file__)}")
-        print(f"  Working directory: {os.getcwd()}")
-        print(f"  Scripts directory: {script_dir}")
-        print(f"  Scripts exist: {os.path.exists(script_dir)}")
-        if os.path.exists(script_dir):
-            print(f"  Files in scripts: {os.listdir(script_dir)}")
-        print(f"  Python path: {sys.path}")
-        return
-
-    # Initialize workflow manager
-    workflow = ActivityTemplateWorkflowManager()
+    workflow = ActivityTemplateWorkflow()
 
     try:
         if args.command == 'create':
-            workflow.create_proposal(args.template_name, args.domain_l1, args.domain_l2,
-                                     args.description, args.namespace, args.source)
+            workflow.create_proposal(
+                args.template_name, args.domain_l1, args.domain_l2,
+                args.description, args.namespace, args.source
+            )
 
         elif args.command == 'parse':
             # Handle both excel_path and name options
@@ -277,45 +393,38 @@ def main():
             else:
                 # Auto-find Excel file based on template name
                 schema_root = os.getcwd()
-                excel_path = os.path.join(schema_root, "Proposals", "activity-templates",
-                                          f"ActivityTemplate_Proposal_{args.name}.xlsx")
+                excel_path = os.path.join(
+                    schema_root, "Proposals", "activity-templates",
+                    f"ActivityTemplate_Proposal_{args.name}.xlsx"
+                )
                 if not os.path.exists(excel_path):
                     print(f"❌ Excel file not found: {excel_path}")
-                    print(f"💡 Create it first with: python ActivityTemplateWorkflow.py create {args.name}")
+                    print(f"💡 Create it first with: "
+                          f"python ActivityTemplateWorkflow.py create {args.name}")
                     return
 
-            json_path = workflow.parse_proposal(excel_path, args.namespace)
-
-            # Auto-validate the generated JSON
-            print(f"\n🔄 Auto-validating generated template...")
-            is_valid = workflow.validate_template(json_path)
-
-            if is_valid:
-                print(f"✅ Validation passed!")
-
-                # Auto-generate documentation only if validation passes
-                print(f"\n🔄 Auto-generating documentation...")
-                workflow.generate_documentation(json_path)
-
-                print(f"\n🎉 Complete! Generated files:")
-                print(f"  📄 JSON: {json_path}")
-                print(f"  📖 Documentation: {json_path.replace('.json', '.md')}")
-            else:
-                print(f"❌ Validation failed! Please fix the issues and try again.")
-                print(f"💡 Check the error messages above for specific problems.")
+            workflow.parse_proposal(excel_path, args.namespace)
 
         elif args.command == 'validate':
-            workflow.validate_template(args.json_path)
+            is_valid = workflow.validate_template(args.json_path)
+            if is_valid:
+                print(f"\n✅ Validation passed!")
+            else:
+                print(f"\n❌ Validation failed!")
 
         elif args.command == 'doc':
             workflow.generate_documentation(args.json_path)
 
-        elif args.command == 'full':
-            workflow.full_workflow(args.template_name, args.domain_l1, args.domain_l2,
-                                   args.description, args.namespace, args.source)
+        elif args.command == 'example':
+            workflow.generate_activity_example(args.json_path, args.namespace)
+
+        elif args.command == 'debug':
+            workflow.debug_info()
 
     except Exception as e:
-        print(f"❌ Error: {e}")
+        print(f"\n❌ Error: {str(e)}")
+        import traceback
+        traceback.print_exc()
         sys.exit(1)
 
 
