@@ -1,0 +1,64 @@
+{
+  "id": "{{NAMESPACE}}:work-product-component--Activity:TestWorkflowExample-aa70a153-3cc0-44d4-922b-d380f307a7df:",
+  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
+  "version": 1,
+  "acl": {
+    "viewers": [
+      "data.default.viewers@{{PARTITION}}.dataservices.energy"
+    ],
+    "owners": [
+      "data.default.owners@{{PARTITION}}.dataservices.energy"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{PARTITION}}-public-domain-data-{{RANDOM}}"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "data": {
+    "ActivityTemplateID": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1",
+    "Name": "TestWorkflow Activity Example",
+    "ActivityStart": "2026-01-07T19:20:50.527198Z",
+    "ActivityEnd": "2026-01-07T19:20:50.527198Z",
+    "Parameters": [
+      {
+        "Title": "Input Survey Data",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "ParameterValue": [
+          {
+            "index": 0,
+            "value": "ExampleInputSurveyDataValue1"
+          }
+        ]
+      },
+      {
+        "Title": "Safety Factor",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "ParameterValue": [
+          {
+            "index": 0,
+            "value": "ExampleSafetyFactorValue1"
+          }
+        ]
+      },
+      {
+        "Title": "Calculated Depth",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Output:",
+        "ParameterValue": [
+          {
+            "index": 0,
+            "value": "ExampleCalculatedDepthValue1"
+          }
+        ]
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}

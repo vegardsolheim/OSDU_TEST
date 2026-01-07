@@ -1,0 +1,53 @@
+{
+  "id": "{{NAMESPACE}}:work-product-component--Activity:SecondTestExample-e2cb8fb8-db29-43f7-bd31-3ce0b42f5968:",
+  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
+  "version": 1,
+  "acl": {
+    "viewers": [
+      "data.default.viewers@{{PARTITION}}.dataservices.energy"
+    ],
+    "owners": [
+      "data.default.owners@{{PARTITION}}.dataservices.energy"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{PARTITION}}-public-domain-data-{{RANDOM}}"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "data": {
+    "ActivityTemplateID": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.QualityControl--SecondTest.1",
+    "Name": "SecondTest Activity Example",
+    "ActivityStart": "2026-01-07T19:21:13.105297Z",
+    "ActivityEnd": "2026-01-07T19:21:13.105297Z",
+    "Parameters": [
+      {
+        "Title": "InputTest",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "ParameterValue": [
+          {
+            "index": 0,
+            "value": "ExampleInputTestValue1"
+          }
+        ]
+      },
+      {
+        "Title": "OutputTest",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "ParameterValue": [
+          {
+            "index": 0,
+            "value": "ExampleOutputTestValue1"
+          }
+        ]
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}

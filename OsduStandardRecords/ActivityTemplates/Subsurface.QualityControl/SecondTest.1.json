@@ -1,0 +1,49 @@
+{
+  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.QualityControl--SecondTest.1",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
+  "version": 1,
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "meta": [],
+  "data": {
+    "Name": "SecondTest",
+    "Description": "Second test for README validation",
+    "Source": "OSDU Forum",
+    "VersionCreationReason": "Initial creation",
+    "Parameters": [
+      {
+        "Title": "InputTest",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "QC test input"
+      },
+      {
+        "Title": "OutputTest",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "QC Test output"
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
+  "version": 1,
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "meta": [],
+  "data": {
+    "Name": "TestWorkflow",
+    "Description": "Test workflow for complete validation",
+    "Source": "OSDU Forum",
+    "VersionCreationReason": "Initial creation",
+    "Parameters": [
+      {
+        "Title": "Input Survey Data",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "Geological survey input data",
+        "DataObjectContentType": [
+          "work-product-component--GeologicalSurvey"
+        ]
+      },
+      {
+        "Title": "Safety Factor",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "Safety factor multiplier",
+        "UnitQuantityID": "energistics:eml21:UnitQuantity:1"
+      },
+      {
+        "Title": "Calculated Depth",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "Description": "Final calculated depth",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:depth-guid",
+          "Name": "depth"
+        }
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
