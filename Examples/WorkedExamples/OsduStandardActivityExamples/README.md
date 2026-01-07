@@ -16,7 +16,12 @@ Accompanying **WorkedExample** records for these Activity Templates can be found
     1. Geology/Petrophysics  
        - [VolumeOfShaleCalculation-GR.1.json](../../../OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.1.json)  
          Link to Activity Template **WorkedExample** → [VolumeOfShaleCalculation-GR_Example.1.json](Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR_Example.1.json)  
-
+    2. QualityControl  
+       - [SecondTest.1.json](../../../OsduStandardRecords/ActivityTemplates/Subsurface.QualityControl/SecondTest.1.json)  
+         Link to Activity Template **WorkedExample** → [SecondTest_Example.1.json](Subsurface.QualityControl/SecondTest_Example.1.json)  
+    3. Testing  
+       - [TestWorkflow.1.json](../../../OsduStandardRecords/ActivityTemplates/Subsurface.Testing/TestWorkflow.1.json)  
+         Link to Activity Template **WorkedExample** → [TestWorkflow_Example.1.json](Subsurface.Testing/TestWorkflow_Example.1.json)  
 [Back to TOC](#TOC)
 
 ---
