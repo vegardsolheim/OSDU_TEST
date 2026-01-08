@@ -1,21 +1,21 @@
 {
-  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1",
+  "id": "osdu:wks:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1",
   "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
   "version": 1,
   "acl": {
     "owners": [
-      "{{DATA_OWNERS_GROUP}}"
+      "data.default.owners@{PARTITION}.{DOMAIN}"
     ],
     "viewers": [
-      "{{DATA_VIEWERS_GROUP}}"
+      "data.default.viewers@{PARTITION}.{DOMAIN}"
     ]
   },
   "legal": {
     "legaltags": [
-      "{{LEGAL_TAG}}"
+      "{LEGAL_TAG}"
     ],
     "otherRelevantDataCountries": [
-      "{{ISO_3166_ALPHA_2_CODE}}"
+      "{ISO_3166_ALPHA_2_CODE}"
     ]
   },
   "meta": [],
@@ -26,12 +26,43 @@
     "VersionCreationReason": "Initial creation",
     "Parameters": [
       {
+        "Title": "Curve ID",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MinOccurs": 1,
+        "MaxOccurs": -1,
+        "Description": "User selects the relevant Curve ID from the OSDU WellLog"
+      },
+      {
+        "Title": "Lower Percentile Distribution",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MinOccurs": 1,
+        "MaxOccurs": -1,
+        "Description": "Lower bound of input measurement distribution (e.g., 5%)",
+        "UnitQuantityID": "energistics:eml21:UnitQuantity:1"
+      },
+      {
+        "Title": "Fluid Statistics",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MinOccurs": 1,
+        "MaxOccurs": -1,
+        "Description": "Statistics for calculated fluid volumes, aligned with Fluid Phase input",
+        "DataObjectContentType": [
+          "work-product-component--FluidStatistics"
+        ]
+      },
+      {
         "Title": "Input Survey Data",
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
-        "MaxOccurs": 1,
         "MinOccurs": 1,
+        "MaxOccurs": 1,
         "Description": "Geological survey input data",
         "DataObjectContentType": [
           "work-product-component--GeologicalSurvey"
@@ -42,8 +73,8 @@
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
-        "MaxOccurs": 1,
         "MinOccurs": 1,
+        "MaxOccurs": 1,
         "Description": "Safety factor multiplier",
         "UnitQuantityID": "energistics:eml21:UnitQuantity:1"
       },
@@ -52,15 +83,14 @@
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
         "IsInput": false,
         "IsOutput": true,
-        "MaxOccurs": 1,
         "MinOccurs": 1,
+        "MaxOccurs": 1,
         "Description": "Final calculated depth",
         "PropertyType": {
           "PropertyTypeID": "namespace:reference-data--PropertyType:depth-guid",
           "Name": "depth"
         }
       }
-    ],
-    "ExtensionProperties": {}
+    ]
   }
 }

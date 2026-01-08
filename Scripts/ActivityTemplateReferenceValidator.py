@@ -1,0 +1,225 @@
+import os
+import json
+from Scripts.ActivityTemplateValidationResult import ValidationResult
+
+
+class ActivityTemplateReferenceValidator:
+    """Validates UnitQuantity and PropertyType references against OSDU manifests"""
+
+    def __init__(self, schema_root=None):
+        self.schema_root = schema_root or self.find_schema_root()
+        self.unit_quantities = {}
+        self.property_types = {}
+        self.load_manifests()
+
+    @staticmethod
+    def find_schema_root():
+        """Find schema root directory"""
+        current = os.getcwd()
+        while current != os.path.dirname(current):
+            if os.path.exists(os.path.join(current, "Scripts")):
+                return current
+            current = os.path.dirname(current)
+        return os.getcwd()
+
+    def load_manifests(self):
+        """Load UnitQuantity and PropertyType manifests"""
+        print("📚 Loading OSDU reference manifests...")
+
+        # Path to OPEN manifests (user-contributed reference data)
+        manifest_base = os.path.join(
+            self.schema_root,
+            "ReferenceValues",
+            "Manifests",
+            "reference-data",
+            "OPEN"
+        )
+
+        # Load UnitQuantity manifest (NOT UnitOfMeasure!)
+        uq_path = os.path.join(manifest_base, "UnitQuantity.1.json")
+        if os.path.exists(uq_path):
+            self.load_unit_quantities(uq_path)
+        else:
+            print(f"⚠️  UnitQuantity manifest not found: {uq_path}")
+
+        # Load PropertyType manifest
+        prop_path = os.path.join(manifest_base, "PropertyType.1.json")
+        if os.path.exists(prop_path):
+            self.load_property_types(prop_path)
+        else:
+            print(f"⚠️  PropertyType manifest not found: {prop_path}")
+
+    def load_unit_quantities(self, manifest_path):
+        """Load UnitQuantity references from manifest"""
+        try:
+            with open(manifest_path, 'r', encoding='utf-8') as f:
+                manifest = json.load(f)
+
+            # Manifest structure: {"ReferenceData": [{"data": {"Name": "..."}}]}
+            ref_data = manifest.get('ReferenceData', [])
+
+            for record in ref_data:
+                data = record.get('data', {})
+                name = data.get('Name', '')
+                record_id = record.get('id', '')
+
+                if name:
+                    # Store by name (e.g., "dimensionless")
+                    self.unit_quantities[name.lower()] = {
+                        'id': record_id,
+                        'name': name
+                    }
+
+            print(f"  ✅ Loaded {len(self.unit_quantities)} Unit Quantities")
+
+        except Exception as e:
+            print(f"  ❌ Error loading UnitQuantity manifest: {e}")
+
+    def load_property_types(self, manifest_path):
+        """Load PropertyType references from manifest"""
+        try:
+            with open(manifest_path, 'r', encoding='utf-8') as f:
+                manifest = json.load(f)
+
+            ref_data = manifest.get('ReferenceData', [])
+
+            for record in ref_data:
+                data = record.get('data', {})
+                name = data.get('Name', '')
+                record_id = record.get('id', '')
+
+                if name:
+                    # Store by name (e.g., "gamma ray")
+                    self.property_types[name.lower()] = {
+                        'id': record_id,
+                        'name': name
+                    }
+
+            print(f"  ✅ Loaded {len(self.property_types)} Property Types")
+
+        except Exception as e:
+            print(f"  ❌ Error loading PropertyType manifest: {e}")
+
+    def validate_unit_quantity_id(self, unit_id: str, parameter_title: str = None):
+        """
+        Validates UnitQuantityID format and reference
+
+        Args:
+            unit_id: e.g., "namespace:reference-data--UnitQuantity:dimensionless:"
+            parameter_title: Name of parameter (for reporting)
+
+        Returns:
+            ValidationResult
+        """
+        result = ValidationResult()
+        result.parameter = parameter_title
+        result.field = "UnitQuantityID"
+
+        if not unit_id:
+            return result  # Empty is valid (optional field)
+
+        # Validate format: namespace:reference-data--UnitQuantity:name:
+        if ':reference-data--UnitQuantity:' not in unit_id:
+            result.add_warning(
+                f"Invalid UnitQuantityID format: '{unit_id}'",
+                "Expected format: namespace:reference-data--UnitQuantity:name:"
+            )
+            return result
+
+        # Extract the unit name from the ID
+        parts = unit_id.split(':')
+        if len(parts) >= 3:
+            unit_name = parts[-2] if parts[-1] == '' else parts[-1]
+            unit_name = unit_name.replace('%20', ' ').lower()
+
+            # Check if unit exists
+            if unit_name not in self.unit_quantities:
+                similar = self.find_similar_units(unit_name)
+                if similar:
+                    result.add_warning(
+                        f"Unit '{unit_name}' not found in OSDU UnitQuantity manifest",
+                        f"Did you mean: {', '.join(similar[:3])}"
+                    )
+                else:
+                    result.add_warning(
+                        f"Unit '{unit_name}' not found in OSDU UnitQuantity manifest",
+                        "Verify spelling or check if this is a custom unit"
+                    )
+
+        return result
+
+    def validate_property_type(self, prop_type_id: str, prop_type_name: str, parameter_title: str = None):
+        """
+        Validates PropertyType ID and Name consistency
+
+        Args:
+            prop_type_id: e.g., "namespace:reference-data--PropertyType:guid:"
+            prop_type_name: e.g., "gamma ray"
+            parameter_title: Name of parameter (for reporting)
+
+        Returns:
+            ValidationResult
+        """
+        result = ValidationResult()
+        result.parameter = parameter_title
+        result.field = "PropertyType"
+
+        if not prop_type_id and not prop_type_name:
+            return result  # Both empty is valid
+
+        # Check if both are provided
+        if prop_type_id and not prop_type_name:
+            result.add_warning(
+                "PropertyType ID provided without Name",
+                "PropertyType requires both ID and Name"
+            )
+            return result
+
+        if prop_type_name and not prop_type_id:
+            result.add_warning(
+                "PropertyType Name provided without ID",
+                "PropertyType requires both ID and Name"
+            )
+            return result
+
+        # Validate format
+        if ':reference-data--PropertyType:' not in prop_type_id:
+            result.add_warning(
+                f"Invalid PropertyType ID format: '{prop_type_id}'",
+                "Expected format: namespace:reference-data--PropertyType:guid:"
+            )
+            return result
+
+        # Check if property name exists
+        if prop_type_name:
+            name_lower = prop_type_name.lower()
+            if name_lower not in self.property_types:
+                similar = self.find_similar_properties(name_lower)
+                if similar:
+                    result.add_warning(
+                        f"PropertyType '{prop_type_name}' not found in OSDU manifest",
+                        f"Did you mean: {', '.join(similar[:3])}"
+                    )
+                else:
+                    result.add_warning(
+                        f"PropertyType '{prop_type_name}' not found in OSDU manifest",
+                        "Verify spelling or check if this is a custom property type"
+                    )
+
+        return result
+
+    def find_similar_units(self, unit_name: str, max_results=5):
+        """Find similar unit names"""
+        similar = []
+        for name in self.unit_quantities.keys():
+            if unit_name in name or name in unit_name:
+                similar.append(self.unit_quantities[name]['name'])
+        return similar[:max_results]
+
+    def find_similar_properties(self, prop_name: str, max_results=5):
+        """Find similar property type names"""
+        similar = []
+        for name in self.property_types.keys():
+            if prop_name in name or name in prop_name:
+                similar.append(self.property_types[name]['name'])
+        return similar[:max_results]

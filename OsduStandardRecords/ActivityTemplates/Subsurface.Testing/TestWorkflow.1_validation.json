@@ -1,0 +1,56 @@
+{
+  "timestamp": "2026-01-08T17:26:42.899617",
+  "template": "TestWorkflow.1.json",
+  "total_warnings": 4,
+  "warnings": [
+    {
+      "is_valid": false,
+      "parameter": "Lower Percentile Distribution",
+      "field": "UnitQuantityID",
+      "warnings": [
+        "Invalid UnitQuantityID format: 'energistics:eml21:UnitQuantity:1'"
+      ],
+      "suggestions": [
+        "Expected format: namespace:reference-data--UnitQuantity:name:"
+      ]
+    },
+    {
+      "is_valid": false,
+      "parameter": "Fluid Statistics",
+      "field": "DataObjectContentType",
+      "warnings": [
+        "Type 'work-product-component--FluidStatistics' not found in OSDU schemas"
+      ],
+      "suggestions": [
+        "Did you mean: master-data--FluidsProgram, master-data--FluidsReport, reference-data--FluidAdditiveConcentrationType"
+      ]
+    },
+    {
+      "is_valid": false,
+      "parameter": "Input Survey Data",
+      "field": "DataObjectContentType",
+      "warnings": [
+        "Type 'work-product-component--GeologicalSurvey' not found in OSDU schemas"
+      ],
+      "suggestions": [
+        "Did you mean: master-data--GeometricTargetSet, master-data--GeoPoliticalEntity, reference-data--GeoLabelType"
+      ]
+    },
+    {
+      "is_valid": false,
+      "parameter": "Safety Factor",
+      "field": "UnitQuantityID",
+      "warnings": [
+        "Invalid UnitQuantityID format: 'energistics:eml21:UnitQuantity:1'"
+      ],
+      "suggestions": [
+        "Expected format: namespace:reference-data--UnitQuantity:name:"
+      ]
+    }
+  ],
+  "summary": {
+    "content_type_issues": 2,
+    "unit_quantity_issues": 2,
+    "property_type_issues": 0
+  }
+}

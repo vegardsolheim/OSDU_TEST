@@ -3,473 +3,402 @@ import json
 import openpyxl
 from datetime import datetime
 
+# Phase 1 validation imports
+from Scripts.ActivityTemplateKindValidator import ActivityTemplateKindValidator
+from Scripts.ActivityTemplateReferenceValidator import ActivityTemplateReferenceValidator
+
 
 class ActivityTemplateParser:
-    """Enhanced parser for ActivityTemplate proposals with full complexity support"""
+    """Parse ActivityTemplate Excel proposals to OSDU-compliant JSON"""
 
     def __init__(self):
-        # Enhanced parameter kind mapping (simple dropdown -> full OSDU reference)
         self.parameter_kind_mapping = {
-            'DataObject': '{NAMESPACE}:reference-data--ParameterKind:DataObject:',
-            'String': '{NAMESPACE}:reference-data--ParameterKind:String:',
-            'Double': '{NAMESPACE}:reference-data--ParameterKind:Double:',
-            'Integer': '{NAMESPACE}:reference-data--ParameterKind:Integer:',
-            'Boolean': '{NAMESPACE}:reference-data--ParameterKind:Boolean:',
-            'TimeIndex': '{NAMESPACE}:reference-data--ParameterKind:TimeIndex:'
+            'DataObject': '{{NAMESPACE}}:reference-data--ParameterKind:DataObject:',
+            'String': '{{NAMESPACE}}:reference-data--ParameterKind:String:',
+            'Double': '{{NAMESPACE}}:reference-data--ParameterKind:Double:',
+            'Integer': '{{NAMESPACE}}:reference-data--ParameterKind:Integer:',
+            'Boolean': '{{NAMESPACE}}:reference-data--ParameterKind:Boolean:',
+            'TimeIndex': '{{NAMESPACE}}:reference-data--ParameterKind:TimeIndex:'
         }
-
-        # Enhanced column mapping for 24-column structure
-        self.column_mapping = {
-            'Title': 0,
-            'Allowed Parameter Kind': 1,
-            'Description': 2,
-            'Is Input': 3,
-            'Is Output': 4,
-            'Min Occurs': 5,
-            'Max Occurs': 6,
-            'Key Constraints': 7,
-            'Constraint': 8,
-            'Data Object Content Type': 9,
-            'Unit Quantity ID': 10,
-            'Property Type ID': 11,
-            'Property Type Name': 12,
-            'Default Title': 13,
-            'Default Selection': 14,
-            'Default Value Type': 15,
-            'Default String Parameter': 16,
-            'Default Data Quantity Parameter': 17,
-            'Default Integer Parameter': 18,
-            'Default Boolean Parameter': 19,
-            'Default Data Object Parameter': 20,
-            'Default Time Index Parameter': 21,
-            'Default Parameter Kind': 22,
-            'Default UoM ID': 23
-        }
-
-    def parse_proposal(self, excel_path, namespace="osdu:wks"):
-        """Parse enhanced Excel proposal to OSDU-compliant JSON"""
-
-        schema_root = self.find_schema_root()
-
-        # Extract template name from filename
-        filename = os.path.basename(excel_path)
-        # Remove "ActivityTemplate_Proposal_" prefix and ".xlsx" suffix
-        template_name = filename.replace('ActivityTemplate_Proposal_', '').replace('.xlsx', '')
-
-        print(f"📄 Parsing enhanced ActivityTemplate: {template_name}")
-
-        # Read Excel file
-        try:
-            workbook = openpyxl.load_workbook(excel_path)
-        except Exception as e:
-            raise Exception(f"Failed to open Excel file: {e}")
-
-        # Parse ActivityTemplate sheet
-        if 'ActivityTemplate' not in workbook.sheetnames:
-            raise Exception("ActivityTemplate sheet not found in workbook")
-
-        template_sheet = workbook['ActivityTemplate']
-        template_info = self.parse_template_info(template_sheet)
-
-        # CRITICAL: Use the filename-based template name if Excel name is missing/unknown
-        if not template_info.get('name') or template_info.get('name') == 'Unknown':
-            template_info['name'] = template_name
-            print(f"  ℹ️  Using filename as template name: {template_name}")
-
-        # Parse enhanced Parameters sheet
-        if 'Parameters' not in workbook.sheetnames:
-            raise Exception("Parameters sheet not found in workbook")
-
-        params_sheet = workbook['Parameters']
-        parameters = self.parse_enhanced_parameters(params_sheet, namespace)
-
-        print(f"✅ Parsed {len(parameters)} parameters with enhanced features")
-
-        # Build enhanced ActivityTemplate JSON
-        activity_template = self.build_enhanced_activity_template(template_info, parameters, namespace, template_name)
-
-        # Determine output location using OSDU patterns
-        domain_path = f"{template_info['domain_l1']}.{template_info['domain_l2']}"
-        output_dir = os.path.join(schema_root, "OsduStandardRecords", "ActivityTemplates", domain_path)
-        os.makedirs(output_dir, exist_ok=True)
-
-        # Write JSON file - use filename-based name for consistency
-        json_filename = f"{template_name}.1.json"
-        json_path = os.path.join(output_dir, json_filename)
-
-        with open(json_path, 'w', encoding='utf-8') as f:
-            json.dump(activity_template, f, indent=2, ensure_ascii=False)
-
-        print(f"✅ Generated enhanced JSON: {os.path.relpath(json_path, schema_root)}")
-        return json_path
+        self.errors = []
+        self.warnings = []
+        self.schema_root = self.find_schema_root()
 
     def find_schema_root(self):
         """Find schema root directory"""
         current = os.getcwd()
         while current != os.path.dirname(current):
-            if os.path.exists(os.path.join(current, "Scripts")):
+            if os.path.exists(os.path.join(current, "Scripts", "Constants.py")):
                 return current
             current = os.path.dirname(current)
         return os.getcwd()
 
-    def parse_template_info(self, sheet):
-        """Parse template information from ActivityTemplate sheet"""
-        info = {}
-
-        # Read key-value pairs from the template sheet
-        for row in range(1, 15):  # Extended range for enhanced info
-            try:
-                key_cell = sheet.cell(row, 1).value
-                value_cell = sheet.cell(row, 2).value
-
-                if key_cell and value_cell:
-                    key = key_cell.lower().replace(' ', '_')
-                    info[key] = str(value_cell).strip() if value_cell else ''
-            except:
-                continue
-
-        return info
-
-    def parse_enhanced_parameters(self, sheet, namespace):
-        """Parse parameters from enhanced 24-column Parameters sheet"""
-        parameters = []
-
-        # Get headers from first row
-        headers = []
-        for col in range(24):  # 24 enhanced columns
-            header = sheet.cell(1, col + 1).value
-            headers.append(header if header else f"Column_{col}")
-
-        # Process each parameter row (skip header and help rows)
-        for row in range(6, sheet.max_row + 1):  # Start from row 6 (after examples)
-            row_data = {}
-
-            # Read all column values
-            for col in range(24):
-                cell_value = sheet.cell(row, col + 1).value
-                row_data[headers[col]] = cell_value if cell_value is not None else ''
-
-            # Skip empty rows
-            if not row_data.get('Title', '').strip():
-                continue
-
-            try:
-                parameter = self.build_enhanced_parameter(row_data, namespace)
-                parameters.append(parameter)
-                print(f"  ✅ Parsed parameter: {parameter.get('Name', 'Unknown')}")
-            except Exception as e:
-                print(f"  ❌ Error parsing parameter in row {row}: {e}")
-                continue
-
-        return parameters
-
-    def build_enhanced_parameter(self, row_data, namespace):
-        """Build enhanced parameter object with full complexity support"""
-
-        # Basic parameter fields
-        title = self.get_required_field(row_data, 'Title')
-        parameter = {
-            "Name": title.replace(' ', ''),  # Remove spaces for parameter name
-            "Title": title,
-            "Description": row_data.get('Description', ''),
-            "AllowedParameterKind": self.convert_parameter_kind(
-                row_data.get('Allowed Parameter Kind'), namespace
-            ),
-            "IsInput": self.parse_boolean_field(row_data.get('Is Input')),
-            "IsOutput": self.parse_boolean_field(row_data.get('Is Output')),
-            "MinOccurs": self.parse_int_field(row_data.get('Min Occurs', '1')),
-            "MaxOccurs": self.parse_max_occurs(row_data.get('Max Occurs', '1'))
-        }
-
-        # Add optional constraint fields
-        if key_constraints := row_data.get('Key Constraints', '').strip():
-            parameter['KeyConstraints'] = [k.strip() for k in key_constraints.split(',') if k.strip()]
-
-        if constraint := row_data.get('Constraint', '').strip():
-            parameter['Constraint'] = constraint
-
-        # Add enhanced data object content types (pipe-separated)
-        if content_types := row_data.get('Data Object Content Type', '').strip():
-            if '|' in content_types:
-                parameter['DataObjectContentType'] = [t.strip() for t in content_types.split('|') if t.strip()]
+    def parse_excel_workbook(self, excel_path, namespace="osdu:wks"):
+        """Parse Excel workbook to ActivityTemplate JSON"""
+        try:
+            # Determine schema root and paths
+            if os.path.isabs(excel_path):
+                workbook_path = excel_path
             else:
-                parameter['DataObjectContentType'] = [content_types]
+                workbook_path = os.path.join(self.schema_root, excel_path)
 
-        # Add enhanced unit/property references with either/or validation
-        self.add_enhanced_unit_property_references(parameter, row_data, namespace)
+            # Extract template name from filename
+            filename = os.path.basename(workbook_path)
+            if filename.startswith('ActivityTemplate_Proposal_'):
+                template_name = filename.replace('ActivityTemplate_Proposal_', '').replace('.xlsx', '')
+            else:
+                template_name = filename.replace('.xlsx', '')
 
-        # Add enhanced complex default value
-        if default_value := self.build_enhanced_default_value(row_data, namespace):
-            parameter['DefaultValue'] = default_value
+            print(f"📄 Parsing enhanced ActivityTemplate: {template_name}")
+            print(f"  ℹ️  Using filename as template name: {template_name}")
 
-        # Validate enhanced parameter consistency
-        self.validate_enhanced_parameter_consistency(parameter, row_data)
+            # Read Excel workbook
+            workbook_data = self.read_excel_workbook(workbook_path)
+            template_data = workbook_data['ActivityTemplate']
+            parameters = workbook_data['Parameters']
 
-        return parameter
+            # Extract domain information
+            domain_l1 = template_data.get('domain_l1', 'Unknown')
+            domain_l2 = template_data.get('domain_l2', 'Domain')
 
-    def get_required_field(self, row_data, field_name):
-        """Get required field with validation"""
-        value = row_data.get(field_name, '').strip()
-        if not value:
-            raise ValueError(f"{field_name} is required")
-        return value
+            # Build ActivityTemplate JSON
+            activity_template = self.build_activity_template(
+                template_name, template_data, parameters, namespace, domain_l1, domain_l2
+            )
 
-    def convert_parameter_kind(self, simple_kind, namespace):
-        """Convert simple dropdown value to full OSDU reference"""
-        if not simple_kind:
-            raise ValueError("Allowed Parameter Kind is required")
+            # Determine output path
+            domain_folder = f"{domain_l1}.{domain_l2}"
+            json_dir = os.path.join(self.schema_root, "OsduStandardRecords", "ActivityTemplates", domain_folder)
+            os.makedirs(json_dir, exist_ok=True)
 
-        simple_kind = str(simple_kind).strip()
-        if simple_kind not in self.parameter_kind_mapping:
-            # If not in mapping, assume it's already a full reference
-            return simple_kind
+            json_filename = f"{template_name}.1.json"
+            json_path = os.path.join(json_dir, json_filename)
 
-        return self.parameter_kind_mapping[simple_kind].replace('{NAMESPACE}', namespace)
+            # Save JSON
+            with open(json_path, 'w', encoding='utf-8') as f:
+                json.dump(activity_template, f, indent=2)
 
-    def parse_boolean_field(self, value):
-        """Parse boolean field (Y/N)"""
-        if not value:
-            return False
-        return str(value).strip().upper() == 'Y'
+            print(f"✅ Generated enhanced JSON: {os.path.relpath(json_path, self.schema_root)}")
 
-    def parse_int_field(self, value):
-        """Parse integer field with default"""
-        if not value:
-            return 1
-        try:
-            return int(float(str(value)))  # Handle Excel decimal formatting
-        except:
-            return 1
+            # Phase 1: OSDU reference validation
+            warnings = self.validate_osdu_references(activity_template)
+            self.display_validation_warnings(warnings)
+            self.save_validation_report(warnings, json_path)
 
-    def parse_max_occurs(self, value):
-        """Parse max occurs value with infinity support"""
-        if not value:
-            return 1
+            print(f"✅ Parsing completed successfully!")
 
-        value_str = str(value).strip()
+            return {
+                'json_path': json_path,
+                'template_data': activity_template,
+                'domain_folder': domain_folder
+            }
 
-        # Handle infinity cases
-        if value_str in ['-1', '-1 (Infinity)', 'unlimited', 'infinity']:
-            return -1
-
-        # Handle numeric values
-        try:
-            return int(float(value_str))
-        except:
-            return 1
-
-    def add_enhanced_unit_property_references(self, parameter, row_data, namespace):
-        """Add enhanced unit/property references with either/or validation"""
-
-        unit_quantity_id = row_data.get('Unit Quantity ID', '').strip()
-        property_type_id = row_data.get('Property Type ID', '').strip()
-        property_type_name = row_data.get('Property Type Name', '').strip()
-
-        # Either/or validation: cannot specify both Unit Quantity and Property Type
-        if unit_quantity_id and (property_type_id or property_type_name):
-            raise ValueError("Cannot specify both Unit Quantity ID and Property Type ID/Name")
-
-        if unit_quantity_id:
-            # Add unit quantity reference
-            parameter['UnitQuantityID'] = unit_quantity_id
-
-        elif property_type_id or property_type_name:
-            # Add property type reference
-            property_type = {}
-            if property_type_id:
-                property_type['PropertyTypeID'] = property_type_id
-            if property_type_name:
-                property_type['Name'] = property_type_name
-            parameter['PropertyType'] = property_type
-
-    def build_enhanced_default_value(self, row_data, namespace):
-        """Build enhanced complex default value from multiple Excel columns"""
-
-        default_value_type = row_data.get('Default Value Type', '').strip()
-
-        # If no default value type specified, no default value
-        if not default_value_type or default_value_type == 'None':
+        except Exception as e:
+            print(f"❌ Error parsing Excel workbook: {str(e)}")
+            import traceback
+            traceback.print_exc()
             return None
 
-        # Build complex default value based on type
-        default_value = {
-            "Title": row_data.get('Default Title', ''),
-            "Selection": row_data.get('Default Selection', '')
-        }
+    def parse_proposal(self, excel_path, namespace="osdu:wks"):
+        """Wrapper method for compatibility with workflow"""
+        result = self.parse_excel_workbook(excel_path, namespace)
+        return result['json_path'] if result else None
 
-        # Add type-specific default parameters
-        if default_value_type == 'StringParameter':
-            string_param = row_data.get('Default String Parameter', '').strip()
-            if string_param:
-                default_value['StringParameter'] = string_param
+    def read_excel_workbook(self, workbook_path):
+        """Read Excel workbook and return structured data"""
+        workbook = openpyxl.load_workbook(workbook_path, data_only=True)
 
-        elif default_value_type == 'DataQuantityParameter':
-            data_quantity = row_data.get('Default Data Quantity Parameter', '').strip()
-            if data_quantity:
-                default_value['DataQuantityParameter'] = data_quantity
+        result = {}
 
-        elif default_value_type == 'IntegerQuantityParameter':
-            integer_param = row_data.get('Default Integer Parameter', '').strip()
-            if integer_param:
-                try:
-                    default_value['IntegerQuantityParameter'] = int(float(integer_param))
-                except:
-                    default_value['IntegerQuantityParameter'] = integer_param
+        # Read ActivityTemplate sheet
+        if 'ActivityTemplate' in workbook.sheetnames:
+            result['ActivityTemplate'] = self.read_activity_template_sheet(workbook['ActivityTemplate'])
+        else:
+            raise ValueError("ActivityTemplate sheet not found")
 
-        elif default_value_type == 'BooleanParameter':
-            boolean_param = row_data.get('Default Boolean Parameter', '').strip()
-            if boolean_param:
-                default_value['BooleanParameter'] = boolean_param.lower() in ['true', 'y', 'yes', '1']
+        # Read Parameters sheet
+        if 'Parameters' in workbook.sheetnames:
+            result['Parameters'] = self.read_parameters_sheet(workbook['Parameters'])
+        else:
+            raise ValueError("Parameters sheet not found")
 
-        elif default_value_type == 'DataObjectParameter':
-            data_object = row_data.get('Default Data Object Parameter', '').strip()
-            if data_object:
-                default_value['DataObjectParameter'] = data_object
+        workbook.close()
+        return result
 
-        elif default_value_type == 'TimeIndexParameter':
-            time_index = row_data.get('Default Time Index Parameter', '').strip()
-            if time_index:
-                default_value['TimeIndexParameter'] = time_index
+    def read_activity_template_sheet(self, sheet):
+        """Read ActivityTemplate metadata sheet"""
+        data = {}
 
-        # Add parameter kind and UoM if specified
-        default_param_kind = row_data.get('Default Parameter Kind', '').strip()
-        if default_param_kind:
-            if default_param_kind in self.parameter_kind_mapping:
-                default_value['ParameterKind'] = self.parameter_kind_mapping[default_param_kind].replace('{NAMESPACE}',
-                                                                                                         namespace)
+        for row in sheet.iter_rows(min_row=1, max_row=20, min_col=1, max_col=2):
+            if row[0].value and row[1].value:
+                key = str(row[0].value).strip()
+                value = str(row[1].value).strip()
+
+                field_mapping = {
+                    'Template Name': 'name',
+                    'Domain L1': 'domain_l1',
+                    'Domain L2': 'domain_l2',
+                    'Full Domain': 'full_domain',  # ← ADDED (optional)
+                    'Description': 'description',
+                    'Source': 'source',
+                    'Version Creation Reason': 'version_creation_reason',
+                    'Schema Namespace': 'namespace',
+                    'Namespace': 'namespace'  # ← Added alternate
+                }
+
+                if key in field_mapping:
+                    data[field_mapping[key]] = value
+
+        return data
+
+    def read_parameters_sheet(self, sheet):
+        """Read Parameters sheet"""
+        parameters = []
+        headers = []
+
+        # Get headers from first row
+        for cell in sheet[1]:
+            if cell.value:
+                headers.append(str(cell.value).strip())
             else:
-                default_value['ParameterKind'] = default_param_kind
+                headers.append(None)
 
-        default_uom = row_data.get('Default UoM ID', '').strip()
-        if default_uom:
-            default_value['UoM'] = default_uom
+        # Read parameter rows
+        for row in sheet.iter_rows(min_row=2, values_only=True):
+            if row[0]:  # If Title is present
+                param_data = {}
+                for i, value in enumerate(row):
+                    if i < len(headers) and headers[i]:
+                        param_data[headers[i]] = value if value is not None else ''
+                parameters.append(param_data)
+                print(f"  ✅ Parsed parameter: {param_data.get('Title', 'Unknown')}")
 
-        # Only return default value if it has meaningful content
-        meaningful_keys = [k for k in default_value.keys() if k not in ['Title', 'Selection'] and default_value[k]]
-        if meaningful_keys:
-            return default_value
+        print(f"✅ Parsed {len(parameters)} parameters with enhanced features")
+        return parameters
 
-        return None
-
-    def validate_enhanced_parameter_consistency(self, parameter, row_data):
-        """Validate enhanced parameter consistency"""
-
-        # Validate input/output specification
-        if not parameter.get('IsInput') and not parameter.get('IsOutput'):
-            print(f"  ⚠️  Warning: Parameter '{parameter['Name']}' is neither input nor output")
-
-        # Validate occurrence constraints
-        min_occurs = parameter.get('MinOccurs', 0)
-        max_occurs = parameter.get('MaxOccurs', 1)
-
-        if max_occurs != -1 and max_occurs < min_occurs:
-            raise ValueError(f"MaxOccurs ({max_occurs}) must be >= MinOccurs ({min_occurs}) or -1")
-
-        # Validate default parameter kind requirement
-        default_value = parameter.get('DefaultValue')
-        if default_value:
-            meaningful_params = [k for k in default_value.keys()
-                                 if k not in ['Title', 'Selection'] and default_value[k]]
-            if meaningful_params and 'ParameterKind' not in default_value:
-                print(f"  ⚠️  Warning: Parameter '{parameter['Name']}' has default value but no Default Parameter Kind")
-
-    def build_enhanced_activity_template(self, template_info, parameters, namespace, template_name):
-        """Build OSDU-compliant ActivityTemplate JSON matching VolumeOfShaleCalculation format"""
-
-        # Use the display name from Excel (or filename if not set)
-        display_name = template_info.get('name', template_name)
-        domain_l1 = template_info.get('domain_l1', 'Unknown')
-        domain_l2 = template_info.get('domain_l2', 'Unknown')
-        description = template_info.get('description', '')
-        source = template_info.get('source', 'OSDU Forum')
-        version_reason = template_info.get('version_creation_reason', 'Initial creation')
-
-        # Build record ID following OSDU pattern
-        # Pattern: {{NAMESPACE}}:master-data--ActivityTemplate:Domain.L1Domain.L2--TemplateName.1
-        # CRITICAL: Use template_name (from filename) for ID consistency
-        record_id = f"{{{{NAMESPACE}}}}:master-data--ActivityTemplate:{domain_l1}.{domain_l2}--{template_name}.1"
-
-        # Build the ActivityTemplate record
+    def build_activity_template(self, template_name, template_data, parameters, namespace, domain_l1, domain_l2):
+        """Build complete ActivityTemplate JSON structure"""
         activity_template = {
-            "id": record_id,
+            "id": f"{namespace}:master-data--ActivityTemplate:{domain_l1}.{domain_l2}--{template_name}.1",
             "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
             "version": 1,
             "acl": {
-                "owners": [
-                    "{{DATA_OWNERS_GROUP}}"
-                ],
-                "viewers": [
-                    "{{DATA_VIEWERS_GROUP}}"
-                ]
+                "owners": ["data.default.owners@{PARTITION}.{DOMAIN}"],
+                "viewers": ["data.default.viewers@{PARTITION}.{DOMAIN}"]
             },
             "legal": {
-                "legaltags": [
-                    "{{LEGAL_TAG}}"
-                ],
-                "otherRelevantDataCountries": [
-                    "{{ISO_3166_ALPHA_2_CODE}}"
-                ]
+                "legaltags": ["{LEGAL_TAG}"],
+                "otherRelevantDataCountries": ["{ISO_3166_ALPHA_2_CODE}"]
             },
             "meta": [],
             "data": {
-                "Name": display_name,  # Use display name in data
-                "Description": description,
-                "Source": source,
-                "VersionCreationReason": version_reason,
-                "Parameters": self._clean_parameters_for_output(parameters),
-                "ExtensionProperties": {}
+                "Name": template_data.get('name', template_name),
+                "Description": template_data.get('description', 'No description provided'),
+                "Source": template_data.get('source', 'OSDU Forum'),
+                "VersionCreationReason": template_data.get('version_creation_reason', 'Initial version'),
+                "Parameters": self.process_parameters(parameters, namespace)
             }
         }
 
         return activity_template
 
-    def _clean_parameters_for_output(self, parameters):
-        """Clean parameters to match OSDU format - remove Name field, keep Title only"""
+    def process_parameters(self, parameters, namespace):
+        """Process and validate parameters"""
+        processed = []
 
-        cleaned_params = []
+        for row_data in parameters:
+            try:
+                param = self.parse_parameter_row(row_data, namespace)
+                processed.append(param)
+            except Exception as e:
+                print(f"  ⚠️  Error parsing parameter '{row_data.get('Title', 'Unknown')}': {str(e)}")
+                self.errors.append(str(e))
+
+        return processed
+
+    def parse_parameter_row(self, row_data, namespace):
+        """Parse a single parameter row"""
+        param = {
+            'Title': self.get_required_field(row_data, 'Title'),
+            'AllowedParameterKind': self.convert_parameter_kind(
+                row_data.get('Allowed Parameter Kind', ''), namespace
+            ),
+            'IsInput': self.parse_boolean(row_data.get('Is Input', '')),
+            'IsOutput': self.parse_boolean(row_data.get('Is Output', '')),
+            'MinOccurs': int(row_data.get('Min Occurs', 1)),
+            'MaxOccurs': self.parse_max_occurs(row_data.get('Max Occurs', 1))
+        }
+
+        # Add optional fields
+        if desc := row_data.get('Description'):
+            param['Description'] = str(desc)
+
+        if content_types := row_data.get('Data Object Content Type'):
+            param['DataObjectContentType'] = [ct.strip() for ct in str(content_types).split('|') if ct.strip()]
+
+        if unit_id := row_data.get('Unit Quantity ID'):
+            param['UnitQuantityID'] = str(unit_id).replace('{{NAMESPACE}}', namespace)
+
+        if prop_id := row_data.get('Property Type ID'):
+            if prop_name := row_data.get('Property Type Name'):
+                param['PropertyType'] = {
+                    'PropertyTypeID': str(prop_id).replace('{{NAMESPACE}}', namespace),
+                    'Name': str(prop_name)
+                }
+
+        return param
+
+    def get_required_field(self, row_data, field_name):
+        """Get required field or raise error"""
+        value = row_data.get(field_name)
+        if not value:
+            raise ValueError(f"Required field '{field_name}' is missing")
+        return str(value).strip()
+
+    def convert_parameter_kind(self, kind_value, namespace):
+        """Convert simple parameter kind to full reference"""
+        if not kind_value:
+            raise ValueError("Parameter Kind is required")
+
+        kind_str = str(kind_value).strip()
+
+        if kind_str in self.parameter_kind_mapping:
+            return self.parameter_kind_mapping[kind_str].replace('{{NAMESPACE}}', namespace)
+        else:
+            # Already a full reference
+            return kind_str.replace('{{NAMESPACE}}', namespace)
+
+    def parse_boolean(self, value):
+        """Parse boolean value from Excel"""
+        if isinstance(value, bool):
+            return value
+
+        str_value = str(value).strip().upper()
+        return str_value in ['Y', 'YES', 'TRUE', '1']
+
+    def parse_max_occurs(self, value):
+        """Parse MaxOccurs with support for -1 (infinity)"""
+        if value == '-1' or value == -1:
+            return -1
+        try:
+            return int(value)
+        except:
+            return 1
+
+    # ========================================
+    # Phase 1: OSDU Reference Validation
+    # ========================================
+
+    def validate_osdu_references(self, template_data):
+        """Validate OSDU references (Phase 1)"""
+        print("\n🔍 Validating OSDU references...")
+
+        kind_validator = ActivityTemplateKindValidator(self.schema_root)
+        ref_validator = ActivityTemplateReferenceValidator(self.schema_root)
+
+        warnings = []
+        parameters = template_data.get('data', {}).get('Parameters', [])
 
         for param in parameters:
-            # Create cleaned parameter - IMPORTANT: No "Name" field, only "Title"
-            cleaned = {
-                "Title": param.get('Title', ''),
-                "AllowedParameterKind": param.get('AllowedParameterKind', ''),
-                "IsInput": param.get('IsInput', False),
-                "IsOutput": param.get('IsOutput', False),
-                "MaxOccurs": param.get('MaxOccurs', 1),
-                "MinOccurs": param.get('MinOccurs', 1)
-            }
+            param_title = param.get('Title', 'Unknown')
 
-            # Add optional fields only if present
-            if 'Description' in param and param['Description']:
-                cleaned['Description'] = param['Description']
-
+            # Validate DataObjectContentType
             if 'DataObjectContentType' in param:
-                cleaned['DataObjectContentType'] = param['DataObjectContentType']
+                for ct in param['DataObjectContentType']:
+                    result = kind_validator.validate_content_type(ct, param_title)
+                    if not result.is_valid:
+                        warnings.append(result.to_dict())
 
+            # Validate UnitQuantityID
             if 'UnitQuantityID' in param:
-                cleaned['UnitQuantityID'] = param['UnitQuantityID']
+                result = ref_validator.validate_unit_quantity_id(
+                    param['UnitQuantityID'], param_title
+                )
+                if not result.is_valid:
+                    warnings.append(result.to_dict())
 
+            # Validate PropertyType
             if 'PropertyType' in param:
-                cleaned['PropertyType'] = param['PropertyType']
+                prop = param['PropertyType']
+                if isinstance(prop, dict):
+                    result = ref_validator.validate_property_type(
+                        prop.get('PropertyTypeID'),
+                        prop.get('Name'),
+                        param_title
+                    )
+                    if not result.is_valid:
+                        warnings.append(result.to_dict())
 
-            if 'DefaultValue' in param:
-                cleaned['DefaultValue'] = param['DefaultValue']
+        return warnings
 
-            if 'KeyConstraints' in param:
-                cleaned['KeyConstraints'] = param['KeyConstraints']
+    def display_validation_warnings(self, warnings):
+        """Display formatted validation warnings"""
+        if not warnings:
+            print("✅ All OSDU references validated successfully!\n")
+            return
 
-            if 'Constraint' in param:
-                cleaned['Constraint'] = param['Constraint']
+        print(f"\n⚠️  Found {len(warnings)} validation warning(s):")
+        print("=" * 80)
 
-            cleaned_params.append(cleaned)
+        for w in warnings:
+            print(f"\n📌 Parameter: {w['parameter']}")
+            print(f"   Field: {w['field']}")
+            for warning in w['warnings']:
+                print(f"   ⚠️  {warning}")
+            for suggestion in w['suggestions']:
+                if suggestion:
+                    print(f"   💡 {suggestion}")
 
-        return cleaned_params
+        print("\n" + "=" * 80)
+        print("ℹ️  These are warnings only - files were still generated\n")
+
+    def save_validation_report(self, warnings, json_path):
+        """Save validation report alongside JSON"""
+        if not warnings:
+            return
+
+        report_path = json_path.replace('.json', '_validation.json')
+        report = {
+            'timestamp': datetime.now().isoformat(),
+            'template': os.path.basename(json_path),
+            'total_warnings': len(warnings),
+            'warnings': warnings,
+            'summary': {
+                'content_type_issues': sum(1 for w in warnings if w['field'] == 'DataObjectContentType'),
+                'unit_quantity_issues': sum(1 for w in warnings if w['field'] == 'UnitQuantityID'),
+                'property_type_issues': sum(1 for w in warnings if w['field'] == 'PropertyType')
+            }
+        }
+
+        with open(report_path, 'w', encoding='utf-8') as f:
+            json.dump(report, f, indent=2)
+
+        print(f"📄 Validation report: {os.path.relpath(report_path, self.schema_root)}")
+
+
+def main():
+    """Command-line interface"""
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Parse ActivityTemplate proposal")
+    parser.add_argument('-excel_path', required=True, help='Path to Excel proposal file')
+    parser.add_argument('-namespace', default='osdu:wks', help='Schema namespace')
+
+    args = parser.parse_args()
+
+    if not os.path.exists(args.excel_path):
+        print(f"❌ Excel file not found: {args.excel_path}")
+        return
+
+    parser_instance = ActivityTemplateParser()
+    result = parser_instance.parse_excel_workbook(args.excel_path, args.namespace)
+
+    if result:
+        print(f"\n🎉 ActivityTemplate generated successfully!")
+        print(f"📁 JSON Location: {result['json_path']}")
+    else:
+        print(f"\n❌ Failed to generate ActivityTemplate")
 
 
 if __name__ == "__main__":
-    import sys
-
-    parser = ActivityTemplateParser()
-    if len(sys.argv) > 1:
-        result = parser.parse_proposal(sys.argv[1])
-        print(f"Enhanced parsing complete: {result}")
+    main()
