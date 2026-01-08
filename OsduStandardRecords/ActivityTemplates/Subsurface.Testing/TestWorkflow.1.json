@@ -4,18 +4,18 @@
   "version": 1,
   "acl": {
     "owners": [
-      "data.default.owners@{PARTITION}.{DOMAIN}"
+      "{{DATA_OWNERS_GROUP}}"
     ],
     "viewers": [
-      "data.default.viewers@{PARTITION}.{DOMAIN}"
+      "{{DATA_VIEWERS_GROUP}}"
     ]
   },
   "legal": {
     "legaltags": [
-      "{LEGAL_TAG}"
+      "{{LEGAL_TAG}}"
     ],
     "otherRelevantDataCountries": [
-      "{ISO_3166_ALPHA_2_CODE}"
+      "{{ISO_3166_ALPHA_2_CODE}}"
     ]
   },
   "meta": [],
@@ -26,71 +26,41 @@
     "VersionCreationReason": "Initial creation",
     "Parameters": [
       {
-        "Title": "Curve ID",
-        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:String:",
-        "IsInput": true,
-        "IsOutput": false,
-        "MinOccurs": 1,
-        "MaxOccurs": -1,
-        "Description": "User selects the relevant Curve ID from the OSDU WellLog"
-      },
-      {
-        "Title": "Lower Percentile Distribution",
-        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
-        "IsInput": true,
-        "IsOutput": false,
-        "MinOccurs": 1,
-        "MaxOccurs": -1,
-        "Description": "Lower bound of input measurement distribution (e.g., 5%)",
-        "UnitQuantityID": "energistics:eml21:UnitQuantity:1"
-      },
-      {
-        "Title": "Fluid Statistics",
-        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:DataObject:",
-        "IsInput": false,
-        "IsOutput": true,
-        "MinOccurs": 1,
-        "MaxOccurs": -1,
-        "Description": "Statistics for calculated fluid volumes, aligned with Fluid Phase input",
-        "DataObjectContentType": [
-          "work-product-component--FluidStatistics"
-        ]
-      },
-      {
-        "Title": "Input Survey Data",
+        "Title": "Seismic Horizon",
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
         "MinOccurs": 1,
         "MaxOccurs": 1,
-        "Description": "Geological survey input data",
+        "Description": "Interpretetd Seismic Horizon Input",
         "DataObjectContentType": [
-          "osdu:wks:work-product-component--SeismicHorizon:"
+          "work-product-component--SeismicHorizon"
         ]
       },
       {
-        "Title": "Safety Factor",
+        "Title": "Uncertainity Value",
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
         "MinOccurs": 1,
         "MaxOccurs": 1,
-        "Description": "Safety factor multiplier",
+        "Description": "Uncertainity Value",
         "UnitQuantityID": "osdu:wks:reference-data--UnitQuantity:dimensionless:"
       },
       {
-        "Title": "Calculated Depth",
+        "Title": "Top Reservoir Depth",
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
         "IsInput": false,
         "IsOutput": true,
         "MinOccurs": 1,
         "MaxOccurs": 1,
-        "Description": "Final calculated depth",
+        "Description": "Calculated Top Reservoir Depth",
         "PropertyType": {
-          "PropertyTypeID": "ff507df4-edc2-48df-ba2c-0bc0496d7dd8",
+          "PropertyTypeID": "{{NAMESAPCE}}:reference-data--PropertyType:ff507df4-edc2-48df-ba2c-0bc0496d7dd8:",
           "Name": "depth value type"
         }
       }
-    ]
+    ],
+    "ExtensionProperties": {}
   }
 }

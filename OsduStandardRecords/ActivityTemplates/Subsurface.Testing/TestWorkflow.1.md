@@ -7,7 +7,7 @@
 # TestWorkflow <br> [Status: Accepted]
 Test workflow for complete validation
 
-* Record ID: `{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1`
+* Record ID: `osdu:wks:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1`
 * Record Version: `1`
 * Status: `PUBLISHED`
 * Governance Authorities: OSDU
@@ -42,8 +42,8 @@ Notes:
 
 | Parameter Name                  | Parameter Kind | Description                                                                                                        | Default Value | Data Object Content Type              | Unit Quantity | PWLS Property Name | Minimum Occurrence [Required] | Maximum Occurrence |
     |---------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------|---------------|---------------------------------------|---------------|--------------------|-------------------------------|--------------------|
-    | `Input Survey Data              ` | DataObject     | Geological survey input data                                                                                       |               | `work-product-component--GeologicalSurvey` |               |                    | 1                             | 1                  |
-| `Safety Factor                  ` | Double         | Safety factor multiplier                                                                                           |               |                                       | Dimensionless |                    | 1                             | 1                  |
+    | `Seismic Horizon                ` | DataObject     | Interpretetd Seismic Horizon Input                                                                                 |               | `work-product-component--SeismicHorizon` |               |                    | 1                             | 1                  |
+| `Uncertainity Value             ` | Double         | Uncertainity Value                                                                                                 |               |                                       |               |                    | 1                             | 1                  |
 
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
@@ -54,7 +54,7 @@ Notes:
 
 | Parameter Name                  | Parameter Kind | Description                                                                                                        | Default Value | Data Object Content Type              | Unit Quantity | PWLS Property Name | Minimum Occurrence [Required] | Maximum Occurrence |
     |---------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------|---------------|---------------------------------------|---------------|--------------------|-------------------------------|--------------------|
-    | `Calculated Depth               ` | Double         | Final calculated depth                                                                                             |               |                                       |               | depth              | 1                             | 1                  |
+    | `Top Reservoir Depth            ` | Double         | Calculated Top Reservoir Depth                                                                                     |               |                                       |               | depth value type   | 1                             | 1                  |
 
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
