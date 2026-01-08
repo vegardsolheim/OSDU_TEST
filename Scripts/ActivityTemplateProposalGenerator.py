@@ -239,64 +239,66 @@ class ActivityTemplateProposalGenerator:
         for col, help_text in enumerate(help_texts):
             sheet.write(1, col, help_text, self.formats['help'])
 
-        # Add example parameter rows showing REQUIRED fields and default value examples
-        examples = [
-            # Example 1: String with default value (like "Curve ID" from VolumeOfShaleCalculation-GR)
-            [
-                'Curve ID', 'String', 'User selects the relevant Curve ID from the OSDU WellLog', 'Y', 'N',
-                '1', '-1', '', '', '',
-                '', '', '', 'Default Curve ID', 'Most commonly used curve',
-                'StringParameter', 'GR', '', '', '', '', '', 'String', ''
-            ],
-            # Example 2: Double with default value showing number format
-            [
-                'Lower Percentile Distribution', 'Double', 'Lower bound of input measurement distribution (e.g., 5%)',
-                'Y', 'N',
-                '1', '-1', '', '', '',
-                'energistics:eml21:UnitQuantity:1', '', '', 'Default Percentile', 'Standard lower percentile',
-                'DataQuantityParameter', '', '5.0', '', '', '', '', 'Double', 'energistics:eml21:UnitQuantity:1'
-            ],
-            # Example 3: DataObject output with KeyConstraints (no default)
-            [
-                'Fluid Statistics', 'DataObject',
-                'Statistics for calculated fluid volumes, aligned with Fluid Phase input', 'N', 'Y',
-                '1', '-1', 'Fluid Phase', '', 'work-product-component--FluidStatistics',
-                '', '', '', '', '',
-                'None', '', '', '', '', '', '', '', ''
-            ]
-        ]
 
-        for row_idx, example in enumerate(examples, start=2):
-            for col_idx, value in enumerate(example):
-                sheet.write(row_idx, col_idx, value, self.formats['example'])
+# # EXAMPLES DISABLED - Users add their own parameters
+#        # Add example parameter rows showing REQUIRED fields and default value examples
+#        examples = [
+#            # Example 1: String with default value (like "Curve ID" from VolumeOfShaleCalculation-GR)
+#            [
+#                'Curve ID', 'String', 'User selects the relevant Curve ID from the OSDU WellLog', 'Y', 'N',
+#                '1', '-1', '', '', '',
+#                '', '', '', 'Default Curve ID', 'Most commonly used curve',
+#                'StringParameter', 'GR', '', '', '', '', '', 'String', ''
+#            ],
+#            # Example 2: Double with default value showing number format
+#           [
+#               'Lower Percentile Distribution', 'Double', 'Lower bound of input measurement distribution (e.g., 5%)',
+#               'Y', 'N',
+#               '1', '-1', '', '', '',
+#               'energistics:eml21:UnitQuantity:1', '', '', 'Default Percentile', 'Standard lower percentile',
+#               'DataQuantityParameter', '', '5.0', '', '', '', '', 'Double', 'energistics:eml21:UnitQuantity:1'
+#           ],
+#           # Example 3: DataObject output with KeyConstraints (no default)
+#           [
+#               'Fluid Statistics', 'DataObject',
+#               'Statistics for calculated fluid volumes, aligned with Fluid Phase input', 'N', 'Y',
+#               '1', '-1', 'Fluid Phase', '', 'work-product-component--FluidStatistics',
+#               '', '', '', '', '',
+#               'None', '', '', '', '', '', '', '', ''
+#           ]
+#       ]
+#
+#        for row_idx, example in enumerate(examples, start=2):
+#            for col_idx, value in enumerate(example):
+#                sheet.write(row_idx, col_idx, value, self.formats['example'])
 
         # Add validation to dropdown columns
         # Parameter Kind validation (column B, index 1)
-        sheet.data_validation(f'B6:B1000', {
+        sheet.data_validation(f'B2:B1000', {
             'validate': 'list',
             'source': '=ParameterKinds'
         })
 
         # Is Input validation (column D, index 3)
-        sheet.data_validation(f'D6:D1000', {
+        sheet.data_validation(f'D2:D1000', {
             'validate': 'list',
             'source': '=YesNo'
         })
 
         # Is Output validation (column E, index 4)
-        sheet.data_validation(f'E6:E1000', {
+        sheet.data_validation(f'E2:E1000', {
             'validate': 'list',
             'source': '=YesNo'
         })
 
         # Max Occurs validation (column G, index 6)
-        sheet.data_validation(f'G6:G1000', {
+        sheet.data_validation(f'G2:G1000', {
             'validate': 'list',
             'source': '=MaxOccursOptions'
         })
 
         # Default Value Type validation (column P, index 15)
-        sheet.data_validation(f'P6:P1000', {
+        sheet.data_validation(f'P2:P1000', {
             'validate': 'list',
             'source': '=DefaultValueTypes'
         })

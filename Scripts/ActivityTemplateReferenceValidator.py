@@ -55,22 +55,31 @@ class ActivityTemplateReferenceValidator:
             with open(manifest_path, 'r', encoding='utf-8') as f:
                 manifest = json.load(f)
 
-            # Manifest structure: {"ReferenceData": [{"data": {"Name": "..."}}]}
             ref_data = manifest.get('ReferenceData', [])
 
             for record in ref_data:
                 data = record.get('data', {})
                 name = data.get('Name', '')
+                unit_id = data.get('ID', '')  # ← GET THE ID TOO
                 record_id = record.get('id', '')
 
                 if name:
                     # Store by name (e.g., "dimensionless")
                     self.unit_quantities[name.lower()] = {
                         'id': record_id,
-                        'name': name
+                        'name': name,
+                        'unit_id': unit_id  # ← STORE THE ID
                     }
 
-            print(f"  ✅ Loaded {len(self.unit_quantities)} Unit Quantities")
+                    # ALSO store by ID (e.g., "1")
+                    if unit_id:
+                        self.unit_quantities[unit_id] = {
+                            'id': record_id,
+                            'name': name,
+                            'unit_id': unit_id
+                        }
+
+            print(f"  ✅ Loaded {len(ref_data)} Unit Quantities")
 
         except Exception as e:
             print(f"  ❌ Error loading UnitQuantity manifest: {e}")
@@ -101,16 +110,7 @@ class ActivityTemplateReferenceValidator:
             print(f"  ❌ Error loading PropertyType manifest: {e}")
 
     def validate_unit_quantity_id(self, unit_id: str, parameter_title: str = None):
-        """
-        Validates UnitQuantityID format and reference
-
-        Args:
-            unit_id: e.g., "namespace:reference-data--UnitQuantity:dimensionless:"
-            parameter_title: Name of parameter (for reporting)
-
-        Returns:
-            ValidationResult
-        """
+        """Validates UnitQuantityID format and reference"""
         result = ValidationResult()
         result.parameter = parameter_title
         result.field = "UnitQuantityID"
@@ -118,17 +118,18 @@ class ActivityTemplateReferenceValidator:
         if not unit_id:
             return result  # Empty is valid (optional field)
 
-        # Validate format: namespace:reference-data--UnitQuantity:name:
+        # Accept both {{NAMESPACE}} placeholder and actual namespace
         if ':reference-data--UnitQuantity:' not in unit_id:
             result.add_warning(
                 f"Invalid UnitQuantityID format: '{unit_id}'",
-                "Expected format: namespace:reference-data--UnitQuantity:name:"
+                "Expected format: {{NAMESPACE}}:reference-data--UnitQuantity:name: or namespace:reference-data--UnitQuantity:name:"
             )
             return result
 
         # Extract the unit name from the ID
         parts = unit_id.split(':')
         if len(parts) >= 3:
+            # Handle both {{NAMESPACE}} and actual namespace
             unit_name = parts[-2] if parts[-1] == '' else parts[-1]
             unit_name = unit_name.replace('%20', ' ').lower()
 
@@ -149,17 +150,7 @@ class ActivityTemplateReferenceValidator:
         return result
 
     def validate_property_type(self, prop_type_id: str, prop_type_name: str, parameter_title: str = None):
-        """
-        Validates PropertyType ID and Name consistency
-
-        Args:
-            prop_type_id: e.g., "namespace:reference-data--PropertyType:guid:"
-            prop_type_name: e.g., "gamma ray"
-            parameter_title: Name of parameter (for reporting)
-
-        Returns:
-            ValidationResult
-        """
+        """Validates PropertyType ID and Name consistency"""
         result = ValidationResult()
         result.parameter = parameter_title
         result.field = "PropertyType"
@@ -182,11 +173,11 @@ class ActivityTemplateReferenceValidator:
             )
             return result
 
-        # Validate format
+        # Validate format - accept both {{NAMESPACE}} and actual namespace
         if ':reference-data--PropertyType:' not in prop_type_id:
             result.add_warning(
                 f"Invalid PropertyType ID format: '{prop_type_id}'",
-                "Expected format: namespace:reference-data--PropertyType:guid:"
+                "Expected format: {{NAMESPACE}}:reference-data--PropertyType:guid: or namespace:reference-data--PropertyType:guid:"
             )
             return result
 

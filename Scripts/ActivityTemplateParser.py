@@ -164,17 +164,26 @@ class ActivityTemplateParser:
             else:
                 headers.append(None)
 
-        # Read parameter rows
+        # Read parameter rows (start from row 2, skip instruction rows)
         for row in sheet.iter_rows(min_row=2, values_only=True):
-            if row[0]:  # If Title is present
-                param_data = {}
-                for i, value in enumerate(row):
-                    if i < len(headers) and headers[i]:
-                        param_data[headers[i]] = value if value is not None else ''
-                parameters.append(param_data)
-                print(f"  ✅ Parsed parameter: {param_data.get('Title', 'Unknown')}")
+            if not row[0]:  # Skip empty rows
+                continue
 
-        print(f"✅ Parsed {len(parameters)} parameters with enhanced features")
+            title = str(row[0]).strip()
+
+            # Skip instruction/template rows
+            if title.startswith('REQUIRED:') or title.startswith('EXAMPLE:') or title.startswith('NOTE:'):
+                print(f"  ℹ️  Skipping instruction row: {title}")
+                continue
+
+            param_data = {}
+            for i, value in enumerate(row):
+                if i < len(headers) and headers[i]:
+                    param_data[headers[i]] = value if value is not None else ''
+            parameters.append(param_data)
+            print(f"  ✅ Parsed parameter: {param_data.get('Title', 'Unknown')}")
+
+        print(f"✅ Parsed {len(parameters)} parameters")
         return parameters
 
     def build_activity_template(self, template_name, template_data, parameters, namespace, domain_l1, domain_l2):
@@ -184,12 +193,12 @@ class ActivityTemplateParser:
             "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
             "version": 1,
             "acl": {
-                "owners": ["data.default.owners@{PARTITION}.{DOMAIN}"],
-                "viewers": ["data.default.viewers@{PARTITION}.{DOMAIN}"]
+                "owners": ["{{DATA_OWNERS_GROUP}}"],
+                "viewers": ["{{DATA_VIEWERS_GROUP}}"]
             },
             "legal": {
-                "legaltags": ["{LEGAL_TAG}"],
-                "otherRelevantDataCountries": ["{ISO_3166_ALPHA_2_CODE}"]
+                "legaltags": ["{{LEGAL_TAG}}"],
+                "otherRelevantDataCountries": ["{{ISO_3166_ALPHA_2_CODE}}"]
             },
             "meta": [],
             "data": {
@@ -197,7 +206,8 @@ class ActivityTemplateParser:
                 "Description": template_data.get('description', 'No description provided'),
                 "Source": template_data.get('source', 'OSDU Forum'),
                 "VersionCreationReason": template_data.get('version_creation_reason', 'Initial version'),
-                "Parameters": self.process_parameters(parameters, namespace)
+                "Parameters": self.process_parameters(parameters, namespace),
+                "ExtensionProperties": {}
             }
         }
 
