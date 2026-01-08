@@ -65,7 +65,7 @@
         "MaxOccurs": 1,
         "Description": "Geological survey input data",
         "DataObjectContentType": [
-          "work-product-component--GeologicalSurvey"
+          "osdu:wks:work-product-component--SeismicHorizon:"
         ]
       },
       {
@@ -76,7 +76,7 @@
         "MinOccurs": 1,
         "MaxOccurs": 1,
         "Description": "Safety factor multiplier",
-        "UnitQuantityID": "energistics:eml21:UnitQuantity:1"
+        "UnitQuantityID": "osdu:wks:reference-data--UnitQuantity:dimensionless:"
       },
       {
         "Title": "Calculated Depth",
@@ -87,8 +87,8 @@
         "MaxOccurs": 1,
         "Description": "Final calculated depth",
         "PropertyType": {
-          "PropertyTypeID": "namespace:reference-data--PropertyType:depth-guid",
-          "Name": "depth"
+          "PropertyTypeID": "ff507df4-edc2-48df-ba2c-0bc0496d7dd8",
+          "Name": "depth value type"
         }
       }
     ]

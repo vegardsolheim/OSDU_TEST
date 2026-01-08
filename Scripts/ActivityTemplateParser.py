@@ -83,7 +83,8 @@ class ActivityTemplateParser:
             # Phase 1: OSDU reference validation
             warnings = self.validate_osdu_references(activity_template)
             self.display_validation_warnings(warnings)
-            self.save_validation_report(warnings, json_path)
+            if warnings:  # ← ONLY save if there are warnings
+                self.save_validation_report(warnings, json_path)
 
             print(f"✅ Parsing completed successfully!")
 
