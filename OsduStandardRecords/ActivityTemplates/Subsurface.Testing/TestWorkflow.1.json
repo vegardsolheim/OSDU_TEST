@@ -45,7 +45,7 @@
         "MinOccurs": 1,
         "MaxOccurs": 1,
         "Description": "Uncertainity Value",
-        "UnitQuantityID": "osdu:wks:reference-data--UnitQuantity:dimensionless:"
+        "UnitQuantityID": "osdu:wks:reference-data--UnitQuantity:1:"
       },
       {
         "Title": "Top Reservoir Depth",
