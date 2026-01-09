@@ -110,7 +110,7 @@ class ActivityTemplateReferenceValidator:
             print(f"  ❌ Error loading PropertyType manifest: {e}")
 
     def validate_unit_quantity_id(self, unit_id: str, parameter_title: str = None):
-        """Validates UnitQuantityID format and reference"""
+        """Validates UnitQuantityID format and reference (ID format only)"""
         result = ValidationResult()
         result.parameter = parameter_title
         result.field = "UnitQuantityID"
@@ -118,37 +118,38 @@ class ActivityTemplateReferenceValidator:
         if not unit_id:
             return result  # Empty is valid (optional field)
 
-        # Accept both {{NAMESPACE}} placeholder and actual namespace
+        # Validate format
         if ':reference-data--UnitQuantity:' not in unit_id:
             result.add_warning(
                 f"Invalid UnitQuantityID format: '{unit_id}'",
-                "Expected format: {{NAMESPACE}}:reference-data--UnitQuantity:name: or namespace:reference-data--UnitQuantity:name:"
+                "Expected format: {{NAMESPACE}}:reference-data--UnitQuantity:ID: (e.g., {{NAMESPACE}}:reference-data--UnitQuantity:1:)"
             )
             return result
 
-        # Extract the unit name from the ID
+        # Extract the unit ID (numeric code)
         parts = unit_id.split(':')
         if len(parts) >= 3:
-            # Handle both {{NAMESPACE}} and actual namespace
-            unit_name = parts[-2] if parts[-1] == '' else parts[-1]
-            unit_name = unit_name.replace('%20', ' ').lower()
+            extracted_id = parts[-2] if parts[-1] == '' else parts[-1]
 
-            # Check if unit exists
-            if unit_name not in self.unit_quantities:
-                similar = self.find_similar_units(unit_name)
-                if similar:
-                    result.add_warning(
-                        f"Unit '{unit_name}' not found in OSDU UnitQuantity manifest",
-                        f"Did you mean: {', '.join(similar[:3])}"
-                    )
-                else:
-                    result.add_warning(
-                        f"Unit '{unit_name}' not found in OSDU UnitQuantity manifest",
-                        "Verify spelling or check if this is a custom unit"
-                    )
+            # Check if it's a valid numeric ID
+            if not extracted_id.isdigit():
+                result.add_warning(
+                    f"UnitQuantityID should use numeric ID, not name: '{extracted_id}'",
+                    f"Use ID format from manifest (e.g., '1' for dimensionless, not 'dimensionless')"
+                )
+                return result
+
+            # Validate ID exists in manifest
+            if extracted_id not in self.unit_quantities:
+                result.add_warning(
+                    f"Unit ID '{extracted_id}' not found in OSDU UnitQuantity manifest",
+                    "Verify the ID matches the manifest or check if this is a custom unit"
+                )
+                # Try to suggest based on similar IDs or provide context
+                if int(extracted_id) <= 200:  # Common IDs are usually low numbers
+                    result.suggestions.append("Common IDs: 1=dimensionless, 2=length, 3=mass, 4=time")
 
         return result
-
     def validate_property_type(self, prop_type_id: str, prop_type_name: str, parameter_title: str = None):
         """Validates PropertyType ID and Name consistency"""
         result = ValidationResult()
