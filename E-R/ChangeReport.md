@@ -2632,3 +2632,18 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
           - [CoordinateTransformation.1.2.0.json](../ReferenceValues/Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.2.0.json)
        6. **Updated merged manifest:**
           - [CRS_CT.json](../ReferenceValues/Resources/IOGP/Manifests/reference-data/CRS_CT.json) - Combined manifest with proper ingestion ordering (base CRSs → transformations → bound CRSs)
+       
+2. **Subsurface**
+   1. **Geology / Petrophysics**
+      1. Updated Sample Analysis Reference value lists:
+         1. [reference-data--SampleAnalysisFamily](../E-R/reference-data/SampleAnalysisFamily.1.0.0.md): Added Fluid Sensitivity 
+         2. [reference-data--SampleAnalysisSubFamily](../E-R/reference-data/SampleAnalysisSubFamily.1.0.0.md): Added 4 entries:
+            - Roller Oven Test - drilling fluid/shale compatibility testing 
+            - Capillary Suction Time - drilling fluid shale stabilization effectiveness
+            - Proppant Embedment - fracture conductivity loss prediction
+            - Pressure Dependent Permeability - stress-dependent permeability characterization
+         3. [reference-data--SampleAnalysisType](../E-R/reference-data/SampleAnalysisType.1.0.0.md): Added 4 hierarchical mappings:
+            - FluidSensitivity.RollerOvenTest 
+            - FluidSensitivity.CapillarySuctionTime
+            - Geomechanics.ProppantEmbedment
+            - BasicRockProperties.PressureDependentPermeability

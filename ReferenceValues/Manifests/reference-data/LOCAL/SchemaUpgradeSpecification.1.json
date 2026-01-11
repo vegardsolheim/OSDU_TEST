@@ -8826,8 +8826,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
         "TargetKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA ee01ab99.",
-        "CommitDate": "2026-01-05T10:17:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 12390801.",
+        "CommitDate": "2026-01-07T04:00:44+00:00"
       }
     },
     {
@@ -8920,8 +8920,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
         "TargetKind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA ee01ab99.",
-        "CommitDate": "2026-01-05T10:17:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 12390801.",
+        "CommitDate": "2026-01-07T04:00:44+00:00"
       }
     },
     {

@@ -12,6 +12,7 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx)
+* **Migration Guide (M26.1)** [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../../Guides/MigrationGuides/M26.1/reference-data--SampleAnalysisFamily.1.0.0.md)
 * **Migration Guide (M24.0)** [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../../Guides/MigrationGuides/M24.0/reference-data--SampleAnalysisFamily.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SampleAnalysisFamily.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleAnalysisFamily.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleAnalysisFamily.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -147,7 +148,7 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 27 values in the reference-values repository's manifest.
+* The table below shows all 28 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleAnalysisFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.json).
 * Link to the reference value workbook for &rarr; [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx).
 
@@ -162,6 +163,7 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 |Extraction|Extraction|Extraction|-|Data related to the separation of a liquid (e.g. oil, water) from a rock sample. Data typically include weight/mass of the samples and methods of extraction.|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
 |FlowAssurance|FlowAssurance|Flow Assurance|-|Properties related to the prevention of scales, hydrates, asphaltene and paraffin deposits and other problems that could stop flow of fluid from the subsurface, wellhead or pipeline.|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
 |FluidInclusion|FluidInclusion|Fluid Inclusion|-|This analysis family is used to identify any data associated with single fluid inclusions or fluid inclusion assemblages from a rock sample. Fluid inclusions are small bubbles of liquid that can become trapped within a crystal, or along healed crystal fractures. The properties of these inclusions can be used to infer the properties of reservoired or migrating fluids through time.|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
+|FluidSensitivity|FluidSensitivity|Fluid Sensitivity|-|Fluid sensitivity analyses focus on evaluating the interactions of reservoir rocks with various fluids and fluid compositions to assess potential changes in rock properties and their effect on production and reservoir stability.|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA 668397f2.|2026-01-06T07:15:23+00:00|
 |Fractionation|Fractionation|Fractionation|-|Fractionation is the separation of the component parts, or fractions, of petroleum according to boiling point (distillation), polarity (SARA), molecular size (mole sieve) or other differentiating properties.|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
 |GammaRay|GammaRay|Gamma Ray|-|Measurements of gamma radioactivity on a rock specimen.|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
 |GasChromatographyGasChromatography|GasChromatographyGasChromatography|Gas Chromatography Gas Chromatography|-|Two-dimensional gas chromatography (GC×GC) is a multidimensional gas chromatography technique that utilizes two chromatographic columns with different stationary phases. In GC×GC, all of the effluent from the first dimension column is diverted to the second dimension column via a modulator. The modulator quickly traps, then &quot;injects&quot; the effluent from the first dimension column onto the second dimension. This process creates a retention plane of the 1st dimension separation x 2nd dimension separation.|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
