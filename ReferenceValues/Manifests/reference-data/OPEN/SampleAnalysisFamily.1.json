@@ -729,6 +729,33 @@
         "Source": "Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.",
         "CommitDate": "2024-04-03T06:53:16+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FluidSensitivity",
+      "kind": "osdu:wks:reference-data--SampleAnalysisFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fluid Sensitivity",
+        "Description": "Fluid sensitivity analyses focus on evaluating the interactions of reservoir rocks with various fluids and fluid compositions to assess potential changes in rock properties and their effect on production and reservoir stability.",
+        "Code": "FluidSensitivity",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA 668397f2.",
+        "CommitDate": "2026-01-06T07:15:23+00:00"
+      }
     }
   ]
 }

@@ -1875,7 +1875,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-12-18T15:24:13+00:00"
+    "LastCommitDate": "2026-01-07T04:00:44+00:00"
   },
   {
     "kind": "reference-data--PressureGradientCalculationMethod:1.0.0",
@@ -2223,19 +2223,19 @@
     "kind": "reference-data--SampleAnalysisFamily:1.0.0",
     "Key": "SampleAnalysisFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.json",
-    "LastCommitDate": "2024-04-03T06:53:16+00:00"
+    "LastCommitDate": "2026-01-06T07:15:23+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
     "Key": "SampleAnalysisSubFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json",
-    "LastCommitDate": "2025-01-09T07:52:59+00:00"
+    "LastCommitDate": "2026-01-06T07:13:50+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisType:1.0.0",
     "Key": "SampleAnalysisType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.json",
-    "LastCommitDate": "2025-01-09T08:10:52+00:00"
+    "LastCommitDate": "2026-01-06T07:15:23+00:00"
   },
   {
     "kind": "reference-data--SampleCompositionComponent:1.0.0",
@@ -2445,13 +2445,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2026-01-05T10:17:42+00:00"
+    "LastCommitDate": "2026-01-07T04:00:44+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2026-01-05T10:17:42+00:00"
+    "LastCommitDate": "2026-01-07T04:00:44+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3351,6 +3351,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2026-01-05T10:17:42+00:00"
+    "LastCommitDate": "2026-01-07T04:00:44+00:00"
   }
 ]

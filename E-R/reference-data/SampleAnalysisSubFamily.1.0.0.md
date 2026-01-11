@@ -12,6 +12,7 @@ The lower level of the hierarchy in organising sample analysis data for the purp
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAnalysisSubFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx)
+* **Migration Guide (M26.1)** [`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`](../../Guides/MigrationGuides/M26.1/reference-data--SampleAnalysisSubFamily.1.0.0.md)
 * **Migration Guide (M26.0)** [`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`](../../Guides/MigrationGuides/M26.0/reference-data--SampleAnalysisSubFamily.1.0.0.md)
 * **Migration Guide (M25.3)** [`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`](../../Guides/MigrationGuides/M25.3/reference-data--SampleAnalysisSubFamily.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SampleAnalysisSubFamily.1.0.0.md)
@@ -148,7 +149,7 @@ The lower level of the hierarchy in organising sample analysis data for the purp
 
 * Status: Published
 * Governance: OPEN
-* The table below **is truncated** and shows only 100 of total 101 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 105 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleAnalysisSubFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json).
 * Link to the reference value workbook for &rarr; [SampleAnalysisSubFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx).
 
