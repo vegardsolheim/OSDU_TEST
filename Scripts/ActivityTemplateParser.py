@@ -1,5 +1,6 @@
 import os
 import json
+import sys
 import openpyxl
 from datetime import datetime
 
@@ -36,62 +37,130 @@ class ActivityTemplateParser:
     def parse_excel_workbook(self, excel_path, namespace="osdu:wks"):
         """Parse Excel workbook to ActivityTemplate JSON"""
         try:
-            # Determine schema root and paths
-            if os.path.isabs(excel_path):
-                workbook_path = excel_path
-            else:
-                workbook_path = os.path.join(self.schema_root, excel_path)
+            print(f"📄 Parsing enhanced ActivityTemplate from: {os.path.basename(excel_path)}")
 
-            # Extract template name from filename
-            filename = os.path.basename(workbook_path)
-            if filename.startswith('ActivityTemplate_Proposal_'):
-                template_name = filename.replace('ActivityTemplate_Proposal_', '').replace('.xlsx', '')
+            # Determine template name from excel_path
+            if excel_path.endswith('.xlsx'):
+                # Extract template name from filename
+                # Format: ActivityTemplate_Proposal_TemplateName.xlsx
+                filename = os.path.basename(excel_path)
+                if filename.startswith('ActivityTemplate_Proposal_'):
+                    template_name = filename.replace('ActivityTemplate_Proposal_', '').replace('.xlsx', '')
+                else:
+                    template_name = filename.replace('.xlsx', '')
+                print(f"  ℹ️  Using template name: {template_name}")
             else:
-                template_name = filename.replace('.xlsx', '')
+                print(f"❌ Invalid file extension. Expected .xlsx file.")
+                return None
 
-            print(f"📄 Parsing enhanced ActivityTemplate: {template_name}")
-            print(f"  ℹ️  Using filename as template name: {template_name}")
+            # DEFINE workbook_path HERE (before using it)
+            workbook_path = excel_path
 
             # Read Excel workbook
             workbook_data = self.read_excel_workbook(workbook_path)
             template_data = workbook_data['ActivityTemplate']
             parameters = workbook_data['Parameters']
 
+            # Extract state (NOT included in JSON, passed separately)
+            template_state = template_data.get('state', 'Pending')
+
             # Extract domain information
             domain_l1 = template_data.get('domain_l1', 'Unknown')
             domain_l2 = template_data.get('domain_l2', 'Domain')
 
-            # Build ActivityTemplate JSON
+            # Create output directory structure
+            schema_root = self.find_schema_root()
+            domain_folder = f"{domain_l1}.{domain_l2}"
+            output_dir = os.path.join(schema_root, "OsduStandardRecords", "ActivityTemplates", domain_folder)
+            os.makedirs(output_dir, exist_ok=True)
+
+            # Build JSON filename
+            json_filename = f"{template_name}.1.json"
+            json_path = os.path.join(output_dir, json_filename)
+
+            # Build ActivityTemplate JSON (WITHOUT state field)
             activity_template = self.build_activity_template(
                 template_name, template_data, parameters, namespace, domain_l1, domain_l2
             )
-
-            # Determine output path
-            domain_folder = f"{domain_l1}.{domain_l2}"
-            json_dir = os.path.join(self.schema_root, "OsduStandardRecords", "ActivityTemplates", domain_folder)
-            os.makedirs(json_dir, exist_ok=True)
-
-            json_filename = f"{template_name}.1.json"
-            json_path = os.path.join(json_dir, json_filename)
 
             # Save JSON
             with open(json_path, 'w', encoding='utf-8') as f:
                 json.dump(activity_template, f, indent=2)
 
-            print(f"✅ Generated enhanced JSON: {os.path.relpath(json_path, self.schema_root)}")
+            print(f"\n✅ Generated enhanced JSON: {os.path.relpath(json_path, schema_root)}")
 
-            # Phase 1: OSDU reference validation
-            warnings = self.validate_osdu_references(activity_template)
-            self.display_validation_warnings(warnings)
-            if warnings:  # ← ONLY save if there are warnings
-                self.save_validation_report(warnings, json_path)
+            # Run Phase 1 validation
+            print(f"\n🔍 Validating OSDU references...")
+            sys.path.insert(0, os.path.join(schema_root, "Scripts"))
+
+            try:
+                from ActivityTemplateKindValidator import ActivityTemplateKindValidator
+                from ActivityTemplateReferenceValidator import ActivityTemplateReferenceValidator
+
+                # Validate kinds
+                kind_validator = ActivityTemplateKindValidator()
+
+                # Validate references
+                ref_validator = ActivityTemplateReferenceValidator()
+
+                # Collect all warnings
+                all_warnings = []
+
+                # Validate each parameter
+                for param in parameters:
+                    param_title = param.get('Title', 'Unknown')
+
+                    # Validate DataObjectContentType
+                    content_types = param.get('DataObjectContentType', [])
+                    if content_types:
+                        for content_type in content_types:
+                            result = kind_validator.validate_content_type(content_type, param_title)
+                            if result.warnings:
+                                all_warnings.extend(result.warnings)
+
+                    # Validate UnitQuantityID
+                    unit_id = param.get('UnitQuantityID', '')
+                    if unit_id:
+                        result = ref_validator.validate_unit_quantity_id(unit_id, param_title)
+                        if result.warnings:
+                            all_warnings.extend(result.warnings)
+
+                    # Validate PropertyType
+                    property_type = param.get('PropertyType', {})
+                    if property_type:
+                        result = ref_validator.validate_property_type(property_type, param_title)
+                        if result.warnings:
+                            all_warnings.extend(result.warnings)
+
+                if all_warnings:
+                    print(f"\n⚠️  Found {len(all_warnings)} validation warnings:")
+                    for warning in all_warnings:
+                        print(f"  ⚠️  {warning}")
+
+                    # Save validation report
+                    validation_path = json_path.replace('.json', '_validation.json')
+                    with open(validation_path, 'w', encoding='utf-8') as f:
+                        json.dump({
+                            'template': template_name,
+                            'validation_date': str(datetime.now()),
+                            'warnings': all_warnings
+                        }, f, indent=2)
+                    print(f"\n📋 Validation report saved: {os.path.relpath(validation_path, schema_root)}")
+                else:
+                    print(f"\n✅ All OSDU references validated successfully!")
+
+            except ImportError as e:
+                print(f"\n⚠️  Warning: Could not run validation: {str(e)}")
+            finally:
+                sys.path.pop(0)
 
             print(f"✅ Parsing completed successfully!")
 
             return {
                 'json_path': json_path,
                 'template_data': activity_template,
-                'domain_folder': domain_folder
+                'domain_folder': domain_folder,
+                'state': template_state
             }
 
         except Exception as e:
@@ -127,7 +196,7 @@ class ActivityTemplateParser:
         return result
 
     def read_activity_template_sheet(self, sheet):
-        """Read ActivityTemplate metadata sheet"""
+        """Read ActivityTemplate metadata including State"""
         data = {}
 
         for row in sheet.iter_rows(min_row=1, max_row=20, min_col=1, max_col=2):
@@ -139,12 +208,11 @@ class ActivityTemplateParser:
                     'Template Name': 'name',
                     'Domain L1': 'domain_l1',
                     'Domain L2': 'domain_l2',
-                    'Full Domain': 'full_domain',  # ← ADDED (optional)
                     'Description': 'description',
                     'Source': 'source',
                     'Version Creation Reason': 'version_creation_reason',
                     'Schema Namespace': 'namespace',
-                    'Namespace': 'namespace'  # ← Added alternate
+                    'State': 'state'  # ← NEW
                 }
 
                 if key in field_mapping:
@@ -153,35 +221,55 @@ class ActivityTemplateParser:
         return data
 
     def read_parameters_sheet(self, sheet):
-        """Read Parameters sheet"""
+        """Read Parameters sheet, handling administrative columns"""
         parameters = []
         headers = []
 
         # Get headers from first row
         for cell in sheet[1]:
             if cell.value:
-                headers.append(str(cell.value).strip())
-            else:
-                headers.append(None)
+                header = str(cell.value).strip()
+                # Skip administrative columns that don't go in JSON
+                if header in ['Item #', 'Activity Example']:  # ✅ Activity Example is skipped
+                    headers.append(None)
+                else:
+                    headers.append(header)
 
-        # Read parameter rows (start from row 2, skip instruction rows)
+        # Read parameter rows
         for row in sheet.iter_rows(min_row=2, values_only=True):
-            if not row[0]:  # Skip empty rows
+            # Title is now in column B (index 1) due to Item # in column A
+            if not row[1]:  # Skip if no title
                 continue
 
-            title = str(row[0]).strip()
+            title = str(row[1]).strip()
 
-            # Skip instruction/template rows
+            # Skip instruction rows
             if title.startswith('REQUIRED:') or title.startswith('EXAMPLE:') or title.startswith('NOTE:'):
                 print(f"  ℹ️  Skipping instruction row: {title}")
                 continue
 
+            # Check state column (second to last column)
+            state_index = len(row) - 2
+            param_state = ''
+            if state_index < len(row) and row[state_index]:
+                param_state = str(row[state_index]).strip()
+
+            # Warn if no state
+            if not param_state:
+                print(f"  ⚠️  WARNING: Parameter '{title}' missing State")
+            elif param_state == 'Rejected':
+                print(f"  ⊘  Skipping rejected parameter: {title}")
+                continue
+
+            # Build parameter data
             param_data = {}
             for i, value in enumerate(row):
                 if i < len(headers) and headers[i]:
                     param_data[headers[i]] = value if value is not None else ''
+
             parameters.append(param_data)
-            print(f"  ✅ Parsed parameter: {param_data.get('Title', 'Unknown')}")
+            state_display = f" [{param_state}]" if param_state else ""
+            print(f"  ✅ Parsed parameter: {title}{state_display}")
 
         print(f"✅ Parsed {len(parameters)} parameters")
         return parameters

@@ -9,21 +9,29 @@ class ActivityTemplateDocumentationGenerator:
     def __init__(self):
         pass
 
-    def generate_documentation(self, json_path):
-        """Generate markdown documentation for ActivityTemplate"""
+    def generate_documentation(self, template_data, json_path, state='Pending'):
+        """
+        Generate markdown documentation for ActivityTemplate with state from workbook
+
+        Args:
+            template_data: The ActivityTemplate JSON data (already loaded)
+            json_path: Path to the JSON file (for output path)
+            state: Template state from Excel workbook (Accepted, Pending, Rejected, Deferred)
+
+        Returns:
+            Path to generated markdown file
+        """
 
         print(f"📄 Generating documentation for: {os.path.basename(json_path)}")
 
-        # Load the JSON
-        with open(json_path, 'r', encoding='utf-8') as f:
-            template = json.load(f)
-
-        # Extract template info
-        data = template.get('data', {})
+        # Extract template info (template_data is already loaded, no need to read file)
+        data = template_data.get('data', {})
         template_name = data.get('Name', 'Unknown Template')
         description = data.get('Description', '')
         source = data.get('Source', '')
-        record_id = template.get('id', '')
+        record_id = template_data.get('id', '')
+        template_kind = template_data.get('kind', '')
+        template_version = template_data.get('version', 1)
 
         # Extract domain info from record ID
         domain_l1, domain_l2 = self._extract_domain_from_id(record_id)
@@ -36,11 +44,13 @@ class ActivityTemplateDocumentationGenerator:
         input_params = [p for p in parameters if p.get('IsInput', False)]
         output_params = [p for p in parameters if p.get('IsOutput', False)]
 
-        # Build complete documentation
+        # Build complete documentation WITH STATE
         doc = self._build_complete_documentation(
             template_name, description, source, record_id,
             domain_l1, domain_l2, file_basename,
-            input_params, output_params
+            input_params, output_params,
+            template_kind, template_version,
+            state  # ← NEW: Pass state
         )
 
         # Save documentation in same folder as JSON
@@ -70,24 +80,26 @@ class ActivityTemplateDocumentationGenerator:
 
     def _build_complete_documentation(self, template_name, description, source, record_id,
                                       domain_l1, domain_l2, file_basename,
-                                      input_params, output_params):
+                                      input_params, output_params,
+                                      template_kind, template_version,
+                                      state):  # ← NEW: Accept state parameter
         """Build complete markdown documentation matching VolumeOfShaleCalculation format"""
 
-        # Build full documentation
+        # Build full documentation with STATE from workbook
         doc = f"""<a name="TOC"></a>
 
 ### Table of Contents
 
 [[_TOC_]]
 
-# {template_name} <br> [Status: Accepted]
+# {template_name} <br> [Status: {state}]
 {description}
 
 * Record ID: `{record_id}`
-* Record Version: `1`
-* Status: `PUBLISHED`
+* Record Version: `{template_version}`
+* Status: `{state.upper()}`
 * Governance Authorities: OSDU
-* Schema Kind: `osdu:wks:master-data--ActivityTemplate:1.1.0`
+* Schema Kind: `{template_kind}`
 * Link to &rarr; [Authoring Schema ActivityTemplate.1.1.0.json](../../../Authoring/master-data/ActivityTemplate.1.1.0.json)
 * Link to &rarr; [Generated Schema ActivityTemplate.1.1.0.json](../../../Generated/master-data/ActivityTemplate.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource ActivityTemplate.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ActivityTemplate.1.1.0.json?ref_type=heads)
@@ -140,68 +152,68 @@ _Licensed under the Apache License, Version 2.0 (the "License"); you may not use
         return doc
 
     def _build_osdu_parameter_table(self, parameters):
-            """Build parameter table matching OSDU format exactly"""
+        """Build parameter table matching OSDU format exactly"""
 
-            # Full OSDU table header
-            table = """| Parameter Name                  | Parameter Kind | Description                                                                                                        | Default Value | Data Object Content Type              | Unit Quantity | PWLS Property Name | Minimum Occurrence [Required] | Maximum Occurrence |
+        # Full OSDU table header
+        table = """| Parameter Name                  | Parameter Kind | Description                                                                                                        | Default Value | Data Object Content Type              | Unit Quantity | PWLS Property Name | Minimum Occurrence [Required] | Maximum Occurrence |
     |---------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------|---------------|---------------------------------------|---------------|--------------------|-------------------------------|--------------------|
     """
 
-            for param in parameters:
-                # Extract values
-                title = param.get('Title', 'Unknown')
+        for param in parameters:
+            # Extract values
+            title = param.get('Title', 'Unknown')
 
-                # Get Parameter Kind - SINGLE clean extraction
-                param_kind_full = param.get('AllowedParameterKind', '')
-                param_kind = 'Unknown'
+            # Get Parameter Kind - SINGLE clean extraction
+            param_kind_full = param.get('AllowedParameterKind', '')
+            param_kind = 'Unknown'
 
-                if param_kind_full and 'ParameterKind:' in param_kind_full:
-                    # Split on 'ParameterKind:' and take everything after it
-                    # Example: "osdu:wks:reference-data--ParameterKind:DataObject:" -> "DataObject"
-                    parts = param_kind_full.split('ParameterKind:')
-                    if len(parts) > 1:
-                        param_kind = parts[-1].strip(':').strip()
-                elif param_kind_full:
-                    param_kind = param_kind_full
+            if param_kind_full and 'ParameterKind:' in param_kind_full:
+                # Split on 'ParameterKind:' and take everything after it
+                # Example: "osdu:wks:reference-data--ParameterKind:DataObject:" -> "DataObject"
+                parts = param_kind_full.split('ParameterKind:')
+                if len(parts) > 1:
+                    param_kind = parts[-1].strip(':').strip()
+            elif param_kind_full:
+                param_kind = param_kind_full
 
-                description = param.get('Description', '')
+            description = param.get('Description', '')
 
-                # Default value
-                default_value = self._format_default_value(param.get('DefaultValue', {}))
+            # Default value
+            default_value = self._format_default_value(param.get('DefaultValue', {}))
 
-                # Data Object Content Type
-                content_types = param.get('DataObjectContentType', [])
-                content_type_str = ''
-                if content_types:
-                    content_type_str = ', '.join([f'`{ct}`' for ct in content_types])
+            # Data Object Content Type
+            content_types = param.get('DataObjectContentType', [])
+            content_type_str = ''
+            if content_types:
+                content_type_str = ', '.join([f'`{ct}`' for ct in content_types])
 
-                # Unit Quantity - extract name from ID
-                unit_quantity = ''
-                if 'UnitQuantityID' in param:
-                    unit_id = param['UnitQuantityID']
-                    if ':UnitQuantity:' in unit_id:
-                        unit_name = unit_id.split(':UnitQuantity:')[1].rstrip(':')
-                        if unit_name == '1':
-                            unit_quantity = 'Dimensionless'
-                        else:
-                            unit_quantity = unit_name
+            # Unit Quantity - extract name from ID
+            unit_quantity = ''
+            if 'UnitQuantityID' in param:
+                unit_id = param['UnitQuantityID']
+                if ':UnitQuantity:' in unit_id:
+                    unit_name = unit_id.split(':UnitQuantity:')[1].rstrip(':')
+                    if unit_name == '1':
+                        unit_quantity = 'Dimensionless'
+                    else:
+                        unit_quantity = unit_name
 
-                # Property Type Name
-                property_name = ''
-                if 'PropertyType' in param:
-                    property_name = param['PropertyType'].get('Name', '')
+            # Property Type Name
+            property_name = ''
+            if 'PropertyType' in param:
+                property_name = param['PropertyType'].get('Name', '')
 
-                # Min/Max Occurs
-                min_occurs = param.get('MinOccurs', 1)
-                max_occurs = param.get('MaxOccurs', 1)
-                max_occurs_str = 'Infinity' if max_occurs == -1 else str(max_occurs)
+            # Min/Max Occurs
+            min_occurs = param.get('MinOccurs', 1)
+            max_occurs = param.get('MaxOccurs', 1)
+            max_occurs_str = 'Infinity' if max_occurs == -1 else str(max_occurs)
 
-                # Build row with proper padding (31 chars for parameter name)
-                title_padded = f"{title:<31}"
+            # Build row with proper padding (31 chars for parameter name)
+            title_padded = f"{title:<31}"
 
-                table += f"| `{title_padded}` | {param_kind:<14} | {description:<114} | {default_value:<13} | {content_type_str:<37} | {unit_quantity:<13} | {property_name:<18} | {min_occurs:<29} | {max_occurs_str:<18} |\n"
+            table += f"| `{title_padded}` | {param_kind:<14} | {description:<114} | {default_value:<13} | {content_type_str:<37} | {unit_quantity:<13} | {property_name:<18} | {min_occurs:<29} | {max_occurs_str:<18} |\n"
 
-            return table
+        return table
 
     def _format_default_value(self, default_value):
         """Format default value for display"""
@@ -268,7 +280,10 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         json_path = sys.argv[1]
         if os.path.exists(json_path) and json_path.endswith('.json'):
-            generator.generate_documentation(json_path)
+            # For command-line usage, load the JSON and use default state
+            with open(json_path, 'r', encoding='utf-8') as f:
+                template_data = json.load(f)
+            generator.generate_documentation(template_data, json_path, state='Pending')
         else:
             print(f"Usage: python ActivityTemplateDocumentationGenerator.py <json_file_path>")
             print(f"Error: File not found or not a JSON file: {json_path}")

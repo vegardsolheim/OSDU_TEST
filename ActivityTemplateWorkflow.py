@@ -91,40 +91,50 @@ class ActivityTemplateWorkflow:
         return excel_path
 
     def parse_proposal(self, excel_path, namespace="osdu:wks"):
-        """Parse ActivityTemplate proposal to JSON"""
-        print(f"🔄 Parsing ActivityTemplate Proposal")
-        print("--------------------------------------------------")
+        """Parse Excel proposal to JSON and documentation"""
+        print(f"📊 Parsing ActivityTemplate proposal...")
 
-        parser_class = self._import_module(
-            'ActivityTemplateParser',
-            'ActivityTemplateParser'
-        )
+        sys.path.insert(0, self.scripts_dir)
+        try:
+            from ActivityTemplateParser import ActivityTemplateParser
 
-        parser = parser_class()
-        json_path = parser.parse_proposal(excel_path, namespace)
+            parser = ActivityTemplateParser()
+            result = parser.parse_excel_workbook(excel_path, namespace)
 
-        print(f"✅ Parsing completed successfully!")
-        print(f"📁 JSON Location: {json_path}")
+            if result:
+                print(f"\n✅ ActivityTemplate generated successfully!")
+                print(f"📁 JSON Location: {result['json_path']}")
 
-        # Auto-validate the generated JSON
-        print(f"\n🔄 Auto-validating generated template...")
-        is_valid = self.validate_template(json_path)
+                # Auto-generate documentation with state
+                print(f"\n🔄 Auto-generating documentation...")
+                try:
+                    from ActivityTemplateDocumentationGenerator import ActivityTemplateDocumentationGenerator
 
-        if is_valid:
-            print(f"✅ Validation passed!")
+                    doc_gen = ActivityTemplateDocumentationGenerator()
+                    doc_path = doc_gen.generate_documentation(
+                        result['template_data'],
+                        result['json_path'],
+                        state=result.get('state', 'Pending')  # ← NEW: Pass state
+                    )
 
-            # Auto-generate documentation only if validation passes
-            print(f"\n🔄 Auto-generating documentation...")
-            self.generate_documentation(json_path)
+                    if doc_path:
+                        print(f"✅ Documentation generated successfully!")
+                        print(f"📁 Documentation Location: {doc_path}")
+                except Exception as e:
+                    print(f"⚠️  Warning: Could not generate documentation: {str(e)}")
 
-            print(f"\n🎉 Complete! Generated files:")
-            print(f"  📄 JSON: {json_path}")
-            print(f"  📖 Documentation: {json_path.replace('.json', '.md')}")
-        else:
-            print(f"❌ Validation failed! Please fix the issues and try again.")
-            print(f"💡 Check the error messages above for specific problems.")
+                return result['json_path']
+            else:
+                print(f"\n❌ Failed to parse ActivityTemplate")
+                return None
 
-        return json_path
+        except Exception as e:
+            print(f"❌ Error: {str(e)}")
+            import traceback
+            traceback.print_exc()
+            return None
+        finally:
+            sys.path.pop(0)
 
     def validate_template(self, json_path):
         """Validate ActivityTemplate JSON"""

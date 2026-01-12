@@ -4,12 +4,12 @@
 
 [[_TOC_]]
 
-# TestWorkflow <br> [Status: Accepted]
-Test workflow for complete validation
+# TestWorkflow <br> [Status: Pending]
+[Fill in template description]
 
 * Record ID: `osdu:wks:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1`
 * Record Version: `1`
-* Status: `PUBLISHED`
+* Status: `PENDING`
 * Governance Authorities: OSDU
 * Schema Kind: `osdu:wks:master-data--ActivityTemplate:1.1.0`
 * Link to &rarr; [Authoring Schema ActivityTemplate.1.1.0.json](../../../Authoring/master-data/ActivityTemplate.1.1.0.json)
@@ -42,23 +42,15 @@ Notes:
 
 | Parameter Name                  | Parameter Kind | Description                                                                                                        | Default Value | Data Object Content Type              | Unit Quantity | PWLS Property Name | Minimum Occurrence [Required] | Maximum Occurrence |
     |---------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------|---------------|---------------------------------------|---------------|--------------------|-------------------------------|--------------------|
-    | `Seismic Horizon                ` | DataObject     | Interpretetd Seismic Horizon Input                                                                                 |               | `work-product-component--SeismicHorizon` |               |                    | 1                             | 1                  |
-| `Uncertainity Value             ` | Double         | Uncertainity Value                                                                                                 |               |                                       |               |                    | 1                             | 1                  |
+    | `TestInput                      ` | DataObject     | A data object                                                                                                      |               | `work-product-component--SeismicHorizon` |               |                    | 1                             | 1                  |
+| `TestInput2                     ` | Double         | A number                                                                                                           |               |                                       |               |                    | 1                             | 1                  |
+| `TestOutput                     ` | DataObject     | A new object                                                                                                       |               | `work-product-component--SeismicHorizon` |               |                    | 1                             | 1                  |
 
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
 
 ---
 
-## 2. Table of Output Parameters
-
-| Parameter Name                  | Parameter Kind | Description                                                                                                        | Default Value | Data Object Content Type              | Unit Quantity | PWLS Property Name | Minimum Occurrence [Required] | Maximum Occurrence |
-    |---------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------|---------------|---------------------------------------|---------------|--------------------|-------------------------------|--------------------|
-    | `Top Reservoir Depth            ` | Double         | Calculated Top Reservoir Depth                                                                                     |               |                                       |               | depth value type   | 1                             | 1                  |
-
-[Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
-
----
 
 # Activity Template Usage
 

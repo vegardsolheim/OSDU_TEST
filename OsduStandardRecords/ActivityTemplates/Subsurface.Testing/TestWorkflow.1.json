@@ -21,44 +21,42 @@
   "meta": [],
   "data": {
     "Name": "TestWorkflow",
-    "Description": "Test workflow for complete validation",
+    "Description": "[Fill in template description]",
     "Source": "OSDU Forum",
-    "VersionCreationReason": "Initial creation",
+    "VersionCreationReason": "Initial version",
     "Parameters": [
       {
-        "Title": "Seismic Horizon",
+        "Title": "TestInput",
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
         "MinOccurs": 1,
         "MaxOccurs": 1,
-        "Description": "Interpretetd Seismic Horizon Input",
+        "Description": "A data object",
         "DataObjectContentType": [
           "work-product-component--SeismicHorizon"
         ]
       },
       {
-        "Title": "Uncertainity Value",
+        "Title": "TestInput2",
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
         "MinOccurs": 1,
         "MaxOccurs": 1,
-        "Description": "Uncertainity Value",
-        "UnitQuantityID": "osdu:wks:reference-data--UnitQuantity:1:"
+        "Description": "A number"
       },
       {
-        "Title": "Top Reservoir Depth",
-        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
-        "IsInput": false,
-        "IsOutput": true,
+        "Title": "TestOutput",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
         "MinOccurs": 1,
         "MaxOccurs": 1,
-        "Description": "Calculated Top Reservoir Depth",
-        "PropertyType": {
-          "PropertyTypeID": "{{NAMESAPCE}}:reference-data--PropertyType:ff507df4-edc2-48df-ba2c-0bc0496d7dd8:",
-          "Name": "depth value type"
-        }
+        "Description": "A new object",
+        "DataObjectContentType": [
+          "work-product-component--SeismicHorizon"
+        ]
       }
     ],
     "ExtensionProperties": {}
