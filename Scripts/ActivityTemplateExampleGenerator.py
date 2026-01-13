@@ -35,24 +35,25 @@ class ActivityExampleGenerator:
 
         # Extract domain from template JSON path
         domain_l1, domain_l2 = self._extract_domain_from_path(template_json_path)
-        print(f"📋 Domain: {domain_l1}.{domain_l2}")
+        domain_full = f"{domain_l1}.{domain_l2}"
+        print(f"📋 Domain: {domain_full}")
 
-        # Build Activity record
+        # Build Activity record (FIX #1: Pass domain)
         activity_record = self._build_activity_record(
             template_name,
             template_id,
             parameters,
-            example_values or {}
+            example_values or {},
+            domain_full  # ← NEW: Pass domain
         )
 
         # Create output directory: Examples/WorkedExamples/OsduStandardActivityExamples/{Domain.L1}.{Domain.L2}/
-        domain_folder = f"{domain_l1}.{domain_l2}"
         output_dir = os.path.join(
             self.schema_root,
             "Examples",
             "WorkedExamples",
             "OsduStandardActivityExamples",
-            domain_folder
+            domain_full
         )
         os.makedirs(output_dir, exist_ok=True)
 
@@ -62,16 +63,24 @@ class ActivityExampleGenerator:
 
         with open(example_path, 'w', encoding='utf-8') as f:
             json.dump(activity_record, f, indent=2)
+            f.write('\n')  # Add trailing newline
 
         print(f"✅ Generated Activity example: {os.path.relpath(example_path, self.schema_root)}")
         return example_path
 
-    def _build_activity_record(self, template_name, template_id, parameters, example_values):
+    def _build_activity_record(self, template_name, template_id, parameters, example_values, domain):
         """Build complete Activity work product component record"""
+
+        # FIX #1: Include domain in Activity ID
+        activity_id = f"{{{{NAMESPACE}}}}:work-product-component--Activity:{domain}--Example-{template_name}-1:"
+
+        # FIX #2: Add trailing colon to ActivityTemplateID if missing
+        if not template_id.endswith(':'):
+            template_id = f"{template_id}:"
 
         # Build Activity record matching Activity.1.1.0 schema
         activity = {
-            "id": f"{{{{NAMESPACE}}}}:work-product-component--Activity:Example-{template_name}-1:",
+            "id": activity_id,  # ← FIX #1: Now includes domain
             "kind": "osdu:wks:work-product-component--Activity:1.1.0",
             "version": 1,
             "acl": {
@@ -86,7 +95,7 @@ class ActivityExampleGenerator:
             "data": {
                 "Name": f"Example Activity for {template_name}",
                 "Description": f"Demonstration Activity record using the {template_name} ActivityTemplate",
-                "ActivityTemplateID": template_id,
+                "ActivityTemplateID": template_id,  # ← FIX #2: Now has trailing colon
                 "Parameters": self._build_activity_parameters(parameters, example_values),
                 "ExtensionProperties": {}
             }
@@ -111,37 +120,169 @@ class ActivityExampleGenerator:
             # Get example value from Column AB or generate intelligent default
             example_value = example_values.get(title, None)
 
-            # Build activity parameter
-            activity_param = {
-                "Title": title,
-                "Index": 0,  # Simple example uses index 0
-                "Selection": f"Example value for {title}",
-                "ParameterKindID": param_kind,
-                "ParameterRoleID": self._get_parameter_role_id(is_input, is_output)
-            }
-
-            # Add type-specific parameter value
-            param_value_field = self._get_parameter_value_field(kind_type)
-            param_value = self._get_example_value(
+            # Build activity parameter with correct type field (FIX #3)
+            activity_param = self._create_parameter_object(
                 template_param,
                 kind_type,
-                example_value
+                param_kind,
+                is_input,
+                is_output,
+                example_value,
+                index=0
             )
-
-            if param_value_field and param_value is not None:
-                activity_param[param_value_field] = param_value
 
             activity_params.append(activity_param)
 
         return activity_params
 
+    def _create_parameter_object(self, template_param, kind_type, param_kind, is_input, is_output, example_value, index=0):
+        """Create parameter object with correct type fields based on ParameterKind (FIX #3)"""
+
+        title = template_param.get('Title', 'UnknownParameter')
+
+        # Base parameter object
+        param_obj = {
+            "Title": title,
+            "Index": index,
+            "Selection": self._generate_selection_text(is_input, is_output),
+            "ParameterKindID": param_kind,
+            "ParameterRoleID": self._get_parameter_role_id(is_input, is_output)
+        }
+
+        # FIX #3: Add correct parameter field based on ParameterKind
+        if kind_type == 'DataObject':
+            value = self._get_dataobject_example(template_param, example_value)
+            param_obj["DataObjectParameter"] = value
+
+        elif kind_type == 'Double':
+            value = self._get_double_example(template_param, example_value)
+            param_obj["DataQuantityParameter"] = value
+            # Add UoM if specified in template
+            uom_id = template_param.get('DataQuantityParameterUOMID')
+            if uom_id:
+                param_obj["DataQuantityParameterUOMID"] = uom_id
+
+        elif kind_type == 'Integer':
+            value = self._get_integer_example(template_param, example_value)
+            param_obj["IntegerQuantityParameter"] = value
+
+        elif kind_type == 'Boolean':
+            value = self._get_boolean_example(template_param, example_value)
+            param_obj["BooleanParameter"] = value
+
+        elif kind_type == 'TimeIndex':
+            value = self._get_timeindex_example(template_param, example_value)
+            param_obj["TimeIndexParameter"] = value
+
+        else:  # Default to String
+            value = self._get_string_example(template_param, example_value)
+            param_obj["StringParameter"] = value
+
+        return param_obj
+
+    def _generate_selection_text(self, is_input, is_output):
+        """Generate appropriate Selection text based on parameter role"""
+        if is_input and not is_output:
+            return "Selected by end-user"
+        elif is_output and not is_input:
+            return "Computed by the process"
+        elif is_input and is_output:
+            return "Selected by end-user and updated by process"
+        else:
+            return "Default"
+
+    def _get_dataobject_example(self, template_param, example_value):
+        """Get example DataObject parameter value"""
+        if example_value:
+            example_str = str(example_value)
+            # If it looks like a full ID, use it
+            if ':' in example_str and example_str.count(':') >= 2:
+                return example_str
+            # Otherwise build one
+            content_types = template_param.get('DataObjectContentType', [])
+            content_type = content_types[0] if content_types else 'work-product-component--Generic'
+            return f"{{{{NAMESPACE}}}}:{content_type}:example-{example_str}:"
+
+        # Generate intelligent default
+        content_types = template_param.get('DataObjectContentType', [])
+        content_type = content_types[0] if content_types else 'work-product-component--Generic'
+        title_safe = template_param.get('Title', 'object').lower().replace(' ', '-')
+        return f"{{{{NAMESPACE}}}}:{content_type}:example-{title_safe}-1:"
+
+    def _get_double_example(self, template_param, example_value):
+        """Get example Double parameter value"""
+        if example_value is not None:
+            try:
+                return float(example_value)
+            except (ValueError, TypeError):
+                pass
+
+        # Generate intelligent default based on parameter name
+        title = template_param.get('Title', '').lower()
+        if 'percentile' in title:
+            return 50.0
+        elif 'min' in title or 'minimum' in title:
+            return 0.0
+        elif 'max' in title or 'maximum' in title:
+            return 100.0
+        elif 'factor' in title or 'multiplier' in title:
+            return 1.0
+        elif 'threshold' in title:
+            return 0.5
+        else:
+            return 10.0
+
+    def _get_integer_example(self, template_param, example_value):
+        """Get example Integer parameter value"""
+        if example_value is not None:
+            try:
+                return int(float(example_value))
+            except (ValueError, TypeError):
+                pass
+        return 1
+
+    def _get_boolean_example(self, template_param, example_value):
+        """Get example Boolean parameter value"""
+        if example_value is not None:
+            if isinstance(example_value, bool):
+                return example_value
+            return str(example_value).lower() in ['true', 'yes', '1', 'y', 't']
+        return False
+
+    def _get_timeindex_example(self, template_param, example_value):
+        """Get example TimeIndex parameter value"""
+        if example_value:
+            return str(example_value)
+        return datetime.now().strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    def _get_string_example(self, template_param, example_value):
+        """Get example String parameter value"""
+        if example_value:
+            return str(example_value)
+
+        # Generate intelligent default based on parameter name
+        title = template_param.get('Title', '').lower()
+        if 'curve' in title:
+            return "GR"
+        elif 'id' in title or 'identifier' in title:
+            return "Example-ID-1"
+        elif 'name' in title:
+            return "Example Name"
+        elif 'wellbore' in title:
+            return "WellboreA"
+        elif 'well' in title:
+            return "WellA"
+        else:
+            return "Example String Value"
+
     def _extract_kind_type(self, param_kind):
         """Extract parameter kind type from full reference"""
-        # Extract "DataObject" from "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:"
+        # Extract "DataObject" from "osdu:wks:reference-data--ParameterKind:DataObject:"
         if ':ParameterKind:' in param_kind:
             parts = param_kind.split(':ParameterKind:')
             if len(parts) > 1:
-                return parts[-1].rstrip(':').strip()
+                kind_type = parts[-1].rstrip(':').strip()
+                return kind_type
         return 'String'  # Default
 
     def _get_parameter_role_id(self, is_input, is_output):
@@ -154,131 +295,6 @@ class ActivityExampleGenerator:
             return "{{NAMESPACE}}:reference-data--ParameterRole:Output:"
         else:
             return "{{NAMESPACE}}:reference-data--ParameterRole:Input:"  # Default
-
-    def _get_parameter_value_field(self, kind_type):
-        """Map parameter kind to Activity parameter value field"""
-        kind_mapping = {
-            'DataObject': 'DataObjectParameter',
-            'String': 'StringParameter',
-            'Double': 'DataQuantityParameter',
-            'Integer': 'IntegerQuantityParameter',
-            'Boolean': 'BooleanParameter',
-            'TimeIndex': 'TimeIndexParameter'
-        }
-        return kind_mapping.get(kind_type, 'StringParameter')
-
-    def _get_example_value(self, template_param, kind_type, provided_example):
-        """Get example value from Activity Example column or generate intelligent default"""
-
-        # If example provided from Column AB, use it
-        if provided_example is not None and str(provided_example).strip() != '':
-            return self._convert_example_to_type(provided_example, kind_type, template_param)
-
-        # Otherwise, generate intelligent default
-        return self._generate_intelligent_default(template_param, kind_type)
-
-    def _convert_example_to_type(self, example_value, kind_type, template_param):
-        """Convert Activity Example value from Column AB to appropriate type"""
-
-        if kind_type == 'DataObject':
-            # If it looks like a full ID, use it; otherwise build one
-            example_str = str(example_value)
-            if ':' in example_str and example_str.count(':') >= 2:
-                # Already looks like a full ID
-                return example_str
-            else:
-                # Build a DataObject ID from example
-                content_types = template_param.get('DataObjectContentType', [])
-                content_type = content_types[0] if content_types else 'work-product-component--Generic'
-                return f"{{{{NAMESPACE}}}}:{content_type}:example-{example_str}:"
-
-        elif kind_type == 'String':
-            return str(example_value)
-
-        elif kind_type == 'Double':
-            try:
-                return float(example_value)
-            except:
-                return 1.0
-
-        elif kind_type == 'Integer':
-            try:
-                return int(float(example_value))
-            except:
-                return 1
-
-        elif kind_type == 'Boolean':
-            if isinstance(example_value, bool):
-                return example_value
-            return str(example_value).lower() in ['true', 'yes', '1', 'y', 't']
-
-        elif kind_type == 'TimeIndex':
-            return str(example_value) if example_value else "2025-01-13T00:00:00Z"
-
-        return str(example_value)
-
-    def _generate_intelligent_default(self, template_param, kind_type):
-        """Generate intelligent default value based on parameter name and type"""
-
-        title = template_param.get('Title', '').lower()
-        description = template_param.get('Description', '').lower()
-
-        # Check for default value in template
-        default_value = template_param.get('DefaultValue', {})
-        if default_value:
-            value_field = self._get_parameter_value_field(kind_type)
-            if value_field in default_value:
-                return default_value[value_field]
-
-        # Intelligent defaults based on common patterns
-        if kind_type == 'DataObject':
-            content_types = template_param.get('DataObjectContentType', [])
-            content_type = content_types[0] if content_types else 'work-product-component--Generic'
-            return f"{{{{NAMESPACE}}}}:{content_type}:example-data-object-1:"
-
-        elif kind_type == 'String':
-            # Common string patterns
-            if 'curve' in title or 'curve' in description:
-                return "GR"
-            elif 'id' in title or 'identifier' in title:
-                return "Example-ID-1"
-            elif 'name' in title:
-                return "Example Name"
-            elif 'wellbore' in title or 'wellbore' in description:
-                return "WellboreA"
-            elif 'well' in title:
-                return "WellA"
-            else:
-                return "Example String Value"
-
-        elif kind_type == 'Double':
-            # Common numerical patterns
-            if 'percentile' in title or 'percentile' in description:
-                return 50.0
-            elif 'min' in title or 'minimum' in title:
-                return 0.0
-            elif 'max' in title or 'maximum' in title:
-                return 100.0
-            elif 'factor' in title or 'multiplier' in title:
-                return 1.0
-            elif 'threshold' in title:
-                return 0.5
-            else:
-                return 10.0
-
-        elif kind_type == 'Integer':
-            if 'count' in title or 'number' in title:
-                return 1
-            else:
-                return 1
-
-        elif kind_type == 'Boolean':
-            return False
-
-        elif kind_type == 'TimeIndex':
-            return datetime.now().strftime("%Y-%m-%dT%H:%M:%SZ")
-
-        return "Example Value"
 
     def _extract_domain_from_path(self, json_path):
         """Extract domain L1 and L2 from JSON file path"""

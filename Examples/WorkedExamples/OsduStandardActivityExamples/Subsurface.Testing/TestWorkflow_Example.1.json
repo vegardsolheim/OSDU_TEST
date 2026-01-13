@@ -1,5 +1,5 @@
 {
-  "id": "{{NAMESPACE}}:work-product-component--Activity:Example-TestWorkflow-1:",
+  "id": "{{NAMESPACE}}:work-product-component--Activity:Subsurface.Testing--Example-TestWorkflow-1:",
   "kind": "osdu:wks:work-product-component--Activity:1.1.0",
   "version": 1,
   "acl": {
@@ -22,12 +22,12 @@
   "data": {
     "Name": "Example Activity for TestWorkflow",
     "Description": "Demonstration Activity record using the TestWorkflow ActivityTemplate",
-    "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1",
+    "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1:",
     "Parameters": [
       {
         "Title": "TestInput",
         "Index": 0,
-        "Selection": "Example value for TestInput",
+        "Selection": "Selected by end-user",
         "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "{{NAMESPACE}}:reference-data--ParameterRole:Input:",
         "StringParameter": "Example String Value"
@@ -35,7 +35,7 @@
       {
         "Title": "TestInput2",
         "Index": 0,
-        "Selection": "Example value for TestInput2",
+        "Selection": "Selected by end-user",
         "ParameterKindID": "osdu:wks:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "{{NAMESPACE}}:reference-data--ParameterRole:Input:",
         "StringParameter": "3120"
@@ -43,7 +43,7 @@
       {
         "Title": "TestOutput",
         "Index": 0,
-        "Selection": "Example value for TestOutput",
+        "Selection": "Selected by end-user",
         "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "{{NAMESPACE}}:reference-data--ParameterRole:Input:",
         "StringParameter": "Example String Value"
