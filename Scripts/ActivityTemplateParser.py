@@ -154,6 +154,41 @@ class ActivityTemplateParser:
             finally:
                 sys.path.pop(0)
 
+            # ========================================
+            # Phase 2: Auto-generate Activity Example
+            # ========================================
+            print(f"\n🔄 Auto-generating Activity example...")
+            try:
+                from Scripts.ActivityTemplateExampleGenerator import ActivityExampleGenerator
+
+                example_gen = ActivityExampleGenerator()
+
+                # Extract Activity Example values from parameters (Column AB)
+                # Note: 'parameters' list still has Activity Example before JSON cleaning
+                example_values = {}
+                for param_data in parameters:
+                    title = param_data.get('Title', '')
+                    activity_example = param_data.get('Activity Example', '')
+                    if activity_example and str(activity_example).strip():
+                        example_values[title] = activity_example
+                        print(f"  📝 Using Activity Example for '{title}': {activity_example}")
+
+                if example_values:
+                    # Generate Activity example
+                    example_path = example_gen.generate_activity_example(
+                        activity_template,
+                        json_path,
+                        example_values
+                    )
+                    print(f"✅ Activity example generated: {os.path.relpath(example_path, schema_root)}")
+                else:
+                    print(f"ℹ️  No Activity Example values provided - skipping example generation")
+
+            except Exception as e:
+                print(f"⚠️  Warning: Could not generate Activity example: {str(e)}")
+                import traceback
+                traceback.print_exc()
+
             print(f"✅ Parsing completed successfully!")
 
             return {
@@ -229,11 +264,13 @@ class ActivityTemplateParser:
         for cell in sheet[1]:
             if cell.value:
                 header = str(cell.value).strip()
-                # Skip administrative columns that don't go in JSON
-                if header in ['Item #', 'Activity Example']:  # ✅ Activity Example is skipped
+                # Skip ONLY Item # from JSON (Activity Example is READ but not in JSON)
+                if header in ['Item #']:
                     headers.append(None)
                 else:
-                    headers.append(header)
+                    headers.append(header)  # Include "Activity Example" in headers
+            else:
+                headers.append(None)
 
         # Read parameter rows
         for row in sheet.iter_rows(min_row=2, values_only=True):
