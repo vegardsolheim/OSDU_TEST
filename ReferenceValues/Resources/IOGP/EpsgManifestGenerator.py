@@ -1288,9 +1288,9 @@ class EpsgManifestGenerator(object):
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.1.0.xlsx']
-    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.2.json']
+    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.json']
     TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.1.0.xlsx']
-    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.2.json']
+    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.json']
     CRS_CT_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CRS_CT.json']
     EPSG = 'EPSG'
     WKT_LOOKUP = [ROOT, EPSG, 'WKT_LookUp']
@@ -1839,7 +1839,7 @@ class EpsgManifestGenerator(object):
     def __look_up_trf(self, code: str) -> Tuple[Union[CoordinateTransformation.CoordinateTransformation, None],
                                                 Union[str, None]]:
         for key in self.trf_catalog.keys():
-            if key.split(self.SEP)[-1] == code:
+            if key and key.split(self.SEP)[-1] == code:
                 record = self.trf_catalog[key]
                 return record.get(Constants.SYS_DATA), record.get('id')
         return None, None
@@ -2659,9 +2659,9 @@ class EpsgManifestGenerator(object):
         return ogc_wkt
 
     def __attach_wkt2(self, entity: Union[CoordinateReferenceSystem.CoordinateReferenceSystem, CoordinateTransformation.CoordinateTransformation], entity_type: Literal["crs", "transformation"]):
-        if not hasattr(entity, 'wkt2_ogc'):
+        if not hasattr(entity, 'ogc_well_known_text2'):
             return
-        if getattr(entity, 'wkt2_ogc', None):
+        if getattr(entity, 'ogc_well_known_text2', None):
             return
         is_concatenated_operation = (
             entity_type == "transformation" and 
@@ -2670,7 +2670,7 @@ class EpsgManifestGenerator(object):
         )
         ogc_wkt = self.get_or_fetch_ogc_wkt2(getattr(entity, 'code_space', None), getattr(entity, 'code', None), entity_type, is_concatenated_operation)
         if ogc_wkt:
-            entity.wkt2_ogc = ogc_wkt
+            entity.ogc_well_known_text2 = ogc_wkt
 
     def get_esri_wkt_crs(self, authority: str, code: str, entity_type: Literal["crs", "transformation"]) -> str:
         esri_wkt = self.get_esri_wkt_from_local_cache(f"{authority}:{code}", entity_type)

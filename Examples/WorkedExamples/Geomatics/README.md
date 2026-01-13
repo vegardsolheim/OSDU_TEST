@@ -57,7 +57,7 @@ are via - for example:
 * [`VelocityModeling data.HorizontalCRSID`](../../../E-R/work-product-component/VelocityModeling.1.4.0.md)
 
 The above list is not complete. For a complete list of usage, please refer to the
-[`CoordinateReferenceSystem` documentation, Usage table](../../../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md#coordinatereferencesystem110-usage)
+[`CoordinateReferenceSystem` documentation, Usage table](../../../E-R/reference-data/CoordinateReferenceSystem.1.2.0.md#coordinatereferencesystem120-usage)
 
 ### Coupling to Geodetic API
 

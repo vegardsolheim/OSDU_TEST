@@ -135,6 +135,7 @@
       ]
     },
     "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA a046fbd2.",
-    "CommitDate": "2022-04-02T14:45:12+02:00"
+    "CommitDate": "2022-04-02T14:45:12+02:00",
+    "OGCWellKnownText2": "VERTCRS[\"MSL height\",VDATUM[\"Mean Sea Level\",ID[\"EPSG\",5100]],CS[vertical,1,ID[\"EPSG\",6499]],AXIS[\"Gravity-related height (H)\",up],LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]],ID[\"EPSG\",5714]]"
   }
 }

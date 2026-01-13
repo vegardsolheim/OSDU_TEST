@@ -60,7 +60,7 @@ def from_float(x: Any) -> float:
 
 
 def to_float(x: Any) -> float:
-    assert isinstance(x, float)
+    assert isinstance(x, (int, float))
     return x
 
 
@@ -203,7 +203,7 @@ class AbstractAliasNames:
     """Alternative Name value of defined name type for an object."""
     alias_name: Optional[str] = None
     """The naming system or authority that defined this alias name."""
-    naming_system: Optional[str] = None
+    alias_name_type_id: Optional[str] = None
     """The StandardsOrganisation (reference-data) or Organisation (master-data) that provided
     the name (the source).
     """
@@ -217,16 +217,16 @@ class AbstractAliasNames:
     def from_dict(obj: Any) -> 'AbstractAliasNames':
         assert isinstance(obj, dict)
         alias_name = from_union([from_str, from_none], obj.get("AliasName"))
-        naming_system = from_union([from_str, from_none], obj.get("NamingSystem"))
+        alias_name_type_id = from_union([from_str, from_none], obj.get("AliasNameTypeID"))
         definition_organisation_id = from_union([from_str, from_none], obj.get("DefinitionOrganisationID"))
         effective_date_time = from_union([from_datetime, from_none], obj.get("EffectiveDateTime"))
         termination_date_time = from_union([from_datetime, from_none], obj.get("TerminationDateTime"))
-        return AbstractAliasNames(alias_name, naming_system, definition_organisation_id, effective_date_time, termination_date_time)
+        return AbstractAliasNames(alias_name, alias_name_type_id, definition_organisation_id, effective_date_time, termination_date_time)
 
     def to_dict(self) -> dict:
         result: dict = {}
         result["AliasName"] = from_union([from_str, from_none], self.alias_name)
-        result["NamingSystem"] = from_union([from_str, from_none], self.naming_system)
+        result["AliasNameTypeID"] = from_union([from_str, from_none], self.alias_name_type_id)
         result["DefinitionOrganisationID"] = from_union([from_str, from_none], self.definition_organisation_id)
         result["EffectiveDateTime"] = from_union([lambda x: x.isoformat(), from_none], self.effective_date_time)
         result["TerminationDateTime"] = from_union([lambda x: x.isoformat(), from_none], self.termination_date_time)
@@ -727,7 +727,7 @@ class CoordinateTransformation:
     """
     persistable_reference: Optional[str] = None
     """Raw OGC WKT2 definition."""
-    wkt2_ogc: Optional[str] = None
+    ogc_well_known_text2: Optional[str] = None
     """Scope and extent information about the described transformation."""
     preferred_usage: Optional[PreferredUsage] = None
     """The revision date of this Transformation."""
@@ -771,7 +771,7 @@ class CoordinateTransformation:
         name = from_union([from_str, from_none], obj.get("Name"))
         name_alias = from_union([lambda x: from_list(AbstractAliasNames.from_dict, x), from_none], obj.get("NameAlias"))
         persistable_reference = from_union([from_str, from_none], obj.get("PersistableReference"))
-        wkt2_ogc = from_union([from_str, from_none], obj.get("OGCWellKnownText2"))
+        ogc_well_known_text2 = from_union([from_str, from_none], obj.get("OGCWellKnownText2"))
         preferred_usage = from_union([PreferredUsage.from_dict, from_none], obj.get("PreferredUsage"))
         revision_date = from_union([from_datetime, from_none], obj.get("RevisionDate"))
         source_crs = from_union([SourceCRS.from_dict, from_none], obj.get("SourceCRS"))
@@ -779,7 +779,7 @@ class CoordinateTransformation:
         usages = from_union([lambda x: from_list(Usage.from_dict, x), from_none], obj.get("Usages"))
         variant = from_union([from_int, from_none], obj.get("Variant"))
         wgs84_coordinates = from_union([lambda x: from_dict(lambda x: x, x), from_none], obj.get("Wgs84Coordinates"))
-        return CoordinateTransformation(accuracy, attribution_authority, attribution_publication, attribution_revision, code, code_as_number, code_space, commit_date, concatenated_transformations, coordinate_transformation_type, coord_tfm_version, description, trf_id, inactive_indicator, information_source, kind, method, name, name_alias, persistable_reference, wkt2_ogc, preferred_usage, revision_date, source_crs, target_crs, usages, variant, wgs84_coordinates)
+        return CoordinateTransformation(accuracy, attribution_authority, attribution_publication, attribution_revision, code, code_as_number, code_space, commit_date, concatenated_transformations, coordinate_transformation_type, coord_tfm_version, description, trf_id, inactive_indicator, information_source, kind, method, name, name_alias, persistable_reference, ogc_well_known_text2, preferred_usage, revision_date, source_crs, target_crs, usages, variant, wgs84_coordinates)
 
     def to_dict(self) -> dict:
         result: dict = {}
@@ -803,10 +803,10 @@ class CoordinateTransformation:
         result["Name"] = from_union([from_str, from_none], self.name)
         result["NameAlias"] = from_union([lambda x: from_list(lambda x: to_class(AbstractAliasNames, x), x), from_none], self.name_alias)
         result["PersistableReference"] = from_union([from_str, from_none], self.persistable_reference)
-        result["OGCWellKnownText2"] = from_union([from_str, from_none], self.wkt2_ogc)
+        result["OGCWellKnownText2"] = from_union([from_str, from_none], self.ogc_well_known_text2)
         result["PreferredUsage"] = from_union([lambda x: to_class(PreferredUsage, x), from_none], self.preferred_usage)
         result["RevisionDate"] = from_union([lambda x: x.isoformat(), from_none], self.revision_date)
-        if not result["RevisionDate"].endswith('+00:00'):
+        if self.revision_date and not result["RevisionDate"].endswith('+00:00'):
             result["RevisionDate"] += "+00:00"
         result["SourceCRS"] = from_union([lambda x: to_class(SourceCRS, x), from_none], self.source_crs)
         result["TargetCRS"] = from_union([lambda x: to_class(TargetCRS, x), from_none], self.target_crs)

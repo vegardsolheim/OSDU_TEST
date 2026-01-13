@@ -695,8 +695,8 @@
         "Code": "ElementalComposition.DigitalRockModelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -1127,8 +1127,8 @@
         "Code": "Mineralogy.DigitalRockModelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -1156,8 +1156,8 @@
         "Code": "NMR.DigitalRockModelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:NMR:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -1620,8 +1620,8 @@
         "Code": "RelativePermeability.PoreScaleModelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:PoreScaleModelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -3551,8 +3551,8 @@
         "Code": "FluidSensitivity.RollerOvenTest",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FluidSensitivity:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:RollerOvenTest:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -3580,8 +3580,8 @@
         "Code": "FluidSensitivity.CapillarySuctionTime",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FluidSensitivity:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CapillarySuctionTime:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -3609,8 +3609,8 @@
         "Code": "Geomechanics.ProppantEmbedment",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ProppantEmbedment:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -3638,8 +3638,8 @@
         "Code": "BasicRockProperties.PressureDependentPermeability",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:PressureDependentPermeability:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     }
   ]

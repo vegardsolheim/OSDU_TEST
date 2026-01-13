@@ -2755,8 +2755,8 @@
         "Name": "Roller Oven Test",
         "Description": "The roller oven test evaluates the compatibility between a drilling fluid and a shale sample. The shale sample is exposed to the drilling fluid by creating a colloidal suspension, under elevated thermal and mechanical stress in a roller oven. The effectiveness of the inhibition fluid is assessed through the amount of sample which is recovered or disaggregated.",
         "Code": "RollerOvenTest",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 0bf5f08c.",
-        "CommitDate": "2026-01-06T07:13:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -2782,8 +2782,8 @@
         "Name": "Capillary Suction Time",
         "Description": "Capillary Suction Time (CST) is a measurement used to evaluate the effectiveness of a drilling fluid in preventing shale dispersion and swelling. It quantifies the rate at which a fluid is absorbed by a filter paper, which indirectly indicates how well the fluid stabilizes shale formations.",
         "Code": "CapillarySuctionTime",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 0bf5f08c.",
-        "CommitDate": "2026-01-06T07:13:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -2809,8 +2809,8 @@
         "Name": "Proppant Embedment",
         "Description": "A proppant\u2011embedment test measures how far a proppant grain indents a rock surface under simulated downhole stresses, providing a proxy for loss of fracture conductivity due to grain embedment. The test links rock strength, stress state, and proppant hardness to predict embedment\u2011related conductivity loss.",
         "Code": "ProppantEmbedment",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 0bf5f08c.",
-        "CommitDate": "2026-01-06T07:13:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     },
     {
@@ -2836,8 +2836,8 @@
         "Name": "Pressure Dependent Permeability",
         "Description": "Pressure Dependent Permeability is the rate at which the permeability of a rock decreases as the net stress increases. This happens because the pore space compresses, reducing the cross-section area of the pores.",
         "Code": "PressureDependentPermeability",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 0bf5f08c.",
-        "CommitDate": "2026-01-06T07:13:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     }
   ]
