@@ -47,10 +47,10 @@
         "BoundingBoxNorthBoundLatitude": 57.8,
         "BoundingBoxSouthBoundLatitude": 42.33,
         "BoundingBoxWestBoundLongitude": 0.0,
-        "Description": "Description intersection between CRS and CT 'Europe - between 0\u00b0E and 6\u00b0E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.' (CRS) and 'Austria; Denmark; France; Germany (west); Netherlands; Switzerland.' (CT) [1634,2421]",
-        "Name": "Extent intersection between CRS and CT 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' (CRS) and 'Europe - west central (by country)' (CT) [1634,2421]"
+        "Description": "Description intersection between CRS and CT 'Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.' (CRS) and 'Austria; Denmark; France; Germany (west); Netherlands; Switzerland.' (CT) [1634,2421]",
+        "Name": "Extent intersection between CRS and CT 'Europe - 0°E to 6°E and ED50 by country' (CRS) and 'Europe - west central (by country)' (CT) [1634,2421]"
       },
-      "Name": "Usage intersection between CRS and CT 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' (CRS) and 'Europe - west central (by country)' (CT) [6394,8055]",
+      "Name": "Usage intersection between CRS and CT 'Europe - 0°E to 6°E and ED50 by country' (CRS) and 'Europe - west central (by country)' (CT) [6394,8055]",
       "Scope": {
         "AuthorityCode": {
           "Authority": "EPSG",
@@ -90,10 +90,10 @@
           "BoundingBoxNorthBoundLatitude": 57.8,
           "BoundingBoxSouthBoundLatitude": 42.33,
           "BoundingBoxWestBoundLongitude": 0.0,
-          "Description": "Description intersection between CRS and CT 'Europe - between 0\u00b0E and 6\u00b0E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.' (CRS) and 'Austria; Denmark; France; Germany (west); Netherlands; Switzerland.' (CT) [1634,2421]",
-          "Name": "Extent intersection between CRS and CT 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' (CRS) and 'Europe - west central (by country)' (CT) [1634,2421]"
+          "Description": "Description intersection between CRS and CT 'Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.' (CRS) and 'Austria; Denmark; France; Germany (west); Netherlands; Switzerland.' (CT) [1634,2421]",
+          "Name": "Extent intersection between CRS and CT 'Europe - 0°E to 6°E and ED50 by country' (CRS) and 'Europe - west central (by country)' (CT) [1634,2421]"
         },
-        "Name": "Usage intersection between CRS and CT 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' (CRS) and 'Europe - west central (by country)' (CT) [6394,8055]",
+        "Name": "Usage intersection between CRS and CT 'Europe - 0°E to 6°E and ED50 by country' (CRS) and 'Europe - west central (by country)' (CT) [6394,8055]",
         "Scope": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -104,6 +104,7 @@
       }
     ],
     "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA f780483a.",
-    "CommitDate": "2022-04-01T17:40:49+02:00"
+    "CommitDate": "2022-04-01T17:40:49+02:00",
+    "OGCWellKnownText2": "PROJCRS[\"ED50 / UTM zone 31N\",BASEGEOGCRS[\"ED50\",DATUM[\"European Datum 1950\",ELLIPSOID[\"International 1924\",6378388,297,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]],ID[\"EPSG\",7022]],ID[\"EPSG\",6230]],ID[\"EPSG\",4230]],CONVERSION[\"UTM zone 31N\",METHOD[\"Transverse Mercator\",ID[\"EPSG\",9807]],PARAMETER[\"Latitude of natural origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9102]],ID[\"EPSG\",8801]],PARAMETER[\"Longitude of natural origin\",3,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9102]],ID[\"EPSG\",8802]],PARAMETER[\"Scale factor at natural origin\",0.9996,SCALEUNIT[\"unity\",1,ID[\"EPSG\",9201]],ID[\"EPSG\",8805]],PARAMETER[\"False easting\",500000,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]],ID[\"EPSG\",8807]],ID[\"EPSG\",16031]],CS[Cartesian,2,ID[\"EPSG\",4400]],AXIS[\"Easting (E)\",east],AXIS[\"Northing (N)\",north],LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]],ID[\"EPSG\",23031]]"
   }
 }

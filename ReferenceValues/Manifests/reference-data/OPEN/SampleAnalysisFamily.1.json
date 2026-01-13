@@ -753,8 +753,8 @@
         "Name": "Fluid Sensitivity",
         "Description": "Fluid sensitivity analyses focus on evaluating the interactions of reservoir rocks with various fluids and fluid compositions to assess potential changes in rock properties and their effect on production and reservoir stability.",
         "Code": "FluidSensitivity",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA 668397f2.",
-        "CommitDate": "2026-01-06T07:15:23+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA d9a9be06.",
+        "CommitDate": "2026-01-11T03:21:52+00:00"
       }
     }
   ]
