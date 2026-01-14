@@ -4,10 +4,7 @@ import sys
 import openpyxl
 from datetime import datetime
 
-# Phase 1 validation imports
-from Scripts.ActivityTemplateKindValidator import ActivityTemplateKindValidator
-from Scripts.ActivityTemplateReferenceValidator import ActivityTemplateReferenceValidator
-
+from Scripts.ActivityTemplateValidator import ActivityTemplateValidator
 
 class ActivityTemplateParser:
     """Parse ActivityTemplate Excel proposals to OSDU-compliant JSON"""
@@ -94,14 +91,10 @@ class ActivityTemplateParser:
             sys.path.insert(0, os.path.join(schema_root, "Scripts"))
 
             try:
-                from ActivityTemplateKindValidator import ActivityTemplateKindValidator
-                from ActivityTemplateReferenceValidator import ActivityTemplateReferenceValidator
+                from ActivityTemplateValidator import ActivityTemplateValidator
 
-                # Validate kinds
-                kind_validator = ActivityTemplateKindValidator()
-
-                # Validate references
-                ref_validator = ActivityTemplateReferenceValidator()
+                # Create merged validator
+                validator = ActivityTemplateValidator()
 
                 # Collect all warnings
                 all_warnings = []
@@ -114,21 +107,21 @@ class ActivityTemplateParser:
                     content_types = param.get('DataObjectContentType', [])
                     if content_types:
                         for content_type in content_types:
-                            result = kind_validator.validate_content_type(content_type, param_title)
+                            result = validator.validate_content_type(content_type, param_title)
                             if result.warnings:
                                 all_warnings.extend(result.warnings)
 
                     # Validate UnitQuantityID
                     unit_id = param.get('UnitQuantityID', '')
                     if unit_id:
-                        result = ref_validator.validate_unit_quantity_id(unit_id, param_title)
+                        result = validator.validate_unit_quantity_id(unit_id, param_title)
                         if result.warnings:
                             all_warnings.extend(result.warnings)
 
                     # Validate PropertyType
                     property_type = param.get('PropertyType', {})
                     if property_type:
-                        result = ref_validator.validate_property_type(property_type, param_title)
+                        result = validator.validate_property_type(property_type, param_title)
                         if result.warnings:
                             all_warnings.extend(result.warnings)
 
@@ -429,8 +422,7 @@ class ActivityTemplateParser:
         """Validate OSDU references (Phase 1)"""
         print("\n🔍 Validating OSDU references...")
 
-        kind_validator = ActivityTemplateKindValidator(self.schema_root)
-        ref_validator = ActivityTemplateReferenceValidator(self.schema_root)
+        validator = ActivityTemplateValidator(self.schema_root)
 
         warnings = []
         parameters = template_data.get('data', {}).get('Parameters', [])
@@ -441,13 +433,13 @@ class ActivityTemplateParser:
             # Validate DataObjectContentType
             if 'DataObjectContentType' in param:
                 for ct in param['DataObjectContentType']:
-                    result = kind_validator.validate_content_type(ct, param_title)
+                    result = validator.validate_content_type(ct, param_title)
                     if not result.is_valid:
                         warnings.append(result.to_dict())
 
             # Validate UnitQuantityID
             if 'UnitQuantityID' in param:
-                result = ref_validator.validate_unit_quantity_id(
+                result = validator.validate_unit_quantity_id(
                     param['UnitQuantityID'], param_title
                 )
                 if not result.is_valid:
@@ -457,7 +449,7 @@ class ActivityTemplateParser:
             if 'PropertyType' in param:
                 prop = param['PropertyType']
                 if isinstance(prop, dict):
-                    result = ref_validator.validate_property_type(
+                    result = validator.validate_property_type(
                         prop.get('PropertyTypeID'),
                         prop.get('Name'),
                         param_title
