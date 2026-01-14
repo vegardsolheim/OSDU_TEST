@@ -657,7 +657,7 @@
     "kind": "Multiple kinds merged in this file",
     "Key": "CRS_CT",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json",
-    "LastCommitDate": "2026-01-12T11:42:22+00:00"
+    "LastCommitDate": "2026-01-13T12:10:23+00:00"
   },
   {
     "kind": "reference-data--CorePreservationType:1.0.1",
@@ -1875,7 +1875,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-12-18T15:24:13+00:00"
+    "LastCommitDate": "2026-01-07T04:00:44+00:00"
   },
   {
     "kind": "reference-data--PressureGradientCalculationMethod:1.0.0",
@@ -2229,7 +2229,7 @@
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
     "Key": "SampleAnalysisSubFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json",
-    "LastCommitDate": "2026-01-11T03:21:52+00:00"
+    "LastCommitDate": "2026-01-14T04:14:19+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisType:1.0.0",
@@ -2445,13 +2445,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2026-01-05T10:17:42+00:00"
+    "LastCommitDate": "2026-01-07T04:00:44+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2026-01-05T10:17:42+00:00"
+    "LastCommitDate": "2026-01-07T04:00:44+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3351,6 +3351,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2026-01-05T10:17:42+00:00"
+    "LastCommitDate": "2026-01-07T04:00:44+00:00"
   }
 ]

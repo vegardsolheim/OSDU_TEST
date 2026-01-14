@@ -149,7 +149,7 @@ The lower level of the hierarchy in organising sample analysis data for the purp
 
 * Status: Published
 * Governance: OPEN
-* The table below **is truncated** and shows only 100 of total 105 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 106 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleAnalysisSubFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json).
 * Link to the reference value workbook for &rarr; [SampleAnalysisSubFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx).
 
