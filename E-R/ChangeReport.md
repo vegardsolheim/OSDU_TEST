@@ -2649,6 +2649,7 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
             - Capillary Suction Time - drilling fluid shale stabilization effectiveness
             - Proppant Embedment - fracture conductivity loss prediction
             - Pressure Dependent Permeability - stress-dependent permeability characterization
+            - Pore Scale Modelling - Starting with scans or photography (e.g. CT) of physical samples, various digital models can be created and run to measure different properties digitally. Measurements often include pore scale modelling. Other existing measured data can be used to calibrate such a digital rock model.
          3. [reference-data--SampleAnalysisType](../E-R/reference-data/SampleAnalysisType.1.0.0.md): Added 4 hierarchical mappings:
             - FluidSensitivity.RollerOvenTest 
             - FluidSensitivity.CapillarySuctionTime
