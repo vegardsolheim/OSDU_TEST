@@ -15,6 +15,7 @@ import traceback
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.ActivityTemplateProposalGenerator import ActivityTemplateProposalGenerator
 from Scripts.ActivityTemplateParser import ActivityTemplateParser
+from Scripts.ActivityTemplateValidator import ActivityTemplateValidator
 from Scripts.ActivityTemplateDocumentationGenerator import ActivityTemplateDocumentationGenerator
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo, BranchStatusReport, GitRepoClone
@@ -1097,9 +1098,16 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(
             m_widget,
             self.__generate_activity_template_docs,
-            f'Proposals menu "{label}"\n{c_hlp}'
-        )
+            f'Proposals menu "{label}"\n{c_hlp}')
 
+        label = 'Validate ActivityTemplate(s)'
+        c_hlp = 'Validate ActivityTemplate JSON files for OSDU compliance. ' \
+                'Checks structure, parameter definitions, and reference integrity.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(
+            m_widget,
+            self.__validate_activity_templates,
+            f'Proposals menu "{label}"\n{c_hlp}')
 
         menu_bar.Append(options, "&Proposals")
 
@@ -1908,6 +1916,83 @@ class OsduApp(wx.Frame):
                     return example_path
 
         return None
+
+    def __validate_activity_templates(self, mid):
+        """Validate all ActivityTemplate JSON files"""
+        Logger.stage_info_push('ActivityTemplate Validation')
+
+        # Create validator
+        validator = ActivityTemplateValidator()
+
+        # Find ActivityTemplates directory
+        templates_dir = os.path.join(
+            Constants.SCHEMA_ROOT,
+            'OsduStandardRecords',
+            'ActivityTemplates'
+        )
+
+        if not os.path.exists(templates_dir):
+            info = f'ActivityTemplates directory not found: {templates_dir}'
+            Logger.log_error_or_warning(info, immediate=True)
+            self.__info_error_message_popup(info)
+            Logger.stage_info_pop()
+            return
+
+        total_count = 0
+        passed_count = 0
+        failed_count = 0
+        warning_count = 0
+
+        # Walk through all ActivityTemplate JSON files
+        for root, dirs, files in os.walk(templates_dir):
+            for file in files:
+                if not file.endswith('.json'):
+                    continue
+
+                template_json_path = os.path.join(root, file)
+                total_count += 1
+
+                Logger.WIDGET.AppendText(f'\nValidating {file}...')
+
+                try:
+                    # Validate template
+                    is_valid = validator.validate_template(template_json_path)
+
+                    if is_valid:
+                        if len(validator.validation_warnings) > 0:
+                            warning_count += 1
+                            Logger.WIDGET.AppendText(f'  ✅ Passed (with {len(validator.validation_warnings)} warnings)')
+                        else:
+                            passed_count += 1
+                            Logger.WIDGET.AppendText(f'  ✅ Passed')
+                    else:
+                        failed_count += 1
+                        Logger.WIDGET.AppendText(f'  ❌ Failed')
+
+                except Exception as e:
+                    failed_count += 1
+                    error_msg = f"  ❌ Validation error for {file}: {str(e)}"
+                    Logger.log_error_or_warning(error_msg)
+                    Logger.WIDGET.AppendText(error_msg)
+
+        Logger.stage_info_pop()
+
+        # Show summary
+        info = f'ActivityTemplate Validation Complete!\n\n'
+        info += f'Total templates: {total_count}\n'
+        info += f'✅ Passed: {passed_count}\n'
+        info += f'⚠️  Passed with warnings: {warning_count}\n'
+        info += f'❌ Failed: {failed_count}\n\n'
+
+        if failed_count == 0 and warning_count == 0:
+            info += 'All templates are valid with no issues!'
+        elif failed_count == 0:
+            info += 'All templates passed validation (some have warnings)'
+        else:
+            info += 'Some templates have errors that need to be fixed'
+
+        Logger.WIDGET.AppendText(f'\n{info}')
+        self.__info_error_message_popup(info)
 
     def __update_proposal(self, mid):
         with ProposalSelector(self.panel, ProposalSelector.UPD_TYPE) as dlg:
