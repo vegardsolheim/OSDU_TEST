@@ -13,6 +13,8 @@ import webbrowser
 import traceback
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
+from Scripts.ActivityTemplateProposalGenerator import ActivityTemplateProposalGenerator
+from Scripts.ActivityTemplateParser import ActivityTemplateParser
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo, BranchStatusReport, GitRepoClone
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
@@ -587,6 +589,192 @@ class ProposalSelector(wx.Dialog):
         return key in EntityDependencies.ENTITY_DEPENDENCIES.keys()
 
 
+class ActivityTemplateDialog(wx.Dialog):
+    """Dialog for creating new ActivityTemplate proposals"""
+
+    PATTERN = "^[A-Za-z][A-Za-z0-9_-]*$"
+    VERSION_PATTERN = "^[0-9]+\.[0-9]+\.[0-9]+$"
+
+    # Define domain hierarchy
+    DOMAIN_HIERARCHY = {
+        'Generic': ['LegalAgreement', 'DataQuality', 'Entitlements', 'Environment',
+                    'Location', 'Organisation', 'ProcessSafety',
+                    'ProjectActivityStudyLifecycle', 'Catalogs'],
+        'Subsurface': ['GeologyPetrophysics', 'Geophysics', 'Reservoir'],
+        'Well': ['Well', 'Wellbore', 'Completion', 'WellPlan', 'WellActivity',
+                 'Materials', 'WellEquipment'],
+        'SurfaceFacilities': ['Facility', 'ProcessEquipment',
+                              'FacilityEquipmentOperationsMaintenance'],
+        'Production': ['ProductionAccounting', 'ProductionOptimization', 'ProductionForecast'],
+        'Mining': ['Mining']  # Special case - L1 and L2 are same
+    }
+
+    def __init__(self, parent):
+        title = 'Create ActivityTemplate Proposal'
+        size = wx.Size(500, 250)
+        super().__init__(parent=parent, title=title, size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+
+        self.template_name = 'TestWorkflow'
+        self.domain_l1 = 'Subsurface'
+        self.domain_l2 = 'Geophysics'
+        self.version = '1.0.0'
+
+        self.SetMinSize(size)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.Realize()
+
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+
+        # Template Name
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        label_name = wx.StaticText(self.panel, label="Template Name:", style=wx.ALIGN_RIGHT)
+        self.std_color = label_name.GetForegroundColour()
+        l_size = label_name.GetSize()
+        bs0.Add(label_name, 1, wx.EXPAND | wx.ALL, 5)
+
+        self.name_txt_ctrl = wx.TextCtrl(self.panel, value=self.template_name, size=(300, -1))
+        self.name_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_name_change)
+        bs0.Add(self.name_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        # Version
+        bs1 = wx.BoxSizer(wx.HORIZONTAL)
+        label_ver = wx.StaticText(self.panel, label="Version:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs1.Add(label_ver, 1, wx.EXPAND | wx.ALL, 5)
+
+        self.version_txt_ctrl = wx.TextCtrl(self.panel, value=self.version, size=(300, -1))
+        self.version_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_version_change)
+        bs1.Add(self.version_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        # Domain Level 1
+        bs2 = wx.BoxSizer(wx.HORIZONTAL)
+        label_l1 = wx.StaticText(self.panel, label="Domain Level 1:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs2.Add(label_l1, 1, wx.EXPAND | wx.ALL, 5)
+
+        # L1 domains from hierarchy
+        domains_l1 = list(self.DOMAIN_HIERARCHY.keys())
+        style = 0 if OsduApp.on_windows() else wx.CB_READONLY
+        self.l1_combo = wx.ComboBox(self.panel, choices=domains_l1, style=style, size=(300, -1))
+        self.l1_combo.ChangeValue(self.domain_l1)
+        self.l1_combo.Bind(wx.EVT_COMBOBOX, self.__on_l1_select)  # Note: EVT_COMBOBOX for dropdown selection
+        self.l1_combo.Bind(wx.EVT_TEXT, self.__on_l1_change)
+        bs2.Add(self.l1_combo, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        # Domain Level 2
+        bs3 = wx.BoxSizer(wx.HORIZONTAL)
+        label_l2 = wx.StaticText(self.panel, label="Domain Level 2:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs3.Add(label_l2, 1, wx.EXPAND | wx.ALL, 5)
+
+        # L2 domains - will be populated based on L1 selection
+        self.l2_combo = wx.ComboBox(self.panel, choices=[], style=style, size=(300, -1))
+        self.l2_combo.Bind(wx.EVT_TEXT, self.__on_l2_change)
+        bs3.Add(self.l2_combo, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs3, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        # Validation message
+        self.validation_label = wx.StaticText(self.panel, label="", style=wx.ALIGN_LEFT)
+        panel_sizer.Add(self.validation_label, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=10)
+
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)
+        self.SetSizer(self.sizer)
+
+        # Initialize L2 based on default L1
+        self.__update_l2_choices(self.domain_l1)
+
+        self.__validate()
+
+    def __update_l2_choices(self, l1_domain):
+        """Update L2 dropdown choices based on L1 selection"""
+        if l1_domain in self.DOMAIN_HIERARCHY:
+            l2_choices = self.DOMAIN_HIERARCHY[l1_domain]
+            self.l2_combo.Clear()
+            for choice in l2_choices:
+                self.l2_combo.Append(choice)
+
+            # Set default L2 to first option
+            if l2_choices:
+                self.l2_combo.ChangeValue(l2_choices[0])
+                self.domain_l2 = l2_choices[0]
+        else:
+            # Fallback - empty choices
+            self.l2_combo.Clear()
+            self.domain_l2 = ''
+
+    def __on_name_change(self, event):
+        self.template_name = self.name_txt_ctrl.GetValue()
+        self.__validate()
+
+    def __on_version_change(self, event):
+        self.version = self.version_txt_ctrl.GetValue()
+        self.__validate()
+
+    def __on_l1_select(self, event):
+        """Handle L1 dropdown selection - update L2 choices"""
+        self.domain_l1 = self.l1_combo.GetValue()
+        self.__update_l2_choices(self.domain_l1)
+        self.__validate()
+
+    def __on_l1_change(self, event):
+        """Handle L1 text change"""
+        self.domain_l1 = self.l1_combo.GetValue()
+        self.__validate()
+
+    def __on_l2_change(self, event):
+        self.domain_l2 = self.l2_combo.GetValue()
+        self.__validate()
+
+    def __validate(self):
+        """Validate inputs and enable/disable OK button"""
+        import re
+
+        errors = []
+
+        if not self.template_name:
+            errors.append("Template name is required")
+        elif not re.match(self.PATTERN, self.template_name):
+            errors.append("Template name must start with a letter")
+
+        if not self.version:
+            errors.append("Version is required")
+        elif not re.match(self.VERSION_PATTERN, self.version):
+            errors.append("Version must be in format X.Y.Z (e.g., 1.0.0)")
+
+        if not self.domain_l1:
+            errors.append("Domain Level 1 is required")
+        elif self.domain_l1 not in self.DOMAIN_HIERARCHY:
+            errors.append("Domain L1 must be a valid domain")
+
+        if not self.domain_l2:
+            errors.append("Domain Level 2 is required")
+        elif self.domain_l1 in self.DOMAIN_HIERARCHY:
+            valid_l2s = self.DOMAIN_HIERARCHY[self.domain_l1]
+            if self.domain_l2 not in valid_l2s:
+                errors.append("Domain L2 must be valid for selected L1")
+
+        if errors:
+            self.validation_label.SetLabel("⚠️ " + "; ".join(errors))
+            self.validation_label.SetForegroundColour(wx.RED)
+            self.buttonOk.Enable(False)
+        else:
+            self.validation_label.SetLabel("✅ Ready to create proposal")
+            self.validation_label.SetForegroundColour(wx.Colour(0, 128, 0))
+            self.buttonOk.Enable(True)
+
+        self.panel.Layout()
+
+
 class OsduApp(wx.Frame):
     ARGUMENTS = None
     __ENABLE_BRANCH_REPORT = False
@@ -886,6 +1074,20 @@ class OsduApp(wx.Frame):
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__rename_proposal,
                                                f'Proposals menu "{label}"\n{c_hlp}')
+        # ActivityTemplate menu items
+        options.AppendSeparator()
+        label = 'Create ActivityTemplate Proposal...'
+        c_hlp = 'Create a new ActivityTemplate proposal workbook for defining workflow templates.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__create_activity_template_proposal,
+                                               f'Proposals menu "{label}"\n{c_hlp}')
+
+        label = 'Parse ActivityTemplate Proposals'
+        c_hlp = 'Scan for ActivityTemplate_Proposal_*.xlsx files and parse them to JSON with documentation.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__parse_activity_template_proposals,
+                                               f'Proposals menu "{label}"\n{c_hlp}')
+
 
         menu_bar.Append(options, "&Proposals")
 
@@ -1629,6 +1831,157 @@ class OsduApp(wx.Frame):
                 self.__info_error_message_popup(info)
             else:
                 Logger.log_error_or_warning('Gave up renaming a work-in-progress proposal/schema', immediate=True)
+
+    def __create_activity_template_proposal(self, mid):
+        """Create a new ActivityTemplate proposal workbook"""
+        with ActivityTemplateDialog(self.panel) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                try:
+                    Logger.log_error_or_warning(
+                        f'Creating ActivityTemplate proposal: {dlg.template_name} v{dlg.version}',
+                        immediate=True)
+
+                    # Create domain subdirectory
+                    schema_root = Constants.SCHEMA_ROOT
+                    domain_folder = f'{dlg.domain_l1}.{dlg.domain_l2}'
+                    proposals_dir = os.path.join(schema_root, 'Proposals', 'activity-templates', domain_folder)
+
+                    # Create directory if it doesn't exist
+                    if not os.path.exists(proposals_dir):
+                        os.makedirs(proposals_dir)
+                        Logger.log_error_or_warning(f'Created directory: {proposals_dir}', immediate=True)
+
+                    # Create the proposal
+                    generator = ActivityTemplateProposalGenerator()
+                    workbook_path = generator.create_proposal(
+                        template_name=dlg.template_name,
+                        version=dlg.version,
+                        domain_l1=dlg.domain_l1,
+                        domain_l2=dlg.domain_l2,
+                        output_dir=proposals_dir
+                    )
+
+                    filename = os.path.basename(workbook_path)
+
+                    # Success message
+                    info = (f'✅ ActivityTemplate proposal created!\n\n'
+                            f'File: {filename}\n'
+                            f'Location: {proposals_dir}\n\n'
+                            f'Next steps:\n'
+                            f'1. Open the workbook in Excel\n'
+                            f'2. Fill in parameter definitions\n'
+                            f'3. Save and close the workbook\n'
+                            f'4. Use "Parse ActivityTemplate Proposals" to generate JSON')
+
+                    self.__info_error_message_popup(info)
+                    Logger.log_error_or_warning(f'✅ Created: {filename}', immediate=True)
+
+                    # Open the workbook automatically
+                    if OsduApp.on_windows():
+                        os.startfile(workbook_path)
+                    else:
+                        import subprocess
+                        subprocess.call(['open', workbook_path])
+
+                except Exception as e:
+                    error_msg = f'❌ Error creating ActivityTemplate proposal:\n{str(e)}'
+                    Logger.log_error_or_warning(error_msg, immediate=True)
+                    self.__info_error_message_popup(error_msg)
+            else:
+                Logger.log_error_or_warning('Cancelled ActivityTemplate proposal creation', immediate=True)
+
+    def __parse_activity_template_proposals(self, mid):
+        """Scan for and parse all ActivityTemplate proposal workbooks"""
+        try:
+            Logger.log_error_or_warning('🔍 Scanning for ActivityTemplate proposals...', immediate=True)
+
+            schema_root = Constants.SCHEMA_ROOT
+            proposals_base = os.path.join(schema_root, 'Proposals', 'activity-templates')
+            proposal_files = []
+
+            # Check if base directory exists
+            if not os.path.exists(proposals_base):
+                msg = f'⚠️ ActivityTemplate proposals directory not found.\n\nExpected location: {proposals_base}'
+                Logger.log_error_or_warning(msg, immediate=True)
+                self.__info_error_message_popup(msg)
+                return
+
+            # Scan all domain subdirectories
+            for domain_folder in os.listdir(proposals_base):
+                domain_path = os.path.join(proposals_base, domain_folder)
+
+                # Skip if not a directory
+                if not os.path.isdir(domain_path):
+                    continue
+
+                # Scan for proposal files in this domain folder
+                for file in os.listdir(domain_path):
+                    if file.startswith('ActivityTemplate_Proposal_') and file.endswith('.xlsx'):
+                        if not file.startswith('~$'):
+                            file_path = os.path.join(domain_path, file)
+                            proposal_files.append(file_path)
+                            Logger.log_error_or_warning(
+                                f'  Found: {domain_folder}/{file}',
+                                immediate=True)
+
+            if not proposal_files:
+                msg = f'⚠️ No ActivityTemplate proposals found.\n\nSearched in: {proposals_base}\n\nLooking for: */ActivityTemplate_Proposal_*.xlsx'
+                Logger.log_error_or_warning(msg, immediate=True)
+                self.__info_error_message_popup(msg)
+                return
+
+            Logger.log_error_or_warning(
+                f'📄 Found {len(proposal_files)} ActivityTemplate proposal(s)',
+                immediate=True)
+
+            # Parse each proposal
+            parser = ActivityTemplateParser()
+            success_count = 0
+            error_count = 0
+
+            for proposal_path in proposal_files:
+                filename = os.path.basename(proposal_path)
+                domain = os.path.basename(os.path.dirname(proposal_path))
+                Logger.log_error_or_warning(f'\n📊 Parsing: {domain}/{filename}', immediate=True)
+
+                try:
+                    # Parse the proposal
+                    result = parser.parse_excel_workbook(proposal_path)
+
+                    if result:
+                        success_count += 1
+                        Logger.log_error_or_warning(f'  ✅ Parsed successfully', immediate=True)
+                    else:
+                        error_count += 1
+                        Logger.log_error_or_warning(f'  ❌ Parsing failed', immediate=True)
+
+                except Exception as e:
+                    error_count += 1
+                    Logger.log_error_or_warning(f'  ❌ Error: {str(e)}', immediate=True)
+
+            # Summary
+            summary = (f'\n{"=" * 80}\n'
+                       f'📊 ActivityTemplate Parsing Summary:\n'
+                       f'  ✅ Successful: {success_count}\n'
+                       f'  ❌ Failed: {error_count}\n'
+                       f'  📁 Total: {len(proposal_files)}\n'
+                       f'{"=" * 80}')
+
+            Logger.log_error_or_warning(summary, immediate=True)
+
+            if success_count > 0:
+                output_msg = (f'✅ Successfully parsed {success_count} ActivityTemplate(s)!\n\n'
+                              f'Generated files:\n'
+                              f'• ActivityTemplate JSON in OsduStandardRecords/ActivityTemplates/\n'
+                              f'• Documentation in OsduStandardRecords/ActivityTemplates/\n'
+                              f'• Diagrams in OsduStandardRecords/ActivityTemplates/_diagrams/\n'
+                              f'• Activity examples in Examples/WorkedExamples/OsduStandardActivityExamples/')
+                self.__info_error_message_popup(output_msg)
+
+        except Exception as e:
+            error_msg = f'❌ Error during ActivityTemplate parsing:\n{str(e)}'
+            Logger.log_error_or_warning(error_msg, immediate=True)
+            self.__info_error_message_popup(error_msg)
 
     @staticmethod
     def __clean_dependencies():

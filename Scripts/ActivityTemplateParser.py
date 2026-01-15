@@ -6,6 +6,7 @@ from datetime import datetime
 
 from Scripts.ActivityTemplateValidator import ActivityTemplateValidator
 
+
 class ActivityTemplateParser:
     """Parse ActivityTemplate Excel proposals to OSDU-compliant JSON"""
 
@@ -71,8 +72,10 @@ class ActivityTemplateParser:
             output_dir = os.path.join(schema_root, "OsduStandardRecords", "ActivityTemplates", domain_folder)
             os.makedirs(output_dir, exist_ok=True)
 
-            # Build JSON filename
-            json_filename = f"{template_name}.1.json"
+            # Build JSON filename - use workbook name/version, not Excel filename
+            workbook_name = template_data.get('name', template_name)
+            workbook_version = template_data.get('version', '1')
+            json_filename = f"{workbook_name}.{workbook_version}.json"
             json_path = os.path.join(output_dir, json_filename)
 
             # Build ActivityTemplate JSON (WITHOUT state field)
@@ -240,7 +243,8 @@ class ActivityTemplateParser:
                     'Source': 'source',
                     'Version Creation Reason': 'version_creation_reason',
                     'Schema Namespace': 'namespace',
-                    'State': 'state'  # ← NEW
+                    'State': 'state',  # ← NEW
+                    'Version': 'version'  # ← FIX 2: Read version
                 }
 
                 if key in field_mapping:
@@ -307,7 +311,7 @@ class ActivityTemplateParser:
     def build_activity_template(self, template_name, template_data, parameters, namespace, domain_l1, domain_l2):
         """Build complete ActivityTemplate JSON structure"""
         activity_template = {
-            "id": f"{namespace}:master-data--ActivityTemplate:{domain_l1}.{domain_l2}--{template_name}.1",
+            "id": f"{namespace}:master-data--ActivityTemplate:{domain_l1}.{domain_l2}--{template_data.get('name', template_name)}.{template_data.get('version', '1')}:",
             "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
             "version": 1,
             "acl": {
@@ -374,6 +378,60 @@ class ActivityTemplateParser:
                     'PropertyTypeID': str(prop_id).replace('{{NAMESPACE}}', namespace),
                     'Name': str(prop_name)
                 }
+
+        # BUG FIX: Build DefaultValue as an object (not flat fields)
+        default_value_type = row_data.get('Default Value Type', '')
+        if default_value_type:
+            # Build DefaultValue object structure
+            default_value = {}
+
+            # Add Title and Selection if present
+            if default_title := row_data.get('Default Title'):
+                default_value['Title'] = str(default_title).strip()
+
+            if default_selection := row_data.get('Default Selection'):
+                default_value['Selection'] = str(default_selection).strip()
+
+            # Map Default Value Type to JSON field name and Excel column
+            # Support both old names (IntegerQuantityParameter) and new simplified names (Integer)
+            value_field_mapping = {
+                # Current workbook dropdown values
+                'StringParameter': ('StringParameter', 'Default String Parameter'),
+                'DataQuantityParameter': ('DataQuantityParameter', 'Default Data Quantity'),
+                'IntegerQuantityParameter': ('IntegerParameter', 'Default Integer'),
+                'BooleanParameter': ('BooleanParameter', 'Default Boolean'),
+                'DataObjectParameter': ('DataObjectParameter', 'Default Data Object'),
+                'TimeIndexParameter': ('TimeIndexParameter', 'Default Time Index'),
+                # Simplified dropdown values (for future)
+                'String': ('StringParameter', 'Default String Parameter'),
+                'DataQuantity': ('DataQuantityParameter', 'Default Data Quantity'),
+                'Integer': ('IntegerParameter', 'Default Integer'),
+                'Boolean': ('BooleanParameter', 'Default Boolean'),
+                'DataObject': ('DataObjectParameter', 'Default Data Object'),
+                'TimeIndex': ('TimeIndexParameter', 'Default Time Index')
+            }
+
+            if default_value_type in value_field_mapping:
+                field_name, excel_col = value_field_mapping[default_value_type]
+                if default_val := row_data.get(excel_col):
+                    if str(default_val).strip():
+                        # Add the value field
+                        default_value[field_name] = str(default_val).strip()
+
+            # Add ParameterKindID if present (skip if blank)
+            if param_kind := row_data.get('Default Parameter Kind'):
+                if str(param_kind).strip():
+                    default_value['ParameterKindID'] = str(param_kind).strip().replace('{{NAMESPACE}}', namespace)
+
+            # Add UoMID if present (skip if blank)
+            if uom_id := row_data.get('Default UoM ID'):
+                if str(uom_id).strip():
+                    default_value['DataQuantityParameterUOMID'] = str(uom_id).strip().replace('{{NAMESPACE}}',
+                                                                                              namespace)
+
+            # Only add DefaultValue if it has content
+            if default_value:
+                param['DefaultValue'] = default_value
 
         return param
 

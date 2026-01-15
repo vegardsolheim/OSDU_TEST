@@ -1,5 +1,5 @@
 {
-  "id": "osdu:wks:master-data--ActivityTemplate:Subsurface.Testing--TestWorkflow.1",
+  "id": "osdu:wks:master-data--ActivityTemplate:Subsurface.Geophysics--GeophysicsTest.1:",
   "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
   "version": 1,
   "acl": {
@@ -20,8 +20,8 @@
   },
   "meta": [],
   "data": {
-    "Name": "TestWorkflow",
-    "Description": "[Fill in template description]",
+    "Name": "GeophysicsTest",
+    "Description": "GeophysicsTest ActivityTemplate for Subsurface.Geophysics",
     "Source": "OSDU Forum",
     "VersionCreationReason": "Initial version",
     "Parameters": [
@@ -38,13 +38,17 @@
         ]
       },
       {
-        "Title": "TestInput2",
+        "Title": "TestGWC",
         "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
         "MinOccurs": 1,
         "MaxOccurs": 1,
-        "Description": "A number"
+        "Description": "GWC contact depth",
+        "DefaultValue": {
+          "Title": "TestDefaultGWC",
+          "IntegerParameter": "3120"
+        }
       },
       {
         "Title": "TestOutput",

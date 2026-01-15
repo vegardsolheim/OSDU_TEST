@@ -9,23 +9,52 @@ class ActivityTemplateProposalGenerator:
         self.workbook = None
         self.formats = {}
 
-    def create_proposal(self, template_name, domain_l1, domain_l2, description,
-                        namespace="osdu:wks", source="OSDU Forum"):
-        """Create proposal workbook in Proposals folder"""
+    def create_proposal(self, template_name, version, domain_l1, domain_l2,
+                        output_dir=None, namespace="osdu:wks", source="OSDU Forum"):
+        """
+        Create ActivityTemplate proposal workbook
 
-        # Find schema root
-        schema_root = self.find_schema_root()
-        proposals_dir = os.path.join(schema_root, "Proposals", "activity-templates")
-        os.makedirs(proposals_dir, exist_ok=True)
+        Args:
+            template_name: Name of the template (e.g., "TestWorkflow")
+            version: Semantic version (e.g., "1.0.0")
+            domain_l1: Domain Level 1 (e.g., "Subsurface")
+            domain_l2: Domain Level 2 (e.g., "Geophysics")
+            output_dir: Optional output directory (defaults to Proposals/activity-templates/{L1}.{L2}/)
+            namespace: OSDU namespace (default: "osdu:wks")
+            source: Source attribution (default: "OSDU Forum")
 
-        workbook_path = os.path.join(proposals_dir, f"ActivityTemplate_Proposal_{template_name}.xlsx")
+        Returns:
+            Path to created workbook
+        """
+        # Auto-generate description
+        description = f'{template_name} ActivityTemplate for {domain_l1}.{domain_l2}'
+
+        # Determine output directory
+        if output_dir is None:
+            # Find schema root
+            schema_root = self.find_schema_root()
+            domain_folder = f'{domain_l1}.{domain_l2}'
+            output_dir = os.path.join(schema_root, 'Proposals', 'activity-templates', domain_folder)
+
+        # Create directory if needed
+        os.makedirs(output_dir, exist_ok=True)
+
+        # Create filename with version
+        filename = f'ActivityTemplate_Proposal_{template_name}.{version}.xlsx'
+        workbook_path = os.path.join(output_dir, filename)
+
+        # Create workbook
         self.workbook = xlsxwriter.Workbook(workbook_path)
 
         # Create all formats FIRST
         self.create_formats()
 
-        # Create ActivityTemplate sheet
-        self.create_activity_template_sheet(template_name, domain_l1, domain_l2,
+        # Extract OSDU version from semantic version
+        # If version is "1.0.0", extract "1" as OSDU version
+        osdu_version = version.split('.')[0]  # "1.0.0" -> "1"
+
+        # Create ActivityTemplate sheet with OSDU version
+        self.create_activity_template_sheet(template_name, osdu_version, domain_l1, domain_l2,
                                             description, namespace, source)
 
         # Create Parameters sheet with administrative columns
@@ -35,7 +64,12 @@ class ActivityTemplateProposalGenerator:
         self.create_validation_ranges()
 
         self.workbook.close()
-        print(f"✅ Created proposal: {os.path.relpath(workbook_path, schema_root)}")
+
+        # Calculate relative path for cleaner output
+        schema_root = self.find_schema_root()
+        rel_path = os.path.relpath(workbook_path, schema_root)
+        print(f"✅ Created proposal: {rel_path}")
+
         return workbook_path
 
     def find_schema_root(self):
@@ -120,7 +154,7 @@ class ActivityTemplateProposalGenerator:
             })
         }
 
-    def create_activity_template_sheet(self, template_name, domain_l1, domain_l2,
+    def create_activity_template_sheet(self, template_name, version, domain_l1, domain_l2,
                                        description, namespace, source):
         """Create ActivityTemplate metadata sheet with State field"""
         ws = self.workbook.add_worksheet('ActivityTemplate')
@@ -147,6 +181,7 @@ class ActivityTemplateProposalGenerator:
         # Add template metadata
         metadata = [
             ('Template Name', template_name),
+            ('Version', version),
             ('Domain L1', domain_l1),
             ('Domain L2', domain_l2),
             ('Description', description),
@@ -161,7 +196,7 @@ class ActivityTemplateProposalGenerator:
             ws.write(row, 1, value, value_format)
 
         # Add State dropdown (row 7, Excel row 8)
-        ws.data_validation('B8:B8', {
+        ws.data_validation('B9:B9', {
             'validate': 'list',
             'source': ['Accepted', 'Pending', 'Rejected', 'Deferred'],
             'input_title': 'Template State',
