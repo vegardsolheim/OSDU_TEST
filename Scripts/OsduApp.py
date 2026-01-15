@@ -15,6 +15,7 @@ import traceback
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.ActivityTemplateProposalGenerator import ActivityTemplateProposalGenerator
 from Scripts.ActivityTemplateParser import ActivityTemplateParser
+from Scripts.ActivityTemplateDocumentationGenerator import ActivityTemplateDocumentationGenerator
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo, BranchStatusReport, GitRepoClone
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
@@ -1088,6 +1089,17 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__parse_activity_template_proposals,
                                                f'Proposals menu "{label}"\n{c_hlp}')
 
+        options.AppendSeparator()
+        label = 'Generate ActivityTemplate Documentation'
+        c_hlp = 'Generate or regenerate documentation for all ActivityTemplates. ' \
+                'Creates markdown files and updates WorkedExamples index.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(
+            m_widget,
+            self.__generate_activity_template_docs,
+            f'Proposals menu "{label}"\n{c_hlp}'
+        )
+
 
         menu_bar.Append(options, "&Proposals")
 
@@ -1789,6 +1801,113 @@ class OsduApp(wx.Frame):
                 self.__clean_dependencies()
             else:
                 Logger.log_error_or_warning('Gave up deleting a work-in-progress proposal/schema', immediate=True)
+
+    def __generate_activity_template_docs(self, mid):
+        """Generate documentation for all ActivityTemplates"""
+        Logger.stage_info_push('ActivityTemplate Documentation Generation')
+
+        # Create documentation generator
+        doc_gen = ActivityTemplateDocumentationGenerator()
+
+        # Find ActivityTemplates directory
+        templates_dir = os.path.join(
+            Constants.SCHEMA_ROOT,
+            'OsduStandardRecords',
+            'ActivityTemplates'
+        )
+
+        if not os.path.exists(templates_dir):
+            info = f'ActivityTemplates directory not found: {templates_dir}'
+            Logger.log_error_or_warning(info, immediate=True)
+            self.__info_error_message_popup(info)
+            Logger.stage_info_pop()
+            return
+
+        count = 0
+        errors = []
+
+        # Walk through all ActivityTemplate JSON files
+        for root, dirs, files in os.walk(templates_dir):
+            for file in files:
+                if not file.endswith('.json'):
+                    continue
+
+                template_json_path = os.path.join(root, file)
+
+                # Find corresponding example
+                example_json_path = self.__find_example_for_template(template_json_path)
+
+                # Determine state (default to Accepted for existing templates)
+                state = 'Accepted'
+
+                try:
+                    Logger.WIDGET.AppendText(f'Generating docs for {file}...')
+
+                    # Generate documentation (both Type 1 and Type 2)
+                    results = doc_gen.generate_all_documentation(
+                        template_json_path,
+                        example_json_path,
+                        state
+                    )
+
+                    count += 1
+
+                    # Log what was generated
+                    for doc_type, path in results.items():
+                        Logger.WIDGET.AppendText(f'  ✅ {doc_type}: {os.path.basename(path)}')
+
+                except Exception as e:
+                    error_msg = f"Error generating docs for {file}: {str(e)}"
+                    errors.append(error_msg)
+                    Logger.log_error_or_warning(error_msg)
+
+        Logger.stage_info_pop()
+
+        # Show summary
+        info = f'ActivityTemplate Documentation Generation Complete!\n\n'
+        info += f'Templates processed: {count}\n'
+        if errors:
+            info += f'\nErrors encountered: {len(errors)}\n'
+            for error in errors[:5]:  # Show first 5 errors
+                info += f'  - {error}\n'
+            if len(errors) > 5:
+                info += f'  ... and {len(errors) - 5} more errors\n'
+        else:
+            info += '\nNo errors!'
+
+        Logger.WIDGET.AppendText(info)
+        self.__info_error_message_popup(info)
+
+    def __find_example_for_template(self, template_json_path):
+        """Find the corresponding example JSON for an ActivityTemplate"""
+        # Extract domain and filename from template path
+        # e.g., /path/OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/TemplateName.1.json
+        parts = template_json_path.split(os.sep)
+
+        if 'ActivityTemplates' in parts:
+            idx = parts.index('ActivityTemplates')
+            if idx + 1 < len(parts):
+                domain = parts[idx + 1]  # e.g., "Subsurface.Geology-Petrophysics"
+                filename = parts[-1]
+
+                # Convert template filename to example filename
+                # TemplateName.1.json → TemplateName_Example.1.json
+                base_name = filename.replace('.json', '_Example.json')
+
+                # Build example path
+                example_path = os.path.join(
+                    Constants.SCHEMA_ROOT,
+                    'Examples',
+                    'WorkedExamples',
+                    'OsduStandardActivityExamples',
+                    domain,
+                    base_name
+                )
+
+                if os.path.exists(example_path):
+                    return example_path
+
+        return None
 
     def __update_proposal(self, mid):
         with ProposalSelector(self.panel, ProposalSelector.UPD_TYPE) as dlg:
