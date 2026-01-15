@@ -2177,8 +2177,6 @@ class OsduApp(wx.Frame):
                 output_msg = (f'✅ Successfully parsed {success_count} ActivityTemplate(s)!\n\n'
                               f'Generated files:\n'
                               f'• ActivityTemplate JSON in OsduStandardRecords/ActivityTemplates/\n'
-                              f'• Documentation in OsduStandardRecords/ActivityTemplates/\n'
-                              f'• Diagrams in OsduStandardRecords/ActivityTemplates/_diagrams/\n'
                               f'• Activity examples in Examples/WorkedExamples/OsduStandardActivityExamples/')
                 self.__info_error_message_popup(output_msg)
 

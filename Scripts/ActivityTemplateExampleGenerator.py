@@ -103,7 +103,17 @@ class ActivityExampleGenerator:
 
         print(f"    ✅ Activity JSON built")
 
-        # Save to file
+        # Check if file exists and content is unchanged (ignoring timestamps)
+        if os.path.exists(example_path):
+            with open(example_path, 'r', encoding='utf-8') as f:
+                existing_example = json.load(f)
+
+            # Compare structure ignoring timestamps
+            if self._are_examples_equivalent(existing_example, activity_example):
+                print(f"    ⏭️  Skipped Activity example (unchanged): {example_filename}")
+                return example_path
+
+        # Save to file (only if new or changed)
         with open(example_path, 'w', encoding='utf-8') as f:
             json.dump(activity_example, f, indent=2)
 
@@ -308,3 +318,69 @@ class ActivityExampleGenerator:
             return datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%S.%f')[:-3] + 'Z'
         else:
             return f"Example {param_title}"
+
+    def _are_examples_equivalent(self, existing_example, new_example):
+        """
+        Compare two Activity examples to see if they're structurally equivalent.
+        Ignores timestamp fields and UUIDs that always change.
+
+        Returns True if the examples are equivalent (no regeneration needed).
+        """
+        try:
+            # Create copies to avoid modifying originals
+            import copy
+            import re
+            existing = copy.deepcopy(existing_example)
+            new = copy.deepcopy(new_example)
+
+            # Remove timestamp fields that always change
+            timestamp_fields = ['createTime', 'modifyTime', 'createUser', 'modifyUser']
+            for field in timestamp_fields:
+                existing.pop(field, None)
+                new.pop(field, None)
+
+            # Also remove CreationDateTime from data section
+            if 'data' in existing:
+                existing['data'].pop('CreationDateTime', None)
+            if 'data' in new:
+                new['data'].pop('CreationDateTime', None)
+
+            # Normalize UUIDs in DataObjectParameter fields (they're randomly generated)
+            # Pattern: example-XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+            uuid_pattern = re.compile(r'example-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}')
+
+            def normalize_uuids(obj):
+                """Replace all UUIDs with a placeholder for comparison"""
+                if isinstance(obj, dict):
+                    return {k: normalize_uuids(v) for k, v in obj.items()}
+                elif isinstance(obj, list):
+                    return [normalize_uuids(item) for item in obj]
+                elif isinstance(obj, str):
+                    # Replace UUIDs with placeholder
+                    return uuid_pattern.sub('example-UUID-PLACEHOLDER', obj)
+                else:
+                    return obj
+
+            existing = normalize_uuids(existing)
+            new = normalize_uuids(new)
+
+            # Compare the remaining structure
+            are_equal = existing == new
+
+            # DEBUG: If not equal, show what's different
+            if not are_equal:
+                print(f"    🔍 DEBUG: Examples are NOT equivalent")
+                # Try to find differences
+                if json.dumps(existing, sort_keys=True) != json.dumps(new, sort_keys=True):
+                    print(f"    🔍 JSON comparison shows differences")
+                    # Save normalized versions for manual inspection
+                    print(f"    💡 Tip: Check if Parameters array order or values changed")
+
+            return are_equal
+
+        except Exception as e:
+            # If comparison fails, assume changed (regenerate to be safe)
+            print(f"    ⚠️  Warning: Could not compare examples: {e}")
+            import traceback
+            traceback.print_exc()
+            return False

@@ -15,7 +15,7 @@ class ActivityTemplateDocumentationGenerator:
         self.schema_root = schema_root or self.find_schema_root()
 
     def generate_all_documentation(self, template_json_path: str, example_json_path: str = None, state='Pending') -> \
-    Dict[str, str]:
+            Dict[str, str]:
         """
         Generate both types of documentation for an ActivityTemplate
 
@@ -93,11 +93,20 @@ class ActivityTemplateDocumentationGenerator:
         json_dir = os.path.dirname(json_path)
         doc_path = os.path.join(json_dir, f"{file_basename}.md")
 
-        # Write markdown file
+        # Check if file exists and content is unchanged
+        if os.path.exists(doc_path):
+            with open(doc_path, 'r', encoding='utf-8') as f:
+                existing_content = f.read()
+
+            if existing_content == doc:
+                print(f"⏭️  Skipped template documentation (unchanged): {os.path.basename(doc_path)}")
+                return doc_path
+
+        # Write markdown file (only if new or changed)
         with open(doc_path, 'w', encoding='utf-8') as f:
             f.write(doc)
 
-        print(f"✅ Generated template documentation: {doc_path}")
+        print(f"✅ Generated template documentation: {os.path.basename(doc_path)}")
         return doc_path
 
     def update_worked_examples_readme(self, template_json_path: str, example_json_path: str,
@@ -147,11 +156,16 @@ class ActivityTemplateDocumentationGenerator:
             template_rel_path, example_rel_path, file_basename, example_basename
         )
 
-        # Write updated README
+        # Check if content is unchanged
+        if existing_content == updated_content:
+            print(f"⏭️  Skipped WorkedExamples README (unchanged): {os.path.basename(readme_path)}")
+            return readme_path
+
+        # Write updated README (only if changed)
         with open(readme_path, 'w', encoding='utf-8') as f:
             f.write(updated_content)
 
-        print(f"✅ Updated WorkedExamples README: {readme_path}")
+        print(f"✅ Updated WorkedExamples README: {os.path.basename(readme_path)}")
         return readme_path
 
     def _extract_domain_from_id(self, record_id: str) -> Tuple[str, str]:
