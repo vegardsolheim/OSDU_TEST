@@ -1,0 +1,70 @@
+{
+  "id": "osdu:wks:work-product-component--Activity:WellWellbore--TestWorkflow3-example",
+  "kind": "osdu:wks:work-product-component--Activity:1.4.0",
+  "version": 1,
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ],
+    "status": "compliant"
+  },
+  "tags": {},
+  "createTime": "2026-01-15T08:52:29.118Z",
+  "createUser": "example-user@company.com",
+  "modifyTime": "2026-01-15T08:52:29.118Z",
+  "modifyUser": "example-user@company.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "Source": "OSDU Forum",
+    "ExistenceKind": "osdu:wks:reference-data--ExistenceKind:Actual:",
+    "IsExtendedLoad": false,
+    "IsDiscoverable": true,
+    "Name": "TestWorkflow3 example activity instance",
+    "Description": "Example activity record demonstrating the use of the 'TestWorkflow3' Activity Template.",
+    "CreationDateTime": "2026-01-15T08:52:29.118Z",
+    "LineageAssertions": [],
+    "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Well.Wellbore--TestWorkflow3.1:",
+    "ParentProjectID": "osdu:wks:master-data--Project:ExampleProject:",
+    "Parameters": [
+      {
+        "Title": "Wellbore",
+        "Index": 0,
+        "Selection": "Auto-generated example value",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "DataObjectParameter": "osdu:wks:master-data--Wellbore:example-b32a2a3c-374e-4f90-b408-10e62a3e8377:"
+      },
+      {
+        "Title": "TotalDepth",
+        "Index": 0,
+        "Selection": "Example value from Activity Example column",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:Integer:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "IntegerParameter": 5000
+      },
+      {
+        "Title": "TargetType",
+        "Index": 0,
+        "Selection": "Default",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "StringParameter": "Black Gold"
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}

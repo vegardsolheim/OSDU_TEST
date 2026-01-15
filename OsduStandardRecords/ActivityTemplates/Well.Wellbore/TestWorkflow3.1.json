@@ -1,0 +1,69 @@
+{
+  "id": "osdu:wks:master-data--ActivityTemplate:Well.Wellbore--TestWorkflow3.1:",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
+  "version": 1,
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "meta": [],
+  "data": {
+    "Name": "TestWorkflow3",
+    "Description": "TestWorkflow3 ActivityTemplate for Well.Wellbore",
+    "Source": "OSDU Forum",
+    "VersionCreationReason": "Initial version",
+    "Parameters": [
+      {
+        "Title": "Wellbore",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MinOccurs": 1,
+        "MaxOccurs": 1,
+        "Description": "Wellbore",
+        "DataObjectContentType": [
+          "master-data--Wellbore"
+        ]
+      },
+      {
+        "Title": "TotalDepth",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:Integer:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MinOccurs": 1,
+        "MaxOccurs": 1,
+        "Description": "TD",
+        "PropertyType": {
+          "PropertyTypeID": "4364b378-899a-403a-8401-b06abd4fc0cf",
+          "Name": "depth"
+        }
+      },
+      {
+        "Title": "TargetType",
+        "AllowedParameterKind": "osdu:wks:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MinOccurs": 1,
+        "MaxOccurs": 1,
+        "Description": "The type of target ",
+        "DefaultValue": {
+          "Title": "TargetTypeDefault",
+          "StringParameter": "Black Gold"
+        }
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}

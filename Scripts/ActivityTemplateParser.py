@@ -151,7 +151,7 @@ class ActivityTemplateParser:
                 sys.path.pop(0)
 
             # ========================================
-            # Phase 2: Auto-generate Activity Example
+            # Phase 2: Auto-generate Activity Example (ALWAYS)
             # ========================================
             print(f"\n🔄 Auto-generating Activity example...")
             try:
@@ -159,8 +159,8 @@ class ActivityTemplateParser:
 
                 example_gen = ActivityExampleGenerator()
 
-                # Extract Activity Example values from parameters (Column AB)
-                # Note: 'parameters' list still has Activity Example before JSON cleaning
+                # Extract Activity Example values from parameters (Column AB) - OPTIONAL
+                # These provide MORE REALISTIC values when specified
                 example_values = {}
                 for param_data in parameters:
                     title = param_data.get('Title', '')
@@ -169,16 +169,19 @@ class ActivityTemplateParser:
                         example_values[title] = activity_example
                         print(f"  📝 Using Activity Example for '{title}': {activity_example}")
 
+                # ALWAYS generate Activity example (with or without Activity Example values)
+                example_path = example_gen.generate_activity_example(
+                    activity_template,
+                    json_path,
+                    example_values  # Can be empty dict - that's fine!
+                )
+
                 if example_values:
-                    # Generate Activity example
-                    example_path = example_gen.generate_activity_example(
-                        activity_template,
-                        json_path,
-                        example_values
-                    )
-                    print(f"✅ Activity example generated: {os.path.relpath(example_path, schema_root)}")
+                    print(
+                        f"✅ Activity example generated with {len(example_values)} realistic values: {os.path.relpath(example_path, schema_root)}")
                 else:
-                    print(f"ℹ️  No Activity Example values provided - skipping example generation")
+                    print(
+                        f"✅ Activity example generated with auto-generated values: {os.path.relpath(example_path, schema_root)}")
 
             except Exception as e:
                 print(f"⚠️  Warning: Could not generate Activity example: {str(e)}")

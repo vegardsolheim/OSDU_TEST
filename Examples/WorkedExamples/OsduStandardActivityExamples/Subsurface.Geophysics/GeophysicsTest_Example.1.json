@@ -1,0 +1,70 @@
+{
+  "id": "osdu:wks:work-product-component--Activity:SubsurfaceGeophysics--GeophysicsTest-example",
+  "kind": "osdu:wks:work-product-component--Activity:1.4.0",
+  "version": 1,
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ],
+    "status": "compliant"
+  },
+  "tags": {},
+  "createTime": "2026-01-15T08:52:29.072Z",
+  "createUser": "example-user@company.com",
+  "modifyTime": "2026-01-15T08:52:29.072Z",
+  "modifyUser": "example-user@company.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "Source": "OSDU Forum",
+    "ExistenceKind": "osdu:wks:reference-data--ExistenceKind:Actual:",
+    "IsExtendedLoad": false,
+    "IsDiscoverable": true,
+    "Name": "GeophysicsTest example activity instance",
+    "Description": "Example activity record demonstrating the use of the 'GeophysicsTest' Activity Template.",
+    "CreationDateTime": "2026-01-15T08:52:29.072Z",
+    "LineageAssertions": [],
+    "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Subsurface.Geophysics--GeophysicsTest.1:",
+    "ParentProjectID": "osdu:wks:master-data--Project:ExampleProject:",
+    "Parameters": [
+      {
+        "Title": "TestInput",
+        "Index": 0,
+        "Selection": "Auto-generated example value",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-c28643a8-1262-4c45-a1fc-14ce2d45453c:"
+      },
+      {
+        "Title": "TestGWC",
+        "Index": 0,
+        "Selection": "Default",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "DataQuantityParameter": 3120.0
+      },
+      {
+        "Title": "TestOutput",
+        "Index": 0,
+        "Selection": "Auto-generated example value",
+        "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
+        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-e43f980f-47f6-47be-bc39-49ce9acaf563:"
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
