@@ -20,9 +20,9 @@
     "status": "compliant"
   },
   "tags": {},
-  "createTime": "2026-01-15T08:52:29.072Z",
+  "createTime": "2026-01-15T13:35:47.163Z",
   "createUser": "example-user@company.com",
-  "modifyTime": "2026-01-15T08:52:29.072Z",
+  "modifyTime": "2026-01-15T13:35:47.163Z",
   "modifyUser": "example-user@company.com",
   "ancestry": {
     "parents": []
@@ -35,7 +35,7 @@
     "IsDiscoverable": true,
     "Name": "GeophysicsTest example activity instance",
     "Description": "Example activity record demonstrating the use of the 'GeophysicsTest' Activity Template.",
-    "CreationDateTime": "2026-01-15T08:52:29.072Z",
+    "CreationDateTime": "2026-01-15T13:35:47.163Z",
     "LineageAssertions": [],
     "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Subsurface.Geophysics--GeophysicsTest.1:",
     "ParentProjectID": "osdu:wks:master-data--Project:ExampleProject:",
@@ -46,7 +46,7 @@
         "Selection": "Auto-generated example value",
         "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
-        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-c28643a8-1262-4c45-a1fc-14ce2d45453c:"
+        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-41185c11-35e1-45cc-9805-1103792ce271:"
       },
       {
         "Title": "TestGWC",
@@ -62,7 +62,7 @@
         "Selection": "Auto-generated example value",
         "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
-        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-e43f980f-47f6-47be-bc39-49ce9acaf563:"
+        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-65a6541c-3c24-4999-a280-32317ad13b64:"
       }
     ],
     "ExtensionProperties": {}

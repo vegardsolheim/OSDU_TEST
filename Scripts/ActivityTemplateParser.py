@@ -89,66 +89,47 @@ class ActivityTemplateParser:
 
             print(f"\n✅ Generated enhanced JSON: {os.path.relpath(json_path, schema_root)}")
 
-            # Run Phase 1 validation
-            print(f"\n🔍 Validating OSDU references...")
-            sys.path.insert(0, os.path.join(schema_root, "Scripts"))
-
+            # ========================================
+            # Comprehensive Template Validation
+            # ========================================
+            print(f"\n🔍 Running comprehensive ActivityTemplate validation...")
             try:
-                from ActivityTemplateValidator import ActivityTemplateValidator
-
-                # Create merged validator
+                # Create validator ONCE
                 validator = ActivityTemplateValidator()
 
-                # Collect all warnings
-                all_warnings = []
+                # Run full template validation
+                is_valid = validator.validate_template(json_path)
 
-                # Validate each parameter
-                for param in parameters:
-                    param_title = param.get('Title', 'Unknown')
+                # Report results
+                if is_valid:
+                    if len(validator.validation_warnings) > 0:
+                        print(f"✅ Template validation passed with {len(validator.validation_warnings)} warnings")
+                        # Show warnings
+                        for warning in validator.validation_warnings[:10]:  # Show first 10
+                            print(f"   ⚠️  {warning}")
+                    else:
+                        print(f"✅ Template validation passed with no issues!")
+                else:
+                    print(f"❌ Template validation failed with {len(validator.validation_errors)} errors")
+                    # Show errors
+                    for error in validator.validation_errors[:10]:  # Show first 10
+                        print(f"   ❌ {error}")
 
-                    # Validate DataObjectContentType
-                    content_types = param.get('DataObjectContentType', [])
-                    if content_types:
-                        for content_type in content_types:
-                            result = validator.validate_content_type(content_type, param_title)
-                            if result.warnings:
-                                all_warnings.extend(result.warnings)
-
-                    # Validate UnitQuantityID
-                    unit_id = param.get('UnitQuantityID', '')
-                    if unit_id:
-                        result = validator.validate_unit_quantity_id(unit_id, param_title)
-                        if result.warnings:
-                            all_warnings.extend(result.warnings)
-
-                    # Validate PropertyType
-                    property_type = param.get('PropertyType', {})
-                    if property_type:
-                        result = validator.validate_property_type(property_type, param_title)
-                        if result.warnings:
-                            all_warnings.extend(result.warnings)
-
-                if all_warnings:
-                    print(f"\n⚠️  Found {len(all_warnings)} validation warnings:")
-                    for warning in all_warnings:
-                        print(f"  ⚠️  {warning}")
-
-                    # Save validation report
-                    validation_path = json_path.replace('.json', '_validation.json')
+                    # Save validation report for failed validation
+                    validation_path = json_path.replace('.json', '_validation_errors.json')
                     with open(validation_path, 'w', encoding='utf-8') as f:
                         json.dump({
                             'template': template_name,
                             'validation_date': str(datetime.now()),
-                            'warnings': all_warnings
+                            'errors': validator.validation_errors,
+                            'warnings': validator.validation_warnings
                         }, f, indent=2)
-                    print(f"\n📋 Validation report saved: {os.path.relpath(validation_path, schema_root)}")
-                else:
-                    print(f"\n✅ All OSDU references validated successfully!")
+                    print(f"\n📋 Error report saved: {os.path.relpath(validation_path, schema_root)}")
 
-            except ImportError as e:
-                print(f"\n⚠️  Warning: Could not run validation: {str(e)}")
-            finally:
-                sys.path.pop(0)
+            except Exception as e:
+                print(f"⚠️  Warning: Comprehensive validation failed: {e}")
+                import traceback
+                traceback.print_exc()
 
             # ========================================
             # Phase 2: Auto-generate Activity Example (ALWAYS)
