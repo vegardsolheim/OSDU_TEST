@@ -882,6 +882,12 @@
     "LastCommitDate": "2025-01-13T07:17:59+00:00"
   },
   {
+    "kind": "reference-data--EdsNotificationPolicy:1.0.0",
+    "Key": "EdsNotificationPolicy.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/EdsNotificationPolicy.1.json",
+    "LastCommitDate": "2026-01-15T10:25:41+00:00"
+  },
+  {
     "kind": "reference-data--ElementalAnalysisMethod:1.0.0",
     "Key": "ElementalAnalysisMethod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ElementalAnalysisMethod.1.json",
@@ -2229,7 +2235,7 @@
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
     "Key": "SampleAnalysisSubFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json",
-    "LastCommitDate": "2026-01-14T04:14:19+00:00"
+    "LastCommitDate": "2026-01-14T14:07:08+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisType:1.0.0",
@@ -2445,13 +2451,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2026-01-07T04:00:44+00:00"
+    "LastCommitDate": "2026-01-15T12:04:31+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2026-01-07T04:00:44+00:00"
+    "LastCommitDate": "2026-01-15T12:04:31+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3351,6 +3357,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2026-01-07T04:00:44+00:00"
+    "LastCommitDate": "2026-01-15T12:04:31+00:00"
   }
 ]

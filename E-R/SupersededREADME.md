@@ -134,7 +134,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 135
+Total number of schemas in this group-type: 136
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -160,6 +160,7 @@ Total number of schemas in this group-type: 135
 * [ConnectedSourceDataJob.1.4.0](master-data/ConnectedSourceDataJob.1.4.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceDataJob.1.5.0](master-data/ConnectedSourceDataJob.1.5.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceDataJob.1.6.0](master-data/ConnectedSourceDataJob.1.6.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
+* [ConnectedSourceDataJob.1.7.0](master-data/ConnectedSourceDataJob.1.7.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [ConnectedSourceRegistryEntry.1.1.0](master-data/ConnectedSourceRegistryEntry.1.1.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [ConnectedSourceRegistryEntry.1.2.0](master-data/ConnectedSourceRegistryEntry.1.2.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._

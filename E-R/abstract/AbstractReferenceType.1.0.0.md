@@ -240,6 +240,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DurationContext.1.0.0](../reference-data/DurationContext.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.1](../reference-data/DurationContext.1.0.1.md) | allOf | one |  |
 | Included by | [EdsExternalProcessType.1.0.0](../reference-data/EdsExternalProcessType.1.0.0.md) | allOf | one |  |
+| Included by | [EdsNotificationPolicy.1.0.0](../reference-data/EdsNotificationPolicy.1.0.0.md) | allOf | one |  |
 | Included by | [ElementalAnalysisMethod.1.0.0](../reference-data/ElementalAnalysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ElementalMeasurementMethod.1.0.0](../reference-data/ElementalMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [Elements.1.0.0](../reference-data/Elements.1.0.0.md) | allOf | one |  |

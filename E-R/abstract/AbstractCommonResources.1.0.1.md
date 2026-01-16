@@ -80,6 +80,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CompressibilityMeasurementType.1.0.0](../reference-data/CompressibilityMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [CompressibilityModelType.1.0.0](../reference-data/CompressibilityModelType.1.0.0.md) | allOf | one |  |
 | Included by | [ConductivityMeasurementMethod.1.0.0](../reference-data/ConductivityMeasurementMethod.1.0.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceDataJob.1.8.0](../master-data/ConnectedSourceDataJob.1.8.0.md) | allOf | one |  |
 | Included by | [ConsolidationType.1.0.0](../reference-data/ConsolidationType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreCatcherType.1.0.0](../reference-data/ConventionalCoreCatcherType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreInnerSleeveMaterial.1.0.0](../reference-data/ConventionalCoreInnerSleeveMaterial.1.0.0.md) | allOf | one |  |
@@ -92,6 +93,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Document.2.0.0](../work-product-component/Document.2.0.0.md) | allOf | one |  |
 | Included by | [DrainageCondition.1.0.0](../reference-data/DrainageCondition.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.1](../reference-data/DurationContext.1.0.1.md) | allOf | one |  |
+| Included by | [EdsNotificationPolicy.1.0.0](../reference-data/EdsNotificationPolicy.1.0.0.md) | allOf | one |  |
 | Included by | [ElementalAnalysisMethod.1.0.0](../reference-data/ElementalAnalysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ElementalMeasurementMethod.1.0.0](../reference-data/ElementalMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [Elements.1.0.0](../reference-data/Elements.1.0.0.md) | allOf | one |  |

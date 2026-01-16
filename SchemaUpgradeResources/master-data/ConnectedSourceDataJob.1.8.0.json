@@ -1,0 +1,22 @@
+{
+  "SourceKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0",
+  "TargetKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.8.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:master-data--ConnectedSourceDataJob:1\\.8\\.0": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.8.0"
+  }
+}
