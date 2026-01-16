@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 865-sampleanaylsissubfamily-missing-porescalemodelling</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 862-update-request-for-master-data-connectedsourcedatajob-to-add-additional-properties-for-eds</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-11-21T15:48:48+08:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|7370a8862cee4d8f0206feca0ea0d3962b2cfaa6|_To be updated manually when publishing to the community repository._|
@@ -286,6 +286,7 @@
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.5.0`](../master-data/ConnectedSourceDataJob.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](../master-data/ConnectedSourceDataJob.1.6.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.7.0`](../master-data/ConnectedSourceDataJob.1.7.0.md)|Patched; Conformal with semantic versioning; patched in v0.28.3|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.8.0`](../master-data/ConnectedSourceDataJob.1.8.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](../master-data/ConnectedSourceRegistryEntry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](../master-data/ConnectedSourceRegistryEntry.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -624,6 +625,7 @@
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.0`](../reference-data/DurationContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.1`](../reference-data/DurationContext.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--EdsExternalProcessType:1.0.0`](../reference-data/EdsExternalProcessType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--EdsNotificationPolicy:1.0.0`](../reference-data/EdsNotificationPolicy.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ElementalAnalysisMethod:1.0.0`](../reference-data/ElementalAnalysisMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0`](../reference-data/ElementalMeasurementMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--Elements:1.0.0`](../reference-data/Elements.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1433,9 +1435,11 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 2**
+**Number of new Schemas: 4**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.8.0`](../master-data/ConnectedSourceDataJob.1.8.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0`](../reference-data/CoordinateReferenceSystem.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.2.0`](../reference-data/CoordinateTransformation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--EdsNotificationPolicy:1.0.0`](../reference-data/EdsNotificationPolicy.1.0.0.md)|**New schema**|PUBLISHED|-|

@@ -4,6 +4,14 @@
 
 # Milestone M26.1 Migration
 
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 &rarr; osdu:wks:master-data--ConnectedSourceDataJob:1.8.0](master-data--ConnectedSourceDataJob.1.7.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Migration from osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0 &rarr; osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0](reference-data--CoordinateReferenceSystem.1.1.0.md)

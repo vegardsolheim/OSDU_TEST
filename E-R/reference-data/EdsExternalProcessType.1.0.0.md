@@ -163,6 +163,7 @@ Type of processing applied by external data source ingestion system.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [ConnectedSourceDataJob.1.7.0](../master-data/ConnectedSourceDataJob.1.7.0.md) | ExternalProcesses[].EdsExternalProcessTypeID | one |  |
+| Referred to by | [ConnectedSourceDataJob.1.8.0](../master-data/ConnectedSourceDataJob.1.8.0.md) | ExternalProcesses[].EdsExternalProcessTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

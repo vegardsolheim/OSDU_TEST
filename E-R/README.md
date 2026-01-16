@@ -234,7 +234,7 @@ Total number of schemas in this group-type: 70
 * [CasingDesign.1.2.0](master-data/CasingDesign.1.2.0.md) &mdash; _The design of the Casing in a wellbore_
 * [CollaborationProject.1.0.0](master-data/CollaborationProject.1.0.0.md) &mdash; _The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._
 * [ColumnBasedTableTemplate.1.0.1](master-data/ColumnBasedTableTemplate.1.0.1.md) &mdash; _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._
-* [ConnectedSourceDataJob.1.7.0](master-data/ConnectedSourceDataJob.1.7.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
+* [ConnectedSourceDataJob.1.8.0](master-data/ConnectedSourceDataJob.1.8.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.1.1](master-data/Coring.1.1.1.md) &mdash; _~~DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version instead. Look for the tab sample acquisition. The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.~~_
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
@@ -297,7 +297,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 573
+Total number of schemas in this group-type: 574
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -441,6 +441,7 @@ Total number of schemas in this group-type: 573
 * [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
 * [DurationContext.1.0.1](reference-data/DurationContext.1.0.1.md) &mdash; _The explicit duration within a nominal reporting period._ **(PPDM governed)**
 * [EdsExternalProcessType.1.0.0](reference-data/EdsExternalProcessType.1.0.0.md) &mdash; _Type of processing applied by external data source ingestion system._
+* [EdsNotificationPolicy.1.0.0](reference-data/EdsNotificationPolicy.1.0.0.md) &mdash; _For external data source ingestion system to notify users on the ingestion run status_
 * [ElementalAnalysisMethod.1.0.0](reference-data/ElementalAnalysisMethod.1.0.0.md) &mdash; _The technique used to detect an element in a specimen._
 * [ElementalMeasurementMethod.1.0.0](reference-data/ElementalMeasurementMethod.1.0.0.md) &mdash; _The list of methods used to quantify elemental concentrations._
 * [Elements.1.0.0](reference-data/Elements.1.0.0.md) &mdash; _Chemical elements that can be detected by elemental analysis._

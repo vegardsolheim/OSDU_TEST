@@ -2655,3 +2655,5 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
             - FluidSensitivity.CapillarySuctionTime
             - Geomechanics.ProppantEmbedment
             - BasicRockProperties.PressureDependentPermeability
+3. **External data Sources**
+    1. [master-data--ConnectedSourceDataJob:1.8.0](../E-R/master-data/ConnectedSourceDataJob.1.8.0.md) augmented by additional properties of; `PreserveOnUpdate`, providing a list of attribute paths to be preserved during updates, and [EdsNotificationPolicy](../E-R/reference-data/EdsNotificationPolicy.1.0.0.md), providing a **FIXED** reference value of the notification policy containing the email preference such as `Always`, `On Error` and `Never`    
