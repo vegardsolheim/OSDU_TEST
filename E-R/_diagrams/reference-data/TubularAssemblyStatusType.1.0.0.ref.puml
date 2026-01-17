@@ -35,6 +35,9 @@ class "TubularAssembly" <<master-data>> {
 TubularAssemblyStates[].StatusTypeID
 TubularAssemblyStatus.StatusTypeID
 }
+class "WellboreHoldUpDepth" <<master-data>> {
+HoldUpDepthStatesID[].HoldUpDepthStateTypeID
+}
 }
 "MasterData" -->  "TubularAssemblyStatusType"
 abstract "AbstractCommonResources" <<Abstraction>>

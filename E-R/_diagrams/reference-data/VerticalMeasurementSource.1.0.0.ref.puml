@@ -63,6 +63,7 @@ WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferen
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalMeasurementSourceID
 WellSiteStructure  →  VerticalMeasurements[].VerticalMeasurementSourceID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementSourceID
+WellboreHoldUpDepth  →  VerticalMeasurement.VerticalMeasurementSourceID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementSourceID
 WellboreMarkerSet  →  VerticalMeasurement.VerticalMeasurementSourceID
 WellboreOpening  →  VerticalMeasurement.VerticalMeasurementSourceID

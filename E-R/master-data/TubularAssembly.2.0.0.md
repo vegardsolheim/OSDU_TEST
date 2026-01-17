@@ -303,6 +303,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [WellBarrierElementTest.1.3.0](WellBarrierElementTest.1.3.0.md) | TubularAssemblyID | one |  |
 | Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | InstalledTubulars[].TubularAssemblyID | one |  |
+| Referred to by | [WellboreHoldUpDepth.1.0.0](WellboreHoldUpDepth.1.0.0.md) | TubularAssemblyID[] | many (as array) |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].TubularID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | StatusInfo[].TubularID | one |  |
 | Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].TubularID | one |  |
