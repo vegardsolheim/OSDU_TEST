@@ -2655,5 +2655,11 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
             - FluidSensitivity.CapillarySuctionTime
             - Geomechanics.ProppantEmbedment
             - BasicRockProperties.PressureDependentPermeability
-3. **External data Sources**
+3. **Well**
+   1. Added [WellboreHoldUpDepth.1.0.0](../E-R/master-data/WellboreHoldUpDepth.1.0.0.md) and associated reference values to support and identify a depth or depth interval where damage to the outer casing / tubing or other material in the pipe or annulus prevents tool passage to the designed drift diameter.
+      2. Reference Values:
+         1. [DepthMeasurementType](../E-R/reference-data/DepthMeasurementType.1.0.0.md)
+         2. [HoldUpDepthType](../E-R/reference-data/HoldUpDepthType.1.0.0.md)
+         3. [HoldUpDepthCategory](../E-R/reference-data/HoldUpDepthCategory.1.0.0.md)
+4. **External data Sources**
     1. [master-data--ConnectedSourceDataJob:1.8.0](../E-R/master-data/ConnectedSourceDataJob.1.8.0.md) augmented by additional properties of; `PreserveOnUpdate`, providing a list of attribute paths to be preserved during updates, and [EdsNotificationPolicy](../E-R/reference-data/EdsNotificationPolicy.1.0.0.md), providing a **FIXED** reference value of the notification policy containing the email preference such as `Always`, `On Error` and `Never`    

@@ -264,6 +264,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [DepositionalGrossEnvironment.1.0.0](../reference-data/DepositionalGrossEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalSubEnvironment.1.0.0](../reference-data/DepositionalSubEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionGeometryType.1.0.0](../reference-data/DepositionGeometryType.1.0.0.md) | allOf | one |  |
+| Included by | [DepthMeasurementType.1.0.0](../reference-data/DepthMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DiscoverabilityBySearch.1.0.0](../reference-data/DiscoverabilityBySearch.1.0.0.md) | allOf | one |  |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |  |
@@ -477,6 +478,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [GridConnectionSetRepresentation.1.1.0](../work-product-component/GridConnectionSetRepresentation.1.1.0.md) | allOf | one |  |
 | Included by | [GridConnectionSetRepresentation.1.2.0](../work-product-component/GridConnectionSetRepresentation.1.2.0.md) | allOf | one |  |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |  |
+| Included by | [HoldUpDepthCategory.1.0.0](../reference-data/HoldUpDepthCategory.1.0.0.md) | allOf | one |  |
+| Included by | [HoldUpDepthType.1.0.0](../reference-data/HoldUpDepthType.1.0.0.md) | allOf | one |  |
 | Included by | [HoleOpenerType.1.0.0](../reference-data/HoleOpenerType.1.0.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.0.0](../master-data/HoleSection.1.0.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | allOf | one |  |
@@ -1071,6 +1074,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellboreArchitecture.1.1.0](../master-data/WellboreArchitecture.1.1.0.md) | allOf | one |  |
 | Included by | [WellboreArchitecture.1.2.0](../master-data/WellboreArchitecture.1.2.0.md) | allOf | one |  |
 | Included by | [WellboreFluidType.1.0.0](../reference-data/WellboreFluidType.1.0.0.md) | allOf | one |  |
+| Included by | [WellboreHoldUpDepth.1.0.0](../master-data/WellboreHoldUpDepth.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | allOf | one |  |
 | Included by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | allOf | one |  |

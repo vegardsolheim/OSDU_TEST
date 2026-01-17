@@ -142,6 +142,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | VerticalMeasurements[] | many (as array) |  |
 | Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | VerticalMeasurements[] | many (as array) |  |
 | Included by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | VerticalMeasurements[] | many (as array) |  |
+| Included by | [WellboreHoldUpDepth.1.0.0](../master-data/WellboreHoldUpDepth.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | VerticalMeasurement | one |  |

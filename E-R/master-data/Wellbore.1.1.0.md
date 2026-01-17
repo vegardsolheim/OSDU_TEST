@@ -487,6 +487,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreArchitecture.1.1.0](WellboreArchitecture.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreHoldUpDepth.1.0.0](WellboreHoldUpDepth.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | WellboreID | one |  |

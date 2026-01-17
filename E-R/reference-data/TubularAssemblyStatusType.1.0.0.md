@@ -161,6 +161,7 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 | Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | TubularAssemblyStates[].StatusTypeID | one |  |
 | Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | TubularAssemblyStatus.StatusTypeID | one |  |
 | Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | TubularAssemblyStates[].StatusTypeID | one |  |
+| Referred to by | [WellboreHoldUpDepth.1.0.0](../master-data/WellboreHoldUpDepth.1.0.0.md) | HoldUpDepthStatesID[].HoldUpDepthStateTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

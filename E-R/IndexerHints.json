@@ -2917,6 +2917,16 @@
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.InstalledTubulars[]": "object"
   },
+  "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.HoldUpDepthStatesID[]": "nested",
+    "data.Remarks[]": "object"
+  },
   "osdu:wks:master-data--WellboreOpening:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -3388,6 +3398,9 @@
   "osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DepthMeasurementType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--DesaturationMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3696,6 +3709,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--HeaderKeyName:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--HoldUpDepthType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--HoleOpenerType:1.0.0": {

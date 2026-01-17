@@ -239,6 +239,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | allOf | one |  |
 | Included by | [WellboreArchitecture.1.1.0](../master-data/WellboreArchitecture.1.1.0.md) | allOf | one |  |
 | Included by | [WellboreArchitecture.1.2.0](../master-data/WellboreArchitecture.1.2.0.md) | allOf | one |  |
+| Included by | [WellboreHoldUpDepth.1.0.0](../master-data/WellboreHoldUpDepth.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreOpening.1.2.0](../master-data/WellboreOpening.1.2.0.md) | allOf | one |  |
 | Included by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | allOf | one |  |

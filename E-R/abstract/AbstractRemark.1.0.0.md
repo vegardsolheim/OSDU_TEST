@@ -100,6 +100,7 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 | Included by | [SaturationFunctionSet.1.0.0](../work-product-component/SaturationFunctionSet.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | Remark[] | many (as array) |  |
+| Included by | [WellboreHoldUpDepth.1.0.0](../master-data/WellboreHoldUpDepth.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | LicenseRemarks[] | many (as array) |  |
 | Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Remarks[] | many (as array) |  |
 | Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].Remarks[] | many (as array) |  |

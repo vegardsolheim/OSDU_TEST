@@ -63,6 +63,7 @@ WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferen
 WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalReferenceEntityID
 WellSiteStructure  →  VerticalMeasurements[].VerticalReferenceEntityID
 Wellbore  →  VerticalMeasurements[].VerticalReferenceEntityID
+WellboreHoldUpDepth  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreMarkerSet  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreOpening  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -162,6 +163,9 @@ class "Wellbore" <<master-data>> {
 KickOffWellbore
 }
 class "WellboreArchitecture" <<master-data>> {
+WellboreID
+}
+class "WellboreHoldUpDepth" <<master-data>> {
 WellboreID
 }
 class "WellboreOpening" <<master-data>> {

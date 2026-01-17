@@ -812,6 +812,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Deprecation of Schema Properties**<br>
   (OSDU Data Definition) Schema properties or entire entity types no longer recommended for use are declared deprecated; this is done by prefixing the property description with DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
     &rarr; _Schema Usage Guide:_ [Appendix D.4 Schema Upgrade](93-OSDU-Schemas.md#appendix-d4-schema-upgrade)   <br>&rarr; _OSDU types/schemas:_ [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md)
+<a name="Depth-Measurement-Type"></a>
+* **Depth Measurement Type**<br>
+  (OSDU entity type **DepthMeasurementType** in group-type reference-data) Description: _Downhole Depth Measurement Type_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DepthMeasurementType](../../E-R/reference-data/DepthMeasurementType.1.0.0.md)
 <a name="Desaturation-Method"></a>
 * **Desaturation Method**<br>
   (OSDU entity type **DesaturationMethod** in group-type reference-data) Description: _The technique used to remove oil or water from the rock sample, usually in preparation for lab analysis._<br>
@@ -1554,6 +1558,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Header Key Name**<br>
   (OSDU entity type **HeaderKeyName** in group-type reference-data) Description: _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--HeaderKeyName](../../E-R/reference-data/HeaderKeyName.1.0.0.md)
+<a name="Hold-Up-Depth-Category"></a>
+* **Hold Up Depth Category**<br>
+  (OSDU entity type **HoldUpDepthCategory** in group-type reference-data) Description: _Wellbore Hold Up Depth Category (HUD or Fish)_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--HoldUpDepthCategory](../../E-R/reference-data/HoldUpDepthCategory.1.0.0.md)
+<a name="Hold-Up-Depth-Type"></a>
+* **Hold Up Depth Type**<br>
+  (OSDU entity type **HoldUpDepthType** in group-type reference-data) Description: _Wellbore Hold Up Depth type_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--HoldUpDepthType](../../E-R/reference-data/HoldUpDepthType.1.0.0.md)
 <a name="Hole-Opener-Type"></a>
 * **Hole Opener Type**<br>
   (OSDU entity type **HoleOpenerType** in group-type reference-data) Description: _HoleOpenerType to be properly defined_<br>
@@ -4004,6 +4016,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Wellbore Fluid Type**<br>
   (OSDU entity type **WellboreFluidType** in group-type reference-data) Description: _The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreFluidType](../../E-R/reference-data/WellboreFluidType.1.0.0.md)
+<a name="Wellbore-Hold-Up-Depth"></a>
+* **Wellbore Hold Up Depth**<br>
+  (OSDU entity type **WellboreHoldUpDepth** in group-type master-data) Description: _A depth or depth interval where damage to the outer casing / tubing or other material in the pipe or annulus prevents tool passage to the designed drift diameter._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellboreHoldUpDepth](../../E-R/master-data/WellboreHoldUpDepth.1.0.0.md)
 <a name="Wellbore-Interval-Set"></a>
 * **Wellbore Interval Set**<br>
   (OSDU entity type **WellboreIntervalSet** in group-type work-product-component) Description: _Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets)._<br>
