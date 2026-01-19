@@ -295,7 +295,7 @@ class ActivityTemplateParser:
     def build_activity_template(self, template_name, template_data, parameters, namespace, domain_l1, domain_l2):
         """Build complete ActivityTemplate JSON structure"""
         activity_template = {
-            "id": f"{namespace}:master-data--ActivityTemplate:{domain_l1}.{domain_l2}--{template_data.get('name', template_name)}.{template_data.get('version', '1')}:",
+            "id": f"{namespace}:master-data--ActivityTemplate:{domain_l1}.{domain_l2}--{template_data.get('name', template_name)}.{template_data.get('version', '1')}",
             "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
             "version": 1,
             "acl": {

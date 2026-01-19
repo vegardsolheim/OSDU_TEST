@@ -20,9 +20,9 @@
     "status": "compliant"
   },
   "tags": {},
-  "createTime": "2026-01-15T13:35:47.213Z",
+  "createTime": "2026-01-19T10:09:04.360Z",
   "createUser": "example-user@company.com",
-  "modifyTime": "2026-01-15T13:35:47.213Z",
+  "modifyTime": "2026-01-19T10:09:04.360Z",
   "modifyUser": "example-user@company.com",
   "ancestry": {
     "parents": []
@@ -35,9 +35,9 @@
     "IsDiscoverable": true,
     "Name": "TestWorkflow3 example activity instance",
     "Description": "Example activity record demonstrating the use of the 'TestWorkflow3' Activity Template.",
-    "CreationDateTime": "2026-01-15T13:35:47.213Z",
+    "CreationDateTime": "2026-01-19T10:09:04.360Z",
     "LineageAssertions": [],
-    "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Well.Wellbore--TestWorkflow3.1:",
+    "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Well.Wellbore--TestWorkflow3.1",
     "ParentProjectID": "osdu:wks:master-data--Project:ExampleProject:",
     "Parameters": [
       {
@@ -46,7 +46,7 @@
         "Selection": "Auto-generated example value",
         "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
-        "DataObjectParameter": "osdu:wks:master-data--Wellbore:example-d433c3f3-e150-4f49-8628-ca24bbc7c2df:"
+        "DataObjectParameter": "osdu:wks:master-data--Wellbore:example-d979b453-ea1b-454e-9cf2-6d33d0b4dda6:"
       },
       {
         "Title": "TotalDepth",

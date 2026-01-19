@@ -20,9 +20,9 @@
     "status": "compliant"
   },
   "tags": {},
-  "createTime": "2026-01-15T13:35:47.163Z",
+  "createTime": "2026-01-19T10:09:04.250Z",
   "createUser": "example-user@company.com",
-  "modifyTime": "2026-01-15T13:35:47.163Z",
+  "modifyTime": "2026-01-19T10:09:04.250Z",
   "modifyUser": "example-user@company.com",
   "ancestry": {
     "parents": []
@@ -35,9 +35,9 @@
     "IsDiscoverable": true,
     "Name": "GeophysicsTest example activity instance",
     "Description": "Example activity record demonstrating the use of the 'GeophysicsTest' Activity Template.",
-    "CreationDateTime": "2026-01-15T13:35:47.163Z",
+    "CreationDateTime": "2026-01-19T10:09:04.250Z",
     "LineageAssertions": [],
-    "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Subsurface.Geophysics--GeophysicsTest.1:",
+    "ActivityTemplateID": "osdu:wks:master-data--ActivityTemplate:Subsurface.Geophysics--GeophysicsTest.1",
     "ParentProjectID": "osdu:wks:master-data--Project:ExampleProject:",
     "Parameters": [
       {
@@ -46,7 +46,7 @@
         "Selection": "Auto-generated example value",
         "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
-        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-41185c11-35e1-45cc-9805-1103792ce271:"
+        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-a17bc5b4-43a1-465c-bbef-5e0058a38e62:"
       },
       {
         "Title": "TestGWC",
@@ -62,7 +62,7 @@
         "Selection": "Auto-generated example value",
         "ParameterKindID": "osdu:wks:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "osdu:wks:reference-data--ParameterRole:Input:",
-        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-65a6541c-3c24-4999-a280-32317ad13b64:"
+        "DataObjectParameter": "osdu:wks:work-product-component--SeismicHorizon:example-4a0f2759-7428-4bf4-957c-7192439dd825:"
       }
     ],
     "ExtensionProperties": {}
