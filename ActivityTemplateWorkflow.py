@@ -41,9 +41,11 @@ class ActivityTemplateWorkflow:
 
     def create_proposal(self, template_name, domain_l1="YourDomain",
                         domain_l2="YourSubDomain",
-                        description="[Fill in template description]",
                         namespace="osdu:wks", source="OSDU Forum"):
-        """Create ActivityTemplate proposal workbook"""
+        """Create ActivityTemplate proposal workbook
+
+        Note: Description is auto-generated as '{template_name} ActivityTemplate for {domain_l1}.{domain_l2}'
+        """
         print(f"🎯 Creating ActivityTemplate Proposal: {template_name}")
         print("--------------------------------------------------")
 
@@ -53,15 +55,22 @@ class ActivityTemplateWorkflow:
         )
 
         generator = generator_class()
+        # Generator signature: template_name, version, domain_l1, domain_l2, output_dir, namespace, source
+        # Version defaults to 1.0.0 for new templates
         excel_path = generator.create_proposal(
-            template_name, domain_l1, domain_l2, description, namespace, source
+            template_name=template_name,
+            version="1.0.0",
+            domain_l1=domain_l1,
+            domain_l2=domain_l2,
+            output_dir=None,  # Auto-generate from domain
+            namespace=namespace,
+            source=source
         )
 
         # Check for placeholder values
         has_placeholders = (
                 domain_l1 == "YourDomain" or
-                domain_l2 == "YourSubDomain" or
-                "[Fill in" in description
+                domain_l2 == "YourSubDomain"
         )
 
         if has_placeholders:
@@ -69,7 +78,6 @@ class ActivityTemplateWorkflow:
             print(f"   Please open the Excel file and update:")
             print(f"   • Domain L1: {domain_l1}")
             print(f"   • Domain L2: {domain_l2}")
-            print(f"   • Description: {description}")
 
         print(f"\n📝 Next steps:")
         print(f"  1. Open: {os.path.relpath(excel_path, self.schema_root)}")
@@ -257,10 +265,9 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  # Create a new proposal
+  # Create a new proposal (description is auto-generated)
   python ActivityTemplateWorkflow.py create MyTemplate \\
-      -domain_l1 "Oil" -domain_l2 "Drilling" \\
-      -description "My description"
+      -domain_l1 "Oil" -domain_l2 "Drilling"
 
   # Parse proposal to JSON (auto-validates and generates docs)
   python ActivityTemplateWorkflow.py parse -name MyTemplate
@@ -300,11 +307,6 @@ Examples:
         '-domain_l2',
         default='YourSubDomain',
         help='Domain Level 2'
-    )
-    create_parser.add_argument(
-        '-description',
-        default='[Fill in template description]',
-        help='Template description'
     )
     create_parser.add_argument(
         '-namespace',
@@ -393,7 +395,7 @@ Examples:
         if args.command == 'create':
             workflow.create_proposal(
                 args.template_name, args.domain_l1, args.domain_l2,
-                args.description, args.namespace, args.source
+                args.namespace, args.source
             )
 
         elif args.command == 'parse':
