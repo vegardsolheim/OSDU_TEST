@@ -219,6 +219,7 @@ A contract or other covenant between Company and counterparties which is relevan
 | Referred to by | [ConnectedSourceRegistryEntry.1.2.0](ConnectedSourceRegistryEntry.1.2.0.md) | AgreementIDs[] | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.3.0](ConnectedSourceRegistryEntry.1.3.0.md) | AgreementIDs[] | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.4.0](ConnectedSourceRegistryEntry.1.4.0.md) | AgreementIDs[] | many (as array) |  |
+| Referred to by | [ConnectedSourceRegistryEntry.1.5.0](ConnectedSourceRegistryEntry.1.5.0.md) | AgreementIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

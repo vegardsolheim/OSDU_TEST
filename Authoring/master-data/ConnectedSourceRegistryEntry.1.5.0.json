@@ -1,0 +1,575 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.5.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ConnectedSourceRegistryEntry",
+  "description": "System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Descriptive label given to the data source. This could be the name of an organisation and/or the name of a specific database or system.",
+          "example": "TGS",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "Additional information/description about the data source",
+          "example": "Connectivity information for TGS supplier endpoints serving well logs.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "FullOSDUImplementationIndicator": {
+          "type": "boolean",
+          "title": "OSDU Implementation Type",
+          "description": "Flag that determines whether the external source has a full OSDU implementation (true) or a wrapper facade over proprietary APIs (false)",
+          "example": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "AgreementIDs": {
+          "type": "array",
+          "title": "Agreement IDs",
+          "description": "References to applicable agreements governing the use of the data source",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SecuritySchemes": {
+          "type": "array",
+          "title": "List of security schemes",
+          "description": "List of security schemes available for use in authorizing against OSDU-compliant APIs of a connected data source.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "object",
+            "title": "SecurityScheme",
+            "description": "Metadata used to retrieve or generate credentials needed for authorization.",
+            "properties": {
+              "Name": {
+                "type": "string",
+                "title": "Security scheme name",
+                "description": "Unique name given to a security scheme",
+                "example": "TGS account",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "TypeID": {
+                "type": "string",
+                "title": "Scheme Type Identifier",
+                "description": "Type of security schema",
+                "example": "namespace:reference-data--SecuritySchemeType:OAuth2:",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SecuritySchemeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "FlowTypeID": {
+                "type": "string",
+                "title": "OAuth2 Flow Type Identifier",
+                "description": "OAuth2 flow, or grant type",
+                "example": "namespace:reference-data--OAuth2FlowType:client_credentials:",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-OAuth2FlowType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "CallbackUrl": {
+                "type": "string",
+                "title": "Callback Url",
+                "description": "Url the identity provider will send the token to in OAuth2 authorization code flows",
+                "example": "https://my.osdu.com/auth/signin-oidc",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "AuthorizationUrl": {
+                "type": "string",
+                "title": "Authorization Url",
+                "description": "Authorization endpoint of the identity provider used in OAuth2 flows",
+                "example": "https://login.microsoftonline.com/.../oauth2/v2.0/authorize",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "TokenUrl": {
+                "type": "string",
+                "title": "Token Url",
+                "description": "Token endpoint of the identity provider used in OAuth2 flows",
+                "example": "https://login.microsoftonline.com/.../oauth2/v2.0/token",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ScopesKeyName": {
+                "type": "string",
+                "title": "Secret key for Scopes",
+                "description": "Key for obtaining the space-delimited scopes list for use in OAuth2 flows from the secret repository",
+                "example": "tgs_account_scopes",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ClientID": {
+                "type": "string",
+                "title": "Client ID",
+                "description": "DEPRECATED: Superseded  by ClientIDKeyName. Client ID",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ClientSecretKeyName": {
+                "type": "string",
+                "title": "Client Secret",
+                "description": "Key for obtaining the client secret for use in OAuth2 flows from the secret repository",
+                "example": "tgs_account_client_secret",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "Audience": {
+                "type": "string",
+                "title": "Audience",
+                "description": "Audience used in OAuth2 flows",
+                "example": "tgs_account_audience",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "RefreshTokenKeyName": {
+                "type": "string",
+                "title": "Secret key for Refresh token",
+                "description": "Key for obtaining a refresh token from the secret repository",
+                "example": "tgs_account_refresh_token",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "AccessTokenKeyName": {
+                "type": "string",
+                "title": "Secret key for Access token",
+                "description": "Key for obtaining an access token from the secret repository",
+                "example": "tgs_account_access_token",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "APIKeyKeyName": {
+                "type": "string",
+                "title": "Secret key for API key",
+                "description": "Key for obtaining an API key from the secret repository",
+                "example": "tgs_account_apikey",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "UsernameKeyName": {
+                "type": "string",
+                "title": "Secret key for Username",
+                "description": "Key for obtaining Username from the secret repository",
+                "example": "tgs_account_username",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "PasswordKeyName": {
+                "type": "string",
+                "title": "Secret key for Password",
+                "description": "Key for obtaining Password from the secret repository",
+                "example": "tgs_account_password",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SecretRepoUrl": {
+                "type": "string",
+                "title": "Secret repository Url",
+                "description": "Url of the secret repository containing secrets for this security scheme",
+                "example": "https://myvault.vault.azure.net/secrets/",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ClientIDKeyName": {
+                "type": "string",
+                "title": "Secret Key for Client ID",
+                "description": "Key for obtaining the client id for use in the OAuth2 flows from the secret repository",
+                "example": "tgs_client_id",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              }
+            },
+            "required": [
+              "Name",
+              "TypeID"
+            ]
+          }
+        },
+        "SmtpSchemes": {
+          "type": "array",
+          "title": "List of SMTP Server Schemes",
+          "description": "List of SMTP server schemes available for use in mailing the detailed EDS's report.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "object",
+            "title": "SmtpScheme",
+            "description": "Metadata used to mail the EDS's Report.",
+            "properties": {
+              "Name": {
+                "type": "string",
+                "title": "SMTP Server Scheme Name",
+                "description": "Unique name given to a SMTP scheme.",
+                "example": "SMTP Account",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpUserKeyName": {
+                "type": "string",
+                "title": "SMTP User",
+                "description": "Secret key for the SMTP user.",
+                "example": "smtp_account_username",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpPasswordKeyName": {
+                "type": "string",
+                "title": "SMTP Password",
+                "description": "Secret key for the SMTP password.",
+                "example": "smtp_account_password",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpSenderMail": {
+                "type": "string",
+                "title": "SMTP Sender Mail",
+                "description": "Sender's email address.",
+                "example": "abc@gmail.com",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpTimeOut": {
+                "type": "integer",
+                "title": "SMTP Timeout",
+                "description": "The timeout logic is not being used in EDS code.",
+                "example": 30,
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpRetryLimit": {
+                "type": "integer",
+                "title": "SMTP Timeout",
+                "description": "The retry logic is not being used in EDS code.",
+                "example": 5,
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpHostKeyName": {
+                "type": "string",
+                "title": "SMTP Host",
+                "description": "Secret key for the SMTP host.",
+                "example": "smtp_host",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpStartTLS": {
+                "type": "boolean",
+                "title": "SMTP StartTLS",
+                "description": "Type of protocol connection (Explicit TLS).",
+                "example": true,
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpSSL": {
+                "type": "boolean",
+                "title": "SMTP SSL",
+                "description": "Type of protocol for connection (Implicit SSL/TLS).",
+                "example": true,
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpPort": {
+                "type": "integer",
+                "title": "SMTP Port",
+                "description": "SMTP port number for the connection. It differs for SSL and StartTLS.",
+                "example": 587,
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SmtpReceiverMail": {
+                "type": "array",
+                "title": "SMTP Receiver Mail",
+                "description": "List of receivers' email addresses.",
+                "example": [
+                  "abc@gmail.com",
+                  "def@gmail.com"
+                ],
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "EmailTriggerFrequency": {
+                "type": "string",
+                "title": "Email Trigger Frequency",
+                "description": "Email trigger frequency for the EDS report, in a cron syntax expression.",
+                "example": "0 9 * * *",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ReportEndDate": {
+                "type": "string",
+                "title": "SMTP End Date",
+                "description": "This property is not being used in EDS code.",
+                "format": "date-time",
+                "example": "2022-07-22T00:00:00.000000",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ReportStartDate": {
+                "type": "string",
+                "title": "SMTP Start Date",
+                "description": "Start date from which the report is required.",
+                "format": "date-time",
+                "example": "2022-07-22T00:00:00.000000",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ReportPeriod": {
+                "type": "integer",
+                "title": "SMTP Report Period",
+                "description": "Number of days after the report start date that defines the reporting period.",
+                "example": 30,
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              }
+            },
+            "required": [
+              "Name"
+            ]
+          }
+        },
+        "AirflowStableAPIUrl": {
+          "type": "string",
+          "title": "AirflowStableAPIUrl",
+          "description": "Connectivity information for Airflow endpoints to get more information of Manifest Ingestion.",
+          "example": "https://osdu-gcz.com/api/airflow/api/v1",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "SourceOrganisationID": {
+          "type": "string",
+          "title": "Source Organisation ID",
+          "description": "Identifier of the organisation that the registered source belongs to.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReferenceValueMappings": {
+          "type": "object",
+          "title": "Reference Value Mappings",
+          "description": "DEPRECATED: Please use reference-data--ExternalReferenceValueMapping reference catalog items instead. Temporary property awaiting a external reference-value mapping framework. A generic dictionary of string reference-data as keys mapping to reference-value as string value. Only predefined reference-data and its values are permitted.",
+          "example": {},
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "DatasetURL": {
+          "type": "string",
+          "title": "Dataset URL",
+          "description": "A placeholder to keep the data provider Dataset URL.",
+          "example": "https://ww.api.enterprise.com/api/dataset/v2/"
+        },
+        "SearchURL": {
+          "type": "string",
+          "title": "Search URL",
+          "description": "A placeholder to store the data provider Search service URL.",
+          "example": "https://ww.api.enterprise.com/api/search/v3/"
+        },
+        "StorageURL": {
+          "type": "string",
+          "title": "Storage URL",
+          "description": "A placeholder to keep the data provider Storage service URL.",
+          "example": "https://ww.api.enterprise.com/api/storage/v2/"
+        },
+        "EmailApiSchemes": {
+          "type": "array",
+          "title": "Email Api Schemes",
+          "description": "List of Email API schemes available for use in mailing the detailed EDS's report.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "object",
+            "title": "Email Api Schemes",
+            "description": "List of Email API schemes available for use in mailing the detailed EDS's report.",
+            "properties": {
+              "Name": {
+                "type": "string",
+                "title": "Email API Scheme Name",
+                "description": "Unique name given to an Email API scheme.",
+                "example": "Email API",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "Url": {
+                "type": "string",
+                "title": "Endpoint URL",
+                "description": "Email API endpoint to send the POST request to.",
+                "format": "uri",
+                "example": "https://graph.microsoft.com/v1.0/me/sendMail",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SecuritySchemeName": {
+                "type": "string",
+                "title": "Security Scheme Name",
+                "description": "Reference name for the security scheme in the ConnectedSourceRegistryEntry document this Email API belongs to.",
+                "example": "Email API Auth",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SenderEmail": {
+                "type": "string",
+                "title": "Sender Email",
+                "description": "Sender's email address.",
+                "format": "email",
+                "example": "abc@gmail.com",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "RecipientEmails": {
+                "type": "array",
+                "title": "Recipient Emails",
+                "description": "List of recipients' email addresses.",
+                "example": [
+                  "def@outlook.com",
+                  "ghi@outlook.com"
+                ],
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "PayloadTemplateID": {
+                "type": "string",
+                "title": "Payload Template Identifier",
+                "description": "ID reference of the Payload Template to be used for the Email API's request body.",
+                "example": "namespace:reference-data--PayloadTemplate:EmailApiPayload:",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PayloadTemplate:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "EmailTriggerFrequency": {
+                "type": "string",
+                "title": "Email Trigger Frequency",
+                "description": "Email trigger frequency for the EDS report, in a cron syntax expression.",
+                "example": "0 9 * * *",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ReportStartDate": {
+                "type": "string",
+                "title": "Report Start Date",
+                "description": "Start date from which the report is required, in the format of YYYY-MM-DD.",
+                "format": "date",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ReportPeriod": {
+                "type": "integer",
+                "title": "Report Period",
+                "description": "Number of days after the report start date that defines the reporting period.",
+                "example": 30,
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              }
+            },
+            "required": [
+              "Name",
+              "Url",
+              "SecuritySchemeName",
+              "SenderEmail",
+              "RecipientEmails",
+              "PayloadTemplateID"
+            ]
+          }
+        }
+      },
+      "required": [
+        "Name",
+        "SecuritySchemes"
+      ]
+    }
+  ]
+}

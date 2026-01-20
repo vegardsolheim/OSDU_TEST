@@ -1,0 +1,95 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "ConnectedSourceRegistryEntry Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>ConnectedSourceRegistryEntry</size>" as ConnectedSourceRegistryEntry <<master-data>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "Parameters[]" <<nested array>>
+"ConnectedSourceRegistryEntry" *-- "*" "Parameters[]"
+"Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+abstract "Keys[]" <<nested array>>
+"Parameters[]" *-- "*" "Keys[]"
+"Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+class "ActivityTemplate" <<master-data>>
+"ConnectedSourceRegistryEntry" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+class "Agreement" <<master-data>>
+"ConnectedSourceRegistryEntry" --> "*" "Agreement" : "AgreementIDs[]\nContractIDs[]"
+class "AnyMasterData" <<master-data>>
+"ConnectedSourceRegistryEntry" --> "1" "AnyMasterData" : "ParentProjectID"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"ConnectedSourceRegistryEntry" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "Contractors[]" <<nested array>>
+"ConnectedSourceRegistryEntry" *-- "*" "Contractors[]"
+"Contractors[]" --> "1" "Organisation" : "ContractorOrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"ConnectedSourceRegistryEntry" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+"ConnectedSourceRegistryEntry" --> "1" "Organisation" : "Operator\nSourceOrganisationID"
+abstract "Personnel[]" <<nested array>>
+"ConnectedSourceRegistryEntry" *-- "*" "Personnel[]"
+"Personnel[]" --> "1" "Organisation" : "CompanyOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"ConnectedSourceRegistryEntry" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.EmailApiSchemes[].PayloadTemplateID" → PayloadTemplate
+==
+"data.SecuritySchemes[].FlowTypeID" → OAuth2FlowType
+"data.SecuritySchemes[].TypeID" → SecuritySchemeType
+}
+"ConnectedSourceRegistryEntry" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"ConnectedSourceRegistryEntry" -right-|>  "AbstractCommonResources"
+abstract "AbstractMaster" <<Abstraction>>
+"ConnectedSourceRegistryEntry" -right-|>  "AbstractMaster"
+abstract "AbstractProject" <<Abstraction>>
+"ConnectedSourceRegistryEntry" -right-|>  "AbstractProject"
+abstract "AbstractProjectActivity" <<Abstraction>>
+"ConnectedSourceRegistryEntry" -right-|>  "AbstractProjectActivity"
+}
+@enduml

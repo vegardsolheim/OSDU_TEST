@@ -2773,6 +2773,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Coring:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4042,6 +4050,14 @@
             }
           ],
           "osdu:wks:master-data--WellboreArchitecture:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -6322,8 +6338,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -6951,6 +6967,14 @@
             }
           ],
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -8227,6 +8251,14 @@
             }
           ],
           "osdu:wks:master-data--WellboreArchitecture:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -10515,8 +10547,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -10889,6 +10921,14 @@
             }
           ],
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -12165,6 +12205,14 @@
             }
           ],
           "osdu:wks:master-data--WellboreArchitecture:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -14445,8 +14493,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -15037,6 +15085,14 @@
             }
           ],
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -16429,6 +16485,14 @@
             }
           ],
           "osdu:wks:master-data--WellboreArchitecture:1.2.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -20547,8 +20611,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -21693,6 +21757,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Coring:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -22957,6 +23029,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -24125,6 +24205,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DepthMeasurementType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -24941,6 +25029,22 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--HoleOpenerType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -25622,6 +25726,14 @@
             }
           ],
           "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PayloadTemplate:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -30622,8 +30734,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -31492,6 +31604,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Coring:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -32756,6 +32876,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -33924,6 +34052,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DepthMeasurementType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -34740,6 +34876,22 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--HoleOpenerType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -35421,6 +35573,14 @@
             }
           ],
           "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PayloadTemplate:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -40421,8 +40581,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -41282,6 +41442,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--Coring:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -42546,6 +42714,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -43714,6 +43890,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DepthMeasurementType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -44530,6 +44714,22 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--HoleOpenerType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -45211,6 +45411,14 @@
             }
           ],
           "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--PayloadTemplate:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -50211,8 +50419,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -53592,6 +53800,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -54079,8 +54295,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
-        "CommitDate": "2025-11-19T15:29:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -54646,6 +54862,14 @@
               "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
               "SearchModeIDs": [
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
               ]
             }
           ],
@@ -55360,8 +55584,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
-        "CommitDate": "2025-11-19T15:29:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {

@@ -81,6 +81,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CompressibilityModelType.1.0.0](../reference-data/CompressibilityModelType.1.0.0.md) | allOf | one |  |
 | Included by | [ConductivityMeasurementMethod.1.0.0](../reference-data/ConductivityMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.8.0](../master-data/ConnectedSourceDataJob.1.8.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceRegistryEntry.1.5.0](../master-data/ConnectedSourceRegistryEntry.1.5.0.md) | allOf | one |  |
 | Included by | [ConsolidationType.1.0.0](../reference-data/ConsolidationType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreCatcherType.1.0.0](../reference-data/ConventionalCoreCatcherType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreInnerSleeveMaterial.1.0.0](../reference-data/ConventionalCoreInnerSleeveMaterial.1.0.0.md) | allOf | one |  |
@@ -122,6 +123,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Minerals.1.0.0](../reference-data/Minerals.1.0.0.md) | allOf | one |  |
 | Included by | [NMRTestCondition.1.0.0](../reference-data/NMRTestCondition.1.0.0.md) | allOf | one |  |
 | Included by | [NonGasIsotopeComponents.1.0.0](../reference-data/NonGasIsotopeComponents.1.0.0.md) | allOf | one |  |
+| Included by | [PayloadTemplate.1.0.0](../reference-data/PayloadTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [PermeabilityMeasurementMethod.1.0.0](../reference-data/PermeabilityMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [PHMeasurementMethod.1.0.0](../reference-data/PHMeasurementMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | allOf | one |  |

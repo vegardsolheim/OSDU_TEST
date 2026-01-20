@@ -400,6 +400,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ParentMatchingRuleSets.1.0.0](../reference-data/ParentMatchingRuleSets.1.0.0.md) | allOf | one |  |
 | Included by | [ParentMatchingRuleSets.1.1.0](../reference-data/ParentMatchingRuleSets.1.1.0.md) | allOf | one |  |
 | Included by | [ParentMatchingRuleSets.1.2.0](../reference-data/ParentMatchingRuleSets.1.2.0.md) | allOf | one |  |
+| Included by | [PayloadTemplate.1.0.0](../reference-data/PayloadTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationCentralizationMethodType.1.0.0](../reference-data/PerforationCentralizationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationConveyedMethod.1.0.0](../reference-data/PerforationConveyedMethod.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunCarrierCategory.1.0.0](../reference-data/PerforationGunCarrierCategory.1.0.0.md) | allOf | one |  |

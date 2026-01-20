@@ -7,6 +7,7 @@
 ## master-data Group Type
 
 * [Migration from osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 &rarr; osdu:wks:master-data--ConnectedSourceDataJob:1.8.0](master-data--ConnectedSourceDataJob.1.7.0.md)
+* [Migration from osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0 &rarr; osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data--ConnectedSourceRegistryEntry.1.4.0.md)
 
 ---
 

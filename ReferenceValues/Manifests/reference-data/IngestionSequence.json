@@ -768,6 +768,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--DepthMeasurementType:1.0.0",
+    "Key": "DepthMeasurementType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepthMeasurementType.1.json",
+    "LastCommitDate": "2026-01-15T06:59:05+00:00"
+  },
+  {
     "kind": "reference-data--DesaturationMethod:1.0.0",
     "Key": "DesaturationMethod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DesaturationMethod.1.json",
@@ -1284,6 +1290,18 @@
     "LastCommitDate": "2024-02-28T14:01:34+00:00"
   },
   {
+    "kind": "reference-data--HoldUpDepthCategory:1.0.0",
+    "Key": "HoldUpDepthCategory.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HoldUpDepthCategory.1.json",
+    "LastCommitDate": "2026-01-15T06:59:05+00:00"
+  },
+  {
+    "kind": "reference-data--HoldUpDepthType:1.0.0",
+    "Key": "HoldUpDepthType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HoldUpDepthType.1.json",
+    "LastCommitDate": "2026-01-15T06:59:05+00:00"
+  },
+  {
     "kind": "reference-data--HoleOpenerType:1.0.0",
     "Key": "HoleOpenerType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HoleOpenerType.1.json",
@@ -1734,6 +1752,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--PayloadTemplate:1.0.0",
+    "Key": "PayloadTemplate.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PayloadTemplate.1.json",
+    "LastCommitDate": "2026-01-20T09:07:58+00:00"
+  },
+  {
     "kind": "reference-data--PerforationCentralizationMethodType:1.0.0",
     "Key": "PerforationCentralizationMethodType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PerforationCentralizationMethodType.1.json",
@@ -1881,7 +1905,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2026-01-07T04:00:44+00:00"
+    "LastCommitDate": "2026-01-20T04:12:23+00:00"
   },
   {
     "kind": "reference-data--PressureGradientCalculationMethod:1.0.0",
@@ -2451,13 +2475,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2026-01-15T12:04:31+00:00"
+    "LastCommitDate": "2026-01-20T03:49:37+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2026-01-15T12:04:31+00:00"
+    "LastCommitDate": "2026-01-20T03:49:37+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3357,6 +3381,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2026-01-15T12:04:31+00:00"
+    "LastCommitDate": "2026-01-20T03:49:37+00:00"
   }
 ]

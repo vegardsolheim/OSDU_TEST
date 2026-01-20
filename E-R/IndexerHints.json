@@ -1134,6 +1134,26 @@
     "data.SecuritySchemes[]": "object",
     "data.SmtpSchemes[]": "object"
   },
+  "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.SecuritySchemes[]": "object",
+    "data.SmtpSchemes[]": "object",
+    "data.EmailApiSchemes[]": "object"
+  },
   "osdu:wks:master-data--Coring:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -3984,6 +4004,9 @@
     "data.MatchingRuleSets[]": "object",
     "data.MatchingRuleSets[].Conditions[]": "object",
     "data.MatchingRuleSets[].ReplaceAttributes[]": "object"
+  },
+  "osdu:wks:reference-data--PayloadTemplate:1.0.0": {
+    "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0": {
     "data.NameAlias[]": "nested"
