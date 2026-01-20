@@ -43,12 +43,12 @@
         "MinOccurs": 1,
         "DefaultValue": {
           "Title": "ConnectedSourceSchemaAuthority",
-          "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated.",
+          "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.8.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated.",
           "StringParameter": "osdu",
           "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
           "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
         },
-        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated."
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.8.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated."
       },
       {
         "Title": "FetchStartDateTime",
@@ -57,7 +57,7 @@
         "IsOutput": true,
         "MaxOccurs": 1,
         "MinOccurs": 0,
-        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 to the more convenient property data.FetchStartDateTime should be used/populated."
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.8.0 to the more convenient property data.FetchStartDateTime should be used/populated."
       },
       {
         "Title": "FetchEndDateTime",
@@ -66,7 +66,7 @@
         "IsOutput": true,
         "MaxOccurs": 1,
         "MinOccurs": 0,
-        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 to the more convenient property data.FetchEndDateTime should be used/populated."
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.8.0 to the more convenient property data.FetchEndDateTime should be used/populated."
       }
     ],
     "ExtensionProperties": {}

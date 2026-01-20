@@ -891,6 +891,24 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md)|data.ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md)|data.SecuritySchemes[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md)|data.SmtpSchemes[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.SecuritySchemes[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.SmtpSchemes[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md)|data.EmailApiSchemes[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Coring:1.0.0](master-data/Coring.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Coring:1.0.0](master-data/Coring.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Coring:1.0.0](master-data/Coring.1.0.0.md)|data.Parameters[]|nested|-|
@@ -2751,6 +2769,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[].Conditions[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[].ReplaceAttributes[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:reference-data--PayloadTemplate:1.0.0](reference-data/PayloadTemplate.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationConveyedMethod:1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md)|data.NameAlias[]|nested|-|

@@ -216,7 +216,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 70
+Total number of schemas in this group-type: 71
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -235,7 +235,7 @@ Total number of schemas in this group-type: 70
 * [CollaborationProject.1.0.0](master-data/CollaborationProject.1.0.0.md) &mdash; _The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._
 * [ColumnBasedTableTemplate.1.0.1](master-data/ColumnBasedTableTemplate.1.0.1.md) &mdash; _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._
 * [ConnectedSourceDataJob.1.8.0](master-data/ConnectedSourceDataJob.1.8.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
-* [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
+* [ConnectedSourceRegistryEntry.1.5.0](master-data/ConnectedSourceRegistryEntry.1.5.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.1.1](master-data/Coring.1.1.1.md) &mdash; _~~DEPRECATED: Please use osdu:wks:master-data--Sample:2.1.0 or the latest version instead. Look for the tab sample acquisition. The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.~~_
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.1.0](master-data/Field.1.1.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
@@ -283,6 +283,7 @@ Total number of schemas in this group-type: 70
 * [WellBarrierElementTest.1.3.0](master-data/WellBarrierElementTest.1.3.0.md) &mdash; _Describes a complete sequence tested or planned to be tested for Well Integrity._
 * [Wellbore.1.5.1](master-data/Wellbore.1.5.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.2.0](master-data/WellboreArchitecture.1.2.0.md) &mdash; _Describes the physical structures for a borehole_
+* [WellboreHoldUpDepth.1.0.0](master-data/WellboreHoldUpDepth.1.0.0.md) &mdash; _A depth or depth interval where damage to the outer casing / tubing or other material in the pipe or annulus prevents tool passage to the designed drift diameter._
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
 * [WellLogAcquisition.1.0.0](master-data/WellLogAcquisition.1.0.0.md) &mdash; _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._
@@ -297,7 +298,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 574
+Total number of schemas in this group-type: 578
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -422,6 +423,7 @@ Total number of schemas in this group-type: 574
 * [DepositionalGrossEnvironment.1.0.0](reference-data/DepositionalGrossEnvironment.1.0.0.md) &mdash; _The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment._
 * [DepositionalSubEnvironment.1.0.0](reference-data/DepositionalSubEnvironment.1.0.0.md) &mdash; _DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated._
 * [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
+* [DepthMeasurementType.1.0.0](reference-data/DepthMeasurementType.1.0.0.md) &mdash; _Downhole Depth Measurement Type_
 * [DesaturationMethod.1.0.0](reference-data/DesaturationMethod.1.0.0.md) &mdash; _The technique used to remove oil or water from the rock sample, usually in preparation for lab analysis._
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
 * [DiscoverabilityBySearch.1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) &mdash; _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._
@@ -513,6 +515,8 @@ Total number of schemas in this group-type: 574
 * [GravityMagneticDataAcquisitionType.1.0.0](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.This could be one or several acquisition types that were acquired simultaneously in the same survey._
 * [GravityModel.1.0.0](reference-data/GravityModel.1.0.0.md) &mdash; _The name of the model used to calculate local gravity field for a given location._
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
+* [HoldUpDepthCategory.1.0.0](reference-data/HoldUpDepthCategory.1.0.0.md) &mdash; _Wellbore Hold Up Depth Category (HUD or Fish)_
+* [HoldUpDepthType.1.0.0](reference-data/HoldUpDepthType.1.0.0.md) &mdash; _Wellbore Hold Up Depth type_
 * [HoleOpenerType.1.0.0](reference-data/HoleOpenerType.1.0.0.md) &mdash; _HoleOpenerType to be properly defined_
 * [HydrocarbonSealType.1.0.0](reference-data/HydrocarbonSealType.1.0.0.md) &mdash; _A classification of hydrocarbon seals based on their geological characteristics and sealing mechanisms. A hydrocarbon seal is a geological barrier that prevents the upward migration of hydrocarbons (such as oil and gas) from a subsurface reservoir._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
@@ -581,6 +585,7 @@ Total number of schemas in this group-type: 574
 * [ParameterRole.1.0.0](reference-data/ParameterRole.1.0.0.md) &mdash; _Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity._
 * [ParameterType.1.0.0](reference-data/ParameterType.1.0.0.md) &mdash; _Used to describe the type of parameters._
 * [ParentMatchingRuleSets.1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
+* [PayloadTemplate.1.0.0](reference-data/PayloadTemplate.1.0.0.md) &mdash; _To allow Data Provider/Operator to define the JSON payload template tailored to the API they are making requests to._
 * [PerforationCentralizationMethodType.1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md) &mdash; _The Perforating Gun Centralization Method Type used in a perforation interval._
 * [PerforationConveyedMethod.1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md) &mdash; _Equipment type used to run perforation equipment downhole._
 * [PerforationGunCarrierCategory.1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md) &mdash; _The Perforating Gun Category used in a perforation interval._

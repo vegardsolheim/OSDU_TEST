@@ -170,6 +170,7 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 | Referred to by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | SecuritySchemes[].FlowTypeID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | SecuritySchemes[].FlowTypeID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.4.0](../master-data/ConnectedSourceRegistryEntry.1.4.0.md) | SecuritySchemes[].FlowTypeID | one |  |
+| Referred to by | [ConnectedSourceRegistryEntry.1.5.0](../master-data/ConnectedSourceRegistryEntry.1.5.0.md) | SecuritySchemes[].FlowTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

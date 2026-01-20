@@ -3497,8 +3497,8 @@
         "Name": "ConnectedSourceRegistryEntry",
         "Description": "System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.4.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.5.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3532,8 +3532,8 @@
         "Name": "ConnectedSourceRegistryEntry.1",
         "Description": "System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.4.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.5.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -29016,6 +29016,80 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "Platform Operators"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PayloadTemplate",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PayloadTemplate",
+        "Description": "To allow Data Provider/Operator to define the JSON payload template tailored to the API they are making requests to.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PayloadTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PayloadTemplate:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PayloadTemplate.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PayloadTemplate.1",
+        "Description": "To allow Data Provider/Operator to define the JSON payload template tailored to the API they are making requests to.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PayloadTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PayloadTemplate:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",

@@ -2587,8 +2587,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0",
         "TargetKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.8.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -2777,6 +2777,53 @@
         "TargetKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA f0648c6b.",
         "CommitDate": "2024-11-15T08:41:24+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0 to osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
+        "Code": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--ConnectedSourceRegistryEntry:1\\.5\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
+        "TargetKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -8873,8 +8920,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
         "TargetKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {
@@ -8967,8 +9014,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
         "TargetKind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 850d5c64.",
+        "CommitDate": "2026-01-20T03:49:37+00:00"
       }
     },
     {

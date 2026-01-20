@@ -19,8 +19,16 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--ConnectedSourceDataJob:1 | master-data--ConnectedSourceDataJob major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--ConnectedSourceDataJob:1". | Changes in PreferredKindVersion, MaximumKindVersion |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--ConnectedSourceRegistryEntry:1 | master-data--ConnectedSourceRegistryEntry major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--ConnectedSourceRegistryEntry:1". | Changes in PreferredKindVersion, MaximumKindVersion |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--WellboreHoldUpDepth:1 | master-data--WellboreHoldUpDepth major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--WellboreHoldUpDepth:1". | Value added. |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CoordinateReferenceSystem:1 | reference-data--CoordinateReferenceSystem major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--CoordinateReferenceSystem:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CoordinateTransformation:1 | reference-data--CoordinateTransformation major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--CoordinateTransformation:1". | Changes in PreferredKindVersion, MaximumKindVersion |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DepthMeasurementType:1 | reference-data--DepthMeasurementType major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--DepthMeasurementType:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--EdsNotificationPolicy:1 | reference-data--EdsNotificationPolicy major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--EdsNotificationPolicy:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--HoldUpDepthCategory:1 | reference-data--HoldUpDepthCategory major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--HoldUpDepthCategory:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--HoldUpDepthType:1 | reference-data--HoldUpDepthType major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--HoldUpDepthType:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--PayloadTemplate:1 | reference-data--PayloadTemplate major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--PayloadTemplate:1". | Value added. |
 
 # Value Spreadsheet and Manifest
 
