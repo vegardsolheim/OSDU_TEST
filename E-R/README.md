@@ -216,7 +216,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 70
+Total number of schemas in this group-type: 71
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -283,6 +283,7 @@ Total number of schemas in this group-type: 70
 * [WellBarrierElementTest.1.3.0](master-data/WellBarrierElementTest.1.3.0.md) &mdash; _Describes a complete sequence tested or planned to be tested for Well Integrity._
 * [Wellbore.1.5.1](master-data/Wellbore.1.5.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.2.0](master-data/WellboreArchitecture.1.2.0.md) &mdash; _Describes the physical structures for a borehole_
+* [WellboreHoldUpDepth.1.0.0](master-data/WellboreHoldUpDepth.1.0.0.md) &mdash; _A depth or depth interval where damage to the outer casing / tubing or other material in the pipe or annulus prevents tool passage to the designed drift diameter._
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
 * [WellLogAcquisition.1.0.0](master-data/WellLogAcquisition.1.0.0.md) &mdash; _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._
@@ -297,7 +298,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 574
+Total number of schemas in this group-type: 577
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -422,6 +423,7 @@ Total number of schemas in this group-type: 574
 * [DepositionalGrossEnvironment.1.0.0](reference-data/DepositionalGrossEnvironment.1.0.0.md) &mdash; _The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment._
 * [DepositionalSubEnvironment.1.0.0](reference-data/DepositionalSubEnvironment.1.0.0.md) &mdash; _DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated._
 * [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
+* [DepthMeasurementType.1.0.0](reference-data/DepthMeasurementType.1.0.0.md) &mdash; _Downhole Depth Measurement Type_
 * [DesaturationMethod.1.0.0](reference-data/DesaturationMethod.1.0.0.md) &mdash; _The technique used to remove oil or water from the rock sample, usually in preparation for lab analysis._
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
 * [DiscoverabilityBySearch.1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) &mdash; _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._
@@ -513,6 +515,8 @@ Total number of schemas in this group-type: 574
 * [GravityMagneticDataAcquisitionType.1.0.0](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.This could be one or several acquisition types that were acquired simultaneously in the same survey._
 * [GravityModel.1.0.0](reference-data/GravityModel.1.0.0.md) &mdash; _The name of the model used to calculate local gravity field for a given location._
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
+* [HoldUpDepthCategory.1.0.0](reference-data/HoldUpDepthCategory.1.0.0.md) &mdash; _Wellbore Hold Up Depth Category (HUD or Fish)_
+* [HoldUpDepthType.1.0.0](reference-data/HoldUpDepthType.1.0.0.md) &mdash; _Wellbore Hold Up Depth type_
 * [HoleOpenerType.1.0.0](reference-data/HoleOpenerType.1.0.0.md) &mdash; _HoleOpenerType to be properly defined_
 * [HydrocarbonSealType.1.0.0](reference-data/HydrocarbonSealType.1.0.0.md) &mdash; _A classification of hydrocarbon seals based on their geological characteristics and sealing mechanisms. A hydrocarbon seal is a geological barrier that prevents the upward migration of hydrocarbons (such as oil and gas) from a subsurface reservoir._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
@@ -891,7 +895,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 88
+Total number of schemas in this group-type: 89
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -930,6 +934,7 @@ Total number of schemas in this group-type: 88
 * [LocalModelFeature.1.2.0](work-product-component/LocalModelFeature.1.2.0.md) &mdash; _A LocalModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
 * [LocalRockVolumeFeature.1.2.0](work-product-component/LocalRockVolumeFeature.1.2.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model, can be associated with a master-data--RockVolumeFeature for regional correlations._
 * [NotionalSeismicLine.1.2.0](work-product-component/NotionalSeismicLine.1.2.0.md) &mdash; _The set of geometries comprising a full seismic transect (referenced through parent-child relationships).  This entity encompasses the concept of a logical processed line.  The parts comprising it cover things like extensions and boundary crossings.  It is largely a data management object to help collect all the geometries pertaining to a transect.  It is not needed for interpretation.  The universal WPC Name property is essential for describing the principal, preferred line name for the full transect._
+* [NotionalSeismicProcessingProduct.1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md) &mdash; _The set of seismic trace data comprising a singular seismic processing output.  This entity encompasses the concept of a logical processing deliverable._
 * [PersistedCollection.1.2.0](work-product-component/PersistedCollection.1.2.0.md) &mdash; _A persisted collection of objects ingested in the data platform. The collection can aggregate objects of different nature, including master data, work-product-components and reference data. A PersistedCollection can also contain other PersistedCollection(s)._
 * [PlannedLithology.1.2.0](work-product-component/PlannedLithology.1.2.0.md) &mdash; _Describes the sequence of expected lithologic intervals for the Wellbore_
 * [PPFGDataset.1.2.0](work-product-component/PPFGDataset.1.2.0.md) &mdash; _Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predicted (Pre-drill) and actual (Post-drill) depth-related variations in overburden stress, pore pressure, fracture pressure and minimum principal stress within a wellbore and conveys the range of uncertainty in these values given various plausible geological scenarios. PPFG predictions are fundamental inputs for well design and construction and estimates of pore and fracture pressure are typically provided to the well planning and execution teams._
@@ -958,7 +963,7 @@ Total number of schemas in this group-type: 88
 * [SeismicFieldTraceData.1.1.0](work-product-component/SeismicFieldTraceData.1.1.0.md) &mdash; _A logical dataset containing seismic traces. The traces are the original recordings, prior to processing._
 * [SeismicHorizon.2.0.0](work-product-component/SeismicHorizon.2.0.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation._
 * [SeismicLineGeometry.1.2.0](work-product-component/SeismicLineGeometry.1.2.0.md) &mdash; _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._
-* [SeismicTraceData.1.5.1](work-product-component/SeismicTraceData.1.5.1.md) &mdash; _A single logical dataset containing seismic samples._
+* [SeismicTraceData.1.6.0](work-product-component/SeismicTraceData.1.6.0.md) &mdash; _A single logical dataset containing seismic samples._
 * [SoilGasMonitoring.1.1.0](work-product-component/SoilGasMonitoring.1.1.0.md) &mdash; _Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._
 * [StimulationJob.1.1.0](work-product-component/StimulationJob.1.1.0.md) &mdash; _Parent object for all the information for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps._
 * [StimulationStage.1.0.0](work-product-component/StimulationStage.1.0.0.md) &mdash; _A Stage treated during a Stimulation Job._

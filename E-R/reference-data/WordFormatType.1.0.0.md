@@ -172,6 +172,7 @@ Reference data for primitive data format types which describe the computer inter
 | Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | Precision.WordFormat | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | Precision.WordFormat | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | Precision.WordFormat | one |  |
+| Referred to by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | Precision.WordFormat | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

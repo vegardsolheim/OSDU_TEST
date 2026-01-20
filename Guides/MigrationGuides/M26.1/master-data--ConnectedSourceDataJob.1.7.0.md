@@ -14,7 +14,7 @@ Changes between [osdu:wks:master-data--ConnectedSourceDataJob:1.7.0](../../../E-
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |data.PreserveOnUpdate[]|string|Preserve On Update|A list of attribute paths to be preserved during updates.|Added property|
-|data.EDSNotificationPolicyID<br> &rarr; [EdsNotificationPolicy](../../../E-R/reference-data/EdsNotificationPolicy.1.0.0.md)|string|EDS Notification Policy ID|ID of the notification policy containing the email preference|Added property|
+|data.EdsNotificationPolicyID<br> &rarr; [EdsNotificationPolicy](../../../E-R/reference-data/EdsNotificationPolicy.1.0.0.md)|string|EDS Notification Policy ID|ID of the notification policy containing the email preference|Added property|
 
 [Back to TOC](#TOC)
 
