@@ -768,6 +768,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--DepthMeasurementType:1.0.0",
+    "Key": "DepthMeasurementType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepthMeasurementType.1.json",
+    "LastCommitDate": "2026-01-15T06:59:05+00:00"
+  },
+  {
     "kind": "reference-data--DesaturationMethod:1.0.0",
     "Key": "DesaturationMethod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DesaturationMethod.1.json",
@@ -1282,6 +1288,18 @@
     "Key": "HeaderKeyName.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.json",
     "LastCommitDate": "2024-02-28T14:01:34+00:00"
+  },
+  {
+    "kind": "reference-data--HoldUpDepthCategory:1.0.0",
+    "Key": "HoldUpDepthCategory.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HoldUpDepthCategory.1.json",
+    "LastCommitDate": "2026-01-15T06:59:05+00:00"
+  },
+  {
+    "kind": "reference-data--HoldUpDepthType:1.0.0",
+    "Key": "HoldUpDepthType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HoldUpDepthType.1.json",
+    "LastCommitDate": "2026-01-15T06:59:05+00:00"
   },
   {
     "kind": "reference-data--HoleOpenerType:1.0.0",
@@ -2451,13 +2469,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2026-01-15T12:04:31+00:00"
+    "LastCommitDate": "2025-11-19T15:29:18+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2026-01-15T12:04:31+00:00"
+    "LastCommitDate": "2025-11-19T15:29:18+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -3357,6 +3375,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2026-01-15T12:04:31+00:00"
+    "LastCommitDate": "2025-11-19T15:29:18+00:00"
   }
 ]

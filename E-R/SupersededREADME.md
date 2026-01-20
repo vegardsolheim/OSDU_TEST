@@ -393,7 +393,7 @@ Total number of schemas in this group-type: 101
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 193
+Total number of schemas in this group-type: 194
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -525,6 +525,7 @@ Total number of schemas in this group-type: 193
 * [SeismicTraceData.1.3.0](work-product-component/SeismicTraceData.1.3.0.md) &mdash; _A single logical dataset containing seismic samples._
 * [SeismicTraceData.1.4.0](work-product-component/SeismicTraceData.1.4.0.md) &mdash; _A single logical dataset containing seismic samples._
 * [SeismicTraceData.1.5.0](work-product-component/SeismicTraceData.1.5.0.md) &mdash; _A single logical dataset containing seismic samples._
+* [SeismicTraceData.1.5.1](work-product-component/SeismicTraceData.1.5.1.md) &mdash; _A single logical dataset containing seismic samples._
 * [SoilGasMonitoring.1.0.0](work-product-component/SoilGasMonitoring.1.0.0.md) &mdash; _Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._
 * [StimulationJob.1.0.0](work-product-component/StimulationJob.1.0.0.md) &mdash; _Parent object for all the information for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps._
 * [StratigraphicColumn.1.0.0](work-product-component/StratigraphicColumn.1.0.0.md) &mdash; _Representation describing the vertical location of rock units in a particular area_

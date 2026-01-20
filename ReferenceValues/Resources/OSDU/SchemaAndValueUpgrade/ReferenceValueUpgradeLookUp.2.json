@@ -4860,6 +4860,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -5525,6 +5533,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -9021,6 +9037,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -9686,6 +9710,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -12937,6 +12969,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -13602,6 +13642,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -17851,6 +17899,20 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -19122,6 +19184,26 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.LiveTraceOutline.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -29058,6 +29140,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -29723,6 +29813,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -38867,6 +38965,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -39532,6 +39638,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -48667,6 +48781,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -49332,6 +49454,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -50992,6 +51122,14 @@
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
         }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+        {
+          "Path": "data.SeismicMigrationTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
       ]
     }
   },
@@ -51266,6 +51404,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.SeismicWaveTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.SeismicWaveTypeID",
           "SearchModeIDs": [
@@ -54427,6 +54573,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+        {
+          "Path": "data.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
         {
           "Path": "data.VerticalMeasurementTypeID",
           "SearchModeIDs": [

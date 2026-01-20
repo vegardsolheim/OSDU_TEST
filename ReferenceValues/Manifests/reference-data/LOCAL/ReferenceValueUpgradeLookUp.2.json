@@ -4049,6 +4049,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4937,6 +4945,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -5602,6 +5618,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -6322,8 +6346,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -8234,6 +8257,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -9130,6 +9161,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -9795,6 +9834,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -10515,8 +10562,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -12172,6 +12218,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -13060,6 +13114,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -13725,6 +13787,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -14445,8 +14515,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -16436,6 +16505,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -18010,6 +18087,20 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -19300,6 +19391,26 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.LiveTraceOutline.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--SoilGasMonitoring:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -20547,8 +20658,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -22957,6 +23067,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -24125,6 +24243,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DepthMeasurementType:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -24934,6 +25060,22 @@
             }
           ],
           "osdu:wks:reference-data--HeaderKeyName:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -29237,6 +29379,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -29902,6 +30052,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -30622,8 +30780,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -32756,6 +32913,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -33924,6 +34089,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DepthMeasurementType:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -34733,6 +34906,22 @@
             }
           ],
           "osdu:wks:reference-data--HeaderKeyName:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -39036,6 +39225,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -39701,6 +39898,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -40421,8 +40626,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -42546,6 +42750,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -43714,6 +43926,14 @@
               ]
             }
           ],
+          "osdu:wks:reference-data--DepthMeasurementType:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:reference-data--DesaturationMethod:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -44523,6 +44743,22 @@
             }
           ],
           "osdu:wks:reference-data--HeaderKeyName:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--HoldUpDepthType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -48826,6 +49062,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -49491,6 +49735,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -50211,8 +50463,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3ad57390.",
-        "CommitDate": "2026-01-15T12:04:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -51383,10 +51634,17 @@
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
               ]
             }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+            {
+              "Path": "data.SeismicMigrationTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -51707,10 +51965,17 @@
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
               ]
             }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+            {
+              "Path": "data.SeismicWaveTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -53592,6 +53857,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -54079,8 +54352,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
-        "CommitDate": "2025-11-19T15:29:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -54649,6 +54921,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -55041,6 +55321,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--StimulationJob:1.1.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -55360,8 +55648,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA fd0f772b.",
-        "CommitDate": "2025-11-19T15:29:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {

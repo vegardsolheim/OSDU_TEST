@@ -28,6 +28,14 @@
 
 [Back to TOC](#TOC)
 
+## work-product-component Group Type
+
+* [Migration from osdu:wks:work-product-component--SeismicTraceData:1.5.1 &rarr; osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component--SeismicTraceData.1.5.1.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links
