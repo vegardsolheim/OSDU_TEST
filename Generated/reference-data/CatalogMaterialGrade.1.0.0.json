@@ -244,7 +244,7 @@
               "type": "number",
               "title": "Specific Heat Capacity",
               "description": "Specific heat capacity.",
-              "example": "460.90 J/kg degC",
+              "example": "460.90 J/(kg.deltaK)",
               "x-osdu-frame-of-reference": "UOM:specific heat capacity",
               "x-osdu-attribution-authority": "OSDU"
             },
@@ -316,7 +316,6 @@
               "type": "array",
               "title": "Remarks",
               "description": "Comments or notes additional to the description.",
-              "example": "Established based on WellCat data.",
               "x-osdu-attribution-authority": "OSDU",
               "items": {
                 "$ref": "../abstract/AbstractRemark.1.0.0.json"
@@ -351,17 +350,6 @@
       "priority": [
         {
           "path": "data.Name"
-        }
-      ]
-    },
-    "data.VirtualProperties.DefaultLocation": {
-      "type": "object",
-      "priority": [
-        {
-          "path": "data.SpatialArea"
-        },
-        {
-          "path": "data.SpatialPoint"
         }
       ]
     }

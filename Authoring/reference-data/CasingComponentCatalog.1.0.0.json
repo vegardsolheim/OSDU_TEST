@@ -19,17 +19,6 @@
           "path": "data.Name"
         }
       ]
-    },
-    "data.VirtualProperties.DefaultLocation": {
-      "type": "object",
-      "priority": [
-        {
-          "path": "data.SpatialArea"
-        },
-        {
-          "path": "data.SpatialPoint"
-        }
-      ]
     }
   },
   "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
@@ -149,7 +138,7 @@
           "title": "Connection Type Identifier",
           "description": "Identifier of the Connection Type",
           "example": "namespace:reference-data--TubularComponentConnectionType:ABTC-4S:",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ConnectionInnerDiameter": {
           "type": "number",

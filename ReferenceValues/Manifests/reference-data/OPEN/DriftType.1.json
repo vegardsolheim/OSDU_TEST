@@ -33,7 +33,8 @@
         "Description": "Standard drift diameter.",
         "Code": "Standard",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DriftType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/DriftType.1.xlsx; commit SHA 1e5d788c.",
+        "CommitDate": "2026-01-21T06:46:38+00:00"
       }
     },
     {
@@ -68,7 +69,8 @@
         "Description": "Special drift diameter.",
         "Code": "Special",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/DriftType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/DriftType.1.xlsx; commit SHA 1e5d788c.",
+        "CommitDate": "2026-01-21T06:46:38+00:00"
       }
     }
   ]

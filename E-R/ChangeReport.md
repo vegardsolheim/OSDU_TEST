@@ -2657,10 +2657,18 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
             - BasicRockProperties.PressureDependentPermeability
 3. **Well**
    1. Added [WellboreHoldUpDepth.1.0.0](../E-R/master-data/WellboreHoldUpDepth.1.0.0.md) and associated reference values to support and identify a depth or depth interval where damage to the outer casing / tubing or other material in the pipe or annulus prevents tool passage to the designed drift diameter.
-      2. Reference Values:
+      1. Reference Values:
          1. [DepthMeasurementType](../E-R/reference-data/DepthMeasurementType.1.0.0.md)
          2. [HoldUpDepthType](../E-R/reference-data/HoldUpDepthType.1.0.0.md)
          3. [HoldUpDepthCategory](../E-R/reference-data/HoldUpDepthCategory.1.0.0.md)
+   2. Added [CasingComponentCatalog.1.0.0](../E-R/reference-data/CasingComponentCatalog.1.0.0.md) - standardized catalog for casing products with specifications and properties, enabling consistent product data across vendors and applications for well planning.
+      1. Supporting Reference Data Schemas:
+         1. [CatalogMaterialGrade](../E-R/reference-data/CatalogMaterialGrade.1.0.0.md)
+         2. [MaterialGradeStandardType](../E-R/reference-data/MaterialGradeStandardType.1.0.0.md)
+         3. [DriftType](../E-R/reference-data/DriftType.1.0.0.md)
+      2. Reference Values:
+         1. MaterialGradeStandardType.1
+         2. DriftType.1
 4. **External data Sources**
     1. [master-data--ConnectedSourceDataJob:1.8.0](../E-R/master-data/ConnectedSourceDataJob.1.8.0.md) augmented with additional properties of; `PreserveOnUpdate`, providing a list of attribute paths to be preserved during updates, and [EdsNotificationPolicy](../E-R/reference-data/EdsNotificationPolicy.1.0.0.md), providing a **FIXED** reference value of the notification policy containing the email preference such as `Always`, `On Error` and `Never`
    2. [ConnectedSourceRegistryEntry.1.5.0](../E-R/master-data/ConnectedSourceRegistryEntry.1.5.0.md) updated with the following properties:

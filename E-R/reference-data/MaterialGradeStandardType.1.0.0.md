@@ -11,6 +11,7 @@ The reference list to specify the material grade standard.  Typically the type i
 * First deployed with milestone M26.1, tag v0.29.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [MaterialGradeStandardType.1.xlsx](../../ReferenceValues/Published/MaterialGradeStandardType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-MaterialGradeStandardType.1.0.0.xlsx](../../Proposals/reference-data/schema-MaterialGradeStandardType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema MaterialGradeStandardType.1.0.0.json](../../Authoring/reference-data/MaterialGradeStandardType.1.0.0.json)
 * Link to &rarr; [Generated Schema MaterialGradeStandardType.1.0.0.json](../../Generated/reference-data/MaterialGradeStandardType.1.0.0.json)
@@ -136,6 +137,23 @@ The reference list to specify the material grade standard.  Typically the type i
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for MaterialGradeStandardType
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [MaterialGradeStandardType](../../ReferenceValues/Manifests/reference-data/OPEN/MaterialGradeStandardType.1.json).
+* Link to the reference value workbook for &rarr; [MaterialGradeStandardType.1.xlsx](../../ReferenceValues/Published/MaterialGradeStandardType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--MaterialGradeStandardType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|API-ISO|API-ISO|API-ISO|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"API"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ISO"<br>&nbsp;&nbsp;}<br>]|Adheres to the API or ISO standards.|API-ISO|False|OSDU|Workbook ReferenceValues/Published/MaterialGradeStandardType.1.xlsx; commit SHA df66751b.|2026-01-21T05:37:40+00:00|
+|Proprietary|Proprietary|Proprietary|-|Proprietary.  Not adhering to a standard such as API or ISO.|Proprietary|False|OSDU|Workbook ReferenceValues/Published/MaterialGradeStandardType.1.xlsx; commit SHA df66751b.|2026-01-21T05:37:40+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

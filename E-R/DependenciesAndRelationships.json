@@ -31228,7 +31228,7 @@
       {
         "cardinality": "1",
         "name": "TubularComponentConnectionTypeID",
-        "targetEntity": "TubularComponentType",
+        "targetEntity": "TubularComponentConnectionType",
         "targetGroup": "reference-data",
         "type": "relation"
       },

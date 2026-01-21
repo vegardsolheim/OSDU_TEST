@@ -327,7 +327,7 @@
     "kind": "reference-data--DriftType:1.0.0",
     "Key": "DriftType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DriftType.1.json",
-    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+    "LastCommitDate": "2026-01-21T06:46:38+00:00"
   },
   {
     "kind": "reference-data--TubularComponentConnectionType:1.0.0",
@@ -1923,7 +1923,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-11-19T15:29:18+00:00"
+    "LastCommitDate": "2026-01-21T06:46:38+00:00"
   },
   {
     "kind": "reference-data--PressureGradientCalculationMethod:1.0.0",

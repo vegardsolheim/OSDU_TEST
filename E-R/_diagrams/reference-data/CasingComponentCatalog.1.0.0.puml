@@ -36,7 +36,7 @@ abstract "NameAlias[]" <<nested array>>
 class "Reference Data Relationships" <<reference-data>> {
 "data.DriftTypeID" → DriftType
 "data.MaterialGradeTypeID" → CatalogMaterialGrade
-"data.TubularComponentConnectionTypeID" → TubularComponentType
+"data.TubularComponentConnectionTypeID" → TubularComponentConnectionType
 }
 "CasingComponentCatalog" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>

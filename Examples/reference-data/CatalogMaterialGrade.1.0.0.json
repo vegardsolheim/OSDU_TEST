@@ -59,7 +59,6 @@
       "propertyNames": [
         "TensileYields[].Temperature",
         "ThermalExpansions[].Temperature",
-        "SpecificHeatCapacity",
         "Densities[].Temperature"
       ]
     },
@@ -90,6 +89,15 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:W%2F%28m.deltaK%29:",
       "propertyNames": [
         "ThermalConductivity"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "J/(kg.deltaK)",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"J/(kg.deltaK)\",\"baseMeasurement\":{\"ancestry\":\"L2/DT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:J%2F%28kg.deltaK%29:",
+      "propertyNames": [
+        "SpecificHeatCapacity"
       ]
     },
     {
@@ -160,7 +168,14 @@
       }
     ],
     "RushmoreCode": "0.13",
-    "Remarks": "Established based on WellCat data.",
+    "Remarks": [
+      {
+        "RemarkSequenceNumber": 1,
+        "Remark": "Example Remark",
+        "RemarkSource": "Example Remark Source",
+        "RemarkDate": "2020-02-13"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

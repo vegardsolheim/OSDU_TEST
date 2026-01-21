@@ -11,6 +11,7 @@ Material grade specifications for tubular products.
 * First deployed with milestone M26.1, tag v0.29.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [CatalogMaterialGrade.1.xlsx](../../ReferenceValues/Published/CatalogMaterialGrade.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CatalogMaterialGrade.1.0.0.xlsx](../../Proposals/reference-data/schema-CatalogMaterialGrade.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CatalogMaterialGrade.1.0.0.json](../../Authoring/reference-data/CatalogMaterialGrade.1.0.0.json)
 * Link to &rarr; [Generated Schema CatalogMaterialGrade.1.0.0.json](../../Generated/reference-data/CatalogMaterialGrade.1.0.0.json)
@@ -160,7 +161,7 @@ Material grade specifications for tubular products.
 |data.AnisotropyHoop| |number|optional|Anisotropy Hoop|Anisotropy hoop.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.MaximumRockwellCHardness| |number|optional|Maximum Rockwell C Hardness|Maximum Rockwell C hardness.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|23|
 |data.ThermalConductivity| |number|optional|Thermal Conductivity|Thermal conductivity.|(No pattern)|(No format)|UOM:thermal conductivity|(No indexing hint)|(Not derived)|(No natural key)|42.00 W/(m degC)|
-|data.SpecificHeatCapacity| |number|optional|Specific Heat Capacity|Specific heat capacity.|(No pattern)|(No format)|UOM:specific heat capacity|(No indexing hint)|(Not derived)|(No natural key)|460.90 J/kg degC|
+|data.SpecificHeatCapacity| |number|optional|Specific Heat Capacity|Specific heat capacity.|(No pattern)|(No format)|UOM:specific heat capacity|(No indexing hint)|(Not derived)|(No natural key)|460.90 J/(kg.deltaK)|
 |data.MaterialGradeStandardTypeID<br> &rarr; [MaterialGradeStandardType](MaterialGradeStandardType.1.0.0.md)| |string|optional|Material Grade Standard Type ID|Grade standard type of API/ISO or Proprietary.|<code>^[\w\-\.]+:reference-data\-\-MaterialGradeStandardType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [MaterialGradeStandardType](MaterialGradeStandardType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--MaterialGradeStandardType:API-ISO:|
 |data.ManufacturerID<br> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)| |string|optional|Manufacturer ID|If grade standard type is proprietary, then specify manufacturer of the proprietary material grade.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Organisation:NIPPON:|
 

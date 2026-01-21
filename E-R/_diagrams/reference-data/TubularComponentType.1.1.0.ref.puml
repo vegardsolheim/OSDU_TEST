@@ -35,14 +35,7 @@ class "TubularComponent" <<master-data>> {
 TubularComponentTypeID
 }
 }
-package "reference-data Entities" as ReferenceData <<frame>>
-{
-class "CasingComponentCatalog" <<reference-data>> {
-TubularComponentConnectionTypeID
-}
-}
 "MasterData" -->  "TubularComponentType"
-"ReferenceData" -->  "TubularComponentType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "TubularComponentType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
