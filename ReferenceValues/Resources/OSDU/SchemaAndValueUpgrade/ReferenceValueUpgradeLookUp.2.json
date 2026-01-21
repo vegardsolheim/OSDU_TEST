@@ -52453,14 +52453,6 @@
           ]
         }
       ],
-      "osdu:wks:reference-data--CasingComponentCatalog:1.0.0": [
-        {
-          "Path": "data.TubularComponentConnectionTypeID",
-          "SearchModeIDs": [
-            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-          ]
-        }
-      ],
       "osdu:wks:work-product-component--TubularComponent:1.0.0": [
         {
           "Path": "data.TubularComponentTypeID",
