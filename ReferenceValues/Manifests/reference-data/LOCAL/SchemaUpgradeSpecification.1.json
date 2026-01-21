@@ -2587,8 +2587,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0",
         "TargetKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.8.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 850d5c64.",
-        "CommitDate": "2026-01-20T03:49:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 27f9ef90.",
+        "CommitDate": "2026-01-20T11:55:22+00:00"
       }
     },
     {
@@ -2822,8 +2822,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
         "TargetKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 850d5c64.",
-        "CommitDate": "2026-01-20T03:49:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 27f9ef90.",
+        "CommitDate": "2026-01-20T11:55:22+00:00"
       }
     },
     {
@@ -8920,8 +8920,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
         "TargetKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 850d5c64.",
-        "CommitDate": "2026-01-20T03:49:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 27f9ef90.",
+        "CommitDate": "2026-01-20T11:55:22+00:00"
       }
     },
     {
@@ -9014,8 +9014,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
         "TargetKind": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 850d5c64.",
-        "CommitDate": "2026-01-20T03:49:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 27f9ef90.",
+        "CommitDate": "2026-01-20T11:55:22+00:00"
       }
     },
     {

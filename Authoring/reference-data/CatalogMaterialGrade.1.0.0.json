@@ -1,0 +1,252 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/CatalogMaterialGrade.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CatalogMaterialGrade",
+  "description": "Material grade specifications for tubular products.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The short description to identify the tubular grade.",
+          "example": "13 Cr-80",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "Meaningful description that describes the grade specification.",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "YoungsModulus": {
+          "type": "number",
+          "title": "Youngs Modulus",
+          "description": "Youngs Modulus of Elasticity typically at a temperature of 25 \u00b0C.",
+          "example": "207 GPa",
+          "x-osdu-frame-of-reference": "UOM:pressure",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "PoissonsRatio": {
+          "type": "number",
+          "title": "Poissons Ratio",
+          "description": "Poissons Ratio typically at a temperature of 25 \u00b0C.",
+          "example": 0.3,
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "MinimumYield": {
+          "type": "number",
+          "title": "Minimum Yield",
+          "description": "Minimum yield strength.",
+          "example": "80 kpsi",
+          "x-osdu-frame-of-reference": "UOM:pressure",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "MaximumYield": {
+          "type": "number",
+          "title": "Maximum Yield",
+          "description": "Maximum yield strength.",
+          "example": "95 kpsi",
+          "x-osdu-frame-of-reference": "UOM:pressure",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "MinimumTensileStrength": {
+          "type": "number",
+          "title": "Minimum Tensile Strength",
+          "description": "Minimum tensile strength.",
+          "example": "95.0 kpsi",
+          "x-osdu-frame-of-reference": "UOM:pressure",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "TensileYields": {
+          "type": "array",
+          "title": "Tensile Yields",
+          "description": "Tensile yield points at specified temperatures.",
+          "x-osdu-attribution-authority": "OSDU",
+          "items": {
+            "type": "object",
+            "title": "Tensile Yield",
+            "description": "Tensile yield point at specified temperature.",
+            "properties": {
+              "TensileYield": {
+                "type": "number",
+                "title": "Tensile Yield",
+                "description": "Yield points.",
+                "example": "52.8 kpsi",
+                "x-osdu-frame-of-reference": "UOM:pressure",
+                "x-osdu-attribution-authority": "OSDU"
+              },
+              "Temperature": {
+                "type": "number",
+                "title": "Temperature",
+                "description": "Temperature for this yield point.",
+                "example": "100 degC",
+                "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
+                "x-osdu-attribution-authority": "OSDU"
+              }
+            }
+          }
+        },
+        "ThermalExpansions": {
+          "type": "array",
+          "title": "Thermal Expansions",
+          "description": "Thermal expansions at specified temperatures.",
+          "items": {
+            "type": "object",
+            "title": "Thermal Expansion",
+            "description": "Thermal expansions at specified temperatures.",
+            "properties": {
+              "ThermalExpansion": {
+                "type": "number",
+                "title": "Thermal Expansion",
+                "description": "How much a material expands or contracts when its temperature changes.",
+                "example": "12.5e-6 1/degC",
+                "x-osdu-frame-of-reference": "UOM:reciprocal temperature",
+                "x-osdu-attribution-authority": "OSDU"
+              },
+              "Temperature": {
+                "type": "number",
+                "title": "Temperature",
+                "description": "Temperature for this yield point.",
+                "example": "100 degC",
+                "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
+                "x-osdu-attribution-authority": "OSDU"
+              }
+            }
+          }
+        },
+        "AnisotropyRadial": {
+          "type": "number",
+          "title": "Anisotropy Radial",
+          "description": "Anisotropy radial.",
+          "example": 1,
+          "x-osdu-frame-of-reference": "UOM:dimensionless",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "AnisotropyHoop": {
+          "type": "number",
+          "title": "Anisotropy Hoop",
+          "description": "Anisotropy hoop.",
+          "example": 1,
+          "x-osdu-frame-of-reference": "UOM:dimensionless",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "MaximumRockwellCHardness": {
+          "type": "number",
+          "title": "Maximum Rockwell C Hardness",
+          "description": "Maximum Rockwell C hardness.",
+          "example": 23,
+          "x-osdu-frame-of-reference": "UOM:dimensionless",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "ThermalConductivity": {
+          "type": "number",
+          "title": "Thermal Conductivity",
+          "description": "Thermal conductivity.",
+          "example": "42.00 W/(m degC)",
+          "x-osdu-frame-of-reference": "UOM:thermal conductivity",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "SpecificHeatCapacity": {
+          "type": "number",
+          "title": "Specific Heat Capacity",
+          "description": "Specific heat capacity.",
+          "example": "460.90 J/kg degC",
+          "x-osdu-frame-of-reference": "UOM:specific heat capacity",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "MaterialGradeStandardTypeID": {
+          "type": "string",
+          "title": "Material Grade Standard Type ID",
+          "description": "Grade standard type of API/ISO or Proprietary.",
+          "example": "namespace:reference-data--MaterialGradeStandardType:API-ISO:",
+          "x-osdu-attribution-authority": "OSDU",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MaterialGradeStandardType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ManufacturerID": {
+          "type": "string",
+          "title": "Manufacturer ID",
+          "description": "If grade standard type is proprietary, then specify manufacturer of the proprietary material grade.",
+          "example": "namespace:master-data--Organisation:NIPPON:",
+          "x-osdu-attribution-authority": "OSDU",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Densities": {
+          "type": "array",
+          "title": "Densities",
+          "description": "Density of the material at specified temperatures.",
+          "x-osdu-attribution-authority": "OSDU",
+          "items": {
+            "type": "object",
+            "title": "Density",
+            "description": "Density of the material at specified temperatures.",
+            "properties": {
+              "Density": {
+                "type": "number",
+                "title": "Density",
+                "description": "The density of the material at a specified temperature.",
+                "example": "7720.00 kg/m3",
+                "x-osdu-frame-of-reference": "UOM:mass per volume",
+                "x-osdu-attribution-authority": "OSDU"
+              },
+              "Temperature": {
+                "type": "number",
+                "title": "Temperature",
+                "description": "Temperature for this yield point.",
+                "example": "100 degC",
+                "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
+                "x-osdu-attribution-authority": "OSDU"
+              }
+            }
+          }
+        },
+        "RushmoreCode": {
+          "type": "string",
+          "title": "Rushmore Code",
+          "description": "Rushmore code",
+          "example": 0.13,
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "Remarks": {
+          "type": "array",
+          "title": "Remarks",
+          "description": "Comments or notes additional to the description.",
+          "example": "Established based on WellCat data.",
+          "x-osdu-attribution-authority": "OSDU",
+          "items": {
+            "$ref": "../abstract/AbstractRemark.1.0.0.json"
+          }
+        }
+      }
+    }
+  ]
+}

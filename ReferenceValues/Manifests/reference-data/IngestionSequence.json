@@ -324,6 +324,18 @@
     "LastCommitDate": "2023-10-24T21:52:14+00:00"
   },
   {
+    "kind": "reference-data--TubularSectionType:1.0.0",
+    "Key": "TubularSectionType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularSectionType.1.json",
+    "LastCommitDate": "2024-12-21T17:41:30+00:00"
+  },
+  {
+    "kind": "reference-data--TubularComponentType:1.1.0",
+    "Key": "TubularComponentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.json",
+    "LastCommitDate": "2024-12-21T17:41:30+00:00"
+  },
+  {
     "kind": "reference-data--CatalogMapStateType:1.0.0",
     "Key": "CatalogMapStateType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/CatalogMapStateType.1.json",
@@ -1905,7 +1917,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2026-01-20T04:12:23+00:00"
+    "LastCommitDate": "2026-01-20T11:55:22+00:00"
   },
   {
     "kind": "reference-data--PressureGradientCalculationMethod:1.0.0",
@@ -2475,13 +2487,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2026-01-20T03:49:37+00:00"
+    "LastCommitDate": "2026-01-20T11:55:22+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2026-01-20T03:49:37+00:00"
+    "LastCommitDate": "2026-01-20T11:55:22+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2878,18 +2890,6 @@
     "Key": "TubularComponentPinBoxType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentPinBoxType.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
-  },
-  {
-    "kind": "reference-data--TubularSectionType:1.0.0",
-    "Key": "TubularSectionType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularSectionType.1.json",
-    "LastCommitDate": "2024-12-21T17:41:30+00:00"
-  },
-  {
-    "kind": "reference-data--TubularComponentType:1.1.0",
-    "Key": "TubularComponentType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.json",
-    "LastCommitDate": "2024-12-21T17:41:30+00:00"
   },
   {
     "kind": "reference-data--TubularDirection:1.0.0",
@@ -3381,6 +3381,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2026-01-20T03:49:37+00:00"
+    "LastCommitDate": "2026-01-20T11:55:22+00:00"
   }
 ]

@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 861-eds-schema-change-for-connectedsourceregistryentry-and-new-payloadtemplate-schema</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 864-casing-catalog-schema</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-11-21T15:48:48+08:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|7370a8862cee4d8f0206feca0ea0d3962b2cfaa6|_To be updated manually when publishing to the community repository._|
@@ -523,7 +523,9 @@
 |&rarr; [`osdu:wks:reference-data--BusinessAssociateServiceType:1.0.0`](../reference-data/BusinessAssociateServiceType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0`](../reference-data/BusinessAssociateStatusType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--CasingComponentCatalog:1.0.0`](../reference-data/CasingComponentCatalog.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](../reference-data/CatalogMapStateType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--CatalogMaterialGrade:1.0.0`](../reference-data/CatalogMaterialGrade.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CellShapeType:1.0.0`](../reference-data/CellShapeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CementConstantGasMethod:1.0.0`](../reference-data/CementConstantGasMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CementEvalLogType:1.0.0`](../reference-data/CementEvalLogType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -623,6 +625,7 @@
 |&rarr; [`osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0`](../reference-data/DowntimeReasonDetailType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DowntimeReasonType:1.0.0`](../reference-data/DowntimeReasonType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DrainageCondition:1.0.0`](../reference-data/DrainageCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--DriftType:1.0.0`](../reference-data/DriftType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../reference-data/DrillingReasonType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.0`](../reference-data/DurationContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -752,6 +755,7 @@
 |&rarr; [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../reference-data/MarkerPropertyType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.0`](../reference-data/MarkerType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.1`](../reference-data/MarkerType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--MaterialGradeStandardType:1.0.0`](../reference-data/MaterialGradeStandardType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--MaterialType:1.0.0`](../reference-data/MaterialType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--Minerals:1.0.0`](../reference-data/Minerals.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MudBaseType:1.0.0`](../reference-data/MudBaseType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1441,17 +1445,21 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 10**
+**Number of new Schemas: 14**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.8.0`](../master-data/ConnectedSourceDataJob.1.8.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0`](../master-data/ConnectedSourceRegistryEntry.1.5.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellboreHoldUpDepth:1.0.0`](../master-data/WellboreHoldUpDepth.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--CasingComponentCatalog:1.0.0`](../reference-data/CasingComponentCatalog.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--CatalogMaterialGrade:1.0.0`](../reference-data/CatalogMaterialGrade.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0`](../reference-data/CoordinateReferenceSystem.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.2.0`](../reference-data/CoordinateTransformation.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DepthMeasurementType:1.0.0`](../reference-data/DepthMeasurementType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DriftType:1.0.0`](../reference-data/DriftType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--EdsNotificationPolicy:1.0.0`](../reference-data/EdsNotificationPolicy.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HoldUpDepthCategory:1.0.0`](../reference-data/HoldUpDepthCategory.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HoldUpDepthType:1.0.0`](../reference-data/HoldUpDepthType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--MaterialGradeStandardType:1.0.0`](../reference-data/MaterialGradeStandardType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PayloadTemplate:1.0.0`](../reference-data/PayloadTemplate.1.0.0.md)|**New schema**|PUBLISHED|-|

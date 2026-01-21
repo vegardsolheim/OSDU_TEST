@@ -284,6 +284,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [DowntimeReasonDetailType.1.0.0](../reference-data/DowntimeReasonDetailType.1.0.0.md) | allOf | one |  |
 | Included by | [DowntimeReasonType.1.0.0](../reference-data/DowntimeReasonType.1.0.0.md) | allOf | one |  |
 | Included by | [DownTimeType.1.0.0](../reference-data/DownTimeType.1.0.0.md) | allOf | one |  |
+| Included by | [DriftType.1.0.0](../reference-data/DriftType.1.0.0.md) | allOf | one |  |
 | Included by | [DrillingActivityClassType.1.0.0](../reference-data/DrillingActivityClassType.1.0.0.md) | allOf | one |  |
 | Included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.0](../reference-data/DurationContext.1.0.0.md) | allOf | one |  |
@@ -550,6 +551,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.1](../reference-data/MarkerType.1.0.1.md) | allOf | one |  |
+| Included by | [MaterialGradeStandardType.1.0.0](../reference-data/MaterialGradeStandardType.1.0.0.md) | allOf | one |  |
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one |  |
 | Included by | [ModelFeature.1.0.0](../master-data/ModelFeature.1.0.0.md) | allOf | one |  |
 | Included by | [ModelFeature.1.1.0](../master-data/ModelFeature.1.1.0.md) | allOf | one |  |

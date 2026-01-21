@@ -353,6 +353,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Case Sensitivity**<br>
   (OSDU Platform) Some implementations impose restrictions regarding case sensitivity in names.<br>
     &rarr; _Schema Usage Guide:_ [Appendix D.1.3 Schema Identifier `kind` Limitations](93-OSDU-Schemas.md#appendix-d13-schema-identifier-kind-limitations)
+<a name="Casing-Component-Catalog"></a>
+* **Casing Component Catalog**<br>
+  (OSDU entity type **CasingComponentCatalog** in group-type reference-data) Description: _The reference collection of lookup casing products with its respective specifications and properties.  To be used for populating other objects such as TubularComponents._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CasingComponentCatalog](../../E-R/reference-data/CasingComponentCatalog.1.0.0.md)
 <a name="Casing-Design"></a>
 * **Casing Design**<br>
   (OSDU entity type **CasingDesign** in group-type master-data) Description: _The design of the Casing in a wellbore_<br>
@@ -365,6 +369,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Catalog Map State Type**<br>
   (OSDU entity type **CatalogMapStateType** in group-type reference-data) Description: _A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CatalogMapStateType](../../E-R/reference-data/CatalogMapStateType.1.0.0.md)
+<a name="Catalog-Material-Grade"></a>
+* **Catalog Material Grade**<br>
+  (OSDU entity type **CatalogMaterialGrade** in group-type reference-data) Description: _Material grade specifications for tubular products._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CatalogMaterialGrade](../../E-R/reference-data/CatalogMaterialGrade.1.0.0.md)
 <a name="Cause"></a>
 * **Cause**<br>
   (PPDM) Causes reflect why a particular event occurred or something happened and are captured after the event.
@@ -914,6 +922,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Drainage Condition**<br>
   (OSDU entity type **DrainageCondition** in group-type reference-data) Description: _Identifies whether a physical rock sample has been drained of fluid as a part of rock analysis such as triaxial testing._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DrainageCondition](../../E-R/reference-data/DrainageCondition.1.0.0.md)
+<a name="Drift-Type"></a>
+* **Drift Type**<br>
+  (OSDU entity type **DriftType** in group-type reference-data) Description: _The reference list of possible tubular drift types.  For example, is the drift type "Standard" or "Special"._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DriftType](../../E-R/reference-data/DriftType.1.0.0.md)
 <a name="Drilling-Activity-Class-Type"></a>
 * **Drilling Activity Class Type**<br>
   (OSDU entity type **DrillingActivityClassType** in group-type reference-data) Description: _The type of drilling activity classes_<br>
@@ -1901,6 +1913,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   the object.
   * Business processes operate on the object over time and may change its properties. This means that the object is versioned while its identity remains the same.
   * The objects tend to be physical (e.g., wellbore, oil field) or business activities (e.g., seismic acquisition).
+<a name="Material-Grade-Standard-Type"></a>
+* **Material Grade Standard Type**<br>
+  (OSDU entity type **MaterialGradeStandardType** in group-type reference-data) Description: _The reference list to specify the material grade standard.  Typically the type is "API/ISO" or "Proprietary"._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--MaterialGradeStandardType](../../E-R/reference-data/MaterialGradeStandardType.1.0.0.md)
 <a name="Maximum-Schema-Version-Configuration"></a>
 * **Maximum Schema Version Configuration**<br>
   (Configuration) A way a platform owner/operator can indicate the highest permitted schema version for a given, versioned entity schema.<br>

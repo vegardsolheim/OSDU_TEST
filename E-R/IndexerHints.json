@@ -3149,8 +3149,19 @@
   "osdu:wks:reference-data--CalculationMethodType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--CasingComponentCatalog:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.Remarks[]": "object"
+  },
   "osdu:wks:reference-data--CatalogMapStateType:1.0.0": {
     "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--CatalogMaterialGrade:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.TensileYields[]": "object",
+    "data.ThermalExpansions[]": "object",
+    "data.Densities[]": "object",
+    "data.Remarks[]": "object"
   },
   "osdu:wks:reference-data--CellShapeType:1.0.0": {
     "data.NameAlias[]": "nested"
@@ -3471,6 +3482,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DrainageCondition:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DriftType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": {
@@ -3863,6 +3877,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--MarkerType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--MaterialGradeStandardType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--MaterialType:1.0.0": {

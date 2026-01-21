@@ -298,7 +298,7 @@ Total number of schemas in this group-type: 71
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 578
+Total number of schemas in this group-type: 582
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -354,7 +354,9 @@ Total number of schemas in this group-type: 578
 * [BusinessAssociateServiceType.1.0.0](reference-data/BusinessAssociateServiceType.1.0.0.md) &mdash; _The service that a business associate provides. For example well logging, drilling, application development._
 * [BusinessAssociateStatusType.1.0.0](reference-data/BusinessAssociateStatusType.1.0.0.md) &mdash; _The current status of the Business Associate, such as Active, In Receivership, Sold, Merged._
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey._ **(PPDM governed)**
+* [CasingComponentCatalog.1.0.0](reference-data/CasingComponentCatalog.1.0.0.md) &mdash; _The reference collection of lookup casing products with its respective specifications and properties.  To be used for populating other objects such as TubularComponents._
 * [CatalogMapStateType.1.0.0](reference-data/CatalogMapStateType.1.0.0.md) &mdash; _A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported._
+* [CatalogMaterialGrade.1.0.0](reference-data/CatalogMaterialGrade.1.0.0.md) &mdash; _Material grade specifications for tubular products._
 * [CellShapeType.1.0.0](reference-data/CellShapeType.1.0.0.md) &mdash; _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._
 * [CementConstantGasMethod.1.0.0](reference-data/CementConstantGasMethod.1.0.0.md) &mdash; _Constant gas ratio method for measuring average density._
 * [CementEvalLogType.1.0.0](reference-data/CementEvalLogType.1.0.0.md) &mdash; _The type of Cement evaluation logging tool._
@@ -439,6 +441,7 @@ Total number of schemas in this group-type: 578
 * [DowntimeReasonType.1.0.0](reference-data/DowntimeReasonType.1.0.0.md) &mdash; _Identifies the "What" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories_
 * [DownTimeType.1.0.0](reference-data/DownTimeType.1.0.0.md) &mdash; _Specifies the loss caused by this event, or the type of the down time event is Planned, Unplanned or External._
 * [DrainageCondition.1.0.0](reference-data/DrainageCondition.1.0.0.md) &mdash; _Identifies whether a physical rock sample has been drained of fluid as a part of rock analysis such as triaxial testing._
+* [DriftType.1.0.0](reference-data/DriftType.1.0.0.md) &mdash; _The reference list of possible tubular drift types.  For example, is the drift type "Standard" or "Special"._
 * [DrillingActivityClassType.1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) &mdash; _The type of drilling activity classes_
 * [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
 * [DurationContext.1.0.1](reference-data/DurationContext.1.0.1.md) &mdash; _The explicit duration within a nominal reporting period._ **(PPDM governed)**
@@ -554,6 +557,7 @@ Total number of schemas in this group-type: 578
 * [LogType.1.0.0](reference-data/LogType.1.0.0.md) &mdash; _Used to describe the type of logs._
 * [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md) &mdash; _The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType and the TrajectoryStationPropertyType which describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
 * [MarkerType.1.0.1](reference-data/MarkerType.1.0.1.md) &mdash; _Type of stratigraphic body for which a geologist picks a wellbore intersection depth._ **(PPDM governed)**
+* [MaterialGradeStandardType.1.0.0](reference-data/MaterialGradeStandardType.1.0.0.md) &mdash; _The reference list to specify the material grade standard.  Typically the type is "API/ISO" or "Proprietary"._
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _~~DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.~~_
 * [Minerals.1.0.0](reference-data/Minerals.1.0.0.md) &mdash; _Names of minerals identified via mineralogy analysis of rock._
 * [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
