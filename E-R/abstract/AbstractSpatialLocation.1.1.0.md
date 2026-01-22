@@ -88,6 +88,7 @@ A geographic object which can be described by a set of points.
 | Included by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | LiveTraceOutline | one |  |
+| Included by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicTraceNavigation.1.0.0](../content/SeismicTraceNavigation.1.0.0.md) | SpatialLocation | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | GeographicBottomHoleLocation | one |  |

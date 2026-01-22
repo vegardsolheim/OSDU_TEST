@@ -1260,6 +1260,7 @@
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.0.0`](../work-product-component/NotionalSeismicLine.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.1.0`](../work-product-component/NotionalSeismicLine.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.2.0`](../work-product-component/NotionalSeismicLine.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0`](../work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.0.0`](../work-product-component/PPFGDataset.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.1.0`](../work-product-component/PPFGDataset.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.2.0`](../work-product-component/PPFGDataset.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1338,12 +1339,13 @@
 |&rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.1.0`](../work-product-component/SeismicLineGeometry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.2.0`](../work-product-component/SeismicLineGeometry.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.0.0`](../work-product-component/SeismicTraceData.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../work-product-component/SeismicTraceData.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../work-product-component/SeismicTraceData.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.3.0`](../work-product-component/SeismicTraceData.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.4.0`](../work-product-component/SeismicTraceData.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.0`](../work-product-component/SeismicTraceData.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../work-product-component/SeismicTraceData.1.5.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../work-product-component/SeismicTraceData.1.1.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../work-product-component/SeismicTraceData.1.2.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.3.0`](../work-product-component/SeismicTraceData.1.3.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.4.0`](../work-product-component/SeismicTraceData.1.4.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.0`](../work-product-component/SeismicTraceData.1.5.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../work-product-component/SeismicTraceData.1.5.1.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.6.0`](../work-product-component/SeismicTraceData.1.6.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](../work-product-component/SoilGasMonitoring.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](../work-product-component/SoilGasMonitoring.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StimulationJob:1.0.0`](../work-product-component/StimulationJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1441,7 +1443,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 10**
+**Number of new Schemas: 12**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1455,3 +1457,5 @@
 |&rarr; [`osdu:wks:reference-data--HoldUpDepthCategory:1.0.0`](../reference-data/HoldUpDepthCategory.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HoldUpDepthType:1.0.0`](../reference-data/HoldUpDepthType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PayloadTemplate:1.0.0`](../reference-data/PayloadTemplate.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0`](../work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.6.0`](../work-product-component/SeismicTraceData.1.6.0.md)|**New schema**|PUBLISHED|-|

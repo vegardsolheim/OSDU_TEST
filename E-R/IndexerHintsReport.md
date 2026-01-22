@@ -4148,6 +4148,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--NotionalSeismicLine:1.2.0](work-product-component/NotionalSeismicLine.1.2.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--NotionalSeismicLine:1.2.0](work-product-component/NotionalSeismicLine.1.2.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--NotionalSeismicLine:1.2.0](work-product-component/NotionalSeismicLine.1.2.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0](work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--PersistedCollection:1.0.0](work-product-component/PersistedCollection.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--PersistedCollection:1.0.0](work-product-component/PersistedCollection.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--PersistedCollection:1.0.0](work-product-component/PersistedCollection.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
@@ -4958,6 +4966,19 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.5.1](work-product-component/SeismicTraceData.1.5.1.md)|data.StackAngleRanges[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.5.1](work-product-component/SeismicTraceData.1.5.1.md)|data.StackAzimuthRanges[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.5.1](work-product-component/SeismicTraceData.1.5.1.md)|data.StackOffsetRanges[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.ProcessingParameters[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.StackAngleRanges[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.StackAzimuthRanges[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.StackOffsetRanges[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.6.0](work-product-component/SeismicTraceData.1.6.0.md)|data.TimeLapseAssociations[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--SoilGasMonitoring:1.0.0](work-product-component/SoilGasMonitoring.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SoilGasMonitoring:1.0.0](work-product-component/SoilGasMonitoring.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SoilGasMonitoring:1.0.0](work-product-component/SoilGasMonitoring.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
