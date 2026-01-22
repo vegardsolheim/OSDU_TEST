@@ -110,6 +110,7 @@ work-product-component,LocalModelCompoundCrs,,,,,,,,,,,P,,,P,,,,,,,,,,,,,,,,,,Ok
 work-product-component,LocalModelFeature,,,,,,,,,,,P,,,P,,,,,,,,,,,,,,,,,,Ok,,,,,
 work-product-component,LocalRockVolumeFeature,,,,,,,,,,,P,,,P,,,,,,,,,,,,,,,,,,Ok,,,,,
 work-product-component,NotionalSeismicLine,,,,,,,,,,,P,,P,,,,,,,,,,,,,,,,,,,Ok,,,,,
+work-product-component,NotionalSeismicProcessingProduct,,,,,,,,,,,,,P,,,,,,,,,,,,,,,,,,,Ok,,,,,
 work-product-component,PPFGDataset,,,,,,,,,,,P,P,,,C,,,,C,,,,,,,,,,,,,Ok,,,,,
 work-product-component,PersistedCollection,P,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,,Ok,,,,,
 work-product-component,PlannedLithology,,,,,,,,,,,P,P,,C,C,,,,C,,,,,,,,,,,,,Ok,,,,,

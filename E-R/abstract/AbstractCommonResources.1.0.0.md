@@ -561,6 +561,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [NotionalSeismicLine.1.0.0](../work-product-component/NotionalSeismicLine.1.0.0.md) | allOf | one |  |
 | Included by | [NotionalSeismicLine.1.1.0](../work-product-component/NotionalSeismicLine.1.1.0.md) | allOf | one |  |
 | Included by | [NotionalSeismicLine.1.2.0](../work-product-component/NotionalSeismicLine.1.2.0.md) | allOf | one |  |
+| Included by | [NotionalSeismicProcessingProduct.1.0.0](../work-product-component/NotionalSeismicProcessingProduct.1.0.0.md) | allOf | one |  |
 | Included by | [NPTCauseSubType.1.0.0](../reference-data/NPTCauseSubType.1.0.0.md) | allOf | one |  |
 | Included by | [NPTCauseType.1.0.0](../reference-data/NPTCauseType.1.0.0.md) | allOf | one |  |
 | Included by | [NPTEquipmentType.1.0.0](../reference-data/NPTEquipmentType.1.0.0.md) | allOf | one |  |
@@ -888,6 +889,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | allOf | one |  |
+| Included by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | allOf | one |  |
 | Included by | [SeismicTraceDataDimensionalityType.1.0.0](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceDataDimensionalityType.1.0.1](../reference-data/SeismicTraceDataDimensionalityType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicTraceSortOrder.1.0.0](../reference-data/SeismicTraceSortOrder.1.0.0.md) | allOf | one |  |

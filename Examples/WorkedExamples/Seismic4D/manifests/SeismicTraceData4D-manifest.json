@@ -34,7 +34,7 @@
     "WorkProductComponents": [
       {
         "id": "osdu:work-product-component--SeismicTraceData:ST0202R08-depth-volume",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
