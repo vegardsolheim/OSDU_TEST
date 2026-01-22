@@ -219,6 +219,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 | Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | SeismicAttributeTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | SeismicAttributeTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | SeismicAttributeTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | SeismicAttributeTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

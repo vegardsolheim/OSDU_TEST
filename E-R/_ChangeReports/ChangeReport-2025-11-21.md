@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 849-worked-example-for-velocity-modelling</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 866-geophysics-seismic-model-incremental-fixes</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-11-21T15:48:48+08:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|7370a8862cee4d8f0206feca0ea0d3962b2cfaa6|_To be updated manually when publishing to the community repository._|
@@ -1260,6 +1260,7 @@
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.0.0`](../work-product-component/NotionalSeismicLine.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.1.0`](../work-product-component/NotionalSeismicLine.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.2.0`](../work-product-component/NotionalSeismicLine.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0`](../work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.0.0`](../work-product-component/PPFGDataset.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.1.0`](../work-product-component/PPFGDataset.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.2.0`](../work-product-component/PPFGDataset.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1344,6 +1345,7 @@
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.4.0`](../work-product-component/SeismicTraceData.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.0`](../work-product-component/SeismicTraceData.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../work-product-component/SeismicTraceData.1.5.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.6.0`](../work-product-component/SeismicTraceData.1.6.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](../work-product-component/SoilGasMonitoring.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](../work-product-component/SoilGasMonitoring.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StimulationJob:1.0.0`](../work-product-component/StimulationJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1441,7 +1443,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 10**
+**Number of new Schemas: 12**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1455,3 +1457,5 @@
 |&rarr; [`osdu:wks:reference-data--HoldUpDepthCategory:1.0.0`](../reference-data/HoldUpDepthCategory.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HoldUpDepthType:1.0.0`](../reference-data/HoldUpDepthType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PayloadTemplate:1.0.0`](../reference-data/PayloadTemplate.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0`](../work-product-component/NotionalSeismicProcessingProduct.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.6.0`](../work-product-component/SeismicTraceData.1.6.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

@@ -162,6 +162,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 | Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | SeismicStackingTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | SeismicStackingTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | SeismicStackingTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | SeismicStackingTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

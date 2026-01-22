@@ -179,6 +179,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 | Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | SortOrderID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | SortOrderID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | SortOrderID | one |  |
+| Referred to by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | SortOrderID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

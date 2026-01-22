@@ -82,7 +82,7 @@ Figure 1.
 
 - A Processing project reflects all the Acquisition surveys that contribute to it so that merged volumes can maintain
   their provenance
-- A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.5.1.md) may relate to
+- A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.6.0.md) may relate to
   its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) if there is only one or a chief one,
   but a merged dataset needs to rely on its relation to
   the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.4.0.md)
@@ -90,7 +90,7 @@ Figure 1.
 Typically, any trace dataset should be related to its chief Acquisition project and to its generating Processing project
 using the explicit properties. This holds for any trace data, whether field, pre-stack, or stacked.
 
-- A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.5.1.md) can belong to many Interpretation Sets,
+- A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.6.0.md) can belong to many Interpretation Sets,
   but there is one preferred that is the “go to” set in an area
 - Although one volume may be selected for a 3D interpretation, the main relationship for interpretations such as Seismic
   Horizon is through the Interpretation Set
@@ -176,7 +176,7 @@ bends”), while precise bin-by-bin coordinate information should be in the work
 ### 9.7.1 Original Content
 
 It is important to understand the relationships between
-[SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.1.md) and the content representations. Original
+[SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.6.0.md) and the content representations. Original
 seismic SEG-Y files are represented by a
 dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.3.0.md).
 
