@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--SeismicTraceData:TraceData-eda18a6e-5cfd-48e6-a82a-059c244a2cd0",
-  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
   "version": 1691053931238536,
   "acl": {
     "owners": [],

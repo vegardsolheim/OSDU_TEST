@@ -49,6 +49,7 @@ SubRepresentation  →  TimeSeries.TimeSeriesID
 UnsealedSurfaceFramework  →  TimeSeries.TimeSeriesID
 }
 abstract "AbstractTimeSeriesLink" <<abstract>> {
+SeismicTraceData  →  TimeLapseAssociations[].TimeSeriesID
 WellboreIntervalSet  →  TimeSeries.TimeSeriesID
 WellboreMarkerSet  →  TimeSeries.TimeSeriesID
 }

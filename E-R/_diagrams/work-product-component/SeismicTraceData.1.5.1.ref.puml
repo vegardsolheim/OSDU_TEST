@@ -43,6 +43,9 @@ SeismicTraceDataIDs[]
 class "GenericProperty" <<work-product-component>> {
 PropertyTopologyID
 }
+class "NotionalSeismicProcessingProduct" <<work-product-component>> {
+Seismic Trace Data IDs[]
+}
 class "SeismicFault" <<work-product-component>> {
 SeismicTraceDataIDs[]
 }

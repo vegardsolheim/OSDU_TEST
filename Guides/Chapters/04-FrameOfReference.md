@@ -148,7 +148,7 @@ are represented in three different units, `us`, `ms` and `s`.
 > **Recommendation 2**<br>
 > If an inhomogeneous frame of reference is required, then omit the explicit `UnitOfMeasure` relationships in the
 > record - in the example the `TraceDomainUOM` (see schema for
-> [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.1.md)) is not present.
+> [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.6.0.md)) is not present.
 > This avoids confusion.
 
 [Back to TOC](#TOC)
