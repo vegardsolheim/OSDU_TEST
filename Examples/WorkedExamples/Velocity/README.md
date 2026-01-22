@@ -78,226 +78,21 @@ Please note that the values selected for each field below match up with describe
 ```json
 {
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
-    "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
-    ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "Datasets": [
-      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-    ],
-    "DDMSDatasets": [
-      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
-      "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
-    ],
-    "Artefacts": [
-      {
-        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
-        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
-        "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-      }
-    ],
-    "IsExtendedLoad": true,
-    "IsDiscoverable": true,
-    "TechnicalAssurances": [
-      {
-        "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
-        "Reviewers": [
-          {
-            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-            "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:SME:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-            "Name": "John Smith"
-          }
-        ],
-        "AcceptableUsage": [
-          {
-            "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicProcessingQCRuleSet:",
-            "DataQualityID": "namespace:work-product-component--DataQuality:6a433d16-07c8-4f4d-9ddc-5608e2ec4234:1562066077849221",
-            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
-          }
-        ],
-        "UnacceptableUsage": [
-          {
-            "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-            "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicInterpretationQCRuleSet:",
-            "DataQualityID": "namespace:work-product-component--DataQuality:d79bf97c-ff7c-4b82-89b5-c88520c15017:1562066009929332",
-            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
-          }
-        ],
-        "EffectiveDate": "2020-02-13",
-        "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-      }
-    ],
-    "NameAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
-    "Name": "Example Name",
-    "Description": "Example Description",
-    "CreationDateTime": "2020-02-13T09:13:15.55Z",
-    "Tags": [
-      "Example Tags"
-    ],
-    "SpatialPoint": {
-      "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Assumed:",
-      "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
-      "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
-      "CoordinateQualityCheckRemarks": [
-        "Example CoordinateQualityCheckRemarks"
-      ],
-      "AsIngestedCoordinates": {
-        "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"BOUNDCRS[SOURCECRS[PROJCRS[\\\"NAD27 / Louisiana South\\\",BASEGEODCRS[\\\"NAD27\\\",DATUM[\\\"North American Datum 1927\\\",ELLIPSOID[\\\"Clarke 1866\\\",6378206.4,294.978698213898,LENGTHUNIT[\\\"metre\\\",1.0]]],ID[\\\"EPSG\\\",4267]],CONVERSION[\\\"Louisiana CS27 South zone\\\",METHOD[\\\"Lambert Conic Conformal (2SP)\\\",ID[\\\"EPSG\\\",9802]],PARAMETER[\\\"Latitude of false origin\\\",28.3333333333333,ANGLEUNIT[\\\"degree\\\",0.0174532925199433]],PARAMETER[\\\"Longitude of false origin\\\",-91.3333333333333,ANGLEUNIT[\\\"degree\\\",0.0174532925199433]],PARAMETER[\\\"Latitude of 1st standard parallel\\\",29.3,ANGLEUNIT[\\\"degree\\\",0.0174532925199433]],PARAMETER[\\\"Latitude of 2nd standard parallel\\\",30.7,ANGLEUNIT[\\\"degree\\\",0.0174532925199433]],PARAMETER[\\\"Easting at false origin\\\",2000000.0,LENGTHUNIT[\\\"US survey foot\\\",0.304800609601219]],PARAMETER[\\\"Northing at false origin\\\",0.0,LENGTHUNIT[\\\"US survey foot\\\",0.304800609601219]],ID[\\\"EPSG\\\",15302]],CS[Cartesian,2],AXIS[\\\"easting (X)\\\",east,ORDER[1]],AXIS[\\\"northing (Y)\\\",north,ORDER[2]],LENGTHUNIT[\\\"US survey foot\\\",0.304800609601219],ID[\\\"EPSG\\\",32021]]],TARGETCRS[GEOGCRS[\\\"WGS 84\\\",DATUM[\\\"World Geodetic System 1984\\\",ELLIPSOID[\\\"WGS 84\\\",6378137,298.257223563,LENGTHUNIT[\\\"metre\\\",1.0]],ID[\\\"EPSG\\\",6326]],CS[ellipsoidal,2],AXIS[\\\"geodetic latitude (Lat)\\\",north,ORDER[1]],AXIS[\\\"geodetic longitude (Lon)\\\",east,ORDER[2]],ANGLEUNIT[\\\"degree\\\",0.0174532925199433],ID[\\\"EPSG\\\",4326]]],ABRIDGEDTRANSFORMATION[\\\"NAD27 to WGS 84 (86)\\\",METHOD[\\\"NADCON\\\",ID[\\\"EPSG\\\",9613]],PARAMETERFILE[\\\"Latitude difference file\\\",\\\"conus.las\\\"],PARAMETERFILE[\\\"Longitude difference file\\\",\\\"conus.los\\\"],ID[\\\"EPSG\\\",15851]]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 / Louisiana South\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"COORDINATEOPERATION[\\\"NAD27 to WGS 84 (86)\\\",SOURCECRS[GEOGCRS[\\\"NAD27\\\",DATUM[\\\"North American Datum 1927\\\",ELLIPSOID[\\\"Clarke 1866\\\",6378206.4,294.978698213898,LENGTHUNIT[\\\"metre\\\",1.0]]],CS[ellipsoidal,2],AXIS[\\\"geodetic latitude (Lat)\\\",north,ORDER[1]],AXIS[\\\"geodetic longitude (Lon)\\\",east,ORDER[2]],ANGLEUNIT[\\\"degree\\\",0.0174532925199433],ID[\\\"EPSG\\\",4267]]],TARGETCRS[GEOGCRS[\\\"WGS 84\\\",DATUM[\\\"World Geodetic System 1984\\\",ELLIPSOID[\\\"WGS 84\\\",6378137,298.257223563,LENGTHUNIT[\\\"metre\\\",1.0]],ID[\\\"EPSG\\\",6326]],CS[ellipsoidal,2],AXIS[\\\"geodetic latitude (Lat)\\\",north,ORDER[1]],AXIS[\\\"geodetic longitude (Lon)\\\",east,ORDER[2]],ANGLEUNIT[\\\"degree\\\",0.0174532925199433],ID[\\\"EPSG\\\",4326]]],METHOD[\\\"NADCON\\\",ID[\\\"EPSG\\\",9613]],PARAMETERFILE[\\\"Latitude difference file\\\",\\\"conus.las\\\"],PARAMETERFILE[\\\"Longitude difference file\\\",\\\"conus.los\\\"],OPERATIONACCURACY[0.15],ID[\\\"EPSG\\\",15851],REMARK[\\\"Use NAD27 to NAD83 (3) (code 1312) and NAD83 to WGS 84 (1) (code 1188).\\\"]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 to WGS 84 (86)\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 / Louisiana South + NAD27 to WGS 84 (86)\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021+15851\"},\"type\":\"EBC\"}",
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "VerticalUnitID": "namespace:reference-data--UnitOfMeasure:m:",
-        "features": [
-          {
-            "type": "AnyCrsFeature",
-            "properties": {},
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                12345.6,
-                12345.6,
-                12345.6
-              ]
-            }
-          }
-        ]
-      },
-      "WGS84Coordinates": {
-        "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:GeographicWGS84:",
-        "persistableReferenceCrs": "{\"wkt\":\"GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]]\",\"ver\":\"PE_10_3_1\",\"name\":\"GCS_WGS_1984\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4326\"},\"type\":\"LBC\"}",
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "VerticalUnitID": "namespace:reference-data--UnitOfMeasure:m:",
-        "features": [
-          {
-            "type": "AnyCrsFeature",
-            "properties": {},
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                12345.6,
-                12345.6
-              ]
-            }
-          }
-        ]
-      },
-      "AppliedOperations": [
-        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
-        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
-      ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
-    },
-    "GeoContexts": [
-      {
-        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
-        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
-      },
-      {
-        "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
-      },
-      {
-        "FieldID": "namespace:master-data--Field:SomeUniqueFieldID:",
-        "GeoTypeID": "Field"
-      },
-      {
-        "PlayID": "namespace:master-data--Play:SomeUniquePlayID:",
-        "GeoTypeID": "namespace:reference-data--PlayType:CarbonCaptureAndStorage:"
-      },
-      {
-        "ProspectID": "namespace:master-data--Prospect:SomeUniqueProspectID:",
-        "GeoTypeID": "namespace:reference-data--ProspectType:Structural.Anticline:"
-      }
-    ],
-    "SubmitterName": "Example SubmitterName",
-    "BusinessActivities": [
-      "Example BusinessActivities"
-    ],
-    "AuthorIDs": [
-      "Example AuthorIDs"
-    ],
-    "LineageAssertions": [],
-    "Remark": "Example Remark",
     "ObjectiveType": "namespace:reference-data--ObjectiveType:DepthMigration:",
     "VelocityType": "namespace:reference-data--VelocityType:Migration:",
     "VelocityAnalysisMethodID": "namespace:reference-data--VelocityAnalysisMethod:DiffractionTomography:",
     "VelocityDirectionType": "namespace:reference-data--VelocityDirectionType:DipAzimuth:",
     "AnisotropyType": "namespace:reference-data--AnisotropyType:Anisotropic:",
     "DimensionType": "namespace:reference-data--DimensionType:3D:",
-    "InterpolationMethodID": "namespace:reference-data--InterpolationMethod:LinearInSpace:",
-    "PropertyFieldRepresentationType": "namespace:reference-data--PropertyFieldRepresentationType:Grid:",
-    "DiscretisationSchemeType": "namespace:reference-data--DiscretisationSchemeType:Vertex:",
-    "DimensionNodeCounts": [
-      481,
-      961,
-      1
-    ],
-    "AverageNodeSpacings": [
-      12.5,
-      12.5,
-      20
-    ],
-    "TotalNodeCount": 462241,
-    "PropertyNameTypes": [
-      "namespace:reference-data--PropertyNameType:V0:"
-    ],
-    "ValuesPerNodeOrCell": 1,
-    "CellValueTypes": [
-      "Velocity"
-    ],
-    "DataSourceReferenceKeys": [
-      8496077127
-    ],
-    "DataSourceSystem": "ProMAX",
-    "PropertyUOMIDs": [
-      "namespace:reference-data--UnitOfMeasure:m:"
-    ],
-    "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Depth:",
-    "SeismicDomainUOM": "namespace:reference-data--UnitOfMeasure:m:",
-    "RecordLength": 4500.0,
-    "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1613:",
-    "FloatingDatumIndicator": false,
-    "VerticalDatumOffset": 0.0,
-    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
-    "ReplacementVelocity": -9999.0,
-    "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "SeismicLineGeometries": [],
-    "SeismicAcquisitionSurveyID": "namespace:master-data--SeismicAcquisitionSurvey:SomeUniqueSeismicAcquisitionSurveyID:",
-    "SeismicProcessingProjectID": "namespace:master-data--SeismicProcessingProject:SomeUniqueSeismicProcessingProjectID:",
-    "Seismic2DInterpretationSetID": "namespace:master-data--Seismic2DInterpretationSet:SomeUniqueSeismic2DInterpretationSetID:",
-    "Seismic3DInterpretationSetID": "namespace:master-data--Seismic3DInterpretationSet:SomeUniqueSeismic3DInterpretationSetID:",
-    "ExtensionProperties": {}
+    "InterpolationMethodID": "namespace:reference-data--InterpolationMethod:LinearInSpace:"
   }
 }
 ```
 </details>
 
-# VelocityModeling Property Descriptions
+## Property Field Descriptions
 
-This table provides detailed explanations for the velocity modeling properties extracted from the JSON schema.
-
-> **Important:** For SpatialPoint geometry, ensure features use `"type": "AnyCrsFeature"` (not `"Feature"`) and include the required `persistableReferenceCrs` field containing the WKT CRS definition. Point geometries should only include the `coordinates` array without additional `bbox` properties.
+The table below provides detailed guidance for populating key velocity modeling properties based on this use case. These descriptions explain the rationale behind field selections and help data loaders understand the contextual meaning of each property.
 
 | Property | Description |
 |----------|-------------|
@@ -317,9 +112,9 @@ This table provides detailed explanations for the velocity modeling properties e
 | `PropertyNameTypes` | (A) This signifies what physical property the grid represents. Ideally it should be "Velocity" instead of "V0". But since that is not valid Reference value, we use "V0" instead. (B) A common mistake would be to use MigrationVelocity, StackingVelocity as property names. Those belong in VelocityModelType, not here. |
 | `ValuesPerNodeOrCell` | Just "1" as imaging velocity fields are scalars and anisotropy parameters are described in separate fields not here. |
 | `CellValueTypes` | It signifies what the numeric value represents at each node so let us keep semantics explicit and call it "Velocity"; this will enable validation and discovery. |
-| `DataSourceReferenceKeys` | Captured from Supporting text file from Equinor |
+| `DataSourceReferenceKeys` | Captured from Supporting text file from Equinor. Must be integer values only (e.g., 8496077127) without additional text. |
 | `DataSourceSystem` | This is the System of record that produced the velocity e.g. Omega, GeoDepth, ProMAX, ImagingAnywhere etc |
-| `SeismicDomainTypeID` | "Depth" as stated in the SEGY record |
+| `SeismicDomainTypeID` | "Depth" as stated in the SEGY record. Note: Must include trailing colon (e.g., "namespace:reference-data--SeismicDomainType:Depth:") |
 | `RecordLength` | Clearly stated in EBCDIC header. One can also check from the SegY file summary/structure, or by inspecting random trace data. |
 | `HorizontalCRSID` | SegY header tells us this is ED50, UTM zone 31 (hence EPSG code 23031). Picked suitable CRS transform for the area |
 | `FloatingDatumIndicator` | Floating datums are rare. Let us use "false" for our use case |
@@ -333,9 +128,9 @@ This table provides detailed explanations for the velocity modeling properties e
 | `Seismic2DInterpretationSetID` | Not applicable because this is 3D use case |
 | `Seismic3DInterpretationSetID` | A 3D Interpretation set links to interpreted faults, horizons and shouldn't be relevant for an imaging velocity cube which is a processing artifact produced before interpretation. |
 
-
 Data loader needs to consult SME, as needed, and fill values of above fields as accurately as possible in order to convey
 contextual information about associated velocity data.
+
 
 # Pore pressure prediction for well planning with seismic velocities (to be expanded later as use case)
 

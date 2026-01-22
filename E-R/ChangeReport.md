@@ -2655,6 +2655,8 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
             - FluidSensitivity.CapillarySuctionTime
             - Geomechanics.ProppantEmbedment
             - BasicRockProperties.PressureDependentPermeability
+   2. **Geophysics**
+      1. Added [Velocity WorkedExample](../Examples/WorkedExamples/Velocity) record and documentation  
 3. **Well**
    1. Added [WellboreHoldUpDepth.1.0.0](../E-R/master-data/WellboreHoldUpDepth.1.0.0.md) and associated reference values to support and identify a depth or depth interval where damage to the outer casing / tubing or other material in the pipe or annulus prevents tool passage to the designed drift diameter.
       2. Reference Values:
