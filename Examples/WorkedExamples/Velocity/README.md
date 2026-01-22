@@ -163,11 +163,12 @@ Please note that the values selected for each field below match up with describe
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
         "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+        "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"BOUNDCRS[SOURCECRS[PROJCRS[\\\"NAD27 / Louisiana South\\\",BASEGEODCRS[\\\"NAD27\\\",DATUM[\\\"North American Datum 1927\\\",ELLIPSOID[\\\"Clarke 1866\\\",6378206.4,294.978698213898,LENGTHUNIT[\\\"metre\\\",1.0]]],ID[\\\"EPSG\\\",4267]],CONVERSION[\\\"Louisiana CS27 South zone\\\",METHOD[\\\"Lambert Conic Conformal (2SP)\\\",ID[\\\"EPSG\\\",9802]],PARAMETER[\\\"Latitude of false origin\\\",28.3333333333333,ANGLEUNIT[\\\"degree\\\",0.0174532925199433]],PARAMETER[\\\"Longitude of false origin\\\",-91.3333333333333,ANGLEUNIT[\\\"degree\\\",0.0174532925199433]],PARAMETER[\\\"Latitude of 1st standard parallel\\\",29.3,ANGLEUNIT[\\\"degree\\\",0.0174532925199433]],PARAMETER[\\\"Latitude of 2nd standard parallel\\\",30.7,ANGLEUNIT[\\\"degree\\\",0.0174532925199433]],PARAMETER[\\\"Easting at false origin\\\",2000000.0,LENGTHUNIT[\\\"US survey foot\\\",0.304800609601219]],PARAMETER[\\\"Northing at false origin\\\",0.0,LENGTHUNIT[\\\"US survey foot\\\",0.304800609601219]],ID[\\\"EPSG\\\",15302]],CS[Cartesian,2],AXIS[\\\"easting (X)\\\",east,ORDER[1]],AXIS[\\\"northing (Y)\\\",north,ORDER[2]],LENGTHUNIT[\\\"US survey foot\\\",0.304800609601219],ID[\\\"EPSG\\\",32021]]],TARGETCRS[GEOGCRS[\\\"WGS 84\\\",DATUM[\\\"World Geodetic System 1984\\\",ELLIPSOID[\\\"WGS 84\\\",6378137,298.257223563,LENGTHUNIT[\\\"metre\\\",1.0]],ID[\\\"EPSG\\\",6326]],CS[ellipsoidal,2],AXIS[\\\"geodetic latitude (Lat)\\\",north,ORDER[1]],AXIS[\\\"geodetic longitude (Lon)\\\",east,ORDER[2]],ANGLEUNIT[\\\"degree\\\",0.0174532925199433],ID[\\\"EPSG\\\",4326]]],ABRIDGEDTRANSFORMATION[\\\"NAD27 to WGS 84 (86)\\\",METHOD[\\\"NADCON\\\",ID[\\\"EPSG\\\",9613]],PARAMETERFILE[\\\"Latitude difference file\\\",\\\"conus.las\\\"],PARAMETERFILE[\\\"Longitude difference file\\\",\\\"conus.los\\\"],ID[\\\"EPSG\\\",15851]]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 / Louisiana South\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"COORDINATEOPERATION[\\\"NAD27 to WGS 84 (86)\\\",SOURCECRS[GEOGCRS[\\\"NAD27\\\",DATUM[\\\"North American Datum 1927\\\",ELLIPSOID[\\\"Clarke 1866\\\",6378206.4,294.978698213898,LENGTHUNIT[\\\"metre\\\",1.0]]],CS[ellipsoidal,2],AXIS[\\\"geodetic latitude (Lat)\\\",north,ORDER[1]],AXIS[\\\"geodetic longitude (Lon)\\\",east,ORDER[2]],ANGLEUNIT[\\\"degree\\\",0.0174532925199433],ID[\\\"EPSG\\\",4267]]],TARGETCRS[GEOGCRS[\\\"WGS 84\\\",DATUM[\\\"World Geodetic System 1984\\\",ELLIPSOID[\\\"WGS 84\\\",6378137,298.257223563,LENGTHUNIT[\\\"metre\\\",1.0]],ID[\\\"EPSG\\\",6326]],CS[ellipsoidal,2],AXIS[\\\"geodetic latitude (Lat)\\\",north,ORDER[1]],AXIS[\\\"geodetic longitude (Lon)\\\",east,ORDER[2]],ANGLEUNIT[\\\"degree\\\",0.0174532925199433],ID[\\\"EPSG\\\",4326]]],METHOD[\\\"NADCON\\\",ID[\\\"EPSG\\\",9613]],PARAMETERFILE[\\\"Latitude difference file\\\",\\\"conus.las\\\"],PARAMETERFILE[\\\"Longitude difference file\\\",\\\"conus.los\\\"],OPERATIONACCURACY[0.15],ID[\\\"EPSG\\\",15851],REMARK[\\\"Use NAD27 to NAD83 (3) (code 1312) and NAD83 to WGS 84 (1) (code 1188).\\\"]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 to WGS 84 (86)\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 / Louisiana South + NAD27 to WGS 84 (86)\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021+15851\"},\"type\":\"EBC\"}",
         "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
         "VerticalUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "features": [
           {
-            "type": "Feature",
+            "type": "AnyCrsFeature",
             "properties": {},
             "geometry": {
               "type": "Point",
@@ -175,70 +176,29 @@ Please note that the values selected for each field below match up with describe
                 12345.6,
                 12345.6,
                 12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
               ]
-            },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
+            }
           }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
         ]
       },
       "WGS84Coordinates": {
         "type": "AnyCrsFeatureCollection",
         "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:GeographicWGS84:",
+        "persistableReferenceCrs": "{\"wkt\":\"GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]]\",\"ver\":\"PE_10_3_1\",\"name\":\"GCS_WGS_1984\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4326\"},\"type\":\"LBC\"}",
         "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
         "VerticalUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "features": [
           {
-            "type": "Feature",
+            "type": "AnyCrsFeature",
             "properties": {},
             "geometry": {
               "type": "Point",
               "coordinates": [
                 12345.6,
                 12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
               ]
-            },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
+            }
           }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
         ]
       },
       "AppliedOperations": [
@@ -307,13 +267,13 @@ Please note that the values selected for each field below match up with describe
       "Velocity"
     ],
     "DataSourceReferenceKeys": [
-      "DataSet ID/Name: 8496077127/ST10010ZC11_MIG_VEL_DELTA"
+      8496077127
     ],
     "DataSourceSystem": "ProMAX",
     "PropertyUOMIDs": [
       "namespace:reference-data--UnitOfMeasure:m:"
     ],
-    "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Depth",
+    "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Depth:",
     "SeismicDomainUOM": "namespace:reference-data--UnitOfMeasure:m:",
     "RecordLength": 4500.0,
     "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1613:",
@@ -336,6 +296,8 @@ Please note that the values selected for each field below match up with describe
 # VelocityModeling Property Descriptions
 
 This table provides detailed explanations for the velocity modeling properties extracted from the JSON schema.
+
+> **Important:** For SpatialPoint geometry, ensure features use `"type": "AnyCrsFeature"` (not `"Feature"`) and include the required `persistableReferenceCrs` field containing the WKT CRS definition. Point geometries should only include the `coordinates` array without additional `bbox` properties.
 
 | Property | Description |
 |----------|-------------|
