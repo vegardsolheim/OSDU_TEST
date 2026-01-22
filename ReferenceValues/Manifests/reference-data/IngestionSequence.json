@@ -2475,13 +2475,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-11-19T15:29:18+00:00"
+    "LastCommitDate": "2026-01-22T14:10:13+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-11-19T15:29:18+00:00"
+    "LastCommitDate": "2026-01-22T14:10:13+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",

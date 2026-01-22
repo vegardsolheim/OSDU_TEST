@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--SeismicTraceData:f6c3c7db-656a-4a52-87ee-18861f74b932",
-  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
   "meta": [
     {
       "kind": "Unit",
