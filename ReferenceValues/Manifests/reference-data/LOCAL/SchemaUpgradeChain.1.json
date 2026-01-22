@@ -1537,8 +1537,7 @@
         "SourceKinds": [
           "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1576,8 +1575,7 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1615,8 +1613,7 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1654,8 +1651,7 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1693,8 +1689,7 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1732,8 +1727,7 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1771,8 +1765,7 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1809,8 +1802,7 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1845,8 +1837,7 @@
         "SourceKinds": [
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1881,8 +1872,7 @@
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0",
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1917,8 +1907,7 @@
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1953,8 +1942,7 @@
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0",
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1988,8 +1976,7 @@
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0",
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -6260,8 +6247,7 @@
         "SourceKinds": [
           "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -6292,8 +6278,7 @@
           "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
           "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -6325,8 +6310,7 @@
         "SourceKinds": [
           "osdu:wks:reference-data--CoordinateTransformation:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -6357,8 +6341,7 @@
           "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
           "osdu:wks:reference-data--CoordinateTransformation:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -13027,13 +13010,13 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.3.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.4.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA f0648c6b.",
-        "CommitDate": "2024-11-15T08:41:24+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -13063,14 +13046,14 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.3.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.4.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
           "osdu:wks:work-product-component--SeismicTraceData:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA f0648c6b.",
-        "CommitDate": "2024-11-15T08:41:24+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -13099,15 +13082,15 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.4.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
           "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
           "osdu:wks:work-product-component--SeismicTraceData:1.2.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA f0648c6b.",
-        "CommitDate": "2024-11-15T08:41:24+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -13135,7 +13118,8 @@
         "Code": "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
@@ -13143,8 +13127,7 @@
           "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
           "osdu:wks:work-product-component--SeismicTraceData:1.3.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA f0648c6b.",
-        "CommitDate": "2024-11-15T08:41:24+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -13171,7 +13154,8 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--SeismicTraceData:1.5.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
@@ -13180,8 +13164,7 @@
           "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
           "osdu:wks:work-product-component--SeismicTraceData:1.4.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA f0648c6b.",
-        "CommitDate": "2024-11-15T08:41:24+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -13207,7 +13190,9 @@
         "Name": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--SeismicTraceData:1.5.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
-        "SchemaUpgradeSpecificationIDs": [],
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0:"
+        ],
         "SourceKinds": [
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
           "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
@@ -13216,8 +13201,43 @@
           "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
           "osdu:wks:work-product-component--SeismicTraceData:1.5.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA f0648c6b.",
-        "CommitDate": "2024-11-15T08:41:24+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--SeismicTraceData:1.6.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+          "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
+          "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+          "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+          "osdu:wks:work-product-component--SeismicTraceData:1.4.0",
+          "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
+          "osdu:wks:work-product-component--SeismicTraceData:1.5.1"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -16497,8 +16517,7 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.7.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.8.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -16531,8 +16550,7 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -18469,8 +18487,7 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -18500,8 +18517,7 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--CoordinateTransformation:1.1.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--CoordinateTransformation:1.2.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -22333,10 +22349,10 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.3.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.4.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.6.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA f0648c6b.",
-        "CommitDate": "2024-11-15T08:41:24+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
       }
     },
     {

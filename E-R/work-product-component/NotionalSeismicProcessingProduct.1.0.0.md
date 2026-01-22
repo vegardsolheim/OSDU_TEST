@@ -10,7 +10,7 @@ The set of seismic trace data comprising a singular seismic processing output.  
 * Schema status: PUBLISHED
 * First deployed with milestone M26.1, tag v0.29.1
 * Governance Authorities: OSDU
-* Supported formats: `pdf`, `doc`, `csv`
+* Supported formats: `pdf`, `csv`, `doc`, `seg-y`
 * Link to &rarr; Proposal workbook [NotionalSeismicProcessingProduct.1.0.0.xlsx](../../Proposals/work-product-component/NotionalSeismicProcessingProduct.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema NotionalSeismicProcessingProduct.1.0.0.json](../../Authoring/work-product-component/NotionalSeismicProcessingProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema NotionalSeismicProcessingProduct.1.0.0.json](../../Generated/work-product-component/NotionalSeismicProcessingProduct.1.0.0.json)
@@ -216,6 +216,7 @@ The set of seismic trace data comprising a singular seismic processing output.  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.Seismic Trace Data IDs[]<br> &rarr; [SeismicTraceData](SeismicTraceData.1.6.0.md)| |string|optional|SeismicTraceDataIDs|The set of seismic trace data that comprises of the singular processing output.|<code>^[\w\-\.]+:work-product-component\-\-SeismicTraceData:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicTraceData](SeismicTraceData.1.6.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -101,7 +101,23 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "Seismic Trace Data IDs": {
+              "type": "array",
+              "title": "SeismicTraceDataIDs",
+              "description": "The set of seismic trace data that comprises of the singular processing output.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicTraceData:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "SeismicTraceData"
+                  }
+                ]
+              }
+            }
+          },
           "title": "IndividualProperties"
         },
         {
@@ -125,8 +141,9 @@
   "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "pdf",
+    "csv",
     "doc",
-    "csv"
+    "seg-y"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {

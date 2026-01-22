@@ -319,6 +319,9 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "Seismic Trace Data IDs": [
+      "namespace:work-product-component--SeismicTraceData:SeismicTraceData-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
     "ExtensionProperties": {}
   }
 }

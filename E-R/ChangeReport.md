@@ -2656,7 +2656,13 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
             - Geomechanics.ProppantEmbedment
             - BasicRockProperties.PressureDependentPermeability
    2. **Geophysics**
-      1. Added [Velocity WorkedExample](../Examples/WorkedExamples/Velocity) record and documentation  
+      1. Added [Velocity WorkedExample](../Examples/WorkedExamples/Velocity) record and documentation
+      2. [SeismicTraceData.1.6.0](../E-R/work-product-component/SeismicTraceData.1.6.0.md) is updated with the following changes:
+         - Deprecated `TimeLapse` due to limitation and superseded by the new `TimeLapseAssociations`
+         - Added `TimeLapseAssociations` attribute to include context of one or more time series, and added relationship to AbstractTimeSeriesLink.1.0.0 (Existing). This is a defining the link between a work-product-component (likely a representation in the RESQML sense) and a time series work-product-component holding the entire list of time steps in a series. 
+         - Added `NotionalSeismicProcessingProductID` attribute as bundling concept used to tie multiple Seismic Trace Data's that are related to the same seismic processing output. 
+         - Added `IsPreStack` attribute to indicate if the volume has not been stacked 
+      3. Added [NotionalSeismicProcessingProduct.1.0.0](../E-R/work-product-component/NotionalSeismicProcessingProduct.1.0.0.md) as the set of seismic trace data comprising a singular seismic processing output. This entity encompasses the concept of a logical processing deliverable.
 3. **Well**
    1. Added [WellboreHoldUpDepth.1.0.0](../E-R/master-data/WellboreHoldUpDepth.1.0.0.md) and associated reference values to support and identify a depth or depth interval where damage to the outer casing / tubing or other material in the pipe or annulus prevents tool passage to the designed drift diameter.
       2. Reference Values:

@@ -11,6 +11,7 @@ A single logical dataset containing seismic samples.
 * First deployed with milestone M26.1, tag v0.29.1
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
+* **Migration Guide (M26.1)** [`osdu:wks:work-product-component--SeismicTraceData:1.5.1` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.6.0`](../../Guides/MigrationGuides/M26.1/work-product-component--SeismicTraceData.1.5.1.md)
 * Link to &rarr; Proposal workbook [SeismicTraceData.1.6.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.6.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.6.0.json](../../Authoring/work-product-component/SeismicTraceData.1.6.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.6.0.json](../../Generated/work-product-component/SeismicTraceData.1.6.0.json)
@@ -405,6 +406,7 @@ A single logical dataset containing seismic samples.
 | Referred to by | [FaultSystem.1.4.0](FaultSystem.1.4.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [FaultSystem.1.4.1](FaultSystem.1.4.1.md) | SeismicTraceDataIDs[] | many (as array) | Deprecated |
 | Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [NotionalSeismicProcessingProduct.1.0.0](NotionalSeismicProcessingProduct.1.0.0.md) | Seismic Trace Data IDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.0.0](SeismicFault.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.1.0](SeismicFault.1.1.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.2.0](SeismicFault.1.2.0.md) | SeismicTraceDataIDs[] | many (as array) |  |

@@ -64,6 +64,8 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "SeismicTraceData" <<work-product-component>>
+"NotionalSeismicProcessingProduct" --> "*" "SeismicTraceData" : "Seismic Trace Data IDs[]"
 abstract "AbstractCommonResources" <<Abstraction>>
 "NotionalSeismicProcessingProduct" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>
