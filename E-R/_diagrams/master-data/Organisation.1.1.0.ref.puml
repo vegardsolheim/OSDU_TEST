@@ -201,6 +201,16 @@ class "WellLogAcquisition" <<master-data>> {
 LogRuns[].ContractorCompanyID
 }
 }
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "CasingComponentCatalog" <<reference-data>> {
+ManufacturerID
+SupplierID
+}
+class "CatalogMaterialGrade" <<reference-data>> {
+ManufacturerID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "BiostratigraphicStudy" <<work-product-component>> {
@@ -275,6 +285,7 @@ ServiceCompanyID
 }
 "Abstract" -->  "Organisation"
 "MasterData" -->  "Organisation"
+"ReferenceData" -->  "Organisation"
 "WorkProductComponent" -->  "Organisation"
 abstract "AbstractCommonResources" <<Abstraction>>
 "Organisation" -right-|>  "AbstractCommonResources"
