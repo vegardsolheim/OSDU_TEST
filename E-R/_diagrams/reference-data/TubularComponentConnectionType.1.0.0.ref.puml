@@ -42,8 +42,15 @@ TubularComponentBottomConnectionTypeID
 TubularComponentTopConnectionTypeID
 }
 }
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "CasingComponentCatalog" <<reference-data>> {
+TubularComponentConnectionTypeID
+}
+}
 "Abstract" -->  "TubularComponentConnectionType"
 "MasterData" -->  "TubularComponentConnectionType"
+"ReferenceData" -->  "TubularComponentConnectionType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "TubularComponentConnectionType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

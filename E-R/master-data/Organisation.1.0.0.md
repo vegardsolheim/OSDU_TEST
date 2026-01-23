@@ -221,6 +221,9 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [BlowoutPreventer.1.0.0](BlowoutPreventer.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [BlowoutPreventerComponent.1.0.0](BlowoutPreventerComponent.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | OrganisationID | one |  |
+| Referred to by | [CasingComponentCatalog.1.0.0](../reference-data/CasingComponentCatalog.1.0.0.md) | ManufacturerID | one |  |
+| Referred to by | [CasingComponentCatalog.1.0.0](../reference-data/CasingComponentCatalog.1.0.0.md) | SupplierID | one |  |
+| Referred to by | [CatalogMaterialGrade.1.0.0](../reference-data/CatalogMaterialGrade.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].FluidSupplier | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].PlugManufacturer | one |  |

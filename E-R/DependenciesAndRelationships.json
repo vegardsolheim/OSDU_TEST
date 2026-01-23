@@ -31174,6 +31174,80 @@
       }
     ]
   },
+  "reference-data--CasingComponentCatalog.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "CasingComponentCatalog",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CasingComponentCatalog:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupplierID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "MaterialGradeTypeID",
+        "targetEntity": "CatalogMaterialGrade",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentConnectionTypeID",
+        "targetEntity": "TubularComponentConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DriftTypeID",
+        "targetEntity": "DriftType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--CatalogMapStateType.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -31200,6 +31274,59 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--CatalogMaterialGrade.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractReferenceType.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "CatalogMaterialGrade",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CatalogMaterialGrade:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "MaterialGradeStandardTypeID",
+        "targetEntity": "MaterialGradeStandardType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -34723,6 +34850,37 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DriftType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DriftType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DriftType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -38944,6 +39102,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--MarkerType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--MaterialGradeStandardType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "MaterialGradeStandardType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--MaterialGradeStandardType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

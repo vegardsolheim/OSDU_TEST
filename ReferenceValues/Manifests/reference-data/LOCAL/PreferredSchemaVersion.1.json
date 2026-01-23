@@ -1454,8 +1454,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.8.0",
         "MaximumKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.8.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -1485,8 +1485,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
         "MaximumKindVersion": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -3221,8 +3221,8 @@
         "PreferredKindVersion": "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0",
         "MaximumKindVersion": "osdu:wks:master-data--WellboreHoldUpDepth:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -5055,6 +5055,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CasingComponentCatalog:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--CasingComponentCatalog major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--CasingComponentCatalog:1\".",
+        "Code": "osdu:wks:reference-data--CasingComponentCatalog:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--CasingComponentCatalog:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--CasingComponentCatalog:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--CasingComponentCatalog:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CatalogMapStateType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -5083,6 +5114,37 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
         "CommitDate": "2024-11-15T12:51:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--CatalogMaterialGrade:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--CatalogMaterialGrade major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--CatalogMaterialGrade:1\".",
+        "Code": "osdu:wks:reference-data--CatalogMaterialGrade:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--CatalogMaterialGrade:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--CatalogMaterialGrade:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--CatalogMaterialGrade:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -6600,8 +6662,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
         "MaximumKindVersion": "osdu:wks:reference-data--CoordinateReferenceSystem:1.2.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -6631,8 +6693,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
         "MaximumKindVersion": "osdu:wks:reference-data--CoordinateTransformation:1.2.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -7220,8 +7282,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--DepthMeasurementType:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--DepthMeasurementType:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -7690,6 +7752,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DriftType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--DriftType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--DriftType:1\".",
+        "Code": "osdu:wks:reference-data--DriftType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--DriftType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--DriftType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--DriftType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DrillingActivityClassType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -7840,8 +7933,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--EdsNotificationPolicy:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--EdsNotificationPolicy:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -10072,8 +10165,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--HoldUpDepthCategory:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -10103,8 +10196,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--HoldUpDepthType:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--HoldUpDepthType:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -11255,6 +11348,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--MaterialGradeStandardType:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--MaterialGradeStandardType major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--MaterialGradeStandardType:1\".",
+        "Code": "osdu:wks:reference-data--MaterialGradeStandardType:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--MaterialGradeStandardType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--MaterialGradeStandardType:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--MaterialGradeStandardType:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--MaterialType:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -12242,8 +12366,8 @@
         "PreferredKindVersion": "osdu:wks:reference-data--PayloadTemplate:1.0.0",
         "MaximumKindVersion": "osdu:wks:reference-data--PayloadTemplate:1.0.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 27f9ef90.",
-        "CommitDate": "2026-01-20T11:55:22+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {
@@ -22632,6 +22756,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "work-product-component--NotionalSeismicProcessingProduct major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1\".",
+        "Code": "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1",
+        "MinimumKindVersion": "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0",
+        "PreferredKindVersion": "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0",
+        "MaximumKindVersion": "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--PersistedCollection:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -23647,11 +23802,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:work-product-component--SeismicTraceData:1\".",
         "Code": "osdu:wks:work-product-component--SeismicTraceData:1",
         "MinimumKindVersion": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
-        "PreferredKindVersion": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
-        "MaximumKindVersion": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "PreferredKindVersion": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
+        "MaximumKindVersion": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
-        "CommitDate": "2024-11-15T12:51:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a537e7aa.",
+        "CommitDate": "2026-01-23T03:46:02+00:00"
       }
     },
     {

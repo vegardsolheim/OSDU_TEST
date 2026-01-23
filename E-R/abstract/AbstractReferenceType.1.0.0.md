@@ -136,7 +136,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BusinessAssociateServiceType.1.0.0](../reference-data/BusinessAssociateServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [BusinessAssociateStatusType.1.0.0](../reference-data/BusinessAssociateStatusType.1.0.0.md) | allOf | one |  |
 | Included by | [CalculationMethodType.1.0.0](../reference-data/CalculationMethodType.1.0.0.md) | allOf | one |  |
+| Included by | [CasingComponentCatalog.1.0.0](../reference-data/CasingComponentCatalog.1.0.0.md) | allOf | one |  |
 | Included by | [CatalogMapStateType.1.0.0](../reference-data/CatalogMapStateType.1.0.0.md) | allOf | one |  |
+| Included by | [CatalogMaterialGrade.1.0.0](../reference-data/CatalogMaterialGrade.1.0.0.md) | allOf | one |  |
 | Included by | [CellShapeType.1.0.0](../reference-data/CellShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [CementConstantGasMethod.1.0.0](../reference-data/CementConstantGasMethod.1.0.0.md) | allOf | one |  |
 | Included by | [CementEvalLogType.1.0.0](../reference-data/CementEvalLogType.1.0.0.md) | allOf | one |  |
@@ -236,6 +238,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DowntimeReasonType.1.0.0](../reference-data/DowntimeReasonType.1.0.0.md) | allOf | one |  |
 | Included by | [DownTimeType.1.0.0](../reference-data/DownTimeType.1.0.0.md) | allOf | one |  |
 | Included by | [DrainageCondition.1.0.0](../reference-data/DrainageCondition.1.0.0.md) | allOf | one |  |
+| Included by | [DriftType.1.0.0](../reference-data/DriftType.1.0.0.md) | allOf | one |  |
 | Included by | [DrillingActivityClassType.1.0.0](../reference-data/DrillingActivityClassType.1.0.0.md) | allOf | one |  |
 | Included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.0](../reference-data/DurationContext.1.0.0.md) | allOf | one |  |
@@ -365,6 +368,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.1](../reference-data/MarkerType.1.0.1.md) | allOf | one |  |
+| Included by | [MaterialGradeStandardType.1.0.0](../reference-data/MaterialGradeStandardType.1.0.0.md) | allOf | one |  |
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [Minerals.1.0.0](../reference-data/Minerals.1.0.0.md) | allOf | one |  |
 | Included by | [MudBaseType.1.0.0](../reference-data/MudBaseType.1.0.0.md) | allOf | one |  |

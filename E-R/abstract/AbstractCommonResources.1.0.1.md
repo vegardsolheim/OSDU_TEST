@@ -73,6 +73,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | allOf | one |  |
 | Included by | [BlackOilFlashMechanismApplied.1.0.0](../reference-data/BlackOilFlashMechanismApplied.1.0.0.md) | allOf | one |  |
 | Included by | [BulkPyrolysisMethod.1.0.0](../reference-data/BulkPyrolysisMethod.1.0.0.md) | allOf | one |  |
+| Included by | [CasingComponentCatalog.1.0.0](../reference-data/CasingComponentCatalog.1.0.0.md) | allOf | one |  |
+| Included by | [CatalogMaterialGrade.1.0.0](../reference-data/CatalogMaterialGrade.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableTemplate.1.0.1](../master-data/ColumnBasedTableTemplate.1.0.1.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.1.1](../reference-data/ColumnBasedTableType.1.1.1.md) | allOf | one |  |
