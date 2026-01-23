@@ -572,7 +572,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -717,7 +717,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1",
-  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
   "version": 1605873241000221,
   "acl": {
     "owners": [

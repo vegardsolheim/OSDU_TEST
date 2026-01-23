@@ -67,6 +67,8 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 | Included by | [AbstractTrigger.1.0.0](AbstractTrigger.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [BiostratigraphicStudy.1.0.0](../work-product-component/BiostratigraphicStudy.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [CasingComponentCatalog.1.0.0](../reference-data/CasingComponentCatalog.1.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [CatalogMaterialGrade.1.0.0](../reference-data/CatalogMaterialGrade.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [FluidModel.1.0.0](../work-product-component/FluidModel.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [GenericSite.1.0.0](../master-data/GenericSite.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | Remarks[] | many (as array) |  |
