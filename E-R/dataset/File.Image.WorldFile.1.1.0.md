@@ -223,6 +223,7 @@ A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF contain
 | Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | TraceRelationFileID | one | Untyped relationship |
+| Referred to by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | TraceRelationFileID | one | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

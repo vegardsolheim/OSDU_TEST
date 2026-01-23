@@ -4953,6 +4953,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -5618,6 +5626,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -6338,8 +6354,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -9162,6 +9178,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -9827,6 +9851,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -10547,8 +10579,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -13108,6 +13140,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -13773,6 +13813,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -14493,8 +14541,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -18074,6 +18122,20 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -19364,6 +19426,26 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.LiveTraceOutline.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--SoilGasMonitoring:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -20611,8 +20693,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -23549,23 +23631,7 @@
               ]
             }
           ],
-          "osdu:wks:reference-data--CasingComponentCatalog:1.0.0": [
-            {
-              "Path": "data.ResourceCurationStatus",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
           "osdu:wks:reference-data--CatalogMapStateType:1.0.0": [
-            {
-              "Path": "data.ResourceCurationStatus",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--CatalogMaterialGrade:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -24358,14 +24424,6 @@
             }
           ],
           "osdu:wks:reference-data--DrainageCondition:1.0.0": [
-            {
-              "Path": "data.ResourceCurationStatus",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--DriftType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -25398,14 +25456,6 @@
             }
           ],
           "osdu:wks:reference-data--MarkerType:1.0.1": [
-            {
-              "Path": "data.ResourceCurationStatus",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--MaterialGradeStandardType:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -29381,6 +29431,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -30046,6 +30104,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -30766,8 +30832,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -33428,23 +33494,7 @@
               ]
             }
           ],
-          "osdu:wks:reference-data--CasingComponentCatalog:1.0.0": [
-            {
-              "Path": "data.ResourceLifecycleStatus",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
           "osdu:wks:reference-data--CatalogMapStateType:1.0.0": [
-            {
-              "Path": "data.ResourceLifecycleStatus",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--CatalogMaterialGrade:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -34237,14 +34287,6 @@
             }
           ],
           "osdu:wks:reference-data--DrainageCondition:1.0.0": [
-            {
-              "Path": "data.ResourceLifecycleStatus",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--DriftType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -35277,14 +35319,6 @@
             }
           ],
           "osdu:wks:reference-data--MarkerType:1.0.1": [
-            {
-              "Path": "data.ResourceLifecycleStatus",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--MaterialGradeStandardType:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -39260,6 +39294,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -39925,6 +39967,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -40645,8 +40695,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -43298,23 +43348,7 @@
               ]
             }
           ],
-          "osdu:wks:reference-data--CasingComponentCatalog:1.0.0": [
-            {
-              "Path": "data.ResourceSecurityClassification",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
           "osdu:wks:reference-data--CatalogMapStateType:1.0.0": [
-            {
-              "Path": "data.ResourceSecurityClassification",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--CatalogMaterialGrade:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -44107,14 +44141,6 @@
             }
           ],
           "osdu:wks:reference-data--DrainageCondition:1.0.0": [
-            {
-              "Path": "data.ResourceSecurityClassification",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--DriftType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -45147,14 +45173,6 @@
             }
           ],
           "osdu:wks:reference-data--MarkerType:1.0.1": [
-            {
-              "Path": "data.ResourceSecurityClassification",
-              "SearchModeIDs": [
-                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-              ]
-            }
-          ],
-          "osdu:wks:reference-data--MaterialGradeStandardType:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -49130,6 +49148,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -49795,6 +49821,14 @@
             }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -50515,8 +50549,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -51687,10 +51721,18 @@
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
               ]
             }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+            {
+              "Path": "data.SeismicMigrationTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -52011,10 +52053,18 @@
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
               ]
             }
+          ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+            {
+              "Path": "data.SeismicWaveTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
-        "CommitDate": "2024-11-15T11:59:31+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -54391,8 +54441,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {
@@ -55361,6 +55411,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--SeismicTraceData:1.6.0": [
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--StimulationJob:1.1.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -55680,8 +55738,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 3f35e465.",
-        "CommitDate": "2026-01-21T03:03:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d27c7a39.",
+        "CommitDate": "2026-01-22T09:22:57+00:00"
       }
     },
     {

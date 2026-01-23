@@ -291,6 +291,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [SeismicTraceData.1.4.0](SeismicTraceData.1.4.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](SeismicTraceData.1.5.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](SeismicTraceData.1.5.1.md) | SeismicLineGeometryID | one |  |
+| Referred to by | [SeismicTraceData.1.6.0](SeismicTraceData.1.6.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceNavigation.1.0.0](../content/SeismicTraceNavigation.1.0.0.md) | OriginalSeismicLineGeometryID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [VelocityModeling.1.2.0](VelocityModeling.1.2.0.md) | SeismicLineGeometries[] | many (as array) |  |

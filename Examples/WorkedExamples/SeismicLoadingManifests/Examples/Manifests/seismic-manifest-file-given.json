@@ -36,7 +36,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
         "version": 1605873241000221,
         "acl": {
           "owners": [

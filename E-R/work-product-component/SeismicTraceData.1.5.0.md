@@ -11,7 +11,7 @@ A single logical dataset containing seismic samples.
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](SeismicTraceData.1.5.1.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](SeismicTraceData.1.5.1.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.6.0`](SeismicTraceData.1.6.0.md)
 * **Migration Guide (M21)** [`osdu:wks:work-product-component--SeismicTraceData:1.5.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../../Guides/MigrationGuides/M21/work-product-component--SeismicTraceData.1.5.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicTraceData:1.4.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.5.0`](../../Guides/MigrationGuides/M19/work-product-component--SeismicTraceData.1.4.0.md)
 * Link to &rarr; Proposal workbook [SeismicTraceData.1.5.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.5.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -395,6 +395,7 @@ A single logical dataset containing seismic samples.
 | Referred to by | [FaultSystem.1.4.0](FaultSystem.1.4.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [FaultSystem.1.4.1](FaultSystem.1.4.1.md) | SeismicTraceDataIDs[] | many (as array) | Deprecated |
 | Referred to by | [GenericProperty.1.3.0](GenericProperty.1.3.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [NotionalSeismicProcessingProduct.1.0.0](NotionalSeismicProcessingProduct.1.0.0.md) | Seismic Trace Data IDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.0.0](SeismicFault.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.1.0](SeismicFault.1.1.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicFault.1.2.0](SeismicFault.1.2.0.md) | SeismicTraceDataIDs[] | many (as array) |  |

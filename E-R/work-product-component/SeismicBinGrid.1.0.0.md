@@ -290,6 +290,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [SeismicTraceData.1.4.0](SeismicTraceData.1.4.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](SeismicTraceData.1.5.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](SeismicTraceData.1.5.1.md) | BinGridID | one |  |
+| Referred to by | [SeismicTraceData.1.6.0](SeismicTraceData.1.6.0.md) | BinGridID | one |  |
 | Referred to by | [VelocityModeling.1.0.0](VelocityModeling.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | BinGridID | one |  |
 | Referred to by | [VelocityModeling.1.2.0](VelocityModeling.1.2.0.md) | BinGridID | one |  |

@@ -190,6 +190,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [LocalRockVolumeFeature.1.2.0](../work-product-component/LocalRockVolumeFeature.1.2.0.md) | allOf | one |  |
 | Included by | [NotionalSeismicLine.1.1.0](../work-product-component/NotionalSeismicLine.1.1.0.md) | allOf | one |  |
 | Included by | [NotionalSeismicLine.1.2.0](../work-product-component/NotionalSeismicLine.1.2.0.md) | allOf | one |  |
+| Included by | [NotionalSeismicProcessingProduct.1.0.0](../work-product-component/NotionalSeismicProcessingProduct.1.0.0.md) | allOf | one |  |
 | Included by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | allOf | one |  |
 | Included by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | allOf | one |  |
@@ -260,6 +261,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | allOf | one |  |
+| Included by | [SeismicTraceData.1.6.0](../work-product-component/SeismicTraceData.1.6.0.md) | allOf | one |  |
 | Included by | [SoilGasMonitoring.1.0.0](../work-product-component/SoilGasMonitoring.1.0.0.md) | allOf | one |  |
 | Included by | [SoilGasMonitoring.1.1.0](../work-product-component/SoilGasMonitoring.1.1.0.md) | allOf | one |  |
 | Included by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | allOf | one |  |
