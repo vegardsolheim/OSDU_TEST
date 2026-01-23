@@ -2679,8 +2679,8 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
          2. DriftType.1
 4. **External data Sources**
     1. [master-data--ConnectedSourceDataJob:1.8.0](../E-R/master-data/ConnectedSourceDataJob.1.8.0.md) augmented with additional properties of; `PreserveOnUpdate`, providing a list of attribute paths to be preserved during updates, and [EdsNotificationPolicy](../E-R/reference-data/EdsNotificationPolicy.1.0.0.md), providing a **FIXED** reference value of the notification policy containing the email preference such as `Always`, `On Error` and `Never`
-   2. [ConnectedSourceRegistryEntry.1.5.0](../E-R/master-data/ConnectedSourceRegistryEntry.1.5.0.md) updated with the following properties:
-      1. Added EmailApiSchemes section to enable Email API integration for sending ingestion run notifications.
-      2. Added ReportPeriod to the SmtpSchemes section to specify the number of days covered in the emailed report.
-      3. Created a new reference data [PayloadTemplate](../E-R/reference-data/PayloadTemplate.1.0.0.md) for Data Provider/Operator to define the JSON payload template tailored to the Email API they are making requests to.
+    2. [ConnectedSourceRegistryEntry.1.5.0](../E-R/master-data/ConnectedSourceRegistryEntry.1.5.0.md) updated with the following properties:
+       - Added EmailApiSchemes section to enable Email API integration for sending ingestion run notifications.
+       - Added ReportPeriod to the SmtpSchemes section to specify the number of days covered in the emailed report.
+       - Created a new reference data [PayloadTemplate](../E-R/reference-data/PayloadTemplate.1.0.0.md) for Data Provider/Operator to define the JSON payload template tailored to the Email API they are making requests to.
 

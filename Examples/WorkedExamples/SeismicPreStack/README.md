@@ -259,7 +259,7 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
@@ -701,7 +701,7 @@ Offset. The gathers are available for testing.
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.6.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"

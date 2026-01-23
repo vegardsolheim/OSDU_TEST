@@ -155,10 +155,11 @@ Material grade specifications for tubular products.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.ThermalExpansions[]_| |_object_|_optional_|_Thermal Expansion_|_Thermal expansions at specified temperatures._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ThermalExpansions[].ThermalExpansion| |number|optional|Thermal Expansion|How much a material expands or contracts when its temperature changes.|(No pattern)|(No format)|UOM:reciprocal temperature|(No indexing hint)|(Not derived)|(No natural key)|12.5e-6 1/degC|
+|data.ThermalExpansions[].ThermalExpansion| |number|optional|Thermal Expansion|How much a material expands or contracts when its temperature changes.|(No pattern)|(No format)|UOM:linear thermal expansion|(No indexing hint)|(Not derived)|(No natural key)|12.5e-6 m/m.degC|
 |data.ThermalExpansions[].Temperature| |number|optional|Temperature|Temperature for this yield point.|(No pattern)|(No format)|UOM:thermodynamic temperature|(No indexing hint)|(Not derived)|(No natural key)|100 degC|
 |data.AnisotropyRadial| |number|optional|Anisotropy Radial|Anisotropy radial.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.AnisotropyHoop| |number|optional|Anisotropy Hoop|Anisotropy hoop.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|1|
+|data.AnisotropyLongitudinal| |number|optional|Anisotropy Longitudinal|Longitudinal anisotropy.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.MaximumRockwellCHardness| |number|optional|Maximum Rockwell C Hardness|Maximum Rockwell C hardness.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|23|
 |data.ThermalConductivity| |number|optional|Thermal Conductivity|Thermal conductivity.|(No pattern)|(No format)|UOM:thermal conductivity|(No indexing hint)|(Not derived)|(No natural key)|42.00 W/(m degC)|
 |data.SpecificHeatCapacity| |number|optional|Specific Heat Capacity|Specific heat capacity.|(No pattern)|(No format)|UOM:specific heat capacity|(No indexing hint)|(Not derived)|(No natural key)|460.90 J/(kg.deltaK)|

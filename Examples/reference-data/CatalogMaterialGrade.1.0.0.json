@@ -64,9 +64,9 @@
     },
     {
       "kind": "Unit",
-      "name": "1/deltaK",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"1/deltaK\",\"baseMeasurement\":{\"ancestry\":\"1/D\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1%2FdeltaK:",
+      "name": "m/(m.deltaK)",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/(m.deltaK)\",\"baseMeasurement\":{\"ancestry\":\"1/D\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2F%28m.deltaK%29:",
       "propertyNames": [
         "ThermalExpansions[].ThermalExpansion"
       ]
@@ -79,6 +79,7 @@
       "propertyNames": [
         "AnisotropyRadial",
         "AnisotropyHoop",
+        "AnisotropyLongitudinal",
         "MaximumRockwellCHardness"
       ]
     },
@@ -156,6 +157,7 @@
     ],
     "AnisotropyRadial": 1.0,
     "AnisotropyHoop": 1.0,
+    "AnisotropyLongitudinal": 1.0,
     "MaximumRockwellCHardness": 23.0,
     "ThermalConductivity": 42.0,
     "SpecificHeatCapacity": 460.9,

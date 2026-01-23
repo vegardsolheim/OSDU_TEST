@@ -33,6 +33,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--HoldUpDepthType:1 | reference-data--HoldUpDepthType major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--HoldUpDepthType:1". | Value added. |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--MaterialGradeStandardType:1 | reference-data--MaterialGradeStandardType major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--MaterialGradeStandardType:1". | Value added. |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--PayloadTemplate:1 | reference-data--PayloadTemplate major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--PayloadTemplate:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1 | work-product-component--NotionalSeismicProcessingProduct major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--NotionalSeismicProcessingProduct:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--SeismicTraceData:1 | work-product-component--SeismicTraceData major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--SeismicTraceData:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 
 # Value Spreadsheet and Manifest
 

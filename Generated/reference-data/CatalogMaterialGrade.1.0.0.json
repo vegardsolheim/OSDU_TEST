@@ -193,8 +193,8 @@
                     "type": "number",
                     "title": "Thermal Expansion",
                     "description": "How much a material expands or contracts when its temperature changes.",
-                    "example": "12.5e-6 1/degC",
-                    "x-osdu-frame-of-reference": "UOM:reciprocal temperature",
+                    "example": "12.5e-6 m/m.degC",
+                    "x-osdu-frame-of-reference": "UOM:linear thermal expansion",
                     "x-osdu-attribution-authority": "OSDU"
                   },
                   "Temperature": {
@@ -220,6 +220,14 @@
               "type": "number",
               "title": "Anisotropy Hoop",
               "description": "Anisotropy hoop.",
+              "example": 1,
+              "x-osdu-frame-of-reference": "UOM:dimensionless",
+              "x-osdu-attribution-authority": "OSDU"
+            },
+            "AnisotropyLongitudinal": {
+              "type": "number",
+              "title": "Anisotropy Longitudinal",
+              "description": "Longitudinal anisotropy.",
               "example": 1,
               "x-osdu-frame-of-reference": "UOM:dimensionless",
               "x-osdu-attribution-authority": "OSDU"
