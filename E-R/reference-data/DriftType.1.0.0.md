@@ -149,10 +149,10 @@ The reference list of possible tubular drift types.  For example, is the drift t
 * Link to the full reference value manifest for &rarr; [DriftType](../../ReferenceValues/Manifests/reference-data/OPEN/DriftType.1.json).
 * Link to the reference value workbook for &rarr; [DriftType.1.xlsx](../../ReferenceValues/Published/DriftType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DriftType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Special|Special|Special|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Special&nbsp;Drift",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EquinorWellcom:"<br>&nbsp;&nbsp;}<br>]|Special drift diameter.|Special|False|OSDU|Workbook ReferenceValues/Published/DriftType.1.xlsx; commit SHA 1e5d788c.|2026-01-21T06:46:38+00:00|
-|Standard|Standard|Standard|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Standard&nbsp;Drift",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:EquinorWellcom:"<br>&nbsp;&nbsp;}<br>]|Standard drift diameter.|Standard|False|OSDU|Workbook ReferenceValues/Published/DriftType.1.xlsx; commit SHA 1e5d788c.|2026-01-21T06:46:38+00:00|
+|`id` with prefix `namespace:reference-data--DriftType:`|Code|Name|NameAlias|Description|ID|InactiveIndicator|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Special|Special|Special|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Special&nbsp;Drift"<br>&nbsp;&nbsp;}<br>]|Special drift diameter.|Special|False|OSDU|the DefinitionOrganisationID_1 of EquinorWellcom was causing a referential integrity issue and was removed|Workbook ReferenceValues/Published/DriftType.1.xlsx; commit SHA 76d6da13.|2026-01-24T03:52:26+00:00|
+|Standard|Standard|Standard|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Standard&nbsp;Drift"<br>&nbsp;&nbsp;}<br>]|Standard drift diameter.|Standard|False|OSDU|the DefinitionOrganisationID_1 of EquinorWellcom was causing a referential integrity issue and was removed|Workbook ReferenceValues/Published/DriftType.1.xlsx; commit SHA 76d6da13.|2026-01-24T03:52:26+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
