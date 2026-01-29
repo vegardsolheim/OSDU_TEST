@@ -2643,15 +2643,15 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
 2. **Subsurface**
    1. **Geology / Petrophysics**
       1. Updated Sample Analysis Reference value lists:
-         1. [reference-data--SampleAnalysisFamily](../E-R/reference-data/SampleAnalysisFamily.1.0.0.md): Added Fluid Sensitivity 
+         1. [reference-data--SampleAnalysisFamily](../E-R/reference-data/SampleAnalysisFamily.1.0.0.md): Added Fluid Sensitivity
          2. [reference-data--SampleAnalysisSubFamily](../E-R/reference-data/SampleAnalysisSubFamily.1.0.0.md): Added 4 entries:
-            - Roller Oven Test - drilling fluid/shale compatibility testing 
+            - Roller Oven Test - drilling fluid/shale compatibility testing
             - Capillary Suction Time - drilling fluid shale stabilization effectiveness
             - Proppant Embedment - fracture conductivity loss prediction
             - Pressure Dependent Permeability - stress-dependent permeability characterization
             - Pore Scale Modelling - Starting with scans or photography (e.g. CT) of physical samples, various digital models can be created and run to measure different properties digitally. Measurements often include pore scale modelling. Other existing measured data can be used to calibrate such a digital rock model.
          3. [reference-data--SampleAnalysisType](../E-R/reference-data/SampleAnalysisType.1.0.0.md): Added 4 hierarchical mappings:
-            - FluidSensitivity.RollerOvenTest 
+            - FluidSensitivity.RollerOvenTest
             - FluidSensitivity.CapillarySuctionTime
             - Geomechanics.ProppantEmbedment
             - BasicRockProperties.PressureDependentPermeability
@@ -2659,9 +2659,9 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
       1. Added [Velocity WorkedExample](../Examples/WorkedExamples/Velocity) record and documentation
       2. [SeismicTraceData.1.6.0](../E-R/work-product-component/SeismicTraceData.1.6.0.md) is updated with the following changes:
          - Deprecated `TimeLapse` due to limitation and superseded by the new `TimeLapseAssociations`
-         - Added `TimeLapseAssociations` attribute to include context of one or more time series, and added relationship to AbstractTimeSeriesLink.1.0.0 (Existing). This is a defining the link between a work-product-component (likely a representation in the RESQML sense) and a time series work-product-component holding the entire list of time steps in a series. 
-         - Added `NotionalSeismicProcessingProductID` attribute as bundling concept used to tie multiple Seismic Trace Data's that are related to the same seismic processing output. 
-         - Added `IsPreStack` attribute to indicate if the volume has not been stacked 
+         - Added `TimeLapseAssociations` attribute to include context of one or more time series, and added relationship to AbstractTimeSeriesLink.1.0.0 (Existing). This is a defining the link between a work-product-component (likely a representation in the RESQML sense) and a time series work-product-component holding the entire list of time steps in a series.
+         - Added `NotionalSeismicProcessingProductID` attribute as bundling concept used to tie multiple Seismic Trace Data's that are related to the same seismic processing output.
+         - Added `IsPreStack` attribute to indicate if the volume has not been stacked
       3. Added [NotionalSeismicProcessingProduct.1.0.0](../E-R/work-product-component/NotionalSeismicProcessingProduct.1.0.0.md) as the set of seismic trace data comprising a singular seismic processing output. This entity encompasses the concept of a logical processing deliverable.
 3. **Well**
    1. Added [WellboreHoldUpDepth.1.0.0](../E-R/master-data/WellboreHoldUpDepth.1.0.0.md) and associated reference values to support and identify a depth or depth interval where damage to the outer casing / tubing or other material in the pipe or annulus prevents tool passage to the designed drift diameter.
@@ -2684,3 +2684,8 @@ Detailed report of changes _after_ [2025-11-21](./_ChangeReports/ChangeReport-20
        - Added ReportPeriod to the SmtpSchemes section to specify the number of days covered in the emailed report.
        - Created a new reference data [PayloadTemplate](../E-R/reference-data/PayloadTemplate.1.0.0.md) for Data Provider/Operator to define the JSON payload template tailored to the Email API they are making requests to.
 
+
+
+# Milestone M27.0 Tag v0.30.0
+
+Detailed report of changes _after_ [2026-01-29](./_ChangeReports/ChangeReport-2026-01-29.md).
