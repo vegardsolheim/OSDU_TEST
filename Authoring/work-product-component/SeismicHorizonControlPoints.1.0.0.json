@@ -40,7 +40,7 @@
         "SeismicTraceDataIDs": {
           "type": "array",
           "title": "SeismicTraceDataIDs",
-          "description": "The 2D or 3D seismic trace data sets that the horizon has been picked on. This can be one or many SeismicTraceDataIDs.",
+          "description": "The 2D or 3D seismic trace data sets that the control points have been picked on. This can be one or many SeismicTraceDataIDs.",
           "x-osdu-indexing": {
             "type": "flattened"
           },
@@ -52,13 +52,13 @@
         "BinGridID": {
           "type": "string",
           "title": "Bin Grid ID",
-          "description": "The explicit bin grid geometry for this horizon overriding the geometry defined by the parent Seismic3DInterpretationSet. If empty and Seismic3DInterpretationSetID is populated, the Seismic3DInterpretationSet.SeismicBinGridID applies.",
+          "description": "The explicit bin grid geometry for the control points overriding the geometry defined by the parent Seismic3DInterpretationSet. If empty and Seismic3DInterpretationSetID is populated, the Seismic3DInterpretationSet.SeismicBinGridID applies.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SeismicLineGeometryIDs": {
           "type": "array",
           "title": "Seismic Line Geometry IDs",
-          "description": "The list of explicit 2D seismic line geometries overriding any definitions inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, Seismic2DInterpretationSet.SeismicLineGeometries[].SeismicLineGeometryID apply.",
+          "description": "The list of explicit 2D seismic line geometries for the control points overriding any definitions inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, Seismic2DInterpretationSet.SeismicLineGeometries[].SeismicLineGeometryID apply.",
           "x-osdu-indexing": {
             "type": "flattened"
           },
@@ -82,13 +82,18 @@
         "DomainTypeID": {
           "type": "string",
           "title": "DomainTypeID",
-          "description": "Describes the domain of the interpretation, for example, Depth, Time and Mixed domain types.\nThe property is added here to be human friendly and support search use cases. \nThis information is also captured in the `Horizon Interpretation` and abstract Interpretation fragment. Please be mindful to keep both properties synchronised",
+          "description": "Describes the domain for the control points, for example, Depth, Time and Mixed domain types.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "Vertical Measurement",
+          "description": "The vertical measurement reference for the control points which defines the reference datum for the vertical domain of a specified control point VerticalMeasurement or VerticalMeasurementID are populated."
         },
         "HorizonControlPoints": {
           "$ref": "../abstract/AbstractColumnBasedTable.1.2.1.json",
           "title": "Horizon Control Points",
-          "description": "Horizon control points and values of the seed"
+          "description": "The seismic horizon control points and values of the seed"
         }
       }
     }

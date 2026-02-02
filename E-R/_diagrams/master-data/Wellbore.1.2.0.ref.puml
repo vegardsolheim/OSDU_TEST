@@ -49,6 +49,7 @@ RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalReferenceEntityID
 SampleImage  →  VerticalMeasurement.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
+SeismicHorizonControlPoints  →  VerticalMeasurement.VerticalReferenceEntityID
 StimulationJob  →  VerticalMeasurement.VerticalReferenceEntityID
 SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
 TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID

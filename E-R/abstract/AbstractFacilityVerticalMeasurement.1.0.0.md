@@ -122,6 +122,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | VerticalMeasurement | one |  |
+| Included by | [SeismicHorizonControlPoints.1.0.0](../work-product-component/SeismicHorizonControlPoints.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [SurveyProgram.1.2.0](../master-data/SurveyProgram.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | VerticalMeasurement | one |  |

@@ -70010,6 +70010,7 @@
       "AbstractCommonResources.1.0.1",
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractColumnBasedTable.1.2.1"
     ],
     "entity_name": "SeismicHorizonControlPoints",
@@ -70084,6 +70085,13 @@
         "targetEntity": "DomainType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
