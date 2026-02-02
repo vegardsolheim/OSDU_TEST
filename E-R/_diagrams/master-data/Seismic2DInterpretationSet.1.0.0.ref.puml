@@ -37,6 +37,9 @@ Seismic2DInterpretationSetID
 class "SeismicHorizon" <<work-product-component>> {
 Seismic2DInterpretationSetID
 }
+class "SeismicHorizonControlPoints" <<work-product-component>> {
+Seismic2DInterpretationSetID
+}
 class "SeismicLineGeometry" <<work-product-component>> {
 Preferred2DInterpretationSetID
 }

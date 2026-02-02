@@ -96,6 +96,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 |-----|-----|-----|-----|-----|
 | Included by | [ProductionValues.1.1.1](../work-product-component/ProductionValues.1.1.1.md) | ProductionValuesObservationDescription | one |  |
 | Included by | [ReservoirEstimatedVolumes.1.1.1](../work-product-component/ReservoirEstimatedVolumes.1.1.1.md) | Volumes | one |  |
+| Included by | [SeismicHorizonControlPoints.1.0.0](../work-product-component/SeismicHorizonControlPoints.1.0.0.md) | HorizonControlPoints | one |  |
 | Included by | [WellboreIntervalSet.1.3.1](../work-product-component/WellboreIntervalSet.1.3.1.md) | IntervalProperties | one |  |
 | Included by | [WellboreMarkerSet.1.5.1](../work-product-component/WellboreMarkerSet.1.5.1.md) | MarkerProperties | one |  |
 | Included by | [WellPressureTestRawMeasurement.1.1.0](../work-product-component/WellPressureTestRawMeasurement.1.1.0.md) | Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements | one |  |

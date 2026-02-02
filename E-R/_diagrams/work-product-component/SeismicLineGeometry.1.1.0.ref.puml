@@ -52,6 +52,9 @@ SeismicLineGeometries[]
 class "SeismicHorizon" <<work-product-component>> {
 SeismicLineGeometryIDs[]
 }
+class "SeismicHorizonControlPoints" <<work-product-component>> {
+SeismicLineGeometryIDs[]
+}
 class "SeismicTraceData" <<work-product-component>> {
 SeismicLineGeometryID
 }

@@ -53,6 +53,9 @@ class "SeismicHorizon" <<work-product-component>> {
 SeismicTraceDataID[]
 SeismicTraceDataIDs[]
 }
+class "SeismicHorizonControlPoints" <<work-product-component>> {
+SeismicTraceDataIDs[]
+}
 }
 "Content" -->  "SeismicTraceData"
 "WorkProductComponent" -->  "SeismicTraceData"

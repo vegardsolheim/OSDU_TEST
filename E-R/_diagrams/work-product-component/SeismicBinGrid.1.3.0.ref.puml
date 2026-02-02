@@ -52,6 +52,9 @@ BinGridID
 class "SeismicHorizon" <<work-product-component>> {
 BinGridID
 }
+class "SeismicHorizonControlPoints" <<work-product-component>> {
+BinGridID
+}
 class "SeismicTraceData" <<work-product-component>> {
 BinGridID
 }

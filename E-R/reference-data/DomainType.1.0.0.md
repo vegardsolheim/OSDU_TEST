@@ -167,6 +167,7 @@ The vertical domain type of models, interpretations and representations.
 | Referred to by | [AbstractInterpretation.1.1.0](../abstract/AbstractInterpretation.1.1.0.md) | DomainTypeID | one |  |
 | Referred to by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | DomainTypeID | one |  |
 | Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | DomainTypeID | one |  |
+| Referred to by | [SeismicHorizonControlPoints.1.0.0](../work-product-component/SeismicHorizonControlPoints.1.0.0.md) | DomainTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

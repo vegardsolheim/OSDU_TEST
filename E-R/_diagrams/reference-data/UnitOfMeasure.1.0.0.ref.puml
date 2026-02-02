@@ -44,6 +44,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitOfMe
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
+SeismicHorizonControlPoints  →  HorizonControlPoints.Columns[].UnitOfMeasureID
+SeismicHorizonControlPoints  →  HorizonControlPoints.KeyColumns[].UnitOfMeasureID
 WellPressureTestInterpretation  →  InterpretationResultProperties.Columns[].UnitOfMeasureID
 WellPressureTestInterpretation  →  InterpretationResultProperties.KeyColumns[].UnitOfMeasureID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].UnitOfMeasureID

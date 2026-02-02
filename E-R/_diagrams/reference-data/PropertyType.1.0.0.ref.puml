@@ -36,6 +36,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].Property
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].PropertyType.PropertyTypeID
+SeismicHorizonControlPoints  →  HorizonControlPoints.Columns[].PropertyType.PropertyTypeID
+SeismicHorizonControlPoints  →  HorizonControlPoints.KeyColumns[].PropertyType.PropertyTypeID
 WellPressureTestInterpretation  →  InterpretationResultProperties.Columns[].PropertyType.PropertyTypeID
 WellPressureTestInterpretation  →  InterpretationResultProperties.KeyColumns[].PropertyType.PropertyTypeID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].PropertyType.PropertyTypeID

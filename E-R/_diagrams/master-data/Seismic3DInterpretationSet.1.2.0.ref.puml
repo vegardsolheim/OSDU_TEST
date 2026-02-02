@@ -26,7 +26,7 @@ skinparam class {
 }
 package "Seismic3DInterpretationSet Referenced-by View" <<rectangle>>
 {
-class "<size:16>Seismic3DInterpretationSet</size>" as Seismic3DInterpretationSet <<master-data>>
+class "<size:24>Seismic3DInterpretationSet</size>" as Seismic3DInterpretationSet <<master-data>>
 left to right direction
 class "Seismic3DInterpretationSet" <<master-data>>
 package "work-product-component Entities" as WorkProductComponent <<frame>>
@@ -35,6 +35,9 @@ class "SeismicFault" <<work-product-component>> {
 Seismic3DInterpretationSetID
 }
 class "SeismicHorizon" <<work-product-component>> {
+Seismic3DInterpretationSetID
+}
+class "SeismicHorizonControlPoints" <<work-product-component>> {
 Seismic3DInterpretationSetID
 }
 class "SeismicTraceData" <<work-product-component>> {

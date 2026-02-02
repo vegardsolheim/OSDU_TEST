@@ -307,6 +307,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [SeismicHorizon.1.2.0](SeismicHorizon.1.2.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicHorizon.1.3.0](SeismicHorizon.1.3.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicHorizon.2.0.0](SeismicHorizon.2.0.0.md) | BinGridID | one |  |
+| Referred to by | [SeismicHorizonControlPoints.1.0.0](SeismicHorizonControlPoints.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicProcessingProject.1.2.0](../master-data/SeismicProcessingProject.1.2.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicProcessingProject.1.3.0](../master-data/SeismicProcessingProject.1.3.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicProcessingProject.1.4.0](../master-data/SeismicProcessingProject.1.4.0.md) | BinGridID | one |  |

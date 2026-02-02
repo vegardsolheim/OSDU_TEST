@@ -57,6 +57,9 @@ DomainTypeID
 class "SeismicHorizon" <<work-product-component>> {
 DomainTypeID
 }
+class "SeismicHorizonControlPoints" <<work-product-component>> {
+DomainTypeID
+}
 }
 "Abstract" -->  "DomainType"
 "WorkProductComponent" -->  "DomainType"

@@ -36,6 +36,8 @@ ProductionValues  →  ProductionValuesObservationDescription.Columns[].FacetIDs
 ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].FacetIDs[].FacetTypeID
+SeismicHorizonControlPoints  →  HorizonControlPoints.Columns[].FacetIDs[].FacetTypeID
+SeismicHorizonControlPoints  →  HorizonControlPoints.KeyColumns[].FacetIDs[].FacetTypeID
 WellPressureTestInterpretation  →  InterpretationResultProperties.Columns[].FacetIDs[].FacetTypeID
 WellPressureTestInterpretation  →  InterpretationResultProperties.KeyColumns[].FacetIDs[].FacetTypeID
 WellPressureTestRawMeasurement  →  Measurements[].MeasurementPeriods[].MeasurementPeriodMeasurements.Columns[].FacetIDs[].FacetTypeID

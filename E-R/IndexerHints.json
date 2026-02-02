@@ -7142,6 +7142,21 @@
     "data.IndexableElementCount[]": "object",
     "data.Remark[]": "object"
   },
+  "osdu:wks:work-product-component--SeismicHorizonControlPoints:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.HorizonControlPoints.KeyColumns[]": "nested",
+    "data.HorizonControlPoints.KeyColumns[].FacetIDs[]": "object",
+    "data.HorizonControlPoints.Columns[]": "nested",
+    "data.HorizonControlPoints.Columns[].FacetIDs[]": "object",
+    "data.HorizonControlPoints.ColumnValues[]": "object"
+  },
   "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
