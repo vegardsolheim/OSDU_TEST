@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--SeismicHorizonControlPoints:1.0.0",
   "title": "SeismicHorizonControlPoints",
-  "description": "The Seismic Horizon control points or seed values used when SeismicHorizon `PickingType` is a Seed.",
+  "description": "Seismic horizon control points (seed points) representing sparse interpreter picks used to guide automated horizon tracking. These points serve as input when the parent SeismicHorizon has PickingType of 'Seed' or 'Mixed'. Control points typically capture key structural features, well ties, or areas of high interpretation confidence.\nControl point data may be stored inline within this work-product-component via `ColumnValues.NumberColumn` as JSON, or as an attached dataset such as `File.TabularData`.",
   "type": "object",
   "properties": {
     "id": {
@@ -105,7 +105,7 @@
             "SeismicTraceDataIDs": {
               "type": "array",
               "title": "SeismicTraceDataIDs",
-              "description": "The 2D or 3D seismic trace data sets that the control points have been picked on. This can be one or many SeismicTraceDataIDs.",
+              "description": "The seismic trace datasets (2D or 3D) on which the control points were interpreted. Supports multiple datasets when control points are picked across different seismic vintages or processing versions.",
               "x-osdu-indexing": {
                 "type": "flattened"
               },
@@ -123,7 +123,7 @@
             "BinGridID": {
               "type": "string",
               "title": "Bin Grid ID",
-              "description": "The explicit bin grid geometry for the control points overriding the geometry defined by the parent Seismic3DInterpretationSet. If empty and Seismic3DInterpretationSetID is populated, the Seismic3DInterpretationSet.SeismicBinGridID applies.",
+              "description": "Explicit 3D bin grid geometry for control points. Overrides bin grid from Seismic3DInterpretationSet if specified. If empty and Seismic3DInterpretationSetID is populated, bin grid is inherited from Seismic3DInterpretationSet.SeismicBinGridID.",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -135,7 +135,7 @@
             "SeismicLineGeometryIDs": {
               "type": "array",
               "title": "Seismic Line Geometry IDs",
-              "description": "The list of explicit 2D seismic line geometries for the control points overriding any definitions inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, Seismic2DInterpretationSet.SeismicLineGeometries[].SeismicLineGeometryID apply.",
+              "description": "Explicit 2D seismic line geometries for control points on 2D datasets. Overrides geometries inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, geometries are inherited from Seismic2DInterpretationSet.SeismicLineGeometries[].",
               "x-osdu-indexing": {
                 "type": "flattened"
               },
@@ -153,7 +153,7 @@
             "Seismic3DInterpretationSetID": {
               "type": "string",
               "title": "Seismic3DInterpretationSetID",
-              "description": "For picks on 3D datasets, reference to the 3D interpretation set (not the application project nor an acquisition survey) that supported this interpretation.  The seismic geometry (bin grid) needed to interpret the location references is inferred through the interpretation survey and no longer explicitly through this object.  The WPC SpatialArea may reflect the survey area that has the horizon picked on it for shallow search purposes.  Only this or Seismic2DInterpretationSetID may be used, but not both.",
+              "description": "Reference to the 3D interpretation set supporting this control point picking (not the acquisition survey or application project). The seismic bin grid geometry required to resolve spatial locations is inherited from the interpretation set. The WPC SpatialArea may reflect the survey extent where horizon control points were picked. Mutually exclusive with Seismic2DInterpretationSetID.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Seismic3DInterpretationSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -165,7 +165,7 @@
             "Seismic2DInterpretationSetID": {
               "type": "string",
               "title": "Seismic2DInterpretationSetID",
-              "description": "For picks on 2D datasets, reference to the 2D interpretation set (not the application project nor an acquisition survey) that supported this interpretation.  The seismic geometries (seismic line geometries) needed to interpret the location references are inferred through the interpretation survey.  The WPC SpatialArea may reflect the lines that have the horizon picked on it for shallow search purposes.  Only this or Seismic3DInterpretationSetID may be used, but not both.",
+              "description": "Reference to the 2D interpretation set supporting this control point picking (not the acquisition survey or application project). The seismic line geometries required to resolve spatial locations are inherited from the interpretation set. The WPC SpatialArea may reflect the seismic lines where horizon control points were picked. Mutually exclusive with Seismic3DInterpretationSetID.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Seismic2DInterpretationSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -189,12 +189,12 @@
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
               "title": "Vertical Measurement",
-              "description": "The vertical measurement reference for the control points which defines the reference datum for the vertical domain of a specified control point VerticalMeasurement or VerticalMeasurementID are populated."
+              "description": "Defines the vertical reference datum (e.g. MSL) for the Z-values or depth/time measurements in the HorizonControlPoints table. This establishes the vertical coordinate system for all control points in this collection."
             },
             "HorizonControlPoints": {
               "$ref": "../abstract/AbstractColumnBasedTable.1.2.1.json",
               "title": "Horizon Control Points",
-              "description": "The seismic horizon control points and values of the seed"
+              "description": "Tabular data containing the control point locations and associated values. Each row represents a single seed point with spatial coordinates (X,Y or Inline/Crossline) and vertical measurement (depth or time). Additional columns may include interpretation confidence, pick quality, or other attributes."
             }
           },
           "title": "IndividualProperties"
