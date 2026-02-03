@@ -70088,10 +70088,24 @@
       },
       {
         "cardinality": "1",
+        "name": "SpatialCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "VerticalMeasurement",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreMarkerSetIDs[]",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       },
       {
         "cardinality": "1",

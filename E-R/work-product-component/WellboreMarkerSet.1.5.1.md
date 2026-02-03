@@ -372,6 +372,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 | Referred to by | [FormationIntegrityTest.1.1.0](FormationIntegrityTest.1.1.0.md) | WellboreMarkerID | one |  |
 | Referred to by | [FormationIntegrityTest.1.2.0](FormationIntegrityTest.1.2.0.md) | WellboreMarkerID | one |  |
 | Referred to by | [ReservoirSimulationEquilibriumModel.1.0.0](ReservoirSimulationEquilibriumModel.1.0.0.md) | FluidContacts[].ReferenceFluidContactID | one |  |
+| Referred to by | [SeismicHorizonControlPoints.1.0.0](SeismicHorizonControlPoints.1.0.0.md) | WellboreMarkerSetIDs[] | many (as array) |  |
 | Referred to by | [StimulationStage.1.0.0](StimulationStage.1.0.0.md) | WellboreMarketSetID | one |  |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StartMarkerSetID | one |  |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StopMarkerSetID | one |  |

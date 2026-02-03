@@ -203,6 +203,9 @@ VerticalCRSID
 class "SeismicFieldTraceData" <<work-product-component>> {
 HorizontalCRSID
 }
+class "SeismicHorizonControlPoints" <<work-product-component>> {
+SpatialCRSID
+}
 class "SeismicLineGeometry" <<work-product-component>> {
 HorizontalCRSID
 }

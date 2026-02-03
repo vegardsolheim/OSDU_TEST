@@ -86,6 +86,8 @@ class "SeismicLineGeometry" <<work-product-component>>
 "SeismicHorizonControlPoints" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs[]"
 class "SeismicTraceData" <<work-product-component>>
 "SeismicHorizonControlPoints" --> "*" "SeismicTraceData" : "SeismicTraceDataIDs[]"
+class "WellboreMarkerSet" <<work-product-component>>
+"SeismicHorizonControlPoints" --> "*" "WellboreMarkerSet" : "WellboreMarkerSetIDs[]"
 class "WellboreTrajectory" <<work-product-component>>
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 
@@ -109,6 +111,8 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.HorizonControlPoints.KeyColumns[].UnitOfMeasureID" → UnitOfMeasure
 "data.HorizonControlPoints.KeyColumns[].UnitQuantityID" → UnitQuantity
+==
+"data.SpatialCRSID" → CoordinateReferenceSystem
 ==
 "data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
 "data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath

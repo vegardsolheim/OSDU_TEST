@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicHorizonControlPoints.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicHorizonControlPoints",
-  "description": "Seismic horizon control points (seed points) representing sparse interpreter picks used to guide automated horizon tracking. These points serve as input when the parent SeismicHorizon has PickingType of 'Seed' or 'Mixed'. Control points typically capture key structural features, well ties, or areas of high interpretation confidence.\nControl point data may be stored inline within this work-product-component via `ColumnValues.NumberColumn` as JSON, or as an attached dataset such as `File.TabularData`.",
+  "description": "Seismic horizon control points (seed points) representing sparse interpreter picks, each a single depth pick at a spatial location, used to guide automated horizon tracking. These points serve as input when the parent SeismicHorizon has PickingType of 'Seed' or 'Mixed'. Control points typically capture key structural features, well ties, or areas of high interpretation confidence.\nControl point data may be stored inline within this work-product-component via `ColumnValues.NumberColumn` as JSON, or as an attached dataset such as `File.TabularData`, for example, or another suitable dataset type.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -52,13 +52,13 @@
         "BinGridID": {
           "type": "string",
           "title": "Bin Grid ID",
-          "description": "Explicit 3D bin grid geometry for control points. Overrides bin grid from Seismic3DInterpretationSet if specified. If empty and Seismic3DInterpretationSetID is populated, bin grid is inherited from Seismic3DInterpretationSet.SeismicBinGridID.",
+          "description": "Explicit 3D bin grid geometry for control points, providing spatial resolution from Inline/Crossline to X,Y coordinates. If populated and all control points are defined by Inline/Crossline, SpatialCRSID is not required. If any control points use explicit X,Y coordinates instead, SpatialCRSID must also be populated. Overrides bin grid from Seismic3DInterpretationSet if specified. If empty and Seismic3DInterpretationSetID is populated, bin grid is inherited from Seismic3DInterpretationSet.SeismicBinGridID",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SeismicLineGeometryIDs": {
           "type": "array",
           "title": "Seismic Line Geometry IDs",
-          "description": "Explicit 2D seismic line geometries for control points on 2D datasets. Overrides geometries inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, geometries are inherited from Seismic2DInterpretationSet.SeismicLineGeometries[].",
+          "description": "Explicit 2D seismic line geometries for control points, providing spatial resolution from line position to X,Y coordinates. If populated and all control points are defined by line position, SpatialCRSID is not required. If any control points use explicit X,Y coordinates instead, SpatialCRSID must also be populated. Overrides geometries inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, geometries are inherited from Seismic2DInterpretationSet.SeismicLineGeometries[].",
           "x-osdu-indexing": {
             "type": "flattened"
           },
@@ -85,15 +85,30 @@
           "description": "Describes the domain for the control points, for example, Depth, Time and Mixed domain types.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "SpatialCRSID": {
+          "type": "string",
+          "title": "Spatial CRS ID",
+          "description": "Horizontal coordinate reference system for X,Y coordinates in the HorizonControlPoints table. Required when control points include explicit spatial coordinates (e.g. Easting/Northing) rather than being fully resolved via BinGridID or SeismicLineGeometryIDs. If BinGridID or SeismicLineGeometryIDs are populated and all control points are defined by Inline/Crossline or line position, this property may be absent.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "VerticalMeasurement": {
           "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
           "title": "Vertical Measurement",
           "description": "Defines the vertical reference datum (e.g. MSL) for the Z-values or depth/time measurements in the HorizonControlPoints table. This establishes the vertical coordinate system for all control points in this collection."
         },
+        "WellboreMarkerSetIDs": {
+          "type": "array",
+          "title": "Wellbore Marker Set IDs",
+          "description": "References to WellboreMarkerSet records from which control points were derived, typically via well tie picks. The spatial location (X,Y) of each marker is computed from the associated wellbore trajectory at the marker measured depth. Specific markers used as control points are identified within the HorizonControlPoints table.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreMarkerSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
         "HorizonControlPoints": {
           "$ref": "../abstract/AbstractColumnBasedTable.1.2.1.json",
           "title": "Horizon Control Points",
-          "description": "Tabular data containing the control point locations and associated values. Each row represents a single seed point with spatial coordinates (X,Y or Inline/Crossline) and vertical measurement (depth or time). Additional columns may include interpretation confidence, pick quality, or other attributes."
+          "description": "Tabular data containing the control point locations and associated values. Each row represents a single seed point with spatial coordinates (X,Y or Inline/Crossline) and vertical measurement (depth or time). Additional columns may include interpretation confidence, pick quality, source marker identifiers (e.g. linking to WellboreMarkerSet), or other attributes."
         }
       }
     }

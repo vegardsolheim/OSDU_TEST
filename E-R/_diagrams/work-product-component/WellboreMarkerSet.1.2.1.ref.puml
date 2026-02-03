@@ -46,6 +46,9 @@ WellboreMarkerID
 class "ReservoirSimulationEquilibriumModel" <<work-product-component>> {
 FluidContacts[].ReferenceFluidContactID
 }
+class "SeismicHorizonControlPoints" <<work-product-component>> {
+WellboreMarkerSetIDs[]
+}
 class "StimulationStage" <<work-product-component>> {
 WellboreMarketSetID
 }
