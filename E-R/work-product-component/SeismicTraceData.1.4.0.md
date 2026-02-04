@@ -399,6 +399,7 @@ A single logical dataset containing seismic samples.
 | Referred to by | [SeismicHorizon.1.2.0](SeismicHorizon.1.2.0.md) | SeismicTraceDataID[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.3.0](SeismicHorizon.1.3.0.md) | SeismicTraceDataID[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.2.0.0](SeismicHorizon.2.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
+| Referred to by | [SeismicHorizon.2.1.0](SeismicHorizon.2.1.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicHorizonControlPoints.1.0.0](SeismicHorizonControlPoints.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

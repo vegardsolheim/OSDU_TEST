@@ -11,6 +11,8 @@ A set of picks related to seismic processing geometry which define a surface.  T
 * First deployed with milestone M25.0, tag v0.28.0
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `csv`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicHorizon:2.1.0`](SeismicHorizon.2.1.0.md)
+* **Migration Guide (M27.0)** [`osdu:wks:work-product-component--SeismicHorizon:2.0.0` &rarr; `osdu:wks:work-product-component--SeismicHorizon:2.1.0`](../../Guides/MigrationGuides/M27.0/work-product-component--SeismicHorizon.2.0.0.md)
 * **Migration Guide (M25.0)** [`osdu:wks:work-product-component--SeismicHorizon:1.3.0` &rarr; `osdu:wks:work-product-component--SeismicHorizon:2.0.0`](../../Guides/MigrationGuides/M25.0/work-product-component--SeismicHorizon.1.3.0.md)
 * Link to &rarr; Proposal workbook [SeismicHorizon.2.0.0.xlsx](../../Proposals/work-product-component/SeismicHorizon.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicHorizon.2.0.0.json](../../Authoring/work-product-component/SeismicHorizon.2.0.0.json)

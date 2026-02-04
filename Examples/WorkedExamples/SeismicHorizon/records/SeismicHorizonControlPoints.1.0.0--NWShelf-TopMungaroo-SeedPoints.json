@@ -1,5 +1,5 @@
 {
-  "id": "partition-id:work-product-component--SeismicHorizonControlPoints:TopMungaroo-SeedPoints-2024",
+  "id": "partition-id:work-product-component--SeismicHorizonControlPoints:NWShelf-TopMungaroo-SeedPoints-2024",
   "kind": "osdu:wks:work-product-component--SeismicHorizonControlPoints:1.0.0",
   "version": 1704067200000000,
   "acl": {
@@ -13,7 +13,7 @@
   },
   "legal": {
     "legaltags": [
-      "opendes-public-usa-dataset-7643990"
+      "opendes-public-australia-dataset-7643990"
     ],
     "otherRelevantDataCountries": [
       "AU"
@@ -21,9 +21,6 @@
     "status": "compliant"
   },
   "tags": {
-    "Horizon": "Top Mungaroo",
-    "Survey": "NWShelf3D_MAZ_2023",
-    "Basin": "Carnarvon"
   },
   "createTime": "2024-01-15T08:30:00.000Z",
   "createUser": "chris.hough@operator.com.au",
@@ -35,43 +32,40 @@
     ]
   },
   "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
-      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "VerticalMeasurement.VerticalMeasurement",
-        "HorizonControlPoints.Columns[0]",
-        "HorizonControlPoints.Columns[1]",
-        "HorizonControlPoints.Columns[2]"
-      ]
-    },
-    {
-      "kind": "CRS",
-      "name": "GDA94 / MGA zone 50",
-      "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28350\"},\"name\":\"GDA94 / MGA zone 50\",\"type\":\"LBC\"}",
-      "propertyNames": [
-        "SpatialCRSID"
-      ]
-    },
-    {
-      "kind": "VerticalCRS",
-      "name": "MSL depth",
-      "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5715\"},\"name\":\"MSL depth\",\"type\":\"LBC\"}",
-      "propertyNames": [
-        "VerticalMeasurement.VerticalCRSID"
-      ]
-    }
-  ],
+  {
+    "kind": "Unit",
+    "name": "m",
+    "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
+    "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+    "propertyNames": [
+      "VerticalDatum.VerticalMeasurementUnitOfMeasureID"
+    ]
+  },
+  {
+    "kind": "CRS",
+    "name": "GDA94 / MGA zone 50",
+    "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28350\"},\"name\":\"GDA94 / MGA zone 50\",\"type\":\"LBC\"}",
+    "propertyNames": [
+      "CRSID"
+    ]
+  },
+  {
+    "kind": "CRS",
+    "name": "MSL depth",
+    "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5715\"},\"name\":\"MSL depth\",\"type\":\"LBC\"}",
+    "propertyNames": [
+      "VerticalDatum.VerticalCRSID"
+    ]
+  }
+],
   "data": {
     "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AUWest:",
     "ResourceHostRegionIDs": [
       "partition-id:reference-data--OSDURegion:AUWest:"
     ],
-    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:srcs:master:",
-    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:srls:production:",
-    "Source": "Petrel Seismic Interpretation Project - NW Shelf 2024",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "Source": "Seismic Interpretation Project - NW Shelf 2024",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "Datasets": [],
     "DDMSDatasets": [],
@@ -233,22 +227,13 @@
     "BinGridID": "partition-id:work-product-component--SeismicBinGrid:NWShelf3D_MAZ_2023_BinGrid:",
     "SeismicLineGeometryIDs": [],
     "Seismic3DInterpretationSetID": "partition-id:master-data--Seismic3DInterpretationSet:NWShelf_Interpretation_2024:",
-    "Seismic2DInterpretationSetID": null,
     "DomainTypeID": "partition-id:reference-data--DomainType:Depth:",
-    "SpatialCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::28350:",
-    "VerticalMeasurement": {
-      "EffectiveDateTime": "2024-01-15T08:30:00.000Z",
-      "VerticalMeasurement": 0.0,
-      "TerminationDateTime": null,
-      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
-      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:Computed:",
-      "WellboreTVDTrajectoryID": null,
+    "CRSID": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::28350:",
+    "VerticalDatum": {
+      "VerticalMeasurement": 100,
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
-      "VerticalReferenceID": null,
-      "VerticalReferenceEntityID": null,
-      "VerticalMeasurementDescription": "True Vertical Depth Sub-Sea (TVDSS) measured below Mean Sea Level. Depth datum is MSL depth (EPSG:5715)."
+      "VerticalMeasurementDescription": "Depth datum is Mean Sea Level (MSL depth EPSG:5715). All Z values in HorizonControlPoints are True Vertical Depth Sub-Sea (TVDSS)."
     },
     "WellboreMarkerSetIDs": [
       "partition-id:work-product-component--WellboreMarkerSet:Wheatstone-3-Markers-2023:",
@@ -264,8 +249,8 @@
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
           "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
-            "PropertyTypeID": "partition-id:reference-data--PropertyType:Easting:",
-            "Name": "Easting"
+            "PropertyTypeID": "partition-id:reference-data--PropertyType:620cec71-5ce3-4ea5-9120-833756b427d7:",
+            "Name": "x coordinate"
           },
           "ColumnName": "X"
         },
@@ -275,8 +260,8 @@
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
           "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
-            "PropertyTypeID": "partition-id:reference-data--PropertyType:Northing:",
-            "Name": "Northing"
+            "PropertyTypeID": "partition-id:reference-data--PropertyType:cfcfdb04-02c1-4262-b66b-459b0aab3e8e:",
+            "Name": "y coordinate"
           },
           "ColumnName": "Y"
         },
@@ -286,8 +271,8 @@
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
           "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
-            "PropertyTypeID": "partition-id:reference-data--PropertyType:DepthTVDSS:",
-            "Name": "Depth TVDSS"
+            "PropertyTypeID": "partition-id:reference-data--PropertyType:8f4fbd79-87c9-4232-8934-f663e2fbf538:",
+            "Name": "subsea vertical depth"
           },
           "ColumnName": "Z"
         }
@@ -322,8 +307,8 @@
           ]
         }
       ],
-      "ColumnBasedTableType": "partition-id:reference-data--ColumnBasedTableType:ControlPoints:",
-      "ColumnBasedTableTemplateID": null
+      "ColumnBasedTableType": "partition-id:reference-data--ColumnBasedTableType:SpatialControlPoints:",
+      "ColumnBasedTableTemplateID": "partition-id:master-data--ColumnBasedTableTemplate:SomeUniqueColumnBasedTableTemplateID:"
     },
     "ExtensionProperties": {}
   }

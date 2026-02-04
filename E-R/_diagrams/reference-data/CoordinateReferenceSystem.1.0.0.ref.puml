@@ -55,7 +55,7 @@ RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalCRSID
 SampleImage  →  VerticalMeasurement.VerticalCRSID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
-SeismicHorizonControlPoints  →  VerticalMeasurement.VerticalCRSID
+SeismicHorizonControlPoints  →  VerticalDatum.VerticalCRSID
 StimulationJob  →  VerticalMeasurement.VerticalCRSID
 SurveyProgram  →  VerticalMeasurement.VerticalCRSID
 TubularAssembly  →  VerticalMeasurement.VerticalCRSID
@@ -204,7 +204,7 @@ class "SeismicFieldTraceData" <<work-product-component>> {
 HorizontalCRSID
 }
 class "SeismicHorizonControlPoints" <<work-product-component>> {
-SpatialCRSID
+CRSID
 }
 class "SeismicLineGeometry" <<work-product-component>> {
 HorizontalCRSID

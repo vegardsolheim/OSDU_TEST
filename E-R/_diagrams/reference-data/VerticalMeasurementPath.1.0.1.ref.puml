@@ -49,7 +49,7 @@ RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementPathID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementPathID
 SampleImage  →  VerticalMeasurement.VerticalMeasurementPathID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementPathID
-SeismicHorizonControlPoints  →  VerticalMeasurement.VerticalMeasurementPathID
+SeismicHorizonControlPoints  →  VerticalDatum.VerticalMeasurementPathID
 StimulationJob  →  VerticalMeasurement.VerticalMeasurementPathID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementPathID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementPathID

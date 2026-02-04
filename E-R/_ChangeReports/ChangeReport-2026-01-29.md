@@ -1339,6 +1339,7 @@
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.2.0`](../work-product-component/SeismicHorizon.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.3.0`](../work-product-component/SeismicHorizon.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:2.0.0`](../work-product-component/SeismicHorizon.2.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicHorizon:2.1.0`](../work-product-component/SeismicHorizon.2.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizonControlPoints:1.0.0`](../work-product-component/SeismicHorizonControlPoints.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.0.0`](../work-product-component/SeismicLineGeometry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.1.0`](../work-product-component/SeismicLineGeometry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1448,8 +1449,9 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 1**
+**Number of new Schemas: 2**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:work-product-component--SeismicHorizon:2.1.0`](../work-product-component/SeismicHorizon.2.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizonControlPoints:1.0.0`](../work-product-component/SeismicHorizonControlPoints.1.0.0.md)|**New schema**|DEVELOPMENT|-|

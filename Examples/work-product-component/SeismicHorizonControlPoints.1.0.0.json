@@ -36,7 +36,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "VerticalMeasurement.VerticalMeasurement"
+        "VerticalDatum.VerticalMeasurement"
       ]
     }
   ],
@@ -339,8 +339,8 @@
     "Seismic3DInterpretationSetID": "namespace:master-data--Seismic3DInterpretationSet:SomeUniqueSeismic3DInterpretationSetID:",
     "Seismic2DInterpretationSetID": "namespace:master-data--Seismic2DInterpretationSet:SomeUniqueSeismic2DInterpretationSetID:",
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
-    "SpatialCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-    "VerticalMeasurement": {
+    "CRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+    "VerticalDatum": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "VerticalMeasurement": 12345.6,
       "TerminationDateTime": "2020-02-13T09:13:15.55Z",

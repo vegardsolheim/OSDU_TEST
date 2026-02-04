@@ -183,6 +183,58 @@
         "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.xlsx; commit SHA ff93a83d.",
         "CommitDate": "2024-06-29T15:07:19+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:ControlPoints",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SpatialControlPoints",
+        "NameAlias": [
+          {
+            "AliasName": "ControlPoints"
+          }
+        ],
+        "Description": "A table of sparse spatial control points consisting of horizontal coordinates (X, Y) and a vertical coordinate (Z) which varies by domain and datum. Used for seismic horizon seed points, fault control points, well planning targets, or other spatial reference locations. The vertical coordinate is defined in the instance based on domain type (time, depth, mixed) and applicable datum.",
+        "Code": "ControlPoints",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "Columns": [
+          {
+            "PropertyType": {
+              "Name": "x coordinate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:620cec71-5ce3-4ea5-9120-833756b427d7:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+            "ValueCount": 1,
+            "ValueType": "number"
+          },
+          {
+            "PropertyType": {
+              "Name": "y coordinate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cfcfdb04-02c1-4262-b66b-459b0aab3e8e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+            "ValueCount": 1,
+            "ValueType": "number"
+          }
+        ],
+        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.xlsx; commit SHA No SHA yet."
+      }
     }
   ]
 }

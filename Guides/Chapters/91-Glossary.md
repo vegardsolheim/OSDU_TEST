@@ -3120,7 +3120,12 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Horizon"></a>
 * **Seismic Horizon**<br>
   (OSDU entity type **SeismicHorizon** in group-type work-product-component) Description: _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.2.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.2.1.0.md)
+<a name="Seismic-Horizon-Control-Points"></a>
+* **Seismic Horizon Control Points**<br>
+  (OSDU entity type **SeismicHorizonControlPoints** in group-type work-product-component) Description: _Seismic horizon control points (seed points) representing sparse interpreter picks, each a single depth pick at a spatial location, used to guide automated horizon tracking. These points serve as input when the parent SeismicHorizon has PickingType of 'Seed' or 'Mixed'. Control points typically capture key structural features, well ties, or areas of high interpretation confidence, and may also serve as training labels for machine learning-based horizon prediction workflows.<br>
+  Control point data may be stored inline within this work-product-component via `ColumnValues.NumberColumn` as JSON, or as an attached dataset such as `File.TabularData`, for example, or another suitable dataset type._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizonControlPoints](../../E-R/work-product-component/SeismicHorizonControlPoints.1.0.0.md)
 <a name="Seismic-Horizon-Type"></a>
 * **Seismic Horizon Type**<br>
   (OSDU entity type **SeismicHorizonType** in group-type reference-data) Description: _The position on a seismic waveform where a reflection or refraction horizon is picked in order to investigate a subsurface formation definition._<br>

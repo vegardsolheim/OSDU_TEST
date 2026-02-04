@@ -164,6 +164,7 @@ The position on a seismic waveform where a reflection horizon is picked.
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | SeismicHorizonTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | SeismicHorizonTypeID | one |  |
 | Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | SeismicHorizonTypeID | one |  |
+| Referred to by | [SeismicHorizon.2.1.0](../work-product-component/SeismicHorizon.2.1.0.md) | SeismicHorizonTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
