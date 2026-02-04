@@ -1,0 +1,330 @@
+{
+  "id": "partition-id:work-product-component--SeismicHorizonControlPoints:TopMungaroo-SeedPoints-2024",
+  "kind": "osdu:wks:work-product-component--SeismicHorizonControlPoints:1.0.0",
+  "version": 1704067200000000,
+  "acl": {
+    "owners": [
+      "data.manager@operator.com.au"
+    ],
+    "viewers": [
+      "data.manager@operator.com.au",
+      "geoscience.team@operator.com.au"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "opendes-public-usa-dataset-7643990"
+    ],
+    "otherRelevantDataCountries": [
+      "AU"
+    ],
+    "status": "compliant"
+  },
+  "tags": {
+    "Horizon": "Top Mungaroo",
+    "Survey": "NWShelf3D_MAZ_2023",
+    "Basin": "Carnarvon"
+  },
+  "createTime": "2024-01-15T08:30:00.000Z",
+  "createUser": "chris.hough@operator.com.au",
+  "modifyTime": "2024-01-15T14:45:00.000Z",
+  "modifyUser": "chris.hough@operator.com.au",
+  "ancestry": {
+    "parents": [
+      "partition-id:work-product-component--SeismicTraceData:NWShelf3D_MAZ_2023_PostStack:1704067200000000"
+    ]
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "VerticalMeasurement.VerticalMeasurement",
+        "HorizonControlPoints.Columns[0]",
+        "HorizonControlPoints.Columns[1]",
+        "HorizonControlPoints.Columns[2]"
+      ]
+    },
+    {
+      "kind": "CRS",
+      "name": "GDA94 / MGA zone 50",
+      "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28350\"},\"name\":\"GDA94 / MGA zone 50\",\"type\":\"LBC\"}",
+      "propertyNames": [
+        "SpatialCRSID"
+      ]
+    },
+    {
+      "kind": "VerticalCRS",
+      "name": "MSL depth",
+      "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5715\"},\"name\":\"MSL depth\",\"type\":\"LBC\"}",
+      "propertyNames": [
+        "VerticalMeasurement.VerticalCRSID"
+      ]
+    }
+  ],
+  "data": {
+    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AUWest:",
+    "ResourceHostRegionIDs": [
+      "partition-id:reference-data--OSDURegion:AUWest:"
+    ],
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:srcs:master:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:srls:production:",
+    "Source": "Petrel Seismic Interpretation Project - NW Shelf 2024",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+    "Datasets": [],
+    "DDMSDatasets": [],
+    "Artefacts": [],
+    "IsExtendedLoad": false,
+    "IsDiscoverable": true,
+    "TechnicalAssurances": [
+      {
+        "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Approved:",
+        "Reviewers": [
+          {
+            "RoleTypeID": "partition-id:reference-data--ContactRoleType:Reviewer:",
+            "DataGovernanceRoleTypeID": "partition-id:reference-data--DataGovernanceRoleType:SME:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicInterpreter:",
+            "OrganisationID": "partition-id:master-data--Organisation:OperatorAustralia:",
+            "Name": "Chris Hough"
+          }
+        ],
+        "AcceptableUsage": [
+          {
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicInterpreter:",
+            "ValueChainStatusTypeID": "partition-id:reference-data--ValueChainStatusType:Exploration:"
+          },
+          {
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:ReservoirModeling:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:ReservoirEngineer:",
+            "ValueChainStatusTypeID": "partition-id:reference-data--ValueChainStatusType:Appraisal:"
+          }
+        ],
+        "EffectiveDate": "2024-01-15",
+        "Comment": "Approved for exploration drilling and reservoir modeling. Control points validated against well ties at Wheatstone-3, Angel-1, and Julimar-2."
+      }
+    ],
+    "NameAliases": [
+      {
+        "AliasName": "Mungaroo-Seeds-v1",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:ShortName:",
+        "DefinitionOrganisationID": "partition-id:master-data--Organisation:OperatorAustralia:",
+        "EffectiveDateTime": "2024-01-15T08:30:00.000Z"
+      }
+    ],
+    "Name": "Top Mungaroo Formation - Seismic Horizon Control Points",
+    "Description": "Sparse seed points for Top Mungaroo Formation horizon picked on NW Shelf 3D MAZ seismic survey (2023). Five control points selected at structural highs and well tie locations to guide automated horizon tracking. Validated against well markers at Wheatstone-3, Angel-1, and Julimar-2.",
+    "CreationDateTime": "2024-01-15T08:30:00.000Z",
+    "Tags": [
+      "Top Mungaroo",
+      "Jurassic",
+      "Reservoir Horizon",
+      "Well Tie Validated"
+    ],
+    "SpatialArea": {
+      "SpatialLocationCoordinatesDate": "2024-01-15T08:30:00.000Z",
+      "QuantitativeAccuracyBandID": "partition-id:reference-data--QuantitativeAccuracyBand:Length.LessThan10m:",
+      "QualitativeSpatialAccuracyTypeID": "partition-id:reference-data--QualitativeSpatialAccuracyType:Surveyed:",
+      "CoordinateQualityCheckPerformedBy": "Chris Hough - Senior Seismic Interpreter",
+      "CoordinateQualityCheckDateTime": "2024-01-15T14:00:00.000Z",
+      "CoordinateQualityCheckRemarks": [
+        "Control points validated against survey bin grid",
+        "Spatial extent covers main structural closure"
+      ],
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::28350:",
+        "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
+        "VerticalUnitID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28350\"},\"name\":\"GDA94 / MGA zone 50\",\"type\":\"LBC\"}",
+        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5715\"},\"name\":\"MSL depth\",\"type\":\"LBC\"}",
+        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "properties": {
+              "description": "Spatial extent of horizon control points"
+            },
+            "geometry": {
+              "type": "AnyCrsPolygon",
+              "coordinates": [
+                [
+                  [327450.0, 7819300.0],
+                  [332800.0, 7819300.0],
+                  [332800.0, 7814500.0],
+                  [327450.0, 7814500.0],
+                  [327450.0, 7819300.0]
+                ]
+              ]
+            }
+          }
+        ],
+        "bbox": [327450.0, 7814500.0, 332800.0, 7819300.0]
+      },
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "description": "Spatial extent of horizon control points (WGS84)"
+            },
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [115.234, -20.485],
+                  [115.286, -20.485],
+                  [115.286, -20.528],
+                  [115.234, -20.528],
+                  [115.234, -20.485]
+                ]
+              ]
+            }
+          }
+        ],
+        "bbox": [115.234, -20.528, 115.286, -20.485]
+      },
+      "AppliedOperations": [
+        "Coordinates ingested in GDA94 / MGA zone 50 (EPSG:28350)",
+        "Transformation to WGS84 (EPSG:4326) applied for global compatibility"
+      ],
+      "SpatialParameterTypeID": "partition-id:reference-data--SpatialParameterType:Boundary:",
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Polygon:"
+    },
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:Australia.WA:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:State:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Basin:CarnavonBasin:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
+      },
+      {
+        "FieldID": "partition-id:master-data--Field:NWShelfProspect_Alpha:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "SubmitterName": "Chris Hough",
+    "BusinessActivities": [
+      "Exploration",
+      "Appraisal"
+    ],
+    "AuthorIDs": [
+      "Chris Hough",
+      "Operator Australia Geoscience Team"
+    ],
+    "LineageAssertions": [
+      {
+        "ID": "partition-id:work-product-component--SeismicTraceData:NWShelf3D_MAZ_2023_PostStack:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
+      },
+      {
+        "ID": "partition-id:master-data--Seismic3DInterpretationSet:NWShelf_Interpretation_2024:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
+      }
+    ],
+    "SeismicTraceDataIDs": [
+      "partition-id:work-product-component--SeismicTraceData:NWShelf3D_MAZ_2023_PostStack:"
+    ],
+    "BinGridID": "partition-id:work-product-component--SeismicBinGrid:NWShelf3D_MAZ_2023_BinGrid:",
+    "SeismicLineGeometryIDs": [],
+    "Seismic3DInterpretationSetID": "partition-id:master-data--Seismic3DInterpretationSet:NWShelf_Interpretation_2024:",
+    "Seismic2DInterpretationSetID": null,
+    "DomainTypeID": "partition-id:reference-data--DomainType:Depth:",
+    "SpatialCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::28350:",
+    "VerticalMeasurement": {
+      "EffectiveDateTime": "2024-01-15T08:30:00.000Z",
+      "VerticalMeasurement": 0.0,
+      "TerminationDateTime": null,
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:Computed:",
+      "WellboreTVDTrajectoryID": null,
+      "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
+      "VerticalReferenceID": null,
+      "VerticalReferenceEntityID": null,
+      "VerticalMeasurementDescription": "True Vertical Depth Sub-Sea (TVDSS) measured below Mean Sea Level. Depth datum is MSL depth (EPSG:5715)."
+    },
+    "WellboreMarkerSetIDs": [
+      "partition-id:work-product-component--WellboreMarkerSet:Wheatstone-3-Markers-2023:",
+      "partition-id:work-product-component--WellboreMarkerSet:Angel-1-Markers-2022:",
+      "partition-id:work-product-component--WellboreMarkerSet:Julimar-2-Markers-2024:"
+    ],
+    "HorizonControlPoints": {
+      "KeyColumns": [],
+      "Columns": [
+        {
+          "ValueType": "number",
+          "ValueCount": 5,
+          "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
+          "PropertyType": {
+            "PropertyTypeID": "partition-id:reference-data--PropertyType:Easting:",
+            "Name": "Easting"
+          },
+          "ColumnName": "X"
+        },
+        {
+          "ValueType": "number",
+          "ValueCount": 5,
+          "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
+          "PropertyType": {
+            "PropertyTypeID": "partition-id:reference-data--PropertyType:Northing:",
+            "Name": "Northing"
+          },
+          "ColumnName": "Y"
+        },
+        {
+          "ValueType": "number",
+          "ValueCount": 5,
+          "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
+          "PropertyType": {
+            "PropertyTypeID": "partition-id:reference-data--PropertyType:DepthTVDSS:",
+            "Name": "Depth TVDSS"
+          },
+          "ColumnName": "Z"
+        }
+      ],
+      "ColumnSize": 5,
+      "ColumnValues": [
+        {
+          "NumberColumn": [
+            327450.0,
+            329875.5,
+            331200.0,
+            330100.0,
+            332800.0
+          ]
+        },
+        {
+          "NumberColumn": [
+            7819300.0,
+            7817850.0,
+            7816500.0,
+            7815200.0,
+            7814500.0
+          ]
+        },
+        {
+          "NumberColumn": [
+            3124.5,
+            3087.2,
+            3156.8,
+            3201.0,
+            3178.5
+          ]
+        }
+      ],
+      "ColumnBasedTableType": "partition-id:reference-data--ColumnBasedTableType:ControlPoints:",
+      "ColumnBasedTableTemplateID": null
+    },
+    "ExtensionProperties": {}
+  }
+}
