@@ -106,7 +106,13 @@
     "Name": "Top Dupuy Formation - Seismic Horizon Control Points",
     "Description": "Sparse seed points for Top Dupuy Formation horizon picked on Gorgon 3D reprocessed seismic survey (2024). Control points selected at structural features and validated well tie locations, stored in external CSV file. Validated against well markers at Gorgon-2, Gorgon-5, and Chrysaor-1.",
     "CreationDateTime": "2024-02-28T09:15:00.000Z",
-    "Tags": ["Top Dupuy", "Cretaceous", "Regional Seal", "Well Tie Validated", "External File"],
+    "Tags": [
+      "Top Dupuy",
+      "Cretaceous",
+      "Regional Seal",
+      "Well Tie Validated",
+      "External File"
+    ],
     "SpatialArea": {
       "SpatialLocationCoordinatesDate": "2024-02-28T09:15:00.000Z",
       "QuantitativeAccuracyBandID": "partition-id:reference-data--QuantitativeAccuracyBand:Length.LessThan10m:",
@@ -135,17 +141,37 @@
               "type": "AnyCrsPolygon",
               "coordinates": [
                 [
-                  [315200.0, 7785400.0],
-                  [322500.0, 7785400.0],
-                  [322500.0, 7778600.0],
-                  [315200.0, 7778600.0],
-                  [315200.0, 7785400.0]
+                  [
+                    315200.0,
+                    7785400.0
+                  ],
+                  [
+                    322500.0,
+                    7785400.0
+                  ],
+                  [
+                    322500.0,
+                    7778600.0
+                  ],
+                  [
+                    315200.0,
+                    7778600.0
+                  ],
+                  [
+                    315200.0,
+                    7785400.0
+                  ]
                 ]
               ]
             }
           }
         ],
-        "bbox": [315200.0, 7778600.0, 322500.0, 7785400.0]
+        "bbox": [
+          315200.0,
+          7778600.0,
+          322500.0,
+          7785400.0
+        ]
       },
       "Wgs84Coordinates": {
         "type": "FeatureCollection",
@@ -159,17 +185,37 @@
               "type": "Polygon",
               "coordinates": [
                 [
-                  [115.112, -20.546],
-                  [115.178, -20.546],
-                  [115.178, -20.607],
-                  [115.112, -20.607],
-                  [115.112, -20.546]
+                  [
+                    115.112,
+                    -20.546
+                  ],
+                  [
+                    115.178,
+                    -20.546
+                  ],
+                  [
+                    115.178,
+                    -20.607
+                  ],
+                  [
+                    115.112,
+                    -20.607
+                  ],
+                  [
+                    115.112,
+                    -20.546
+                  ]
                 ]
               ]
             }
           }
         ],
-        "bbox": [115.112, -20.607, 115.178, -20.546]
+        "bbox": [
+          115.112,
+          -20.607,
+          115.178,
+          -20.546
+        ]
       },
       "AppliedOperations": [
         "Coordinates ingested in GDA94 / MGA zone 50 (EPSG:28350)",
@@ -235,7 +281,6 @@
         {
           "ValueType": "number",
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
             "PropertyTypeID": "partition-id:reference-data--PropertyType:620cec71-5ce3-4ea5-9120-833756b427d7:",
             "Name": "x coordinate"
@@ -245,7 +290,6 @@
         {
           "ValueType": "number",
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
             "PropertyTypeID": "partition-id:reference-data--PropertyType:cfcfdb04-02c1-4262-b66b-459b0aab3e8e:",
             "Name": "y coordinate"
@@ -255,7 +299,6 @@
         {
           "ValueType": "number",
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
             "PropertyTypeID": "partition-id:reference-data--PropertyType:8f4fbd79-87c9-4232-8934-f663e2fbf538:",
             "Name": "subsea vertical depth"

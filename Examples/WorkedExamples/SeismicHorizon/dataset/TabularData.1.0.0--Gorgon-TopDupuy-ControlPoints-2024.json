@@ -40,7 +40,7 @@
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "Source": "Seismic Interpretation Export - Gorgon 2024",
+    "Source": "Seismic Interpretation Project - Gorgon 2024",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "Name": "Top Dupuy Formation - Control Points CSV",
     "Description": "CSV file containing sparse seed point coordinates (X, Y, Z) for Top Dupuy Formation horizon. Exported from Petrel interpretation project. Columns: X (Easting in meters, GDA94 MGA Zone 50), Y (Northing in meters), Z (TVDSS in meters below MSL). Total 30 control points covering Gorgon field development area.",
@@ -70,7 +70,6 @@
       {
         "ValueType": "number",
         "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
         "PropertyType": {
           "PropertyTypeID": "partition-id:reference-data--PropertyType:620cec71-5ce3-4ea5-9120-833756b427d7:",
           "Name": "x coordinate"
@@ -80,7 +79,6 @@
       {
         "ValueType": "number",
         "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
         "PropertyType": {
           "PropertyTypeID": "partition-id:reference-data--PropertyType:cfcfdb04-02c1-4262-b66b-459b0aab3e8e:",
           "Name": "y coordinate"
@@ -90,7 +88,6 @@
       {
         "ValueType": "number",
         "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
         "PropertyType": {
           "PropertyTypeID": "partition-id:reference-data--PropertyType:8f4fbd79-87c9-4232-8934-f663e2fbf538:",
           "Name": "subsea vertical depth"

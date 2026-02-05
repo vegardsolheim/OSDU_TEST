@@ -20,8 +20,7 @@
     ],
     "status": "compliant"
   },
-  "tags": {
-  },
+  "tags": {},
   "createTime": "2024-01-15T08:30:00.000Z",
   "createUser": "chris.hough@operator.com.au",
   "modifyTime": "2024-01-15T14:45:00.000Z",
@@ -32,32 +31,32 @@
     ]
   },
   "meta": [
-  {
-    "kind": "Unit",
-    "name": "m",
-    "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
-    "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-    "propertyNames": [
-      "VerticalDatum.VerticalMeasurementUnitOfMeasureID"
-    ]
-  },
-  {
-    "kind": "CRS",
-    "name": "GDA94 / MGA zone 50",
-    "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28350\"},\"name\":\"GDA94 / MGA zone 50\",\"type\":\"LBC\"}",
-    "propertyNames": [
-      "CRSID"
-    ]
-  },
-  {
-    "kind": "CRS",
-    "name": "MSL depth",
-    "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5715\"},\"name\":\"MSL depth\",\"type\":\"LBC\"}",
-    "propertyNames": [
-      "VerticalDatum.VerticalCRSID"
-    ]
-  }
-],
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "VerticalDatum.VerticalMeasurementUnitOfMeasureID"
+      ]
+    },
+    {
+      "kind": "CRS",
+      "name": "GDA94 / MGA zone 50",
+      "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28350\"},\"name\":\"GDA94 / MGA zone 50\",\"type\":\"LBC\"}",
+      "propertyNames": [
+        "CRSID"
+      ]
+    },
+    {
+      "kind": "CRS",
+      "name": "MSL depth",
+      "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5715\"},\"name\":\"MSL depth\",\"type\":\"LBC\"}",
+      "propertyNames": [
+        "VerticalDatum.VerticalCRSID"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AUWest:",
     "ResourceHostRegionIDs": [
@@ -145,17 +144,37 @@
               "type": "AnyCrsPolygon",
               "coordinates": [
                 [
-                  [327450.0, 7819300.0],
-                  [332800.0, 7819300.0],
-                  [332800.0, 7814500.0],
-                  [327450.0, 7814500.0],
-                  [327450.0, 7819300.0]
+                  [
+                    327450.0,
+                    7819300.0
+                  ],
+                  [
+                    332800.0,
+                    7819300.0
+                  ],
+                  [
+                    332800.0,
+                    7814500.0
+                  ],
+                  [
+                    327450.0,
+                    7814500.0
+                  ],
+                  [
+                    327450.0,
+                    7819300.0
+                  ]
                 ]
               ]
             }
           }
         ],
-        "bbox": [327450.0, 7814500.0, 332800.0, 7819300.0]
+        "bbox": [
+          327450.0,
+          7814500.0,
+          332800.0,
+          7819300.0
+        ]
       },
       "Wgs84Coordinates": {
         "type": "FeatureCollection",
@@ -169,17 +188,37 @@
               "type": "Polygon",
               "coordinates": [
                 [
-                  [115.234, -20.485],
-                  [115.286, -20.485],
-                  [115.286, -20.528],
-                  [115.234, -20.528],
-                  [115.234, -20.485]
+                  [
+                    115.234,
+                    -20.485
+                  ],
+                  [
+                    115.286,
+                    -20.485
+                  ],
+                  [
+                    115.286,
+                    -20.528
+                  ],
+                  [
+                    115.234,
+                    -20.528
+                  ],
+                  [
+                    115.234,
+                    -20.485
+                  ]
                 ]
               ]
             }
           }
         ],
-        "bbox": [115.234, -20.528, 115.286, -20.485]
+        "bbox": [
+          115.234,
+          -20.528,
+          115.286,
+          -20.485
+        ]
       },
       "AppliedOperations": [
         "Coordinates ingested in GDA94 / MGA zone 50 (EPSG:28350)",
@@ -247,7 +286,6 @@
           "ValueType": "number",
           "ValueCount": 5,
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
             "PropertyTypeID": "partition-id:reference-data--PropertyType:620cec71-5ce3-4ea5-9120-833756b427d7:",
             "Name": "x coordinate"
@@ -258,7 +296,6 @@
           "ValueType": "number",
           "ValueCount": 5,
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
             "PropertyTypeID": "partition-id:reference-data--PropertyType:cfcfdb04-02c1-4262-b66b-459b0aab3e8e:",
             "Name": "y coordinate"
@@ -269,7 +306,6 @@
           "ValueType": "number",
           "ValueCount": 5,
           "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
           "PropertyType": {
             "PropertyTypeID": "partition-id:reference-data--PropertyType:8f4fbd79-87c9-4232-8934-f663e2fbf538:",
             "Name": "subsea vertical depth"
